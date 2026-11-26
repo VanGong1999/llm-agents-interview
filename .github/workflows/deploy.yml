@@ -19,6 +19,7 @@ jobs:
         with:
           node-version: 22
           cache: npm
+      - uses: actions/configure-pages@v5
       - run: npm ci
       - name: Configure Pages path
         shell: bash
@@ -32,8 +33,7 @@ jobs:
             echo "BASE_PATH=/${REPO_NAME}" >> "$GITHUB_ENV"
           fi
       - run: npm run build
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v4
         with:
           path: dist
   deploy:

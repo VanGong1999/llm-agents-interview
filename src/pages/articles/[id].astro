@@ -10,8 +10,8 @@ const topic=topics.find(t=>t.id===a.topic);
 const collectionDocs=documentsByCollection[a.id]||[];
 ---
 <Layout title={a.title} active="library" description={a.summary} wide>
-<div class="breadcrumb"><a href={url("library/")}>资料库</a><span>/</span><a href={url("library/?topic="+a.topic)}>{topic.name}</a><span>/</span><span>{a.isCollection?"资料目录":"阅读笔记"}</span></div>
-<div class="reading-layout">
+<div class="breadcrumb"><a href={url()}>地图</a><span>/</span><a href={url("library/")}>资料库</a><span>/</span><a href={url("library/?topic="+a.topic)}>{topic.name}</a><span>/</span><span>{a.isCollection?"资料目录":"阅读笔记"}</span></div>
+<div class="reading-layout reading-shell">
 <aside class="reading-toc" data-pagefind-ignore><span class="eyebrow">本篇目录</span><a href="#overview">00　内容速览</a>{a.sections.map((s,i)=><a href={"#"+s.id}>0{i+1}　{s.title}</a>)}{a.insight&&<a href="#insights">04　工程精华</a>}<div class="toc-divider"></div><span class="eyebrow">阅读工具</span><button class="text-button" data-save={a.id} aria-pressed="false">☆ 收藏本篇</button><button class="text-button" data-copy-link>↗ 复制链接</button>{a.insight&&<a data-return-insight hidden href={url("insights/#"+a.insight.id)}>← 返回刚才的精华</a>}</aside>
 <article class="reading-article" data-article-id={a.id}><div class="tags"><span class="green-tag">{topic.name}</span><span>{a.type}</span>{a.isCollection?<span>{a.sourceCount} 份文档</span>:<span>示例内容</span>}</div><h1>{a.title}</h1><p class="article-deck">{a.summary}</p><div class="article-byline"><span class="avatar">切</span><span>{a.author}<small>{a.isCollection?`本站更新于 ${a.updatedAt}`:`${a.date} · ${a.minutes} 分钟`} · {a.level}</small></span><button data-save={a.id} class="outline-button" aria-pressed="false">☆ 收藏</button></div>
 <div class="demo-notice">{a.isCollection?"已接入本地资料目录："+a.sourcePath+"。当前先完成资料登记与标签归类，尚未提取摘要或工程精华。":"本篇为网站功能演示而撰写的原创示例，工程建议未经实测。"}</div>

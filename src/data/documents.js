@@ -8,7 +8,8 @@ const sources={
   'vizuara-harness-workshop':'01-course-packs/Vizuara-harness',
   'agent-memory-video-notes':'02-themes/03-memory/videos',
   'hermes-agentic-rl-notes':'02-themes/15-training-and-adaptation/agentic-rl',
-  'little-book-agent-engineering':'01-course-packs/智能体工程小书'
+  'little-book-agent-engineering':'01-course-packs/智能体工程小书',
+  'meituan-agent-evals':'02-themes/10-evals-and-quality/meituan-agent-evals'
 };
 function walk(dir){return readdirSync(dir,{withFileTypes:true}).flatMap(entry=>{const full=join(dir,entry.name);return entry.isDirectory()?walk(full):extname(entry.name).toLowerCase()==='.md'?[full]:[]})}
 function titleOf(raw,file){return raw.match(/^#\s+(.+)$/m)?.[1]?.trim()||basename(file,'.md')}

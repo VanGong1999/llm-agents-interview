@@ -10,7 +10,7 @@ function syncRecords(){document.querySelectorAll('[data-save]').forEach(el=>{con
 syncRecords();
 document.querySelectorAll('[data-save]').forEach(el=>el.addEventListener('click',()=>{const id=el.dataset.save;const next=saved.includes(id)?saved.filter(x=>x!==id):[...saved,id];if(set('en-saved',next)){saved=next;syncRecords();document.dispatchEvent(new Event('records-changed'));toast(saved.includes(id)?'已加入收藏':'已取消收藏')}}));
 document.querySelectorAll('[data-mark-read]').forEach(el=>el.addEventListener('click',()=>{const id=el.dataset.markRead;const next=read.includes(id)?read.filter(x=>x!==id):[...read,id];if(set('en-read',next)){read=next;syncRecords();toast(read.includes(id)?'已记录这次阅读':'已取消已读标记')}}));
-document.querySelector('[data-theme]')?.addEventListener('click',()=>{const dark=document.documentElement.dataset.theme!=='dark';document.documentElement.dataset.theme=dark?'dark':'light';try{localStorage.setItem('en-theme',dark?'dark':'light')}catch{}});
+document.querySelector('[data-glow-toggle]')?.addEventListener('click',()=>{const soft=document.documentElement.dataset.glow!=='soft';document.documentElement.dataset.glow=soft?'soft':'full';try{localStorage.setItem('en-glow',soft?'soft':'full')}catch{}toast(soft?'已开启阅读降辉':'已恢复全辉光')});
 const menu=document.querySelector('.menu-button'),sidebar=document.querySelector('.sidebar');
 function closeMenu(){sidebar?.classList.remove('open');menu?.setAttribute('aria-expanded','false')}
 menu?.addEventListener('click',()=>{if(!sidebar)return;const open=sidebar.classList.toggle('open');menu.setAttribute('aria-expanded',String(open))});
