@@ -1,0 +1,50 @@
+{
+ "urls": [
+  "https://mp.weixin.qq.com/s?__biz=MjM5NjQ5MTI5OA==&mid=2651783747&idx=1&sn=d697bb242a34232160d2cc7f0cf71a9d&chksm=bcaec95d2136c47533c5e16ef93fcdf00b7482b554e0e00d62f1d642c5b7a0c81a46654c4059&scene=0&xtrack=1&subscene=90",
+  "https://mp.weixin.qq.com/s/hBSIPQnsBeWwX9UZLjWYFA",
+  "https://mp.weixin.qq.com/s/gZKWRqznB8sNBFf69fBIvw",
+  "https://mp.weixin.qq.com/s?search_click_id=1416047749431879954-1795917977547-8087605424&__biz=MzY4NzM3MTkxOQ==&mid=2247483844&idx=1&sn=1e93a1f1dc5ae0996f9c45794b896495&chksm=f238b34efbd89533faba13202b0e8a1e4b47b6d22483932da037c1fc42d572c3b5819d3b415b&scene=7&sessionid="
+ ],
+ "index": [
+  {
+   "n": 1,
+   "file": "01-Agent评测白皮书业务实践篇商家AI助手的评测与优化闭环实践.md",
+   "title": "《Agent评测白皮书》业务实践篇：商家 AI 助手的评测与优化闭环实践",
+   "author": "美团技术团队",
+   "pub": "2026-11-17",
+   "url": "https://mp.weixin.qq.com/s?__biz=MjM5NjQ5MTI5OA==&mid=2651783747&idx=1&sn=d697bb242a34232160d2cc7f0cf71a9d&chksm=bc78dad5a29a91d4cef43acefcf0852e25ee64fb291470a1516816afcc43824d4183c78c62b9#rd",
+   "chars": 11333,
+   "images": 20
+  },
+  {
+   "n": 2,
+   "file": "02-Agent评测白皮书系列01Agent评测全览.md",
+   "title": "《Agent 评测白皮书》系列01：Agent 评测全览",
+   "author": "美团技术团队",
+   "pub": "2026-09-10",
+   "url": "https://mp.weixin.qq.com/s/hBSIPQnsBeWwX9UZLjWYFA",
+   "chars": 14798,
+   "images": 25
+  },
+  {
+   "n": 3,
+   "file": "03-Agent评测漫谈由浅入深讲解Agent评测.md",
+   "title": "Agent评测漫谈 —— 由浅入深讲解Agent评测",
+   "author": "美团技术团队",
+   "pub": "2026-08-06",
+   "url": "https://mp.weixin.qq.com/s/gZKWRqznB8sNBFf69fBIvw",
+   "chars": 12210,
+   "images": 23
+  },
+  {
+   "n": 4,
+   "file": "04-Superagent设计探索迈向更自主的Agent系统.md",
+   "title": "Super-agent 设计探索：迈向更自主的 Agent 系统",
+   "author": "DeepSeek Harness 团队",
+   "pub": "2026-10-31",
+   "url": "https://mp.weixin.qq.com/s?__biz=MzY4NzM3MTkxOQ==&mid=2247483844&idx=1&sn=1e93a1f1dc5ae0996f9c45794b896495&chksm=f23a7dc0cdd9b6ef66aed9af6ee9d274acdeeafa4138fe3804d1e1da4ca2b272cc50f04ace78#rd",
+   "chars": 17061,
+   "images": 15
+  }
+ ]
+}

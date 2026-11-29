@@ -4,4 +4,4 @@ Harness Evals、回归测试、LLM-as-Judge、检索评估和轨迹评估。
 
 ## 资料
 
-- [美团 Agent 评测系列](meituan-agent-evals/)：评测漫谈、白皮书全览与商家广告助手实践篇（标签：美团）
+- [微信文章：Agent 评测与 Super-agent 设计](meituan-agent-evals/)：三篇美团 Agent 评测文章与一篇 Super-agent 设计探索（标签：美团、DeepSeek）

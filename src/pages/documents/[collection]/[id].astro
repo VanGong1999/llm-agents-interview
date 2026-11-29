@@ -13,9 +13,9 @@ const docByPath=new Map(documents.map(item=>[normalize(item.relativePath),item])
 const assetFolderByCollection={"vizuara-harness-workshop":"vizuara-harness","little-book-agent-engineering":"agent-engineering"};
 const assetFolder=assetFolderByCollection[doc.collection]||doc.collection;
 const renderer=new marked.Renderer();
-renderer.link=({href,title,text})=>{let target=href||'';if(target.endsWith('.md')){const resolved=normalize(dirname(doc.relativePath)+'/'+target);const linked=docByPath.get(resolved);if(linked)target=url('documents/'+linked.collection+'/'+linked.id+'/');}else if(/\.(png|jpg|jpeg|gif)$/i.test(target)){target=url('source-assets/'+assetFolder+'/'+target.split('/').pop());}return '<a href="'+target+'"'+(title?' title="'+title+'"':'')+'>'+text+'</a>';};
-renderer.image=({href,title,text})=>{const asset=href?.endsWith('.png')||href?.endsWith('.jpg')||href?.endsWith('.jpeg');const target=asset?url('source-assets/'+assetFolder+'/'+href.split('/').pop()):href;return '<img src="'+target+'" alt="'+(text||'')+'"'+(title?' title="'+title+'"':'')+'>';};
-const source=doc.raw.replace(/src=["'](?:\.\/)?([^"']+\.(?:png|jpg|jpeg|gif))["']/gi,(_match,file)=>`src="${url("source-assets/"+assetFolder+"/"+file.split("/").pop())}"`);
+renderer.link=({href,title,text})=>{let target=href||'';if(target.endsWith('.md')){const resolved=normalize(dirname(doc.relativePath)+'/'+target);const linked=docByPath.get(resolved);if(linked)target=url('documents/'+linked.collection+'/'+linked.id+'/');}else if(/\.(png|jpg|jpeg|gif|webp)$/i.test(target)){target=url('source-assets/'+assetFolder+'/'+target.split('/').pop());}return '<a href="'+target+'"'+(title?' title="'+title+'"':'')+'>'+text+'</a>';};
+renderer.image=({href,title,text})=>{const asset=/\.(png|jpg|jpeg|gif|webp)$/i.test(href||'');const target=asset?url('source-assets/'+assetFolder+'/'+href.split('/').pop()):href;return '<img src="'+target+'" alt="'+(text||'')+'"'+(title?' title="'+title+'"':'')+'>';};
+const source=doc.raw.replace(/src=["'](?:\.\/)?([^"']+\.(?:png|jpg|jpeg|gif|webp))["']/gi,(_match,file)=>`src="${url("source-assets/"+assetFolder+"/"+file.split("/").pop())}"`);
 const html=marked.parse(source,{gfm:true,breaks:false,renderer});
 ---
 <Layout title={doc.title} active="library" description={doc.title} wide>

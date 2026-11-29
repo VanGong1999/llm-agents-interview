@@ -6,3 +6,5 @@ Agents_intro.pdf
 .venv/
 .DS_Store
 agent工程/_extract/
+.env
+__pycache__/
