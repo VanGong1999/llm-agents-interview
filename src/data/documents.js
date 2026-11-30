@@ -9,7 +9,11 @@ const sources={
   'agent-memory-video-notes':'02-themes/03-memory/videos',
   'hermes-agentic-rl-notes':'02-themes/15-training-and-adaptation/agentic-rl',
   'little-book-agent-engineering':'01-course-packs/智能体工程小书',
-  'meituan-agent-evals':'02-themes/10-evals-and-quality/meituan-agent-evals'
+  'meituan-agent-evals':'02-themes/10-evals-and-quality/meituan-agent-evals',
+  'stanford-agent-engineering':'01-course-packs/斯坦福Agent工程课',
+  'stanford-ai-coding':'01-course-packs/斯坦福AI编程课',
+  'harvard-agent-systems':'01-course-packs/哈佛Agent系统课',
+  'agent-product-essays':'02-themes/16-applications/agent-product-essays'
 };
 function walk(dir){return readdirSync(dir,{withFileTypes:true}).flatMap(entry=>{const full=join(dir,entry.name);return entry.isDirectory()?walk(full):extname(entry.name).toLowerCase()==='.md'?[full]:[]})}
 function titleOf(raw,file){return raw.match(/^#\s+(.+)$/m)?.[1]?.trim()||basename(file,'.md')}

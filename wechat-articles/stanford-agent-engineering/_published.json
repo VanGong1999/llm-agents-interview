@@ -1,0 +1,172 @@
+[
+ {
+  "n": 1,
+  "file": "01-第1讲智能体系统入门.md",
+  "title": "斯坦福 Agent 工程课第 1 讲：智能体系统入门",
+  "author": "橙研所",
+  "published": "2026-09-25",
+  "url": "https://mp.weixin.qq.com/s/LAyOGkdhdCLEwrINsg1bHw",
+  "chars": 21015,
+  "images": 71
+ },
+ {
+  "n": 2,
+  "file": "02-第2讲给开发者的LLM原理.md",
+  "title": "斯坦福 Agent 工程课第 2 讲：给开发者的 LLM 原理",
+  "author": "橙研所",
+  "published": "2026-10-03",
+  "url": "https://mp.weixin.qq.com/s/7zIUNcPZJXbm-o84ge4esQ",
+  "chars": 41266,
+  "images": 163
+ },
+ {
+  "n": 3,
+  "file": "03-第3讲检索增强生成RAG.md",
+  "title": "斯坦福 Agent 工程课第 3 讲：检索增强生成（RAG）",
+  "author": "橙研所",
+  "published": "2026-10-04",
+  "url": "https://mp.weixin.qq.com/s?__biz=MzA4MTU0Nzc2MQ==&mid=2453074993&idx=1&sn=b5085c40db9113af04c0cb98e734da1b&chksm=89090b9749de456dc3298191e409effe869e7f8fc87e5552f3c0921d3abbd761fdee0d48b989#rd",
+  "chars": 24464,
+  "images": 62
+ },
+ {
+  "n": 4,
+  "file": "04-第4讲工具调用.md",
+  "title": "斯坦福 Agent 工程课第 4 讲：工具调用",
+  "author": "橙研所",
+  "published": "2026-10-07",
+  "url": "https://mp.weixin.qq.com/s/fx7t_qMVktvZQFfVyodZMQ",
+  "chars": 25981,
+  "images": 67
+ },
+ {
+  "n": 5,
+  "file": "05-第5讲框架与编排.md",
+  "title": "斯坦福 Agent 工程课第 5 讲：框架与编排",
+  "author": "橙研所",
+  "published": "2026-10-09",
+  "url": "https://mp.weixin.qq.com/s/vWcl2ysbbBc15XWHK2pEAg",
+  "chars": 27047,
+  "images": 118
+ },
+ {
+  "n": 6,
+  "file": "06-第6讲Agent设计模式与脚手架.md",
+  "title": "斯坦福 Agent 工程课第 6 讲：Agent 设计模式与脚手架",
+  "author": "橙研所",
+  "published": "2026-10-16",
+  "url": "https://mp.weixin.qq.com/s/dTzURvVy7jiKr644ETTQog",
+  "chars": 25017,
+  "images": 86
+ },
+ {
+  "n": 7,
+  "file": "07-第7讲Agent记忆架构.md",
+  "title": "斯坦福 Agent 工程课第 7 讲：Agent 记忆架构",
+  "author": "橙研所",
+  "published": "2026-10-17",
+  "url": "https://mp.weixin.qq.com/s/Q6lXZh-s2cMpiY4g0_I1PA",
+  "chars": 31317,
+  "images": 103
+ },
+ {
+  "n": 8,
+  "file": "08-第8讲多agent系统.md",
+  "title": "斯坦福 Agent 工程课第 8 讲：多 agent 系统",
+  "author": "橙研所",
+  "published": "2026-10-21",
+  "url": "https://mp.weixin.qq.com/s/61H3XR_nCTcNQ5niRBt7iQ",
+  "chars": 24617,
+  "images": 92
+ },
+ {
+  "n": 9,
+  "file": "09-第10讲评测AgentTerminalBench和Harbor.md",
+  "title": "斯坦福 Agent 工程课第 10 讲：评测 Agent，Terminal-Bench 和 Harbor",
+  "author": "橙研所",
+  "published": "2026-10-27",
+  "url": "https://mp.weixin.qq.com/s/MBYca0bAZ9K7aDT9hWUV9Q",
+  "chars": 16271,
+  "images": 64
+ },
+ {
+  "n": 10,
+  "file": "10-第11讲agent需要什么数据.md",
+  "title": "斯坦福 Agent 工程课第 11 讲：agent 需要什么数据",
+  "author": "橙研所",
+  "published": "2026-10-29",
+  "url": "https://mp.weixin.qq.com/s/w8LisIQNYV4P4HgXd8HrEg",
+  "chars": 29896,
+  "images": 75
+ },
+ {
+  "n": 11,
+  "file": "11-第12讲数据选择和质量.md",
+  "title": "斯坦福 Agent 工程课第 12 讲：数据选择和质量",
+  "author": "橙研所",
+  "published": "2026-11-05",
+  "url": "https://mp.weixin.qq.com/s/Kp-hYXIj51G99iVYruUHCg",
+  "chars": 10920,
+  "images": 70
+ },
+ {
+  "n": 12,
+  "file": "12-第13讲怎么知道agent真的变好了.md",
+  "title": "斯坦福 Agent 工程课第 13 讲：怎么知道 agent 真的变好了",
+  "author": "橙研所",
+  "published": "2026-11-10",
+  "url": "https://mp.weixin.qq.com/s/KvkNsBNutL4uAswB8fFVkw",
+  "chars": 10703,
+  "images": 71
+ },
+ {
+  "n": 13,
+  "file": "13-第15讲LLM当判卷人怎么当才可信.md",
+  "title": "斯坦福 Agent 工程课第 15 讲：LLM 当判卷人，怎么当才可信",
+  "author": "橙研所",
+  "published": "2026-11-13",
+  "url": "https://mp.weixin.qq.com/s/QUBI1G3R0TQ83uDHJ7rahg",
+  "chars": 12371,
+  "images": 88
+ },
+ {
+  "n": 14,
+  "file": "14-第17讲agent的安全课从一次真实事故讲起.md",
+  "title": "斯坦福 Agent 工程课第 17 讲：agent 的安全课，从一次真实事故讲起",
+  "author": "橙研所",
+  "published": "2026-11-22",
+  "url": "https://mp.weixin.qq.com/s/-Odf01ZDrllZbE5wJxENjA",
+  "chars": 9705,
+  "images": 64
+ },
+ {
+  "n": 15,
+  "file": "15-斯坦福agent课第1讲必读从模型到系统.md",
+  "title": "斯坦福 agent 课第 1 讲必读：从模型到系统",
+  "author": "橙研所",
+  "published": "2026-09-25",
+  "url": "https://mp.weixin.qq.com/s/LvxDO-NGuhFvwVlUi4oJyA",
+  "chars": 6907,
+  "images": 2
+ },
+ {
+  "n": 16,
+  "file": "16-agent工作流斯坦福agent课第1讲选读.md",
+  "title": "agent 工作流：斯坦福 agent 课第 1 讲选读",
+  "author": "橙研所",
+  "published": "2026-09-25",
+  "url": "https://mp.weixin.qq.com/s/NNdjF2eyeGbWxlU6D_IcVA",
+  "chars": 3630,
+  "images": 1
+ },
+ {
+  "n": 17,
+  "file": "17-第1讲选读自动化AI研究能走多远.md",
+  "title": "斯坦福 Agent 工程课第 1 讲选读：自动化 AI 研究能走多远",
+  "author": "橙研所",
+  "published": "2026-09-25",
+  "url": "https://mp.weixin.qq.com/s?__biz=MzA4MTU0Nzc2MQ==&mid=2453074741&idx=4&sn=acef26751bdec236d1357245c547522b&chksm=8902455a267077848fa42920ba2af505295777a6b990662bbacfde4ec10f4ab24739aa2406ad#rd",
+  "chars": 12656,
+  "images": 11
+ }
+]

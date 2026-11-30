@@ -46,6 +46,23 @@ def slugify(title, n, prefix):
     return f"{n:02d}-{s[:40]}.md"
 
 
+def link_or_copy(src, dst):
+    """Hard-link when possible, fall back to copying.
+
+    The same image lands in up to three places (the archive, docs/ and
+    public/source-assets/).  Git stores blobs by content hash, so hard
+    links keep a single copy in the object database instead of three.
+    """
+    if os.path.exists(dst):
+        os.remove(dst)
+    try:
+        os.link(src, dst)
+        return "link"
+    except OSError:
+        shutil.copy2(src, dst)
+        return "copy"
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--series", required=True, help="scraped series dir, e.g. ../fde")
@@ -53,6 +70,12 @@ def main():
     ap.add_argument("--index-title", required=True, help="section title for README.md")
     ap.add_argument("--prefix", default="", help="series prefix stripped from filenames")
     ap.add_argument("--note", default="", help="attribution line shown under each H1")
+    ap.add_argument("--public-assets", default="",
+                    help="also copy the images into public/source-assets/<name>, "
+                         "where the site serves them from")
+    ap.add_argument("--no-copy-images", action="store_true",
+                    help="do not copy the images into <target>/images/; the "
+                         "markdown keeps pointing at ./images/ either way")
     args = ap.parse_args()
 
     series = os.path.abspath(args.series)
@@ -98,18 +121,29 @@ def main():
     # images
     img_src = os.path.join(series, "images")
     if os.path.isdir(img_src):
-        for name in os.listdir(img_src):
-            shutil.copy2(os.path.join(img_src, name),
-                         os.path.join(target, "images", name))
+        if not args.no_copy_images:
+            for name in os.listdir(img_src):
+                link_or_copy(os.path.join(img_src, name),
+                             os.path.join(target, "images", name))
+        if args.public_assets:
+            pub_dir = os.path.join("public", "source-assets", args.public_assets)
+            os.makedirs(pub_dir, exist_ok=True)
+            for name in os.listdir(img_src):
+                link_or_copy(os.path.join(img_src, name),
+                             os.path.join(pub_dir, name))
+            print(f"images -> {pub_dir}")
 
     # section index
+    account = rows[0]["author"]
+    accounts = sorted({r["author"] for r in rows if r["author"]})
+    account_label = "、".join(f"「{a}」" for a in accounts)
     lines = [
         f"# {args.index_title}",
         "",
-        f"微信公众号「{rows[0]['author']}」系列，共 {len(rows)} 篇。正文与配图已离线保存，"
+        f"微信公众号{account_label}系列，共 {len(rows)} 篇。正文与配图已离线保存，"
         "逐篇对照原文做过字符级校验。",
         "",
-        "> 每篇文末附「摘要」与「要点」两节，方便快速回顾；正文保留原文措辞。",
+        "> 正文保留原文措辞，未经改写。",
         "",
         "| # | 文章 | 发布日期 | 字数 | 图片 | 原文 |",
         "|---|------|----------|------|------|------|",
@@ -118,8 +152,9 @@ def main():
         lines.append(f"| {r['n']:02d} | [{r['title']}](./{r['file']}) | {r['published']} | "
                      f"{r['chars']} | {r['images']} | [链接]({r['url']}) |")
     lines += ["", "## 版权与来源", "",
-              f"原文作者：{rows[0]['author']}（微信公众号「AI打工人小伊」）。"
-              "本目录为原文离线存档，版权归原作者所有；引用请注明出处并链接原文。", ""]
+              f"原文作者：{account_label}。"
+              "本目录为原文离线存档，版权归原作者与公众号所有；"
+              "引用请注明出处并链接原文。", ""]
     with open(os.path.join(target, "README.md"), "w", encoding="utf-8") as f:
         f.write("\n".join(lines))
 

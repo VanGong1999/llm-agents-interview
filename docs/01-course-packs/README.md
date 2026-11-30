@@ -6,5 +6,8 @@
 - `硬核智能体工程/`
 - `huggingface后训练agent/`
 - `Vizuara-harness/`
+- `斯坦福Agent工程课/` — Stanford CS329Z 逐讲中文讲义（17 篇）
+- `斯坦福AI编程课/` — Stanford CS146S 逐讲中文讲义（12 篇）
+- `哈佛Agent系统课/` — Harvard CS2680 中文讲义（11 篇）
 
 课程包适合整体阅读；主题目录适合跨课程检索。

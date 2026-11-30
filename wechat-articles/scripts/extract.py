@@ -184,6 +184,27 @@ def prepare(soup):
                 del el.attrs[attr]
 
 
+def escape_literal_links(text):
+    """Escape bracketed placeholders that the prose uses as plain text.
+
+    WeChat articles sometimes write a tool-call format inline, e.g.
+    `在提示里放 [tool](args) 格式的示范`.  Markdownify leaves the square
+    brackets alone, so the markdown parser turns the placeholder into a
+    link to a file that does not exist.  Keep real URLs as links and
+    escape everything else.
+    """
+    def repl(m):
+        target = m.group(2).strip()
+        if re.match(r"^(?:https?://|mailto:|#|/)", target, re.I):
+            return m.group(0)
+        if re.search(r"\.[A-Za-z0-9]{1,5}$", target):
+            return m.group(0)  # a relative link to a real file
+        return "\\" + m.group(0)
+
+    # the lookbehind keeps image syntax (![alt](src)) intact
+    return re.sub(r"(?<!!)\[([^\]\n]*)\]\(([^)\n]*)\)", repl, text)
+
+
 def convert(soup):
     md_opts = dict(
         heading_style="ATX",
@@ -204,7 +225,7 @@ def convert(soup):
     text = re.sub(r"\n{3,}", "\n\n", text)
     text = re.sub(r"[ \t]{2,}(?=\S)", " ", text)
     text = text.replace("\x00BR\x00\n", "  \n")
-    return text.strip()
+    return escape_literal_links(text).strip()
 
 
 # ---------------------------------------------------------------- main
@@ -304,6 +325,8 @@ def main():
         n, i, u, ref = job
         ext = ext_for("", u)
         dest = os.path.join(IMG_DIR, f"art{n:02d}-{i:02d}{ext}")
+        if os.path.exists(dest) and os.path.getsize(dest) > 512:
+            return (n, i, u, os.path.basename(dest), os.path.getsize(dest))
         ok, size = fetch_image(u, ref, dest)
         if not ok:  # ext may have been guessed wrong -> retry as .jpg
             dest = os.path.join(IMG_DIR, f"art{n:02d}-{i:02d}.jpg")

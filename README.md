@@ -53,7 +53,7 @@ BASE_PATH=/engineering-notes SITE_URL=https://yourname.github.io npm run build
 
 ## 内容与目录
 
-- `src/data/content.js`：主题词表、7 个资料集、工程精华与来源信息。
+- `src/data/content.js`：主题词表、12 个资料集、工程精华与来源信息。
 - `src/pages/`：静态页面；`articles/[id].astro` 生成文章详情。
 - `src/components/`：内容卡片与流程图。
 - `src/styles/global.css`：霓虹仪表盘设计系统、响应式布局、阅读降辉与减少动画支持。
@@ -65,6 +65,7 @@ BASE_PATH=/engineering-notes SITE_URL=https://yourname.github.io npm run build
 - `docs/01-course-packs/`：完整课程包；每个课程保持独立目录。
 - `docs/02-themes/`：预建的 19 个 AI 工程主题目录，适合放课程外的零散资料；记忆主题下的 `videos/` 收纳 YouTube 视频笔记。
 - `docs/00-inbox/`：暂时无法归类的新资料。
+- `wechat-articles/`：微信公众号文章离线存档（正文 Markdown、原始分辨率配图、HTML 快照）与抓取流水线；已发布的资料集同时保留在这里。
 
 课程资料集使用稳定 ID 和章节锚点连接；每篇原始 Markdown 都会生成独立详情页。新增课程包放入 `docs/01-course-packs/` 并在 `src/data/content.js` 登记，新增零散资料先放入对应的 `docs/02-themes/` 主题目录。
 
@@ -80,4 +81,4 @@ BASE_PATH=/engineering-notes SITE_URL=https://yourname.github.io npm run build
 
 ## 当前边界
 
-当前网站接入 4 个课程/工作坊资料包、1 个 Agent Memory 视频笔记集、1 个 Hermes Agentic RL 工程笔记集与 1 个 Agent 工程小书资料集，共 101 篇原始 Markdown；工程精华仍需后续提取。没有账户登录、跨设备同步、在线采集、自动转录或模型调用。大体积音视频、私有原稿与 API 密钥不应提交到公开仓库。部署上线需要你自己的 GitHub 仓库。
+当前网站接入 8 个课程/工作坊资料包、1 个 Agent Memory 视频笔记集、1 个 Hermes Agentic RL 工程笔记集与 2 个微信公众号资料集（美团 Agent 评测、橙研所精选文章），共 156 篇原始 Markdown；工程精华仍需后续提取。没有账户登录、跨设备同步、在线采集、自动转录或模型调用。大体积音视频、私有原稿与 API 密钥不应提交到公开仓库。部署上线需要你自己的 GitHub 仓库。

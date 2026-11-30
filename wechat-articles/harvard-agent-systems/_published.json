@@ -1,0 +1,112 @@
+[
+ {
+  "n": 1,
+  "file": "01-第2讲ClaudeCode怎样工作.md",
+  "title": "哈佛 Agent 系统课第 2 讲：Claude Code 怎样工作",
+  "author": "橙研所",
+  "published": "2026-10-18",
+  "url": "https://mp.weixin.qq.com/s/O_NRzIbVw4fJ1J_BF5ivXA",
+  "chars": 10544,
+  "images": 28
+ },
+ {
+  "n": 2,
+  "file": "02-第3讲多agent与最佳实践.md",
+  "title": "哈佛 Agent 系统课第 3 讲：多 agent 与最佳实践",
+  "author": "橙研所",
+  "published": "2026-10-19",
+  "url": "https://mp.weixin.qq.com/s/uAv4PrO36FZapX_Ybe2PAg",
+  "chars": 16192,
+  "images": 37
+ },
+ {
+  "n": 3,
+  "file": "03-第4讲上下文管理与工具设计.md",
+  "title": "哈佛 Agent 系统课第 4 讲：上下文管理与工具设计",
+  "author": "橙研所",
+  "published": "2026-10-20",
+  "url": "https://mp.weixin.qq.com/s/VWf-ZbXKC1XT_CslBaJqsw",
+  "chars": 13912,
+  "images": 32
+ },
+ {
+  "n": 4,
+  "file": "04-第5讲多agent系统.md",
+  "title": "哈佛 Agent 系统课第 5 讲：多 agent 系统",
+  "author": "橙研所",
+  "published": "2026-10-23",
+  "url": "https://mp.weixin.qq.com/s/AXz6JXww_eOZmZque9G98Q",
+  "chars": 13664,
+  "images": 38
+ },
+ {
+  "n": 5,
+  "file": "05-第6讲记忆与可靠性.md",
+  "title": "哈佛 Agent 系统课第 6 讲：记忆与可靠性",
+  "author": "橙研所",
+  "published": "2026-10-24",
+  "url": "https://mp.weixin.qq.com/s/Wp4CCUX6CMkT_Kju6gpy7g",
+  "chars": 10432,
+  "images": 26
+ },
+ {
+  "n": 6,
+  "file": "06-第7讲评测与基准.md",
+  "title": "哈佛 Agent 系统课第 7 讲：评测与基准",
+  "author": "橙研所",
+  "published": "2026-10-25",
+  "url": "https://mp.weixin.qq.com/s/H7lq018x9QmxtyPEDcgK3A",
+  "chars": 15204,
+  "images": 33
+ },
+ {
+  "n": 7,
+  "file": "07-第8讲省钱提速harness架构.md",
+  "title": "哈佛 Agent 系统课第 8 讲：省钱，提速，harness 架构",
+  "author": "橙研所",
+  "published": "2026-10-26",
+  "url": "https://mp.weixin.qq.com/s/90wMcRBugMwXyg3trWC_Aw",
+  "chars": 17370,
+  "images": 47
+ },
+ {
+  "n": 8,
+  "file": "08-第9讲LLM推理入门权重算力和KV缓存.md",
+  "title": "哈佛 Agent 系统课第 9 讲：LLM 推理入门，权重，算力和 KV 缓存",
+  "author": "橙研所",
+  "published": "2026-10-28",
+  "url": "https://mp.weixin.qq.com/s/EYc3QA2PWo1Hz2XEjSku9w",
+  "chars": 15309,
+  "images": 33
+ },
+ {
+  "n": 9,
+  "file": "09-第10讲GPU入门三个极限和roofline.md",
+  "title": "哈佛 Agent 系统课第 10 讲：GPU 入门，三个极限和 roofline",
+  "author": "橙研所",
+  "published": "2026-10-31",
+  "url": "https://mp.weixin.qq.com/s/lVHpps_BEV5D68EYz3iYaA",
+  "chars": 13535,
+  "images": 42
+ },
+ {
+  "n": 10,
+  "file": "10-第10讲下GPU编程从4096个线程块到megakernel.md",
+  "title": "哈佛 Agent 系统课第 10 讲（下）：GPU 编程，从 4096 个线程块到 megakernel",
+  "author": "橙研所",
+  "published": "2026-11-06",
+  "url": "https://mp.weixin.qq.com/s/c6KSLaQwFTg5z20umGHBIw",
+  "chars": 13218,
+  "images": 44
+ },
+ {
+  "n": 11,
+  "file": "11-第11讲从TTFT到NVLinkserving的调度与并行.md",
+  "title": "哈佛 Agent 系统课第 11 讲：从 TTFT 到 NVLink，serving 的调度与并行",
+  "author": "橙研所",
+  "published": "2026-11-07",
+  "url": "https://mp.weixin.qq.com/s/idiOfYszukVKvLvSG1Zk9g",
+  "chars": 15594,
+  "images": 59
+ }
+]

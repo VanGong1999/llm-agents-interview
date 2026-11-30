@@ -1,0 +1,72 @@
+{
+ "urls": [
+  "https://mp.weixin.qq.com/s/h5SznT3ucMSVLVzAJDSlnQ",
+  "https://mp.weixin.qq.com/s?__biz=MzA4MTU0Nzc2MQ==&mid=2453075247&idx=1&sn=2abc4273eecab1354cb16de1be6fe2b1&chksm=89c9666a489af3f3c58d5de87b2006d63b13b65ab177207e33d291b32ed6a72b2546c3f21ae8&scene=126&sessionid=1796018267&subscene=91&clicktime=1796018319&enterid=1796018319",
+  "https://mp.weixin.qq.com/s/Eb7hHRKYgjc0e5KvYB-hsw",
+  "https://mp.weixin.qq.com/s/1dRLRk_Chulq3wQxXjqpYw",
+  "https://mp.weixin.qq.com/s/iFw3Ssm3fGMMBfpxQ5SLdg",
+  "https://mp.weixin.qq.com/s/sW14OPhP8xqOh1XUcpEyTg"
+ ],
+ "index": [
+  {
+   "n": 1,
+   "file": "01-MetaMuse我们如何推出今年最成功的消费产品.md",
+   "title": "Meta Muse：我们如何推出今年最成功的消费产品",
+   "author": "橙研所",
+   "pub": "2026-11-16",
+   "url": "https://mp.weixin.qq.com/s/h5SznT3ucMSVLVzAJDSlnQ",
+   "chars": 4473,
+   "images": 7
+  },
+  {
+   "n": 2,
+   "file": "02-Meta怎么设计Muse把agent当成一个给你发消息的人.md",
+   "title": "Meta 怎么设计 Muse：把 agent 当成一个给你发消息的人",
+   "author": "橙研所",
+   "pub": "2026-10-14",
+   "url": "https://mp.weixin.qq.com/s?__biz=MzA4MTU0Nzc2MQ==&mid=2453075247&idx=1&sn=2abc4273eecab1354cb16de1be6fe2b1&chksm=89f72c317de7059b1673b625f8ebf12d436669138e4e421cefceaece4bba957612328c35792e#rd",
+   "chars": 6082,
+   "images": 10
+  },
+  {
+   "n": 3,
+   "file": "03-主动型Agent大部分时间在睡觉Anthropic给出的五个原语.md",
+   "title": "主动型 Agent 大部分时间在睡觉：Anthropic 给出的五个原语",
+   "author": "橙研所",
+   "pub": "2026-11-15",
+   "url": "https://mp.weixin.qq.com/s/Eb7hHRKYgjc0e5KvYB-hsw",
+   "chars": 4246,
+   "images": 6
+  },
+  {
+   "n": 4,
+   "file": "04-Anthropic讲agent记忆四层结构外加一场梦.md",
+   "title": "Anthropic 讲 agent 记忆：四层结构，外加一场梦",
+   "author": "橙研所",
+   "pub": "2026-11-07",
+   "url": "https://mp.weixin.qq.com/s/1dRLRk_Chulq3wQxXjqpYw",
+   "chars": 6744,
+   "images": 9
+  },
+  {
+   "n": 5,
+   "file": "05-Gemini产品负责人模型行为也是UX.md",
+   "title": "Gemini 产品负责人：模型行为也是 UX",
+   "author": "橙研所",
+   "pub": "2026-11-09",
+   "url": "https://mp.weixin.qq.com/s/iFw3Ssm3fGMMBfpxQ5SLdg",
+   "chars": 4164,
+   "images": 8
+  },
+  {
+   "n": 6,
+   "file": "06-为什么每家公司现在都要像labs团队一样思考和运作JoshWoodwardGoo.md",
+   "title": "为什么每家公司现在都要像 labs 团队一样思考和运作｜Josh Woodward（Google Labs、Gemini、AI Studio）",
+   "author": "橙研所",
+   "pub": "2026-10-12",
+   "url": "https://mp.weixin.qq.com/s/sW14OPhP8xqOh1XUcpEyTg",
+   "chars": 7288,
+   "images": 5
+  }
+ ]
+}

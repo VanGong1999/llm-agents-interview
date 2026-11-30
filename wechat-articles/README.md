@@ -7,7 +7,8 @@
 
 ```
 wechat-articles/
-├── scripts/          # 抓取流水线（fetch → extract → verify → build_index）
+├── scripts/          # 抓取流水线（fetch → split_series → extract → verify → build_index）
+├── groups.json       # plan.md 里的链接按专题分组（专题名 -> 文章序号）
 └── <topic>/          # 一个专题
     ├── html/         # 原始 HTML 快照（gzip）
     ├── images/       # 全部配图，按原始分辨率下载
@@ -15,6 +16,16 @@ wechat-articles/
     ├── SUMMARY.md    # 专题索引
     └── _index.json   # 机读索引
 ```
+
+## 现有专题
+
+| 专题 | 篇数 | 图片 | 对应的 docs/ 目录 |
+|------|------|------|------------------|
+| `agent-evaluation` | 4 | 83 | `docs/02-themes/10-evals-and-quality/meituan-agent-evals/` |
+| `stanford-agent-engineering` | 17 | 1208 | `docs/01-course-packs/斯坦福Agent工程课/` |
+| `stanford-ai-coding` | 12 | 237 | `docs/01-course-packs/斯坦福AI编程课/` |
+| `harvard-agent-systems` | 11 | 419 | `docs/01-course-packs/哈佛Agent系统课/` |
+| `orange-lab-essays` | 6 | 45 | `docs/02-themes/16-applications/agent-product-essays/` |
 
 ## 用法
 
@@ -40,6 +51,24 @@ python3 -m venv .venv && .venv/bin/pip install beautifulsoup4 markdownify
 - 短链 `https://mp.weixin.qq.com/s/AbCdEf123`
 - 长链 `https://mp.weixin.qq.com/s?__biz=...&mid=...&sn=...`
 
+一个 plan.md 里可能混着几个不同的专题。抓完之后按 `groups.json` 拆开：
+
+```bash
+.venv/bin/python wechat-articles/scripts/split_series.py \
+    --src wechat-articles/tmp-batch --groups wechat-articles/groups.json
+```
+
+`groups.json` 把每个专题映射到一批文章序号（fetch 时打印的 `artNN`），序号决定专题内的排列顺序：
+
+```json
+{
+  "stanford-agent-engineering": [43, 42, 41],
+  "orange-lab-essays": [7, 37]
+}
+```
+
+拆分只是把 HTML 快照按专题重新编号并重写 `_urls.json`，后面的 extract / verify / build_index / publish_docs 都对单个专题目录运行，无需改动。
+
 ### 可选：DeepSeek 整理
 
 `scripts/deepseek_pass.py` 调 DeepSeek 做排版规范化（中英文空格、坏掉的列表/表格），
@@ -59,7 +88,21 @@ API key 从 `.env` 读（`DEEPSEEK_API_KEY`），该文件已被 git 忽略。
 
 ```bash
 .venv/bin/python wechat-articles/scripts/publish_docs.py --series wechat-articles/<topic> \
-    --target docs/<目录名> --index-title "目录名" --prefix "标题前缀"
+    --target docs/<目录名> --index-title "目录名" --prefix "标题前缀" \
+    --public-assets <collection-id>
+```
+
+`--public-assets` 会把配图同时放到 `public/source-assets/<collection-id>/`，站点正是从
+这里提供文档页里的图片。图片默认用硬链接复制（git 按内容哈希存储，三处仍只有一份
+object）。
+
+`scripts/register_site.py` 据此生成站点登记所需的代码片段（`src/data/documents.js`
+与 `src/data/content.js` 各一条），避免手工抄文件名：
+
+```bash
+.venv/bin/python wechat-articles/scripts/register_site.py --series wechat-articles/<topic> \
+    --id <collection-id> --target "docs/<目录名>" --title "标题" --summary "摘要" \
+    --topic agent --diagram loop
 ```
 
 ## 注意
