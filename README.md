@@ -1,49 +1,98 @@
 # 工程切片 · Engineering Notes
 
-一个可部署到 GitHub Pages 的静态 AI 工程知识库。首页为 **Cyberpunk 风格知识地图仪表盘**（力导向关系图 + 多面板实时指标），并包含资料库、全文搜索、工程精华、主题索引、详情阅读和交互流程图。顶栏「◇」可切换阅读降辉模式，便于长文阅读；`docs/` 正文内容不受视觉改版影响。
+一个可部署到 GitHub Pages 的静态 AI 工程知识库。首页是 **Cyberpunk 风格知识地图仪表盘**（力导向关系图 + 多面板指标），配套资料库、全文搜索、主题索引和文档阅读页。
+
+内容以「原始 Markdown + 可追溯来源」的形式保存：每篇文档都带作者、发布日期和原文链接，可回到出处核对。工程精华（可执行的方法、权衡与验证方式）需要人工提炼，目前尚未提取。
+
+## 仓库里有什么
+
+### 资料库 · 13 个资料集，171 篇原始 Markdown
+
+| 资料集 | 来源 | 篇数 |
+|--------|------|------|
+| CS329A 自我改进智能体 | Stanford CS329A 课程笔记 + 42 份论文卡 | 57 |
+| 智能体工程小书 | 《The Little Book of Agent Engineering》中文译本 | 16 |
+| 斯坦福 Agent 工程课 | Stanford CS329Z 逐讲中文讲义 | 17 |
+| 卡内基梅隆 AI Agents 课程 | CMU 11-768 逐讲中文讲义 | 14 |
+| 斯坦福 AI 编程课 | Stanford CS146S 逐讲中文讲义 | 12 |
+| 哈佛 Agent 系统课 | Harvard CS2680 中文讲义 | 11 |
+| 硬核智能体工程 | Agentic Engineering 课程 | 9 |
+| 橙研所精选文章 | 微信公众号「橙研所」 | 6 |
+| Hugging Face 后训练 Agent | Training Agents 系列 | 7 |
+| Vizuara Harness 工程工作坊 | 五天工作坊笔记 | 6 |
+| 微信文章：Agent 评测与 Super-agent 设计 | 美团技术团队、DeepSeek Harness 团队 | 4 |
+| Agent Memory 视频笔记 | YouTube 视频笔记 | 5 |
+| Hermes Agentic RL 工程笔记 | Nous Research / Hermes 社区 | 1 |
+
+`docs/02-themes/` 下另有 19 个 AI 工程主题目录 —— Agent 架构、工具与 Skills、记忆、上下文工程、RAG、知识工程、AI Infra、Runtime & Harness、Evals 与质量、安全、可靠性与观测、性能与成本、模型基础、训练与适配、应用开发、交互与产品、软件工程、Vibe Coding。课程之外的零散资料按主题归档，`docs/00-inbox/` 收纳暂时无法归类的内容。
+
+### 微信公众号离线存档 · `wechat-articles/`
+
+6 个专题、64 篇文章、**2134 张原始分辨率配图**，每个专题另存 gzip 的 HTML 快照。抓取工具链（`wechat-articles/scripts/`）可复现整个过程，逐篇比对 Markdown 与 HTML 快照做字符级校验。
+
+| 专题 | 篇数 | 图片 |
+|------|------|------|
+| 斯坦福 Agent 工程课（CS329Z） | 17 | 1208 |
+| 哈佛 Agent 系统课（CS2680） | 11 | 419 |
+| 斯坦福 AI 编程课（CS146S） | 12 | 237 |
+| 卡内基梅隆 AI Agents 课程（11-768） | 14 | 142 |
+| 美团 Agent 评测 | 4 | 83 |
+| 橙研所精选文章 | 6 | 45 |
+
+配图在存档、`docs/` 和 `public/source-assets/` 三处用硬链接共享同一 inode —— git 按内容哈希存储，仓库里仍只有一份。
 
 ## 本地运行
 
-需要 Node.js 22.23.4 或更高版本。
+需要 Node.js **22.23.4 或更高**（Astro 的硬性要求）。
 
 ```sh
 npm ci
-npm run dev
+npm run dev        # 开发服务器
+npm run build      # 校验 + 静态构建 + Pagefind 搜索索引
+npm run preview    # 预览构建产物
 ```
 
-生产预览（含 Pagefind 搜索）：
+抓取微信公众号文章还需要 Python 依赖：
 
 ```sh
-npm run build
-npm run preview
+python3 -m venv .venv && .venv/bin/pip install beautifulsoup4 markdownify
 ```
 
-## 部署 GitHub Pages
+## 目录结构
 
-请把本目录**解压后的内容**放在 GitHub 仓库根目录，不要把 zip 文件直接上传，也不要形成 `engineering-notes/engineering-notes/` 这样的双层目录。仓库根目录应该能直接看到 `package.json`、`package-lock.json`、`astro.config.mjs`、`src/`、`docs/` 和 `.github/`。
+```
+docs/                  资料正文（Markdown + 配图），站点直接读取
+  01-course-packs/     按课程/工作坊分包，一个课程一个目录
+  02-themes/           按 19 个工程主题归档的零散资料
+src/
+  data/content.js      资料集登记信息（标题、主题、标签、来源、引用）
+  data/documents.js    资料集 ID → docs 目录的映射
+  pages/               首页、资料库、主题、文档详情等静态页
+  components/          卡片、流程图、仪表盘面板
+  styles/              霓虹仪表盘设计系统与阅读降辉样式
+public/source-assets/  文档页配图
+scripts/               构建前校验与产物链接检查
+wechat-articles/       微信文章存档 + 抓取流水线
+```
 
-1. 在 GitHub 新建一个仓库，例如 `engineering-notes`。
-2. 将本目录中的全部内容提交到仓库的 `main` 分支，确保 `.github/workflows/deploy.yml` 也被提交。
-3. 打开仓库 `Settings → Pages`，在 `Build and deployment → Source` 中选择 `GitHub Actions`。
-4. 打开 `Settings → Actions → General`，确认允许 GitHub Actions 运行；如果有 `Workflow permissions`，选择允许工作流读写仓库内容的默认设置。
-5. 推送到 `main` 后，进入 `Actions → Deploy knowledge base`，等待 `build` 和 `deploy` 两个 job 都变成绿色。
-6. 项目仓库地址为 `https://用户名.github.io/仓库名/`；如果仓库名正好是 `用户名.github.io`，地址则是根域名。
+## 内容工作流
 
-也可以在本地用 Git 推送：
+**加一篇课程资料**：写好 Markdown 放进 `docs/01-course-packs/<课程名>/`，在 `src/data/documents.js` 登记目录、在 `src/data/content.js` 登记资料集，然后 `npm run build`。构建前的 `scripts/validate.mjs` 会检查 ID 唯一性、主题引用和证据链接。
+
+**抓一批微信公众号文章**：
 
 ```sh
-cd engineering-notes
-git init
-git add .
-git commit -m "deploy engineering notes"
-git branch -M main
-git remote add origin https://github.com/用户名/仓库名.git
-git push -u origin main
+.venv/bin/python wechat-articles/scripts/fetch.py --plan plan.md --dir wechat-articles/tmp
+.venv/bin/python wechat-articles/scripts/split_series.py --src wechat-articles/tmp --groups wechat-articles/groups-batch1.json
+.venv/bin/python wechat-articles/scripts/extract.py --dir wechat-articles/<专题>
+.venv/bin/python wechat-articles/scripts/verify.py  --dir wechat-articles/<专题>
 ```
 
-如果远程仓库已经有内容，先在 GitHub 建议创建空仓库，不要自动添加 README、License 或 `.gitignore`，可避免第一次推送产生冲突。
+`plan.md` 是本地待抓取清单（已被 git 忽略）。分组文件决定每个专题包含哪些文章及排列顺序。`publish_docs.py` 把专题发布到 `docs/`，`register_site.py` 生成站点登记代码。流程细节见 `wechat-articles/README.md`。
 
-尚未创建或推送任何远程仓库。使用自定义域名时，需要调整工作流中的 SITE_URL 和 BASE_PATH，并配置 Pages 域名。
+## 部署
+
+推送到 `main` 会触发 `.github/workflows/deploy.yml`：构建静态站点并发布到 GitHub Pages，`SITE_URL` 与 `BASE_PATH` 由 workflow 按仓库名自动推导。首次使用需在仓库 `Settings → Pages` 把 Source 设为 **GitHub Actions**。
 
 手动验证子路径：
 
@@ -51,34 +100,11 @@ git push -u origin main
 BASE_PATH=/engineering-notes SITE_URL=https://yourname.github.io npm run build
 ```
 
-## 内容与目录
+## 边界
 
-- `src/data/content.js`：主题词表、13 个资料集、工程精华与来源信息。
-- `src/pages/`：静态页面；`articles/[id].astro` 生成文章详情。
-- `src/components/`：内容卡片与流程图。
-- `src/styles/global.css`：霓虹仪表盘设计系统、响应式布局、阅读降辉与减少动画支持。
-- `src/lib/graph-data.js`：主题/资料集力导向图数据构建。
-- `src/scripts/dashboard.js`：首页 force-graph、KPI 动画与日志流。
-- `src/scripts/site.js`：筛选、收藏、已读、导入导出、搜索、阅读降辉与图解播放。
-- `scripts/validate.mjs`：构建前检查 ID、主题及证据关系。
-- `docs/content-template.md`：未来真实内容的数据模板与提炼提示词。
-- `docs/01-course-packs/`：完整课程包；每个课程保持独立目录。
-- `docs/02-themes/`：预建的 19 个 AI 工程主题目录，适合放课程外的零散资料；记忆主题下的 `videos/` 收纳 YouTube 视频笔记。
-- `docs/00-inbox/`：暂时无法归类的新资料。
-- `wechat-articles/`：微信公众号文章离线存档（正文 Markdown、原始分辨率配图、HTML 快照）与抓取流水线；已发布的资料集同时保留在这里。
+- 工程精华尚未提取，资料集页面目前只展示原文与来源。
+- 收藏、主题偏好和已读记录只存在浏览器本地，可导出导入，不跨设备同步。
+- 没有账户登录、在线采集、自动转录或模型调用。
+- 大体积音视频、私有原稿与 API 密钥不应提交到公开仓库（`.env` 已在 git 忽略列表内）。
 
-课程资料集使用稳定 ID 和章节锚点连接；每篇原始 Markdown 都会生成独立详情页。新增课程包放入 `docs/01-course-packs/` 并在 `src/data/content.js` 登记，新增零散资料先放入对应的 `docs/02-themes/` 主题目录。
-
-## 已实现的能力
-
-- 中英混合内容的静态全文搜索；开发模式没有 Pagefind 索引时使用本地内容搜索。
-- 主题、关键词、难度筛选，筛选 URL 可分享。
-- 本机收藏、已读记录，JSON 导入导出。
-- 工程精华到详情锚点跳转和返回，目标高亮。
-- 图解单步、播放、暂停和重置。
-- 首页知识关系图（force-graph）与多面板实时指标；顶栏阅读降辉。
-- 移动导航、键盘搜索、无结果页面、404。
-
-## 当前边界
-
-当前网站接入 9 个课程/工作坊资料包、1 个 Agent Memory 视频笔记集、1 个 Hermes Agentic RL 工程笔记集与 2 个微信公众号资料集（美团 Agent 评测、橙研所精选文章），共 171 篇原始 Markdown；工程精华仍需后续提取。没有账户登录、跨设备同步、在线采集、自动转录或模型调用。大体积音视频、私有原稿与 API 密钥不应提交到公开仓库。部署上线需要你自己的 GitHub 仓库。
+原文版权归原作者与公众号所有，存档仅供检索与引用，请注明出处并链接原文。
