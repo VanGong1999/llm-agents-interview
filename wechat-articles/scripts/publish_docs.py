@@ -63,6 +63,44 @@ def link_or_copy(src, dst):
         return "copy"
 
 
+def readings_block(series, title="课程官网与推荐阅读"):
+    """Render the curated official-links / recommended-reading section.
+
+    Reads `readings.json` from the series directory:
+
+        {
+          "official": [{"label": ..., "url": ..., "note": ...}, ...],
+          "groups":  [{"title": "第 1 讲 · ...", "items": [{...}, ...]}, ...]
+        }
+
+    Every link here was cited by the articles themselves; the file is the
+    only place a human curates the labels.
+    """
+    path = os.path.join(series, "readings.json")
+    if not os.path.exists(path):
+        return []
+    data = json.load(open(path, encoding="utf-8"))
+
+    def item(it):
+        text = f"[{it['label']}]({it['url']})"
+        if it.get("note"):
+            text += f" —— {it['note']}"
+        return text
+
+    lines = ["", f"## {title}", ""]
+    if data.get("official"):
+        lines += ["**官方链接**", ""]
+        lines += [f"- {item(it)}" for it in data["official"]]
+        lines.append("")
+    if data.get("groups"):
+        lines += ["**推荐阅读**（按讲次）", ""]
+        for group in data["groups"]:
+            lines += [f"### {group['title']}", ""]
+            lines += [f"- {item(it)}" for it in group["items"]]
+            lines.append("")
+    return lines
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--series", required=True, help="scraped series dir, e.g. ../fde")
@@ -76,6 +114,8 @@ def main():
     ap.add_argument("--no-copy-images", action="store_true",
                     help="do not copy the images into <target>/images/; the "
                          "markdown keeps pointing at ./images/ either way")
+    ap.add_argument("--readings-title", default="课程官网与推荐阅读",
+                    help="heading for the section built from readings.json")
     args = ap.parse_args()
 
     series = os.path.abspath(args.series)
@@ -134,7 +174,6 @@ def main():
             print(f"images -> {pub_dir}")
 
     # section index
-    account = rows[0]["author"]
     accounts = sorted({r["author"] for r in rows if r["author"]})
     account_label = "、".join(f"「{a}」" for a in accounts)
     lines = [
@@ -151,6 +190,7 @@ def main():
     for r in rows:
         lines.append(f"| {r['n']:02d} | [{r['title']}](./{r['file']}) | {r['published']} | "
                      f"{r['chars']} | {r['images']} | [链接]({r['url']}) |")
+    lines += readings_block(series, args.readings_title)
     lines += ["", "## 版权与来源", "",
               f"原文作者：{account_label}。"
               "本目录为原文离线存档，版权归原作者与公众号所有；"

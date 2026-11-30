@@ -1,0 +1,139 @@
+{
+ "title": "卡内基梅隆 AI Agents 课程（11-768）— 课程官网与推荐阅读",
+ "official": [
+  {"label": "课程官网", "url": "https://www.cmu-agents.com/", "note": "CMU 11-768《AI Agents》（Fall 2026），讲师 Daniel Fried、Graham Neubig"},
+  {"label": "课程日程", "url": "https://www.cmu-agents.com/#/schedule"}
+ ],
+ "groups": [
+  {
+   "title": "第 1 讲 · Agent 是怎么工作的",
+   "items": [
+    {"label": "原视频", "url": "https://www.youtube.com/watch?v=UwfjzyLnvMg"},
+    {"label": "官方课件：lecture-01-agents.pdf", "url": "https://www.cmu-agents.com/slides/lecture-01-agents.pdf"},
+    {"label": "选读：Toolformer", "url": "https://arxiv.org/abs/2302.04761"},
+    {"label": "选读：ReAct", "url": "https://arxiv.org/abs/2210.03629"},
+    {"label": "参考实现：mini-swe-agent", "url": "https://github.com/swe-agent/mini-swe-agent"},
+    {"label": "案例：Building a C compiler", "url": "https://www.anthropic.com/engineering/building-c-compiler", "note": "Nicholas Carlini 的实验报告"},
+    {"label": "案例：Summer Yue 分享", "url": "https://x.com/summeryue0/status/2025774069124399363"}
+   ]
+  },
+  {
+   "title": "第 2 讲 · 语言模型如何使用工具",
+   "items": [
+    {"label": "原视频", "url": "https://www.youtube.com/watch?v=jXChFB4JSyw"},
+    {"label": "官方课件：lecture-02-tool-use.pdf", "url": "https://www.cmu-agents.com/slides/lecture-02-tool-use.pdf"},
+    {"label": "选读：What Are Tools Anyway? A Survey from the Language Model Perspective", "url": "https://arxiv.org/abs/2403.15452"},
+    {"label": "选读：Executable Code Actions Elicit Better LLM Agents", "url": "https://arxiv.org/html/2402.01030v4"}
+   ]
+  },
+  {
+   "title": "第 3 讲 · 长上下文管理",
+   "items": [
+    {"label": "原视频", "url": "https://www.youtube.com/watch?v=AiwCCvFW1uE"},
+    {"label": "官方课件：lecture-03-long-context.pdf", "url": "https://www.cmu-agents.com/slides/lecture-03-long-context.pdf"},
+    {"label": "选读：ReAct", "url": "https://arxiv.org/abs/2210.03629"}
+   ]
+  },
+  {
+   "title": "第 4 讲 · 让 Agent 记住经验，把经验变成 Skill",
+   "items": [
+    {"label": "原视频", "url": "https://www.youtube.com/watch?v=6zigF2a-2Pw"},
+    {"label": "官方课件：lecture-04-memory-and-skills.pdf", "url": "https://www.cmu-agents.com/slides/lecture-04-memory-and-skills.pdf"},
+    {"label": "选读：Code with Me or for Me?", "url": "https://arxiv.org/html/2507.08149v1", "note": "AI 自动化如何改变开发者工作流"}
+   ]
+  },
+  {
+   "title": "第 5 讲 · 规划、任务分解、Multi-Agent",
+   "items": [
+    {"label": "原视频", "url": "https://www.youtube.com/watch?v=S8v-dR4s29M"},
+    {"label": "官方课件：lecture-05-planning.pdf", "url": "https://www.cmu-agents.com/slides/lecture-05-planning.pdf"},
+    {"label": "选读：Multi-Agent Computer Use", "url": "https://arxiv.org/html/2606.01533v1", "note": "论文第 4.2 节与表 2"},
+    {"label": "课程日程", "url": "https://www.cmu-agents.com/#/schedule"}
+   ]
+  },
+  {
+   "title": "第 6 讲 · 软件开发智能体设计",
+   "items": [
+    {"label": "原视频", "url": "https://www.youtube.com/watch?v=1BWeH1oOM7k"},
+    {"label": "课程入口：CMU AI Agents", "url": "https://www.cmu-agents.com/"}
+   ]
+  },
+  {
+   "title": "第 7 讲 · AI 怎样学会 Computer Use",
+   "items": [
+    {"label": "原视频", "url": "https://www.youtube.com/watch?v=jwGluLrrqjQ"},
+    {"label": "官方课件：lecture-07-computer-use-agents.pdf", "url": "https://www.cmu-agents.com/slides/lecture-07-computer-use-agents.pdf"},
+    {"label": "选读：Multi-Agent Computer Use", "url": "https://arxiv.org/html/2606.01533v1"}
+   ]
+  },
+  {
+   "title": "第 8 讲 · Agent 的监督微调",
+   "items": [
+    {"label": "原视频", "url": "https://www.youtube.com/watch?v=O3HSU0AoILc"},
+    {"label": "官方课件：lecture-08-sft.pdf", "url": "https://www.cmu-agents.com/slides/lecture-08-sft.pdf"},
+    {"label": "选读：Training Software Engineering Agents and Verifiers with SWE-Gym", "url": "https://arxiv.org/abs/2412.21139"},
+    {"label": "选读：Agent Data Protocol", "url": "https://arxiv.org/abs/2510.24702"},
+    {"label": "选读：FunReason（BalanceSFT）", "url": "https://arxiv.org/abs/2505.20192"},
+    {"label": "选读：OpenThoughts-Agent", "url": "https://arxiv.org/abs/2606.24855"},
+    {"label": "选读：DAgger", "url": "https://proceedings.mlr.press/v15/ross11a.html"}
+   ]
+  },
+  {
+   "title": "第 9 讲 · 从模仿示范到强化学习",
+   "items": [
+    {"label": "原视频", "url": "https://www.youtube.com/watch?v=paAcPaaYZGM"},
+    {"label": "官方课件：lecture-09-rl-basics.pdf", "url": "https://www.cmu-agents.com/slides/lecture-09-rl-basics.pdf"},
+    {"label": "选读：DeepSeekMath", "url": "https://arxiv.org/abs/2402.03300", "note": "Dr. GRPO 出自此文"},
+    {"label": "选读：Understanding R1-Zero-Like Training", "url": "https://arxiv.org/abs/2503.20783"}
+   ]
+  },
+  {
+   "title": "第 10 讲 · Deep Research 的评测、训练与检索",
+   "items": [
+    {"label": "原视频", "url": "https://www.youtube.com/watch?v=nKUBrXFQBUM"},
+    {"label": "官方课件：lecture-10-deep-research-agents.pdf", "url": "https://www.cmu-agents.com/slides/lecture-10-deep-research-agents.pdf"},
+    {"label": "选读：OpenScholar", "url": "https://www.nature.com/articles/s41586-025-10072-4", "note": "Nature"},
+    {"label": "选读：DR Tulu", "url": "https://arxiv.org/abs/2511.19399", "note": "演化评分标准训练长文本研究 Agent"},
+    {"label": "选读：ResearchQA", "url": "https://arxiv.org/abs/2509.00496", "note": "75 个领域的学术问答评测"},
+    {"label": "选读：DeepResearch Bench", "url": "https://arxiv.org/abs/2506.11763"},
+    {"label": "官方说明：BrowseComp", "url": "https://openai.com/index/browsecomp/", "note": "OpenAI"},
+    {"label": "论文：BrowseComp-Plus", "url": "https://aclanthology.org/2026.acl-long.1023.pdf"},
+    {"label": "项目页：AgentIR", "url": "https://texttron.github.io/AgentIR/"}
+   ]
+  },
+  {
+   "title": "第 11 讲 · 高级强化学习算法",
+   "items": [
+    {"label": "原视频", "url": "https://www.youtube.com/watch?v=jKx7_fOZRzg"},
+    {"label": "官方课件：lecture-11-rl-advanced.pdf", "url": "https://www.cmu-agents.com/slides/lecture-11-rl-advanced.pdf"},
+    {"label": "选读：Group Sequence Policy Optimization（GSPO）", "url": "https://arxiv.org/html/2507.18071v2", "note": "论文第 4.1 节"},
+    {"label": "原始分析", "url": "https://alignment.openai.com/prod-evals/", "note": "OpenAI Alignment"},
+    {"label": "原始复盘", "url": "https://openai.com/index/where-the-goblins-came-from/", "note": "OpenAI"},
+    {"label": "课程日程", "url": "https://www.cmu-agents.com/#/schedule"}
+   ]
+  },
+  {
+   "title": "第 12 讲 · 强化学习系统如何训练 Agent",
+   "items": [
+    {"label": "原视频", "url": "https://www.youtube.com/watch?v=dwR6NP9nI-8"},
+    {"label": "官方课件：lecture-12-rl-systems.pdf", "url": "https://www.cmu-agents.com/slides/lecture-12-rl-systems.pdf"}
+   ]
+  },
+  {
+   "title": "第 13 讲 · Agent 安全，边界应该画在哪里",
+   "items": [
+    {"label": "原视频", "url": "https://www.youtube.com/watch?v=Mbonnq-PUGM"},
+    {"label": "官方课件：lecture-13-agent-safety.pdf", "url": "https://www.cmu-agents.com/slides/lecture-13-agent-safety.pdf"}
+   ]
+  },
+  {
+   "title": "第 14 讲 · 自己构建 Coding Agent 的经验",
+   "items": [
+    {"label": "原视频", "url": "https://www.youtube.com/watch?v=VAzZkT68h2Q"},
+    {"label": "官方课件：lecture-14-openhands.pdf", "url": "https://www.cmu-agents.com/slides/lecture-14-openhands.pdf"},
+    {"label": "选读：The OpenHands Software Agent SDK", "url": "https://arxiv.org/abs/2511.03690v1", "note": "课程指定 v1 版"},
+    {"label": "选读：Don't Sleep on Single-agent Systems", "url": "https://hub.openhands.dev/blog/dont-sleep-on-single-agent-systems", "note": "Graham Neubig"}
+   ]
+  }
+ ]
+}

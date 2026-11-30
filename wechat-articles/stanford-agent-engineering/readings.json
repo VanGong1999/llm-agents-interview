@@ -1,0 +1,143 @@
+{
+ "title": "斯坦福 Agent 工程课（CS329Z）— 课程官网与推荐阅读",
+ "official": [
+  {"label": "课程主页", "url": "https://cs329z.stanford.edu/", "note": "CS 329Z《Engineering AI Agents》（Fall 2026），讲师 Diyi Yang、Michael Ryan、John Yang"},
+  {"label": "课程页与课件", "url": "https://web.stanford.edu/class/cs329z/", "note": "各讲课件 PDF 与课程安排"}
+ ],
+ "groups": [
+  {
+   "title": "第 1 讲 · 智能体系统入门",
+   "items": [
+    {"label": "课件：lecture01.pdf", "url": "https://web.stanford.edu/class/cs329z/slides/lecture01.pdf"},
+    {"label": "必读：The Shift from Models to Compound AI Systems", "url": "https://bair.berkeley.edu/blog/2024/02/18/compound-ai-systems/", "note": "Berkeley BAIR 博客"},
+    {"label": "选读：Agentic Design Patterns Part 1", "url": "https://www.deeplearning.ai/the-batch/how-agents-can-improve-llm-performance/", "note": "吴恩达"},
+    {"label": "选读：Towards Execution-Grounded Automated AI Research", "url": "https://arxiv.org/abs/2601.14525"}
+   ]
+  },
+  {
+   "title": "第 2 讲 · 给开发者的 LLM 原理",
+   "items": [
+    {"label": "课件：lecture02.pdf", "url": "https://web.stanford.edu/class/cs329z/slides/lecture02.pdf", "note": "课程页另提供 Google Drive 副本，原链接已失效"},
+    {"label": "必读：Building Effective Agents", "url": "https://www.anthropic.com/engineering/building-effective-agents", "note": "Anthropic"},
+    {"label": "选读：Effective Context Engineering for AI Agents", "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents", "note": "Anthropic"}
+   ]
+  },
+  {
+   "title": "第 3 讲 · 检索增强生成（RAG）",
+   "items": [
+    {"label": "课件：lecture03.pdf", "url": "https://web.stanford.edu/class/cs329z/slides/lecture03.pdf", "note": "课程页另提供 Google Drive 副本，原链接需登录"},
+    {"label": "选读：ColBERT", "url": "https://arxiv.org/abs/2004.12832"},
+    {"label": "选读：Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks", "url": "https://arxiv.org/abs/2005.11401"}
+   ]
+  },
+  {
+   "title": "第 4 讲 · 工具调用",
+   "items": [
+    {"label": "课件：lecture04.pdf", "url": "https://web.stanford.edu/class/cs329z/slides/lecture04.pdf"},
+    {"label": "必读：Model Context Protocol 规范（2025-06-18 版）", "url": "https://modelcontextprotocol.io/specification/2025-06-18", "note": "Linux 基金会"},
+    {"label": "选读：Gorilla 榜单", "url": "https://gorilla.cs.berkeley.edu/leaderboard.html"},
+    {"label": "选读：BFCL（ICML 2025）", "url": "https://icml.cc/virtual/2025/poster/46593"},
+    {"label": "作业 1：cs329z/assignment1-harness", "url": "https://github.com/cs329z/assignment1-harness"},
+    {"label": "演示代码：needle-in-a-haystack", "url": "https://github.com/gkamradt/needle-in-a-haystack"},
+    {"label": "FastMCP 文档：OpenAPI 集成", "url": "https://gofastmcp.com/integrations/openapi"},
+    {"label": "FastMCP 文档：Token 校验", "url": "https://gofastmcp.com/servers/auth/token-verification"}
+   ]
+  },
+  {
+   "title": "第 5 讲 · 框架与编排",
+   "items": [
+    {"label": "课件：lecture05.pdf", "url": "https://web.stanford.edu/class/cs329z/slides/lecture05.pdf"},
+    {"label": "配套代码：cs329z/lecture5-frameworks", "url": "https://github.com/cs329z/lecture5-frameworks"},
+    {"label": "选读：DSPy", "url": "https://arxiv.org/abs/2310.03714"}
+   ]
+  },
+  {
+   "title": "第 6 讲 · Agent 设计模式与脚手架",
+   "items": [
+    {"label": "课件：lecture06.pdf", "url": "https://web.stanford.edu/class/cs329z/slides/lecture06.pdf"},
+    {"label": "选读：ReAct", "url": "https://arxiv.org/abs/2210.03629"}
+   ]
+  },
+  {
+   "title": "第 7 讲 · Agent 记忆架构",
+   "items": [
+    {"label": "课件：lecture07.pdf", "url": "https://web.stanford.edu/class/cs329z/slides/lecture07.pdf"},
+    {"label": "选读：MemGPT", "url": "https://arxiv.org/abs/2310.08560"}
+   ]
+  },
+  {
+   "title": "第 8 讲 · 多 agent 系统",
+   "items": [
+    {"label": "课件：lecture08.pdf", "url": "https://web.stanford.edu/class/cs329z/slides/lecture08.pdf"},
+    {"label": "选读：AutoGen", "url": "https://arxiv.org/abs/2308.08155"},
+    {"label": "选读：A Dynamic LLM-Powered Agent Network for Task-Oriented Agent Collaboration", "url": "https://arxiv.org/abs/2310.02170"},
+    {"label": "选读：Why Do Multi-Agent LLM Systems Fail?", "url": "https://arxiv.org/abs/2503.13657"},
+    {"label": "选读：Don't Sleep on Single-agent Systems", "url": "https://openhands.dev/blog/dont-sleep-on-single-agent-systems", "note": "Graham Neubig"},
+    {"label": "选读：How we built our multi-agent research system", "url": "https://www.anthropic.com/research/multiagent-systems", "note": "Anthropic"}
+   ]
+  },
+  {
+   "title": "第 10 讲 · 评测 Agent（Terminal-Bench 与 Harbor）",
+   "items": [
+    {"label": "课件：lecture10.pdf", "url": "https://web.stanford.edu/class/cs329z/slides/lecture10.pdf"},
+    {"label": "必读：Terminal-Bench", "url": "https://www.tbench.ai/", "note": "排行榜、任务与 harness"},
+    {"label": "选读：Terminal-Bench", "url": "https://arxiv.org/abs/2601.11868", "note": "ICLR 2026"},
+    {"label": "选读：Demystifying evals for AI agents", "url": "https://www.anthropic.com/research/demystifying-evals-for-ai-agents", "note": "Anthropic"},
+    {"label": "选读：Harbor", "url": "https://harborframework.com"}
+   ]
+  },
+  {
+   "title": "第 11 讲 · agent 需要什么数据",
+   "items": [
+    {"label": "课件：lecture11.pdf", "url": "https://web.stanford.edu/class/cs329z/slides/lecture11.pdf"},
+    {"label": "必读：Data Flywheels for LLM Applications", "url": "https://www.sh-reya.com/blog/ai-engineering-flywheel/", "note": "Shreya Shankar，2024"},
+    {"label": "延伸：Large Language Models for Data Annotation and Synthesis: A Survey", "url": "https://aclanthology.org/2024.emnlp-main.54/", "note": "EMNLP 2024"}
+   ]
+  },
+  {
+   "title": "第 12 讲 · 数据选择和质量",
+   "items": [
+    {"label": "课件：lecture12.pdf", "url": "https://web.stanford.edu/class/cs329z/slides/lecture12.pdf"}
+   ]
+  },
+  {
+   "title": "第 13 讲 · 怎么知道 agent 真的变好了",
+   "items": [
+    {"label": "课件：lecture13.pdf", "url": "https://web.stanford.edu/class/cs329z/slides/lecture13.pdf"}
+   ]
+  },
+  {
+   "title": "第 15 讲 · LLM 当判卷人，怎么当才可信",
+   "items": [
+    {"label": "课件：lecture15.pdf", "url": "https://web.stanford.edu/class/cs329z/slides/lecture15.pdf"}
+   ]
+  },
+  {
+   "title": "第 17 讲 · agent 的安全课，从一次真实事故讲起",
+   "items": [
+    {"label": "课件：lecture17.pdf", "url": "https://web.stanford.edu/class/cs329z/slides/lecture17.pdf"},
+    {"label": "选读：Automated AI Researcher（开源地址）", "url": "https://github.com/NoviScl/Automated-AI-Researcher"}
+   ]
+  },
+  {
+   "title": "第 1 讲必读 · 从模型到系统",
+   "items": [
+    {"label": "选读：The Shift from Models to Compound AI Systems", "url": "https://bair.berkeley.edu/blog/2024/02/18/compound-ai-systems/", "note": "Berkeley BAIR"},
+    {"label": "选读：Towards Execution-Grounded Automated AI Research", "url": "https://arxiv.org/abs/2601.14525"}
+   ]
+  },
+  {
+   "title": "第 1 讲选读 · agent 工作流",
+   "items": [
+    {"label": "选读：Agentic Design Patterns Part 1", "url": "https://www.deeplearning.ai/the-batch/how-agents-can-improve-llm-performance/", "note": "吴恩达"}
+   ]
+  },
+  {
+   "title": "第 1 讲选读 · 自动化 AI 研究能走多远",
+   "items": [
+    {"label": "选读：Automated AI Researcher（开源地址）", "url": "https://github.com/NoviScl/Automated-AI-Researcher"},
+    {"label": "选读：Towards Execution-Grounded Automated AI Research", "url": "https://arxiv.org/abs/2601.14525"}
+   ]
+  }
+ ]
+}

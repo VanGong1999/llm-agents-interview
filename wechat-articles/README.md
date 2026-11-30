@@ -97,6 +97,24 @@ API key 从 `.env` 读（`DEEPSEEK_API_KEY`），该文件已被 git 忽略。
 这里提供文档页里的图片。图片默认用硬链接复制（git 按内容哈希存储，三处仍只有一份
 object）。
 
+如果专题有官方课程页和推荐阅读，在专题目录下放一份 `readings.json`，发布时会自动
+在目录页生成「课程官网与推荐阅读」一节：
+
+```json
+{
+  "official": [
+    {"label": "课程主页", "url": "https://...", "note": "课程名与讲师"}
+  ],
+  "groups": [
+    {"title": "第 1 讲 · ...", "items": [
+      {"label": "必读：...", "url": "https://...", "note": "出处"}
+    ]}
+  ]
+}
+```
+
+链接应当全部来自文章正文引用过的地址，标签按文章里的说法写，不要另编。
+
 `scripts/register_site.py` 据此生成站点登记所需的代码片段（`src/data/documents.js`
 与 `src/data/content.js` 各一条），避免手工抄文件名：
 

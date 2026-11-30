@@ -24,6 +24,116 @@
 | 16 | [agent 工作流：斯坦福 agent 课第 1 讲选读](./16-agent工作流斯坦福agent课第1讲选读.md) | 2026-09-25 | 3630 | 1 | [链接](https://mp.weixin.qq.com/s/NNdjF2eyeGbWxlU6D_IcVA) |
 | 17 | [斯坦福 Agent 工程课第 1 讲选读：自动化 AI 研究能走多远](./17-第1讲选读自动化AI研究能走多远.md) | 2026-09-25 | 12656 | 11 | [链接](https://mp.weixin.qq.com/s?__biz=MzA4MTU0Nzc2MQ==&mid=2453074741&idx=4&sn=acef26751bdec236d1357245c547522b&chksm=8902455a267077848fa42920ba2af505295777a6b990662bbacfde4ec10f4ab24739aa2406ad#rd) |
 
+## 课程官网与推荐阅读
+
+**官方链接**
+
+- [课程主页](https://cs329z.stanford.edu/) —— CS 329Z《Engineering AI Agents》（Fall 2026），讲师 Diyi Yang、Michael Ryan、John Yang
+- [课程页与课件](https://web.stanford.edu/class/cs329z/) —— 各讲课件 PDF 与课程安排
+
+**推荐阅读**（按讲次）
+
+### 第 1 讲 · 智能体系统入门
+
+- [课件：lecture01.pdf](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf)
+- [必读：The Shift from Models to Compound AI Systems](https://bair.berkeley.edu/blog/2024/02/18/compound-ai-systems/) —— Berkeley BAIR 博客
+- [选读：Agentic Design Patterns Part 1](https://www.deeplearning.ai/the-batch/how-agents-can-improve-llm-performance/) —— 吴恩达
+- [选读：Towards Execution-Grounded Automated AI Research](https://arxiv.org/abs/2601.14525)
+
+### 第 2 讲 · 给开发者的 LLM 原理
+
+- [课件：lecture02.pdf](https://web.stanford.edu/class/cs329z/slides/lecture02.pdf) —— 课程页另提供 Google Drive 副本，原链接已失效
+- [必读：Building Effective Agents](https://www.anthropic.com/engineering/building-effective-agents) —— Anthropic
+- [选读：Effective Context Engineering for AI Agents](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) —— Anthropic
+
+### 第 3 讲 · 检索增强生成（RAG）
+
+- [课件：lecture03.pdf](https://web.stanford.edu/class/cs329z/slides/lecture03.pdf) —— 课程页另提供 Google Drive 副本，原链接需登录
+- [选读：ColBERT](https://arxiv.org/abs/2004.12832)
+- [选读：Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks](https://arxiv.org/abs/2005.11401)
+
+### 第 4 讲 · 工具调用
+
+- [课件：lecture04.pdf](https://web.stanford.edu/class/cs329z/slides/lecture04.pdf)
+- [必读：Model Context Protocol 规范（2025-06-18 版）](https://modelcontextprotocol.io/specification/2025-06-18) —— Linux 基金会
+- [选读：Gorilla 榜单](https://gorilla.cs.berkeley.edu/leaderboard.html)
+- [选读：BFCL（ICML 2025）](https://icml.cc/virtual/2025/poster/46593)
+- [作业 1：cs329z/assignment1-harness](https://github.com/cs329z/assignment1-harness)
+- [演示代码：needle-in-a-haystack](https://github.com/gkamradt/needle-in-a-haystack)
+- [FastMCP 文档：OpenAPI 集成](https://gofastmcp.com/integrations/openapi)
+- [FastMCP 文档：Token 校验](https://gofastmcp.com/servers/auth/token-verification)
+
+### 第 5 讲 · 框架与编排
+
+- [课件：lecture05.pdf](https://web.stanford.edu/class/cs329z/slides/lecture05.pdf)
+- [配套代码：cs329z/lecture5-frameworks](https://github.com/cs329z/lecture5-frameworks)
+- [选读：DSPy](https://arxiv.org/abs/2310.03714)
+
+### 第 6 讲 · Agent 设计模式与脚手架
+
+- [课件：lecture06.pdf](https://web.stanford.edu/class/cs329z/slides/lecture06.pdf)
+- [选读：ReAct](https://arxiv.org/abs/2210.03629)
+
+### 第 7 讲 · Agent 记忆架构
+
+- [课件：lecture07.pdf](https://web.stanford.edu/class/cs329z/slides/lecture07.pdf)
+- [选读：MemGPT](https://arxiv.org/abs/2310.08560)
+
+### 第 8 讲 · 多 agent 系统
+
+- [课件：lecture08.pdf](https://web.stanford.edu/class/cs329z/slides/lecture08.pdf)
+- [选读：AutoGen](https://arxiv.org/abs/2308.08155)
+- [选读：A Dynamic LLM-Powered Agent Network for Task-Oriented Agent Collaboration](https://arxiv.org/abs/2310.02170)
+- [选读：Why Do Multi-Agent LLM Systems Fail?](https://arxiv.org/abs/2503.13657)
+- [选读：Don't Sleep on Single-agent Systems](https://openhands.dev/blog/dont-sleep-on-single-agent-systems) —— Graham Neubig
+- [选读：How we built our multi-agent research system](https://www.anthropic.com/research/multiagent-systems) —— Anthropic
+
+### 第 10 讲 · 评测 Agent（Terminal-Bench 与 Harbor）
+
+- [课件：lecture10.pdf](https://web.stanford.edu/class/cs329z/slides/lecture10.pdf)
+- [必读：Terminal-Bench](https://www.tbench.ai/) —— 排行榜、任务与 harness
+- [选读：Terminal-Bench](https://arxiv.org/abs/2601.11868) —— ICLR 2026
+- [选读：Demystifying evals for AI agents](https://www.anthropic.com/research/demystifying-evals-for-ai-agents) —— Anthropic
+- [选读：Harbor](https://harborframework.com)
+
+### 第 11 讲 · agent 需要什么数据
+
+- [课件：lecture11.pdf](https://web.stanford.edu/class/cs329z/slides/lecture11.pdf)
+- [必读：Data Flywheels for LLM Applications](https://www.sh-reya.com/blog/ai-engineering-flywheel/) —— Shreya Shankar，2024
+- [延伸：Large Language Models for Data Annotation and Synthesis: A Survey](https://aclanthology.org/2024.emnlp-main.54/) —— EMNLP 2024
+
+### 第 12 讲 · 数据选择和质量
+
+- [课件：lecture12.pdf](https://web.stanford.edu/class/cs329z/slides/lecture12.pdf)
+
+### 第 13 讲 · 怎么知道 agent 真的变好了
+
+- [课件：lecture13.pdf](https://web.stanford.edu/class/cs329z/slides/lecture13.pdf)
+
+### 第 15 讲 · LLM 当判卷人，怎么当才可信
+
+- [课件：lecture15.pdf](https://web.stanford.edu/class/cs329z/slides/lecture15.pdf)
+
+### 第 17 讲 · agent 的安全课，从一次真实事故讲起
+
+- [课件：lecture17.pdf](https://web.stanford.edu/class/cs329z/slides/lecture17.pdf)
+- [选读：Automated AI Researcher（开源地址）](https://github.com/NoviScl/Automated-AI-Researcher)
+
+### 第 1 讲必读 · 从模型到系统
+
+- [选读：The Shift from Models to Compound AI Systems](https://bair.berkeley.edu/blog/2024/02/18/compound-ai-systems/) —— Berkeley BAIR
+- [选读：Towards Execution-Grounded Automated AI Research](https://arxiv.org/abs/2601.14525)
+
+### 第 1 讲选读 · agent 工作流
+
+- [选读：Agentic Design Patterns Part 1](https://www.deeplearning.ai/the-batch/how-agents-can-improve-llm-performance/) —— 吴恩达
+
+### 第 1 讲选读 · 自动化 AI 研究能走多远
+
+- [选读：Automated AI Researcher（开源地址）](https://github.com/NoviScl/Automated-AI-Researcher)
+- [选读：Towards Execution-Grounded Automated AI Research](https://arxiv.org/abs/2601.14525)
+
+
 ## 版权与来源
 
 原文作者：「橙研所」。本目录为原文离线存档，版权归原作者与公众号所有；引用请注明出处并链接原文。

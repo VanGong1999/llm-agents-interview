@@ -18,6 +18,87 @@
 | 10 | [哈佛 Agent 系统课第 10 讲（下）：GPU 编程，从 4096 个线程块到 megakernel](./10-第10讲下GPU编程从4096个线程块到megakernel.md) | 2026-11-06 | 13218 | 44 | [链接](https://mp.weixin.qq.com/s/c6KSLaQwFTg5z20umGHBIw) |
 | 11 | [哈佛 Agent 系统课第 11 讲：从 TTFT 到 NVLink，serving 的调度与并行](./11-第11讲从TTFT到NVLinkserving的调度与并行.md) | 2026-11-07 | 15594 | 59 | [链接](https://mp.weixin.qq.com/s/idiOfYszukVKvLvSG1Zk9g) |
 
+## 课程官网与推荐阅读
+
+**官方链接**
+
+- [课程主页](https://cs2680.seas.harvard.edu/) —— CS 2680《AI Systems: Agents and System Optimizations》（Fall 2026），讲师 Juncheng Yang
+- [课程笔记站](https://cs2680.com/) —— 课程参考资料与笔记
+
+**推荐阅读**（按讲次）
+
+### 第 2 讲 · Claude Code 怎样工作
+
+- [课件：2_agent_use_1.pdf](https://cs2680.seas.harvard.edu/slides/2_agent_use_1.pdf)
+- [必读：Claude Code Best Practices](https://code.claude.com/docs/en/best-practices)
+- [选读：Agentic Engineering Patterns](https://simonwillison.net/guides/agentic-engineering-patterns/) —— Simon Willison
+- [课程视频](https://www.youtube.com/watch?v=EWvNQjAaOHw)
+
+### 第 3 讲 · 多 agent 与最佳实践
+
+- [课件：3_agent_use_2.pdf](https://cs2680.seas.harvard.edu/slides/3_agent_use_2.pdf)
+- [必读：Claude Code Agent Teams](https://code.claude.com/docs/en/agent-teams)
+- [选读：A Practical Guide to Building AI Agents](https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents) —— OpenAI
+- [选读：How to Build an Agent](https://lilianweng.github.io/posts/2023-06-23-agent) —— Lil'Log
+- [选读：ReAct](https://arxiv.org/abs/2210.03629)
+- [课程视频](https://www.youtube.com/watch?v=LCEmiRjPEtQ)
+
+### 第 4 讲 · 上下文管理与工具设计
+
+- [课件：4_agent_design_1.pdf](https://cs2680.seas.harvard.edu/slides/4_agent_design_1.pdf)
+
+### 第 5 讲 · 多 agent 系统
+
+- [课件：5_agent_design_2.pdf](https://cs2680.seas.harvard.edu/slides/5_agent_design_2.pdf)
+- [选读：How we built our multi-agent research system](https://www.anthropic.com/engineering/multi-agent-research-system) —— Anthropic
+- [选读：Don't Build Multi-Agents](https://cognition.com/blog/dont-build-multi-agents)
+- [选读：MetaGPT](https://arxiv.org/abs/2308.00352)
+- [选读：AutoGen](https://arxiv.org/abs/2308.08155)
+- [选读：Towards a Science of Scaling Agent Systems](https://arxiv.org/pdf/2512.08296)
+
+### 第 6 讲 · 记忆与可靠性
+
+- [课件：6_agent_design_3.pdf](https://cs2680.seas.harvard.edu/slides/6_agent_design_3.pdf)
+- [选读：MemGPT](https://arxiv.org/abs/2310.08560)
+- [选读：Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks](https://arxiv.org/abs/2005.11401)
+- [选读：The Danger of Overthinking](https://arxiv.org/abs/2502.08235) —— 推理-行动困境
+- [选读：Why Do Multi-Agent LLM Systems Fail?](https://arxiv.org/abs/2503.13657)
+- [选读：Where LLM Agents Fail and How They can Learn From Failures](https://arxiv.org/abs/2509.25370)
+- [选读：Beyond the Leaderboard](https://arxiv.org/abs/2607.05775) —— 工具使用、规划与推理失败的综述
+- [课程参考资料：Agent Evaluation](https://cs2680.com/notes/agent-evaluation)
+
+### 第 7 讲 · 评测与基准
+
+- [课件：7_agent_design_4.pdf](https://cs2680.seas.harvard.edu/slides/7_agent_design_4.pdf)
+
+### 第 8 讲 · 省钱，提速，harness 架构
+
+- [课件：8_agent_design_5.pdf](https://cs2680.seas.harvard.edu/slides/8_agent_design_5.pdf)
+- [课程参考资料：Cost-effective agents](https://cs2680.com/notes/cost-effective-agents)
+
+### 第 9 讲 · LLM 推理入门，权重，算力和 KV 缓存
+
+- [课件：9_llm_serving_basics_1.pdf](https://cs2680.seas.harvard.edu/slides/9_llm_serving_basics_1.pdf)
+- [选读：Attention Is All You Need](https://arxiv.org/abs/1706.03762)
+- [选读：Mixtral of Experts](https://arxiv.org/abs/2401.04088)
+- [选读：The Llama 3 Herd of Models](https://arxiv.org/abs/2407.21783)
+- [课程 more reading 页](https://cs2680.seas.harvard.edu/readings/oct-19.html) —— 按主题分类，从 BPE 分词开始
+
+### 第 10 讲 · GPU 入门，三个极限和 roofline
+
+- [课件：10_llm_serving_basics_2a.pdf](https://cs2680.seas.harvard.edu/slides/10_llm_serving_basics_2a.pdf)
+- [参考：CUDA C Programming Guide](https://docs.nvidia.com/cuda/cuda-c-programming-guide/index.html)
+
+### 第 10 讲（下） · GPU 编程，从 4096 个线程块到 megakernel
+
+- [课件：10_llm_serving_basics_2b.pdf](https://cs2680.seas.harvard.edu/slides/10_llm_serving_basics_2b.pdf)
+
+### 第 11 讲 · 从 TTFT 到 NVLink，serving 的调度与并行
+
+- [课件：11_llm_serving_basics_3.pdf](https://cs2680.seas.harvard.edu/slides/11_llm_serving_basics_3.pdf)
+- [选读：Research Acceleration: View from inside OpenAI](https://openai.com/index/research-acceleration-view-inside-openai/)
+
+
 ## 版权与来源
 
 原文作者：「橙研所」。本目录为原文离线存档，版权归原作者与公众号所有；引用请注明出处并链接原文。
