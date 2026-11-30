@@ -8,7 +8,7 @@
 ```
 wechat-articles/
 ├── scripts/          # 抓取流水线（fetch → split_series → extract → verify → build_index）
-├── groups.json       # plan.md 里的链接按专题分组（专题名 -> 文章序号）
+├── groups-batch*.json# plan.md 里的链接按专题分组（专题名 -> 文章序号），每批一个
 └── <topic>/          # 一个专题
     ├── html/         # 原始 HTML 快照（gzip）
     ├── images/       # 全部配图，按原始分辨率下载
@@ -26,6 +26,7 @@ wechat-articles/
 | `stanford-ai-coding` | 12 | 237 | `docs/01-course-packs/斯坦福AI编程课/` |
 | `harvard-agent-systems` | 11 | 419 | `docs/01-course-packs/哈佛Agent系统课/` |
 | `orange-lab-essays` | 6 | 45 | `docs/02-themes/16-applications/agent-product-essays/` |
+| `cmu-ai-agents` | 14 | 142 | `docs/01-course-packs/卡内基梅隆AI-Agents课程/` |
 
 ## 用法
 
@@ -51,14 +52,14 @@ python3 -m venv .venv && .venv/bin/pip install beautifulsoup4 markdownify
 - 短链 `https://mp.weixin.qq.com/s/AbCdEf123`
 - 长链 `https://mp.weixin.qq.com/s?__biz=...&mid=...&sn=...`
 
-一个 plan.md 里可能混着几个不同的专题。抓完之后按 `groups.json` 拆开：
+一个 plan.md 里可能混着几个不同的专题。抓完之后按 `groups-batch*.json` 拆开：
 
 ```bash
 .venv/bin/python wechat-articles/scripts/split_series.py \
-    --src wechat-articles/tmp-batch --groups wechat-articles/groups.json
+    --src wechat-articles/tmp-batch --groups wechat-articles/groups-batch1.json
 ```
 
-`groups.json` 把每个专题映射到一批文章序号（fetch 时打印的 `artNN`），序号决定专题内的排列顺序：
+`groups-batch*.json` 把每个专题映射到一批文章序号（fetch 时打印的 `artNN`），序号决定专题内的排列顺序：
 
 ```json
 {

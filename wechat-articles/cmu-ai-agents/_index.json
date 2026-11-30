@@ -1,0 +1,160 @@
+{
+ "urls": [
+  "https://mp.weixin.qq.com/s/CcO56nbr7R89f9oLbzBm3g",
+  "https://mp.weixin.qq.com/s/yUAr8gRjhGx9pXYAB__ipw",
+  "https://mp.weixin.qq.com/s/X08VM2j8jIjac87Y2rhiPQ",
+  "https://mp.weixin.qq.com/s/Eo-eXIV-AM9XLEf9Yrrb4g",
+  "https://mp.weixin.qq.com/s/YNXQhGOw37S5N78MBH-Vog",
+  "https://mp.weixin.qq.com/s/s3Kgp9EPciFVR7Z2MJJdpA",
+  "https://mp.weixin.qq.com/s/DluVpoEXQfizJ0WIizg1fw",
+  "https://mp.weixin.qq.com/s/nuWm0OHB4EkwpibAuJd04g",
+  "https://mp.weixin.qq.com/s/vTsUe_61uEhQhG0YTO8VfQ",
+  "https://mp.weixin.qq.com/s/nBoQ_zQnyyw6gW5bpt9f3A",
+  "https://mp.weixin.qq.com/s/DKD5EOOo9Rw36KMcCZOC8A",
+  "https://mp.weixin.qq.com/s/l9ZVZYWZRYhNya9HIQAH-A",
+  "https://mp.weixin.qq.com/s/7qu-QkbU4nWp5mL3k0dHtQ",
+  "https://mp.weixin.qq.com/s/hfBoNODAIW8UQv3cGHDCWA"
+ ],
+ "index": [
+  {
+   "n": 1,
+   "file": "01-卡内基梅隆大学CMU最新AIAgents课程第一课Agent是怎么工作的附讲义.md",
+   "title": "卡内基梅隆大学（CMU）最新 AI Agents 课程 - 第一课：Agent 是怎么工作的（附讲义）",
+   "author": "AI打工人小伊",
+   "pub": "2026-10-12",
+   "url": "https://mp.weixin.qq.com/s/CcO56nbr7R89f9oLbzBm3g",
+   "chars": 5700,
+   "images": 9
+  },
+  {
+   "n": 2,
+   "file": "02-卡内基梅隆大学CMU最新AIAgents课程第二课语言模型如何使用工具附讲义.md",
+   "title": "卡内基梅隆大学（CMU）最新 AI Agents 课程 - 第二课：语言模型如何使用工具（附讲义）",
+   "author": "AI打工人小伊",
+   "pub": "2026-10-13",
+   "url": "https://mp.weixin.qq.com/s/yUAr8gRjhGx9pXYAB__ipw",
+   "chars": 5954,
+   "images": 8
+  },
+  {
+   "n": 3,
+   "file": "03-卡内基梅隆大学CMU最新AIAgents课程第三课长上下文管理附讲义.md",
+   "title": "卡内基梅隆大学（CMU）最新 AI Agents 课程 - 第三课：长上下文管理（附讲义）",
+   "author": "AI打工人小伊",
+   "pub": "2026-10-14",
+   "url": "https://mp.weixin.qq.com/s/X08VM2j8jIjac87Y2rhiPQ",
+   "chars": 6285,
+   "images": 12
+  },
+  {
+   "n": 4,
+   "file": "04-卡内基梅隆大学CMU最新AIAgents课程第四课让Agent记住经验把经验变成.md",
+   "title": "卡内基梅隆大学（CMU）最新 AI Agents 课程 - 第四课：让Agent记住经验，把经验变成Skill（附讲义）",
+   "author": "AI打工人小伊",
+   "pub": "2026-10-15",
+   "url": "https://mp.weixin.qq.com/s/Eo-eXIV-AM9XLEf9Yrrb4g",
+   "chars": 6286,
+   "images": 10
+  },
+  {
+   "n": 5,
+   "file": "05-卡内基梅隆大学CMU最新AIAgents课程第五课规划任务分解MultiAgen.md",
+   "title": "卡内基梅隆大学（CMU）最新 AI Agents 课程 - 第五课：规划、任务分解、Multi-Agent（附讲义）",
+   "author": "AI打工人小伊",
+   "pub": "2026-10-16",
+   "url": "https://mp.weixin.qq.com/s/YNXQhGOw37S5N78MBH-Vog",
+   "chars": 5269,
+   "images": 7
+  },
+  {
+   "n": 6,
+   "file": "06-卡内基梅隆大学CMU最新AIAgents课程第六课软件开发智能体设计.md",
+   "title": "卡内基梅隆大学（CMU）最新 AI Agents 课程 - 第六课：软件开发智能体设计",
+   "author": "AI打工人小伊",
+   "pub": "2026-10-17",
+   "url": "https://mp.weixin.qq.com/s/s3Kgp9EPciFVR7Z2MJJdpA",
+   "chars": 6067,
+   "images": 10
+  },
+  {
+   "n": 7,
+   "file": "07-卡内基梅隆大学CMU最新AIAgents课程第七课AI怎样学会ComputerU.md",
+   "title": "卡内基梅隆大学（CMU）最新 AI Agents 课程 - 第七课：AI 怎样学会 Computer Use",
+   "author": "AI打工人小伊",
+   "pub": "2026-10-18",
+   "url": "https://mp.weixin.qq.com/s/DluVpoEXQfizJ0WIizg1fw",
+   "chars": 6204,
+   "images": 12
+  },
+  {
+   "n": 8,
+   "file": "08-卡内基梅隆大学CMU最新AIAgents课程第八课Agent的监督微调.md",
+   "title": "卡内基梅隆大学（CMU）最新 AI Agents 课程 - 第八课：Agent 的监督微调",
+   "author": "AI打工人小伊",
+   "pub": "2026-10-19",
+   "url": "https://mp.weixin.qq.com/s/nuWm0OHB4EkwpibAuJd04g",
+   "chars": 6498,
+   "images": 10
+  },
+  {
+   "n": 9,
+   "file": "09-卡内基梅隆大学CMU最新AIAgents课程第九课从模仿示范到强化学习.md",
+   "title": "卡内基梅隆大学（CMU）最新 AI Agents 课程 - 第九课：从模仿示范到强化学习",
+   "author": "AI打工人小伊",
+   "pub": "2026-10-20",
+   "url": "https://mp.weixin.qq.com/s/vTsUe_61uEhQhG0YTO8VfQ",
+   "chars": 5791,
+   "images": 11
+  },
+  {
+   "n": 10,
+   "file": "10-卡内基梅隆大学CMU最新AIAgents课程第十课DeepResearch的评测.md",
+   "title": "卡内基梅隆大学（CMU）最新 AI Agents 课程 - 第十课：Deep Research的评测、训练与检索",
+   "author": "AI打工人小伊",
+   "pub": "2026-10-21",
+   "url": "https://mp.weixin.qq.com/s/nBoQ_zQnyyw6gW5bpt9f3A",
+   "chars": 7330,
+   "images": 12
+  },
+  {
+   "n": 11,
+   "file": "11-卡内基梅隆大学CMU最新AIAgents课程第11课高级强化学习算法.md",
+   "title": "卡内基梅隆大学（CMU）最新 AI Agents 课程 - 第11课：高级强化学习算法",
+   "author": "AI打工人小伊",
+   "pub": "2026-10-22",
+   "url": "https://mp.weixin.qq.com/s/DKD5EOOo9Rw36KMcCZOC8A",
+   "chars": 7415,
+   "images": 10
+  },
+  {
+   "n": 12,
+   "file": "12-卡内基梅隆大学CMU最新AIAgents课程第12课强化学习系统如何训练Agen.md",
+   "title": "卡内基梅隆大学（CMU）最新 AI Agents 课程 - 第12课：强化学习系统如何训练 Agent",
+   "author": "AI打工人小伊",
+   "pub": "2026-10-23",
+   "url": "https://mp.weixin.qq.com/s/l9ZVZYWZRYhNya9HIQAH-A",
+   "chars": 6678,
+   "images": 12
+  },
+  {
+   "n": 13,
+   "file": "13-卡内基梅隆大学CMU最新AIAgents课程第13课Agent安全边界应该画在哪.md",
+   "title": "卡内基梅隆大学（CMU）最新 AI Agents 课程 - 第13课：Agent 安全，边界应该画在哪里",
+   "author": "AI打工人小伊",
+   "pub": "2026-10-24",
+   "url": "https://mp.weixin.qq.com/s/7qu-QkbU4nWp5mL3k0dHtQ",
+   "chars": 5267,
+   "images": 9
+  },
+  {
+   "n": 14,
+   "file": "14-卡内基梅隆大学CMU最新AIAgents课程第14课自己构建CodingAgen.md",
+   "title": "卡内基梅隆大学（CMU）最新 AI Agents 课程 - 第14课：自己构建 Coding Agent 的经验",
+   "author": "AI打工人小伊",
+   "pub": "2026-10-25",
+   "url": "https://mp.weixin.qq.com/s/hfBoNODAIW8UQv3cGHDCWA",
+   "chars": 5966,
+   "images": 10
+  }
+ ]
+}

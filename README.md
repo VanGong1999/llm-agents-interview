@@ -53,7 +53,7 @@ BASE_PATH=/engineering-notes SITE_URL=https://yourname.github.io npm run build
 
 ## 内容与目录
 
-- `src/data/content.js`：主题词表、12 个资料集、工程精华与来源信息。
+- `src/data/content.js`：主题词表、13 个资料集、工程精华与来源信息。
 - `src/pages/`：静态页面；`articles/[id].astro` 生成文章详情。
 - `src/components/`：内容卡片与流程图。
 - `src/styles/global.css`：霓虹仪表盘设计系统、响应式布局、阅读降辉与减少动画支持。
@@ -81,4 +81,4 @@ BASE_PATH=/engineering-notes SITE_URL=https://yourname.github.io npm run build
 
 ## 当前边界
 
-当前网站接入 8 个课程/工作坊资料包、1 个 Agent Memory 视频笔记集、1 个 Hermes Agentic RL 工程笔记集与 2 个微信公众号资料集（美团 Agent 评测、橙研所精选文章），共 156 篇原始 Markdown；工程精华仍需后续提取。没有账户登录、跨设备同步、在线采集、自动转录或模型调用。大体积音视频、私有原稿与 API 密钥不应提交到公开仓库。部署上线需要你自己的 GitHub 仓库。
+当前网站接入 9 个课程/工作坊资料包、1 个 Agent Memory 视频笔记集、1 个 Hermes Agentic RL 工程笔记集与 2 个微信公众号资料集（美团 Agent 评测、橙研所精选文章），共 171 篇原始 Markdown；工程精华仍需后续提取。没有账户登录、跨设备同步、在线采集、自动转录或模型调用。大体积音视频、私有原稿与 API 密钥不应提交到公开仓库。部署上线需要你自己的 GitHub 仓库。

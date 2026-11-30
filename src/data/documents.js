@@ -13,7 +13,8 @@ const sources={
   'stanford-agent-engineering':'01-course-packs/斯坦福Agent工程课',
   'stanford-ai-coding':'01-course-packs/斯坦福AI编程课',
   'harvard-agent-systems':'01-course-packs/哈佛Agent系统课',
-  'agent-product-essays':'02-themes/16-applications/agent-product-essays'
+  'agent-product-essays':'02-themes/16-applications/agent-product-essays',
+  'cmu-ai-agents':'01-course-packs/卡内基梅隆AI-Agents课程'
 };
 function walk(dir){return readdirSync(dir,{withFileTypes:true}).flatMap(entry=>{const full=join(dir,entry.name);return entry.isDirectory()?walk(full):extname(entry.name).toLowerCase()==='.md'?[full]:[]})}
 function titleOf(raw,file){return raw.match(/^#\s+(.+)$/m)?.[1]?.trim()||basename(file,'.md')}
