@@ -14,7 +14,9 @@ const sources={
   'stanford-ai-coding':'01-course-packs/斯坦福AI编程课',
   'harvard-agent-systems':'01-course-packs/哈佛Agent系统课',
   'agent-product-essays':'02-themes/16-applications/agent-product-essays',
-  'cmu-ai-agents':'01-course-packs/卡内基梅隆AI-Agents课程'
+  'cmu-ai-agents':'01-course-packs/卡内基梅隆AI-Agents课程',
+  'tang-jie-zhipu-lecture':'01-course-packs/唐杰智谱高级机器学习',
+  'yao-shunyu-talks':'01-course-packs/姚顺雨公开讲话'
 };
 function walk(dir){return readdirSync(dir,{withFileTypes:true}).flatMap(entry=>{const full=join(dir,entry.name);return entry.isDirectory()?walk(full):extname(entry.name).toLowerCase()==='.md'?[full]:[]})}
 function titleOf(raw,file){return raw.match(/^#\s+(.+)$/m)?.[1]?.trim()||basename(file,'.md')}
