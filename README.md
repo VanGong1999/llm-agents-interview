@@ -1,112 +1,123 @@
+<div align="center">
+
 # 工程切片 · Engineering Notes
 
-一个可部署到 GitHub Pages 的静态 AI 工程知识库。首页是 **Cyberpunk 风格知识地图仪表盘**（力导向关系图 + 多面板指标），配套资料库、全文搜索、主题索引和文档阅读页。
+**一个可检索、可部署、带来源追踪的中文 AI Agent 工程知识库。**
 
-内容以「原始 Markdown + 可追溯来源」的形式保存：每篇文档都带作者、发布日期和原文链接，可回到出处核对。工程精华（可执行的方法、权衡与验证方式）需要人工提炼，目前尚未提取。
+从 Agent loop、Tools、Memory、RAG、Evals 到 AI Infra、后训练和 Vibe Coding，收录课程讲义、公开演讲、视频笔记与微信公众号离线存档，帮助你从“知道概念”走到“能查资料、能做工程判断”。
 
-## 仓库里有什么
+[![Build](https://github.com/VanGong1999/llm-agents-interview/actions/workflows/deploy.yml/badge.svg)](https://github.com/VanGong1999/llm-agents-interview/actions/workflows/deploy.yml)
+[![Open the knowledge base](https://img.shields.io/badge/online-knowledge%20base-00d9ff)](https://vangong1999.github.io/llm-agents-interview/)
+[![Content](https://img.shields.io/badge/content-source--attributed-orange)](#版权与来源)
 
-### 资料库 · 15 个资料集，181 篇原始 Markdown
+**[打开在线知识库](https://vangong1999.github.io/llm-agents-interview/) · [浏览资料目录](https://vangong1999.github.io/llm-agents-interview/library/) · [提交补充](CONTRIBUTING.md)**
 
-| 资料集 | 来源 | 篇数 |
-|--------|------|------|
-| CS329A 自我改进智能体 | Stanford CS329A 课程笔记 + 42 份论文卡 | 57 |
-| 智能体工程小书 | 《The Little Book of Agent Engineering》中文译本 | 16 |
-| 斯坦福 Agent 工程课 | Stanford CS329Z 逐讲中文讲义 | 17 |
-| 卡内基梅隆 AI Agents 课程 | CMU 11-768 逐讲中文讲义 | 14 |
-| 斯坦福 AI 编程课 | Stanford CS146S 逐讲中文讲义 | 12 |
-| 哈佛 Agent 系统课 | Harvard CS2680 中文讲义 | 11 |
-| 唐杰清华《高级机器学习》课堂整理 | 清华课堂帖、课件截图与公开演讲整理 | 8 |
-| 姚顺雨公开讲话整理 | 公开演讲、对谈、录像与现场材料整理 | 7 |
-| 硬核智能体工程 | Agentic Engineering 课程 | 9 |
-| 橙研所精选文章 | 微信公众号「橙研所」 | 6 |
-| Hugging Face 后训练 Agent | Training Agents 系列 | 7 |
-| Vizuara Harness 工程工作坊 | 五天工作坊笔记 | 6 |
-| 微信文章：Agent 评测与 Super-agent 设计 | 美团技术团队、DeepSeek Harness 团队 | 4 |
-| Agent Memory 视频笔记 | YouTube 视频笔记 | 5 |
-| Hermes Agentic RL 工程笔记 | Nous Research / Hermes 社区 | 1 |
+</div>
 
-`docs/02-themes/` 下另有 19 个 AI 工程主题目录 —— Agent 架构、工具与 Skills、记忆、上下文工程、RAG、知识工程、AI Infra、Runtime & Harness、Evals 与质量、安全、可靠性与观测、性能与成本、模型基础、训练与适配、应用开发、交互与产品、软件工程、Vibe Coding。课程之外的零散资料按主题归档，`docs/00-inbox/` 收纳暂时无法归类的内容。
+## 30 秒了解这个仓库
 
-### 微信公众号离线存档 · `wechat-articles/`
+- **15 个资料集，181 篇原始 Markdown**：课程、公开演讲、工程文章和视频笔记集中归档。
+- **19 个工程主题**：Agent 架构、Tools & Skills、Memory、Context、RAG、Evals、Safety、AI Infra 等。
+- **可回到来源**：资料以 Markdown 保存，尽量保留作者、时间、原文链接和整理边界。
+- **可直接运行**：Astro 静态站点，带全文搜索、主题索引、知识地图和 GitHub Pages 部署。
+- **适合 Fork**：你可以把它当作个人 AI 工程 Wiki、团队阅读清单或课程资料底座继续扩展。
 
-6 个专题、64 篇文章、**2134 张原始分辨率配图**，每个专题另存 gzip 的 HTML 快照。抓取工具链（`wechat-articles/scripts/`）可复现整个过程，逐篇比对 Markdown 与 HTML 快照做字符级校验。
+如果这个仓库帮你少走了一些资料检索的弯路，欢迎点一个 **Star**；如果你想维护自己的版本、增加课程或整理新的主题，欢迎 **Fork** 后提交补充。
 
-| 专题 | 篇数 | 图片 |
-|------|------|------|
-| 斯坦福 Agent 工程课（CS329Z） | 17 | 1208 |
-| 哈佛 Agent 系统课（CS2680） | 11 | 419 |
-| 斯坦福 AI 编程课（CS146S） | 12 | 237 |
-| 卡内基梅隆 AI Agents 课程（11-768） | 14 | 142 |
-| 美团 Agent 评测 | 4 | 83 |
-| 橙研所精选文章 | 6 | 45 |
+## 资料库里有什么
 
-配图在存档、`docs/` 和 `public/source-assets/` 三处用硬链接共享同一 inode —— git 按内容哈希存储，仓库里仍只有一份。
+### 课程与系统资料
+
+| 资料集 | 覆盖内容 |
+| --- | --- |
+| [CS329A 自我改进智能体](docs/01-course-packs/CS329A自我改进智能体/) | Test-time compute、验证器、反馈工具、多步规划、Agent 评测与自我改进 |
+| [智能体工程小书](docs/01-course-packs/智能体工程小书/) | Agent loop、Tools、Context、Memory、Multi-agent、Safety、Evals |
+| [斯坦福 Agent 工程课](docs/01-course-packs/斯坦福Agent工程课/) | LLM 原理、RAG、工具调用、编排、记忆、多智能体和 Agent 评测 |
+| [卡内基梅隆 AI Agents](docs/01-course-packs/卡内基梅隆AI-Agents课程/) | Computer Use、监督微调、强化学习、Deep Research 与 Agent 安全 |
+| [斯坦福 AI 编程课](docs/01-course-packs/斯坦福AI编程课/) | Coding Agent、Harness、MCP、Skills、后台 Agent 和软件工厂 |
+| [哈佛 Agent 系统课](docs/01-course-packs/哈佛Agent系统课/) | Claude Code、多智能体、上下文、记忆、GPU、KV Cache 和 Serving |
+| [唐杰清华《高级机器学习》](docs/01-course-packs/唐杰智谱高级机器学习/) | Scaling、涌现、数据配方、示范学习、RLVR、推理经济学 |
+| [姚顺雨公开讲话](docs/01-course-packs/姚顺雨公开讲话/) | AGI、AI for Science、Agent、Hyra、模型评测、自动实验室 |
+
+此外还有硬核智能体工程、Hugging Face 后训练 Agent、Vizuara Harness 工作坊、Agent Memory 视频笔记、Agentic RL 和 Agent 产品文章等资料集。
+
+### 微信公众号离线存档
+
+`wechat-articles/` 保存了 6 个专题、64 篇文章、2,134 张原始分辨率配图和 gzip HTML 快照，包含抓取、拆分、发布、校验和索引脚本。它既能作为离线阅读备份，也能作为资料发布流水线的示例。
+
+## 站点能力
+
+- **Knowledge map**：用主题和资料集构成可视化知识地图。
+- **全文搜索**：Pagefind 建立静态搜索索引，适合在大量 Markdown 中定位关键词。
+- **原文阅读页**：Markdown 直接进入文档页，图片、表格、代码块和来源链接一并保留。
+- **主题索引**：按 Agent、Tools、Memory、RAG、Evals、Training、Infra 等工程主题浏览。
+- **静态部署**：无需数据库或后端，可部署到 GitHub Pages，也可以导出到其他静态托管平台。
 
 ## 本地运行
 
-需要 Node.js **22.23.4 或更高**（Astro 的硬性要求）。
+需要 Node.js **22.23.4 或更高版本**。
 
 ```sh
 npm ci
-npm run dev        # 开发服务器
-npm run build      # 校验 + 静态构建 + Pagefind 搜索索引
+npm run dev        # http://localhost:4321
+npm run validate   # 校验资料集、主题关系和知识图谱
+npm run build      # 静态构建 + Pagefind 搜索索引
 npm run preview    # 预览构建产物
 ```
 
-抓取微信公众号文章还需要 Python 依赖：
+构建 GitHub Pages 子路径时：
 
 ```sh
-python3 -m venv .venv && .venv/bin/pip install beautifulsoup4 markdownify
+BASE_PATH=/llm-agents-interview \
+SITE_URL=https://VanGong1999.github.io \
+npm run build
 ```
 
 ## 目录结构
 
-```
-docs/                  资料正文（Markdown + 配图），站点直接读取
-  01-course-packs/     按课程/工作坊分包，一个课程一个目录
-  02-themes/           按 19 个工程主题归档的零散资料
-src/
-  data/content.js      资料集登记信息（标题、主题、标签、来源、引用）
-  data/documents.js    资料集 ID → docs 目录的映射
-  pages/               首页、资料库、主题、文档详情等静态页
-  components/          卡片、流程图、仪表盘面板
-  styles/              霓虹仪表盘设计系统与阅读降辉样式
-public/source-assets/  文档页配图
-scripts/               构建前校验与产物链接检查
-wechat-articles/       微信文章存档 + 抓取流水线
+```text
+docs/                  Markdown 资料正文与课程图片
+  01-course-packs/     按课程、工作坊和公开讲话分包
+  02-themes/           按 AI 工程主题归档的零散资料
+src/data/content.js    资料集标题、主题、标签、来源和引用
+src/data/documents.js  资料集 ID 到 docs 目录的映射
+src/pages/             首页、资料库、主题、文档详情页
+public/source-assets/  文档页使用的静态图片资源
+wechat-articles/       微信文章离线存档与抓取流水线
+scripts/               校验与构建辅助脚本
+.github/workflows/     GitHub Pages 自动部署
 ```
 
-## 内容工作流
+## 新增资料的最短路径
 
-**加一篇课程资料**：写好 Markdown 放进 `docs/01-course-packs/<课程名>/`，在 `src/data/documents.js` 登记目录、在 `src/data/content.js` 登记资料集，然后 `npm run build`。构建前的 `scripts/validate.mjs` 会检查 ID 唯一性、主题引用和证据链接。
+1. 将 Markdown 和图片放进 `docs/01-course-packs/<资料集>/` 或对应主题目录。
+2. 在 `src/data/documents.js` 登记资料集目录。
+3. 在 `src/data/content.js` 登记标题、摘要、主题、标签、来源和文件清单。
+4. 图片同时放入 `public/source-assets/<资料集 ID>/`，并保持 Markdown 中的文件名一致。
+5. 运行 `npm run validate` 和 `npm run build`。
 
-**抓一批微信公众号文章**：
+详细规范见 [CONTRIBUTING.md](CONTRIBUTING.md)。
 
-```sh
-.venv/bin/python wechat-articles/scripts/fetch.py --plan plan.md --dir wechat-articles/tmp
-.venv/bin/python wechat-articles/scripts/split_series.py --src wechat-articles/tmp --groups wechat-articles/groups-batch1.json
-.venv/bin/python wechat-articles/scripts/extract.py --dir wechat-articles/<专题>
-.venv/bin/python wechat-articles/scripts/verify.py  --dir wechat-articles/<专题>
-```
+## 路线图
 
-`plan.md` 是本地待抓取清单（已被 git 忽略）。分组文件决定每个专题包含哪些文章及排列顺序。`publish_docs.py` 把专题发布到 `docs/`，`register_site.py` 生成站点登记代码。流程细节见 `wechat-articles/README.md`。
+- [x] 资料集登记、主题索引、全文搜索和 GitHub Pages 部署
+- [x] 课程讲义、公开讲话和微信公众号离线资料接入
+- [ ] 为重点资料提取可执行的工程结论、权衡和验证方法
+- [ ] 为每条结论补充稳定的原文定位和证据链接
+- [ ] 增加更清晰的课程时间线、阅读路径和专题导航
+- [ ] 收集社区补充的课程、论文卡片和工程案例
 
-## 部署
+## 版权与来源
 
-推送到 `main` 会触发 `.github/workflows/deploy.yml`：构建静态站点并发布到 GitHub Pages，`SITE_URL` 与 `BASE_PATH` 由 workflow 按仓库名自动推导。首次使用需在仓库 `Settings → Pages` 把 Source 设为 **GitHub Actions**。
+本仓库主要保存公开资料的 Markdown 整理稿、索引和离线存档。原文、图片和观点的版权归原作者、课程团队、演讲者或原发布平台所有；仓库不主张拥有这些原始内容的版权。
 
-手动验证子路径：
+请将本仓库用于学习、检索和引用，并在二次使用时保留作者、出处和原文链接。不要提交私有原稿、受限内容、API 密钥、个人隐私或未经授权的大体积媒体。
 
-```sh
-BASE_PATH=/engineering-notes SITE_URL=https://yourname.github.io npm run build
-```
+## 为什么值得 Star / Fork？
 
-## 边界
+- **Star**：以后查 Agent、RAG、Evals 或 AI Infra 时，可以从一个入口回到资料和来源。
+- **Fork**：维护一份自己的阅读进度、主题标签、课程资料或团队知识库。
+- **Issue**：报告错链、补充来源、指出事实错误，或建议下一批资料。
+- **Pull Request**：新增一套课程、改进索引、补全图片路径，或提炼一条带证据的工程结论。
 
-- 工程精华尚未提取，资料集页面目前只展示原文与来源。
-- 收藏、主题偏好和已读记录只存在浏览器本地，可导出导入，不跨设备同步。
-- 没有账户登录、在线采集、自动转录或模型调用。
-- 大体积音视频、私有原稿与 API 密钥不应提交到公开仓库（`.env` 已在 git 忽略列表内）。
-
-原文版权归原作者与公众号所有，存档仅供检索与引用，请注明出处并链接原文。
+欢迎把它 Fork 成你的个人 AI Engineering Wiki。
