@@ -38,6 +38,10 @@
 .document-body img {
   max-width: 100%; height: auto; border: 1px solid var(--line); border-radius: 6px;
 }
+.document-body mjx-container {
+  max-width: 100%; overflow-x: auto; overflow-y: hidden;
+}
+.document-body mjx-container[display="true"] { margin: 18px 0; }
 .document-body a { color: var(--neon-cyan); text-decoration: underline; text-underline-offset: 3px; }
 .source-file-list {
   display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 16px;

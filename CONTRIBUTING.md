@@ -55,6 +55,7 @@ public/source-assets/<资料集 ID>/
 ```sh
 npm ci
 npm run validate
+npm run check:math
 npm run build
 git diff --check
 ```

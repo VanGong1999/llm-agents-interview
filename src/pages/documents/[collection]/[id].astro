@@ -5,6 +5,7 @@ import {dirname,normalize} from 'node:path';
 import {documents} from '../../../data/documents';
 import {collections,topics} from '../../../data/content';
 import {url} from '../../../lib/urls';
+import {protectMath,restoreMath} from '../../../lib/markdown-math';
 export function getStaticPaths(){return documents.map(doc=>({params:{collection:doc.collection,id:doc.id},props:{doc}}));}
 const {doc}=Astro.props;
 const collection=collections.find(item=>item.id===doc.collection);
@@ -16,7 +17,8 @@ const renderer=new marked.Renderer();
 renderer.link=({href,title,text})=>{let target=href||'';if(target.endsWith('.md')){const resolved=normalize(dirname(doc.relativePath)+'/'+target);const linked=docByPath.get(resolved);if(linked)target=url('documents/'+linked.collection+'/'+linked.id+'/');}else if(/\.(png|jpg|jpeg|gif|webp)$/i.test(target)){target=url('source-assets/'+assetFolder+'/'+target.split('/').pop());}return '<a href="'+target+'"'+(title?' title="'+title+'"':'')+'>'+text+'</a>';};
 renderer.image=({href,title,text})=>{const asset=/\.(png|jpg|jpeg|gif|webp)$/i.test(href||'');const target=asset?url('source-assets/'+assetFolder+'/'+href.split('/').pop()):href;return '<img src="'+target+'" alt="'+(text||'')+'"'+(title?' title="'+title+'"':'')+'>';};
 const source=doc.raw.replace(/src=["'](?:\.\/)?([^"']+\.(?:png|jpg|jpeg|gif|webp))["']/gi,(_match,file)=>`src="${url("source-assets/"+assetFolder+"/"+file.split("/").pop())}"`);
-const html=marked.parse(source,{gfm:true,breaks:false,renderer});
+const math=protectMath(source);
+const html=restoreMath(marked.parse(math.source,{gfm:true,breaks:false,renderer}),math.tokens);
 ---
 <Layout title={doc.title} active="library" description={doc.title} wide>
 <div class="breadcrumb"><a href={url()}>地图</a><span>/</span><a href={url("library/")}>资料库</a><span>/</span><a href={url("articles/"+collection.id+"/")}>{collection.title}</a><span>/</span><span>{doc.fileName}</span></div>
