@@ -16,7 +16,7 @@
 
 ## 30 秒了解这个仓库
 
-- **15 个资料集，181 篇原始 Markdown**：课程、公开演讲、工程文章和视频笔记集中归档。
+- **18 个资料集，189 篇原始 Markdown**：课程、公开演讲、工程文章和视频笔记集中归档。
 - **19 个工程主题**：Agent 架构、Tools & Skills、Memory、Context、RAG、Evals、Safety、AI Infra 等。
 - **可回到来源**：资料以 Markdown 保存，尽量保留作者、时间、原文链接和整理边界。
 - **可直接运行**：Astro 静态站点，带全文搜索、主题索引、知识地图和 GitHub Pages 部署。
@@ -39,7 +39,7 @@
 | [唐杰清华《高级机器学习》](docs/01-course-packs/唐杰智谱高级机器学习/) | Scaling、涌现、数据配方、示范学习、RLVR、推理经济学 |
 | [姚顺雨公开讲话](docs/01-course-packs/姚顺雨公开讲话/) | AGI、AI for Science、Agent、Hyra、模型评测、自动实验室 |
 
-此外还有硬核智能体工程、Hugging Face 后训练 Agent、Vizuara Harness 工作坊、Agent Memory 视频笔记、Agentic RL 和 Agent 产品文章等资料集。
+此外还有硬核智能体工程、Hugging Face 后训练 Agent、Vizuara Harness 工作坊、Agent Memory 视频笔记、Agentic RL、Agent 产品文章、始终在线 Agent、Agent 产品雄心和浏览器自动化方案等资料集。
 
 ### 微信公众号离线存档
 
