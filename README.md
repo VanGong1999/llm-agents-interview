@@ -39,7 +39,7 @@
 | [唐杰清华《高级机器学习》](docs/01-course-packs/唐杰智谱高级机器学习/) | Scaling、涌现、数据配方、示范学习、RLVR、推理经济学 |
 | [姚顺雨公开讲话](docs/01-course-packs/姚顺雨公开讲话/) | AGI、AI for Science、Agent、Hyra、模型评测、自动实验室 |
 
-此外还有硬核智能体工程、Hugging Face 后训练 Agent、Vizuara Harness 工作坊、Agent Memory 视频笔记、Agentic RL、Agent 产品文章、始终在线 Agent、Agent 产品雄心和浏览器自动化方案等资料集。
+此外还有硬核智能体工程、Hugging Face 后训练 Agent、Vizuara Harness 工作坊、Agent Memory 视频笔记、Agentic RL、Agent 产品文章、始终在线 Agent、Agent 产品雄心、浏览器自动化方案和 James Zhu 造 Benchmark 系列等资料集。
 
 ### 微信公众号离线存档
 
