@@ -20,7 +20,8 @@ const sources={
   'always-on-agents':'02-themes/09-runtime-and-harness/2026-11-13-构建始终在线的Agent',
   'agent-ambition-bottleneck':'02-themes/17-ux-and-product/2026-12-02-雄心是Agent的瓶颈',
   'browser-automation-landscape':'02-themes/02-tools-and-skills/2026-12-03-主流AI浏览器自动化方案',
-  'james-zhu-building-benchmarks':'02-themes/10-evals-and-quality/2026-11-24-造Benchmark冷水生存指南与P-vs-NP'
+  'james-zhu-building-benchmarks':'02-themes/10-evals-and-quality/2026-11-24-造Benchmark冷水生存指南与P-vs-NP',
+  'engineering-slice-daily':'03-daily'
 };
 function walk(dir){return readdirSync(dir,{withFileTypes:true}).flatMap(entry=>{const full=join(dir,entry.name);return entry.isDirectory()?walk(full):extname(entry.name).toLowerCase()==='.md'?[full]:[]})}
 function titleOf(raw,file){return raw.match(/^#\s+(.+)$/m)?.[1]?.trim()||basename(file,'.md')}

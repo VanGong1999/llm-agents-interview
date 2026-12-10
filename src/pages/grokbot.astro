@@ -4,7 +4,15 @@ import GrokbotCard from '../components/GrokbotCard.astro';
 import archive from '../data/grokbot.json';
 import { GROKBOT_CATEGORIES } from '../lib/grokbot.mjs';
 import { grokbotDigest } from '../lib/grokbot-cards';
+import { documents } from '../data/documents';
+import { url } from '../lib/urls';
 import '../styles/grokbot.css';
+
+const dailyNotes = new Map(
+  documents
+    .filter((doc) => doc.collection === 'engineering-slice-daily')
+    .map((doc) => [doc.fileName.slice(0, 10), doc])
+);
 
 const categories = Object.entries({ ...GROKBOT_CATEGORIES, practice: '工程实践' });
 const days = archive.map(grokbotDigest);
@@ -53,6 +61,9 @@ const tags = [...new Set(days.flatMap(day => day.cards.flatMap(card => card.tags
               <div class="grok-day-body">
                 <header class="grok-day-head">
                   {day.featured.length > 0 && <h2 data-grok-featured-heading>本期必读</h2>}
+                  {dailyNotes.has(day.date) && (
+                    <a class="grok-button grok-daily-note" href={url(`documents/engineering-slice-daily/${dailyNotes.get(day.date).id}/`)}>今日详解</a>
+                  )}
                   <button type="button" class="grok-button" data-grok-copy-day hidden>复制当天全部链接</button>
                 </header>
                 {day.featured.length > 0 && (

@@ -143,3 +143,6 @@
   .grok-day-body { padding: 10px; }
   .grok-copy-saved { margin-left: 0; }
 }
+
+.grok-daily-note { display: inline-flex; align-items: center; text-decoration: none; margin-left: auto; }
+.grok-day-head > .grok-daily-note + .grok-button { margin-left: 0; }
