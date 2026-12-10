@@ -24,16 +24,25 @@
     "tags": ["Agent"]
   },
   "https://modal.com/blog/reprogramming-rubin": {
+    "title": "Reprogramming kernels for Rubin",
+    "source": "Modal",
+    "date": "2026-12-08",
     "reason": "用 Rubin 上的内核实测拆解 die-local 读取和硬件校验拷贝对吞吐、功耗与延迟的影响。",
     "tags": ["Infra", "Serving"],
     "featured": true
   },
   "https://huggingface.co/blog/recall-eval": {
+    "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+    "source": "Hugging Face",
+    "date": "2026-12-09",
     "reason": "用编码 Agent 和聊天记录构建跨会话记忆评测，适合对比记忆检索方案。",
     "tags": ["Agent", "评测", "上下文与记忆"],
     "featured": true
   },
   "https://www.langchain.com/blog/building-persistent-agents": {
+    "title": "Building Persistent Agents",
+    "source": "LangChain",
+    "date": "2026-12-08",
     "reason": "从设计、观测和治理三个角度拆解长驻 Agent 的 Harness、运行时和评测。",
     "tags": ["Agent", "Harness", "评测"]
   },
@@ -55,7 +64,22 @@
     "title": "How vLLM and NVIDIA NIM Accelerate Open Model Inference",
     "source": "vLLM",
     "date": "2026-12-09",
-    "reason": "了解 vLLM 在 NVIDIA NIM 中的推理部署和优化，以及评估开放模型服务性能的指标。",
+    "reason": "说明社区维护的 vLLM Recipes 如何被打包成经过验证的 NVIDIA NIM 配置，覆盖量化、并行策略和 Prefill/Decode 分离等服务设置。",
     "tags": ["Infra", "Serving"]
+  },
+  "https://x.com/mardehaym/status/2130711826958889350": {
+    "title": "持久 Agent 运行时 Harness 的 9 个组件",
+    "source": "Mark Ajzenstadt",
+    "date": "2026-12-10",
+    "reason": "列出在生产系统上 24/7 运行持久 Agent 前要搭好的 9 个运行时组件，包括 Postgres 持久状态、无凭证沙箱、按需代码图检索、出站控制和 golden evals。",
+    "tags": ["Agent", "Harness", "检索"],
+    "practice": true
+  },
+  "https://claude.com/resources/articles/async-tools": {
+    "title": "Keep agents working while they wait for tools",
+    "source": "Anthropic",
+    "date": "2026-12-09",
+    "reason": "Messages API 正式支持异步工具：慢工具调用先返回 running 状态，Claude 可以继续做别的工作，适合构建、测试这类耗时几分钟的工具。",
+    "tags": ["Agent", "API"]
   }
 }

@@ -3,10 +3,12 @@
     "date": "2026-12-10",
     "hotPosts": [
       "https://x.com/_philschmid/status/2130539342699667668",
-      "https://x.com/suraj_sharma14/status/2130626046584295546"
+      "https://x.com/suraj_sharma14/status/2130626046584295546",
+      "https://x.com/mardehaym/status/2130711826958889350"
     ],
     "aiNews": [
-      "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+      "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "https://claude.com/resources/articles/async-tools"
     ],
     "engineeringArticles": [
       "https://pub.sakana.ai/autosim/",
