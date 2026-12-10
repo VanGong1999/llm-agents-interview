@@ -12,12 +12,12 @@ const tags = [...new Set(days.flatMap(day => day.cards.flatMap(card => card.tags
 ---
 <Layout title="grokbot 操作台" active="grokbot" description="每天浏览经筛选的 X 工程帖、AI 动态和一手工程文章，按日期查看历史收录。">
   <div class="grokbot" data-grokbot>
-    <div class="page-intro grok-intro">
-      <h1>grokbot 操作台<span class="brand-dot">.</span></h1>
-      <p>筛选 X 工程帖、重要 AI 动态和一手技术文章，按收录日期查看。</p>
-    </div>
-    {!days.length ? <p class="grok-empty">等待 Grok Bot 的第一批链接。</p> : (
-      <>
+    <header class="grok-heading">
+      <div class="page-intro grok-intro">
+        <h1>grokbot 操作台<span class="brand-dot">.</span></h1>
+        <p>筛选 X 工程帖、重要 AI 动态和一手技术文章，按收录日期查看。</p>
+      </div>
+      {days.length > 0 && (
         <div class="grok-toolbar" data-grok-toolbar hidden>
           <label>
             <span>主题</span>
@@ -38,6 +38,10 @@ const tags = [...new Set(days.flatMap(day => day.cards.flatMap(card => card.tags
           </label>
           <button type="button" class="grok-button grok-copy-saved" data-grok-copy-saved disabled>复制精读链接 <span data-grok-saved-count>0</span></button>
         </div>
+      )}
+    </header>
+    {!days.length ? <p class="grok-empty">等待 Grok Bot 的第一批链接。</p> : (
+      <>
         <p class="grok-status" data-grok-status role="status"></p>
         <div class="grok-days">
           {days.map((day, index) => (
@@ -58,7 +62,7 @@ const tags = [...new Set(days.flatMap(day => day.cards.flatMap(card => card.tags
                 )}
                 {Object.values(day.groups).some(group => group.length) && (
                   <details class="grok-more" data-grok-more open={!day.featured.length}>
-                    <summary>{day.featured.length ? '更多链接' : '已收录链接'}</summary>
+                    <summary>{day.featured.length ? '更多链接' : '已收录链接'}<small>{day.cards.length - day.featured.length} 条</small></summary>
                     {categories.map(([id, name]) => day.groups[id].length > 0 && (
                       <section class="grok-group" data-grok-group>
                         <h2>{name}</h2>
