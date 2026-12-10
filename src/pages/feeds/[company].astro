@@ -1,0 +1,31 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import PostTimeline from '../../components/PostTimeline.astro';
+import { feedCompanies, feedGroups, postsOf, STATUS_LABELS } from '../../lib/feeds';
+import { url } from '../../lib/urls';
+
+export function getStaticPaths() {
+  return feedCompanies.filter(c => c.count).map(c => ({ params: { company: c.id }, props: { c } }));
+}
+const { c } = Astro.props;
+const posts = postsOf(c.id);
+const blog = c.group === 'researcher' ? '个人博客' : '官方来源';
+---
+<Layout title={`${c.name} · ${blog}`} active="feeds" description={`${c.name} 发布的 ${c.count} 篇 AI 工程文章。`}>
+  <div class="breadcrumb"><a href={url('feeds/')}>官方博客与研究员</a><span>/</span><span>{feedGroups[c.group]}</span></div>
+  <div class="page-intro feed-intro">
+    <div>
+      <h1>{c.name}<span class="brand-dot">.</span></h1>
+      <p>{c.country} · {c.from} 至 {c.to}</p>
+    </div>
+    <a class="feed-directory-link" href={c.homepage} target="_blank" rel="noreferrer">{blog} ↗</a>
+  </div>
+  <div class="feeds-kpis">
+    <div><b>{c.count.toLocaleString('zh-CN')}</b><span>篇文章</span></div>
+    <div><b>{Object.keys(c.sources).length}</b><span>个栏目</span></div>
+    <div><b>{c.checkedAt || '待运行'}</b><span>最近采集检查</span></div>
+    <div><b>{STATUS_LABELS[c.status]}</b><span>收录状态</span></div>
+  </div>
+  {c.note && <p class="feed-note">{c.note}</p>}
+  <PostTimeline posts={posts} publisher={c.id} />
+</Layout>

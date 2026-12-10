@@ -1,0 +1,128 @@
+{
+  "id": "jasonwei",
+  "fetchedAt": "2026-12-10",
+  "posts": [
+    {
+      "title": "AI will not automate radiologists like you think",
+      "date": "2026-10-19",
+      "url": "https://www.jasonwei.net/blog/ai-will-not-automate-radiologists-like-you-think",
+      "summary": "We have been talking for years now about AI automating jobs. Radiology has been a prime target, with Geoff Hinton once claiming, “people should stop training radiologists now, it’s just completely obvious that within five years, deep learning is going to do better than radiologists”, which is funny since he said that…",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "What's left for humans?",
+      "date": "2026-08-16",
+      "url": "https://www.jasonwei.net/blog/whats-left-for-humans",
+      "summary": "I recently got a Tesla, and using full self-driving has been a wake up call to just how many advantages AI has over humans. The few times I disengaged it because I thought it was going into the wrong lane, it turned out that the car was right and I was wrong. I realized that there is no hope of me driving better than a…",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Asymmetry of verification and verifier’s rule",
+      "date": "2025-07-16",
+      "url": "https://www.jasonwei.net/blog/asymmetry-of-verification-and-verifiers-law",
+      "summary": "Asymmetry of verification is the idea that some tasks are much easier to verify than to solve. With reinforcement learning (RL) that finally works in a general sense, asymmetry of verification is becoming one of the most important ideas in AI. Understanding asymmetry of verification through examples Asymmetry of…",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Life lessons from reinforcement learning",
+      "date": "2025-07-16",
+      "url": "https://www.jasonwei.net/blog/life-lessons-from-reinforcement-learning",
+      "summary": "Becoming an RL diehard in the past year and thinking about RL for most of my waking hours inadvertently taught me an important lesson about how to live my own life. One of the big concepts in RL is that you always want to be “on-policy”: instead of mimicking other people’s successful trajectories, you should take your…",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "AI research is a max-performance domain",
+      "date": "2025-05-30",
+      "url": "https://www.jasonwei.net/blog/ai-research-is-a-max-performance-domain",
+      "summary": "A recent clarity that I gained is viewing AI research as a “max-performance domain”, which means that you can be world-class by being very good at only one part of your job. As long as you can create seminal impact (e.g., train the best model, start a new paradigm, or create widely adopted benchmarks), it doesn’t…",
+      "source": "Blog",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "Dopamine cycles in AI research",
+      "date": "2025-01-22",
+      "url": "https://www.jasonwei.net/blog/e2jwko63n64ot4kkvqdd7nlejd2m3x",
+      "summary": "There is a dopamine cycle in doing AI research that is pretty interesting. Every day you wake up and you think about what experiment to run. You think thing X matters so you decide to improve it or ablate it. Then you write the code and pay some compute to find out the answer. Then you get dopamine or confusion…",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Successful language model evals",
+      "date": "2024-05-24",
+      "url": "https://www.jasonwei.net/blog/evals",
+      "summary": "Everybody uses evaluation benchmarks (“evals”), but I think they deserve more attention than they are currently getting. Evals are incentives for the research community, and breakthroughs are often closely linked to a huge performance jump on some eval. In fact, I’d argue that a key job of the team lead is to dictate…",
+      "source": "Blog",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Six intuitions about large language models",
+      "date": "2023-11-24",
+      "url": "https://www.jasonwei.net/blog/some-intuitions-about-large-language-models",
+      "summary": "An open question these days is why large language models work so well. In this blog post I will discuss six basic intuitions about large language models. Many of them are inspired by manually examining data, which is an exercise that I’ve found helpful and would recommend. Language models are pre-trained to simply…",
+      "source": "Blog",
+      "topics": [
+        "预训练与数据",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Observations from tracking Twitter",
+      "date": "2023-07-06",
+      "url": "https://www.jasonwei.net/blog/tweet-tracking",
+      "summary": "In early 2022 I realized that being a good researcher isn’t just about doing good research—it’s also about communicating ideas well and persuading others to engage with them. In other words, research is a highly social activity. In AI research, the social component largely revolves around Twitter, which distributes…",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Common arguments regarding emergent abilities",
+      "date": "2023-05-03",
+      "url": "https://www.jasonwei.net/blog/common-arguments-regarding-emergent-abilities",
+      "summary": "This blog post doesn’t represent the positions of my employer (past, present, or future). I’ll review some common arguments that come up when discussing emergent abilities of large language models. Last year we wrote a position paper that defined emergent abilities as “abilities that are not present in small language…",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Practicing AI research",
+      "date": "2023-02-07",
+      "url": "https://www.jasonwei.net/blog/practicing-ai-research",
+      "summary": "I’m not a particularly experienced researcher (despite my title being “Senior” Research Scientist), but I’ve worked with some talented collaborators and spent a fair amount of time thinking about how to do research, so I thought I might write about how I go about it. My perspective is this: doing research is a skill…",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "137 emergent abilities of large language models",
+      "date": "2022-11-14",
+      "url": "https://www.jasonwei.net/blog/emergence",
+      "summary": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2038 @@
+{
+  "id": "cerebras",
+  "fetchedAt": "2026-12-10",
+  "posts": [
+    {
+      "title": "Cerebras Launches Disaggregated Inference",
+      "date": "2026-11-17",
+      "url": "https://www.cerebras.ai/blog/cerebras-launches-disaggregated-inference",
+      "summary": "Cerebras pairs AMD GPUs for prefill with wafer-scale decode to deliver 5× more tokens per megawatt without reducing token generation speed.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "High-level code, wafer-scale performance",
+      "date": "2026-11-16",
+      "url": "https://www.cerebras.ai/blog/high-level-code-wafer-scale-performance",
+      "summary": "Cerebras Tungsten enables high-level programming for wafer-scale computing, accelerating scientific simulations and supporting agentic code development.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Wafer-Scale Chip Yield: How Cerebras Makes It Work",
+      "date": "2026-11-10",
+      "url": "https://www.cerebras.ai/blog/how-to-yield-at-wafer-scale",
+      "summary": "Defects and variations are inevitable in semiconductor manufacturing. Conventional processors accommodate them by disabling defective cores and sorting chips into different performance grades.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "What It Took to Build Wafer-Scale, and Why It Lasts",
+      "date": "2026-11-05",
+      "url": "https://www.cerebras.ai/blog/what-it-took-to-build-wafer-scale-and-why-it-lasts",
+      "summary": "Learn how Cerebras solved wafer-scale computing’s toughest engineering challenges and why its AI systems are built for long-term reliability.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "How Cerebras Deploys Trillion-Parameter AI Models",
+      "date": "2026-10-22",
+      "url": "https://www.cerebras.ai/blog/how-we-deploy-trillion-parameter-frontier-models-on-cerebras",
+      "summary": "Learn how Cerebras maps trillion-parameter frontier models across WSE-3T wafers to deliver scalable inference at 1,000–2,000+ tokens per second.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "MoE at Scale: Making Sparse Models Fast on Real Hardware",
+      "date": "2026-10-22",
+      "url": "https://www.cerebras.ai/blog/moe-guide-scale",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "A Smarter Model Won’t Save Your Bad Harness",
+      "date": "2026-10-16",
+      "url": "https://www.cerebras.ai/blog/a-smarter-model-won-t-save-your-bad-harness",
+      "summary": "Your AI agent is only as good as its harness. Learn why better models alone aren’t enough and what it takes to build more effective AI agents.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "MoE Math Demystified: What Does 8x7B Actually Mean?",
+      "date": "2026-10-06",
+      "url": "https://www.cerebras.ai/blog/moe-guide-calculator",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Disaggregated Inference From the Ground Up",
+      "date": "2026-10-01",
+      "url": "https://www.cerebras.ai/blog/disaggregated-inference-from-the-ground-up",
+      "summary": "Learn how disaggregated inference separates prefill and decode to increase throughput, preserve fast token generation, and unlock heterogeneous hardware.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Why AI Assistants Are Slow—and How to Make Them Faster",
+      "date": "2026-09-24",
+      "url": "https://www.cerebras.ai/blog/the-rise-of-slow-personal-assistants",
+      "summary": "See why today’s AI assistants take minutes to finish simple tasks—and how parallel execution, reusable skills, and fast inference can make them 40× faster.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "对齐与安全",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Why Cyber Defense Needs Faster Inference",
+      "date": "2026-09-24",
+      "url": "https://www.cerebras.ai/blog/why-cyber-defense-needs-faster-inference",
+      "summary": "Learn how faster AI inference helps cybersecurity teams analyze threats, accelerate triage and response, and contain attacks before they spread.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "对齐与安全",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "How an AI Agent Automates QA for the Cerebras Cloud Console",
+      "date": "2026-09-08",
+      "url": "https://www.cerebras.ai/blog/we-taught-an-ai-agent-to-qa-our-cloud-console-in-plain-english",
+      "summary": "How the Cerebras Cloud team replaced brittle selectors with natural-language tests that an LLM agent runs, generates, and even repairs on its own.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Cerebras Serves GPT-5.6 Sol at 750 Tokens/Second",
+      "date": "2026-08-27",
+      "url": "https://www.cerebras.ai/blog/how-cerebras-serves-gpt-5-6-sol-at-up-to-750-tokens-per-second",
+      "summary": "Learn how Cerebras serves OpenAI’s GPT-5.6 Sol at up to 750 output tokens per second—without shrinking the model or compromising intelligence.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Ultrafast Frontier Inference: Cerebras Deep Dive at Hot Chips 2026",
+      "date": "2026-08-25",
+      "url": "https://www.cerebras.ai/blog/ultrafast-frontier-inference-cerebras-deep-dive-at-hot-chips-2026",
+      "summary": "At Hot Chips 2026, Cerebras details CS-4 and Nexus, plus the CS-5 and CS-6 roadmap for faster, more efficient frontier AI inference.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Introducing Cerebras CS-4: The Fastest AI Gets Faster",
+      "date": "2026-08-18",
+      "url": "https://www.cerebras.ai/blog/introducing-cerebras-cs-4",
+      "summary": "Meet Cerebras CS-4, a wafer-scale AI accelerator with up to 30× faster inference than GPU systems, native disaggregated inference and higher throughput.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "GPT-5.6 Sol Ultrafast on Cerebras | Up to 750 Tokens/s",
+      "date": "2026-08-13",
+      "url": "https://www.cerebras.ai/blog/accelerating-gpt-5-6-sol-ultrafast-with-openai",
+      "summary": "See how Cerebras powers GPT-5.6 Sol in OpenAI's Ultrafast mode at up to 750 output tokens per second for time-sensitive AI and agent workflows.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Debugging Dead MoE Models: A Step-by-Step Guide",
+      "date": "2026-07-28",
+      "url": "https://www.cerebras.ai/blog/moe-guide-debug",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Getting the most out of GPT-5.6: Sol, Terra, and Luna",
+      "date": "2026-07-27",
+      "url": "https://www.cerebras.ai/blog/getting-the-most-out-of-gpt-5-6-sol-terra-and-luna",
+      "summary": "Your Codex subscription now comes with 3 main models, Sol, Terra, and Luna, each independently trained and served , with reasoning dials. Together, they let you choose a balance of speed, cost, and intelligence for each task.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "How Faster AI Inference Strengthens Cybersecurity",
+      "date": "2026-07-22",
+      "url": "https://www.cerebras.ai/blog/ai-inference-cybersecurity",
+      "summary": "Discover how faster AI inference helps cybersecurity teams improve threat detection, AI security, validation, and response without sacrificing speed.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "对齐与安全",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "How Cerebras Built Its Enterprise Knowledge Base",
+      "date": "2026-07-15",
+      "url": "https://www.cerebras.ai/blog/how-we-built-our-knowledge-base",
+      "summary": "Learn how Cerebras built an internal AI knowledge base for 15,000+ daily questions across Slack, code, wikis, and tools with secure, cited answers.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Cerebras and Upstage Bring Fast AI to Korea",
+      "date": "2026-07-10",
+      "url": "https://www.cerebras.ai/blog/cerebras-and-upstage-bring-ultra-fast-ai-to-korea",
+      "summary": "Cerebras and Upstage bring ultra-fast AI inference to Korea, delivering up to 2,000 tokens per second for real-time enterprise AI applications.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "AI-Native Engineering Interviews at Cerebras",
+      "date": "2026-07-09",
+      "url": "https://www.cerebras.ai/blog/hiring-engineers-for-an-ai-native-world",
+      "summary": "Learn how Cerebras redesigned engineering interviews for the AI era, evaluating AI collaboration, engineering judgment, verification, and real-world skills.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "评测"
+      ]
+    },
+    {
+      "title": "Gemma 4 on Cerebras: Fast Multimodal AI",
+      "date": "2026-07-08",
+      "url": "https://www.cerebras.ai/blog/first-look-gemma-4-on-cerebras-3-fast-multimodal-apps-we-built",
+      "summary": "Build lightning-fast multimodal AI apps with Gemma 4 on Cerebras. Learn image understanding, vision workflows, and high-speed inference for developers.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Gemma 4 31B: Fast Multimodal AI Inference",
+      "date": "2026-06-29",
+      "url": "https://www.cerebras.ai/blog/gemma-4-on-cerebras-the-fastest-inference-is-now-multimodal",
+      "summary": "Run Gemma 4 31B at over 1,800 tokens per second on Cerebras. Build responsive vision, document, screenshot, and agentic AI workflows.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "模型发布",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Never Loop Without Verifiers",
+      "date": "2026-06-24",
+      "url": "https://www.cerebras.ai/blog/never-loop-without-verifiers",
+      "summary": "Discover why AI loops require verification to avoid spiraling. See how Cerebras runs Gemma 4 at 1,500 tokens/sec for fast, autonomous visual loops.",
+      "source": "Blog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Which is faster: Gemini 3.5 Flash or Kimi K2.6 on Cerebras",
+      "date": "2026-06-05",
+      "url": "https://www.cerebras.ai/blog/which-is-faster-gemini-3-5-flash-or-kimi-k2-6-on-cerebras",
+      "summary": "Kimi K2.6 on Cerebras matches Gemini 3.5 Flash in intelligence while delivering 5× faster output, lower latency, and open-weight flexibility.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "What Is Sovereign AI—and How Cerebras Helps Nations",
+      "date": "2026-05-26",
+      "url": "https://www.cerebras.ai/blog/what-is-sovereign-ai-and-how-cerebras-helps-nations",
+      "summary": "Sovereign AI is a nation’s ability to build, deploy, and govern AI on its own terms. It is about ensuring that the infrastructure, models, data practices, and institutions behind AI reflect national priorities, security requirements, and local languages and culture.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Kimi K2.6: Fast Trillion-Parameter Inference",
+      "date": "2026-05-19",
+      "url": "https://www.cerebras.ai/blog/cerebras-kimi-k2-Enterprise",
+      "summary": "Run Kimi K2.6 at 981 output tokens per second in Cerebras enterprise trials, enabling real-time agentic coding and trillion-parameter AI workloads.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Generating Beautiful UIs",
+      "date": "2026-05-08",
+      "url": "https://www.cerebras.ai/blog/generating-beautiful-uis",
+      "summary": "There’s an intuitive skepticism we have toward AI-generated work. We see it clearly in writing, where the patterns have gotten familiar and punctuation (the em dash — ) has become a universal signal that AI has been used. Design has lagged behind writing, but it’s catching up. Recent models can produce better UIs, yet…",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Introducing Multi-LoRA on Cerebras Inference",
+      "date": "2026-05-06",
+      "url": "https://www.cerebras.ai/blog/introducing-multi-lora-on-cerebras-inference",
+      "summary": "Today, we are launching Multi-LoRA—multi-adapter support for Low-Rank Adaptation—on Cerebras Inference in private preview. Multi-LoRA lets teams use many LoRA adapters with a single shared base model, so they can specialize model behavior for different domains, tasks, customers, and workflows. It advances our mission…",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "推理工程",
+        "模型发布",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Fast inference is going mainstream",
+      "date": "2026-04-28",
+      "url": "https://www.cerebras.ai/blog/ecosystem",
+      "summary": "Ultra‑low‑latency inference is shifting from a differentiator to a key requirement for AI-powered applications. At the same time, access through the Cerebras ecosystem is expanding across models, clouds, and developer tooling.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Figma - MultiAgents",
+      "date": "2026-04-16",
+      "url": "https://www.cerebras.ai/blog/figma-multiagents",
+      "summary": "I have been toying around with agent orchestration for a while now. I’m currently running 10-20 agents around the clock.AI agents are now capable of bringing my ideas to life. Like many developers, I’ve been feeling the token anxiety . I can do much more now than ever before, and every time I have a spare minute I want…",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Lessons learned from building multi-agent workflows",
+      "date": "2026-04-16",
+      "url": "https://www.cerebras.ai/blog/lessons-learned-from-building-multi-agent-workflows",
+      "summary": "I pay my upfront subscription ( $200/month ), write what I hope is the right prompt ( prompt AND context engineer ), and wait. 35 minutes later, it’s still 'synthesizing', 'perusing', 'effecting', and 'germinating' ( who came up with these) . By the end, I have files of bad code, a bloated context window, and I’m…",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "The Debate of MCP vs. CLI Centers on Speed",
+      "date": "2026-04-06",
+      "url": "https://www.cerebras.ai/blog/MCPvsCLI",
+      "summary": "Perplexity CTO Denis Yarats walked on stage at Ask 2026 and announced that Perplexity was moving away from MCPs… and back to APIs and CLIs.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "The GPU Is Being Split in Half",
+      "date": "2026-03-26",
+      "url": "https://www.cerebras.ai/blog/disaggregated-inference",
+      "summary": "The entire way we run AI inference is being rearchitected right now. AWS and Cerebras just announced a partnership around it. NVIDIA spent $20 billion acquiring Groq to catch up. Jensen Huang stood on stage at GTC 2026 and effectively validated what companies like Cerebras have been saying for years: general-purpose…",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Why the AI Race Shifted to Speed​​​​",
+      "date": "2026-03-20",
+      "url": "https://www.cerebras.ai/blog/why-the-ai-race-shifted-to-speed",
+      "summary": "For most of 2025, the AI race was about model intelligence. In the past three months, the race has shifted. Model intelligence is still critical, but across every major frontier lab, inference speed has become a new and urgent focus:",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "How to stop your autoresearch loop from cheating",
+      "date": "2026-03-19",
+      "url": "https://www.cerebras.ai/blog/how-to-stop-your-autoresearch-loop-from-cheating",
+      "summary": "Stop autoresearch loops from “cheating” by enforcing strict evaluation, isolating experiments, and designing metrics that prevent shortcuts and false gains.",
+      "source": "Blog",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "Cerebras Is Coming to AWS Bedrock for Fast AI Inference",
+      "date": "2026-03-13",
+      "url": "https://www.cerebras.ai/blog/cerebras-is-coming-to-aws",
+      "summary": "AWS plans to deploy Cerebras CS-3 for Bedrock and pair Trainium with Cerebras WSE for disaggregated inference and 5× more high-speed token capacity.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Stop Shipping AI Slop: How Codex Spark Changes The Way You Code",
+      "date": "2026-03-04",
+      "url": "https://www.cerebras.ai/blog/codex-spark-best-practices",
+      "summary": "In the past few years, we've developed series of interesting workflows. Think Ralph loops and multi-agent orchestration systems. The idea is writing very descriptive prompts and running 8-hour sessions, or having 10 instances running on your machine at all times.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "ExomeBench: A Benchmark for Clinical Variant Interpretation in Exome Regions",
+      "date": "2026-02-23",
+      "url": "https://www.cerebras.ai/blog/exomebench",
+      "summary": "We are excited to announce the public release of ExomeBench, a reproducible benchmark for clinically relevant variant interpretation in exome regions. This benchmark is designed to help researchers evaluate and improve models for health-relevant predictions, complementing existing tools and datasets in genomics. This…",
+      "source": "Blog",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "Why speed wins: faster inference is about more than just quicker answers–it’s the new path to accuracy",
+      "date": "2026-02-19",
+      "url": "https://www.cerebras.ai/blog/speedandaccuracyblog",
+      "summary": "Watching extraordinary athletes compete at the Winter Olympic games in Milano-Cortina these last two weeks, is a reminder that world-class performance demands excellence across many fronts—and is hard to sustain indefinitely.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "OpenAI GPT-5.3-Codex-Spark Powered by Cerebras",
+      "date": "2026-02-12",
+      "url": "https://www.cerebras.ai/blog/openai-codexspark",
+      "summary": "See how Cerebras powers GPT-5.3-Codex-Spark at over 1,000 tokens per second for responsive, real-time coding in OpenAI's research preview.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "StackAI × Cerebras: enabling the fastest inference for enterprise AI agents",
+      "date": "2026-01-28",
+      "url": "https://www.cerebras.ai/blog/stackai-cerebras-enabling-the-fastest-inference-for-enterprise-ai-agents",
+      "summary": "StackAI is a low-code enterprise platform for building and deploying AI agents in regulated industries, powering workflows like compliance reviews, underwriting, and claims automation. As customers moved from simple copilots to complex, multi-step agentic workflows, StackAI needed an inference layer that could deliver…",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "The Year of Latency Debt (And How Big Tech Is Paying It Down)",
+      "date": "2026-01-28",
+      "url": "https://www.cerebras.ai/blog/latency-debt",
+      "summary": "I typed a single sentence into one of the world's most advanced language models: \"Write a function to parse JSON out of markdown code blocks\" Then I waited. The cursor blinked. I shifted in my chair. \"Thinking...\" I checked Instagram stories. By the time the model was done, I’d already gotten pulled into a meeting.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "OpenAI and Cerebras Partner on High-Speed AI Inference",
+      "date": "2026-01-14",
+      "url": "https://www.cerebras.ai/blog/openai-partners-with-cerebras-to-bring-high-speed-inference-to-the-mainstream",
+      "summary": "OpenAI and Cerebras signed a multi-year agreement to deploy 750 MW of wafer-scale systems, expanding low-latency AI inference beginning in 2026.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "GLM-4.7 on Cerebras: Record-Speed AI Inference",
+      "date": "2026-01-08",
+      "url": "https://www.cerebras.ai/blog/glm-4-7",
+      "summary": "See how Z.ai GLM-4.7 runs at approximately 1,000 tokens per second on Cerebras for coding, tool use, and responsive agentic AI workflows.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "This new model is smarter than Sonnet 4.5…and 20X faster?",
+      "date": "2026-01-08",
+      "url": "https://www.cerebras.ai/blog/glm-4-7-migration-guide",
+      "summary": "So, you need speed, intelligence, and great economics… introducing GLM 4.7, the first open model that delivers all three.",
+      "source": "Blog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Fast Inference Finds its Groove",
+      "date": "2026-01-06",
+      "url": "https://www.cerebras.ai/blog/2026Insights",
+      "summary": "I met my wife learning to dance Argentine tango. In tango you cannot fake your way through the steps. You have to feel the rhythm, listen to the moment, and respond in real time. Push too hard and the whole thing breaks. Find the groove and everything opens up.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Thinking Inside the Box: The Implicit Chain Transformer for Efficient State Tracking",
+      "date": "2025-12-12",
+      "url": "https://www.cerebras.ai/blog/thinking-inside-the-box-the-implicit-chain-transformer-for-efficient-state-tracking",
+      "summary": "Large Language Model (LLM) decoders have demonstrated remarkable capabilities in open-ended generation, reasoning, and human-computer interaction. However, the standard autoregressive formulation suffers from a representational bottleneck : to generate the next token, the model must implicitly re-derive the underlying…",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Jais 2: A Blueprint for Sovereign AI",
+      "date": "2025-12-09",
+      "url": "https://www.cerebras.ai/blog/jais2",
+      "summary": "Arabic is spoken by more than 400 million people, yet Arabic-centric Large Language Models (LLMs)still lag behind English-optimized frontier models. Building on the experience gained with the original Jais models, G42’s Inception, the Institute of Foundation Models at MBZUAI and Cerebras Systems introduce Jais-2—a new…",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Cerebras at NeurIPS 2025: Nine Papers From Pretraining to Inference",
+      "date": "2025-12-04",
+      "url": "https://www.cerebras.ai/blog/cerebras-at-neurips-2025-nine-papers-from-pretraining-to-inference",
+      "summary": "Cerebras is excited to be at NeurIPS 2025—and what a year it's been. We launched our inference API last August, opened a new data center in Oklahoma City, and watched demand for Cerebras Inference explode with the latest state-of-the-art open weight models.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "预训练与数据",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Rox × Cerebras: Real-time speed for agentic sales workflows",
+      "date": "2025-11-25",
+      "url": "https://www.cerebras.ai/blog/rox-cerebras-real-time-speed-for-agentic-sales-workflows",
+      "summary": "Rox provides enterprise revenue agents on top of your data warehouse. The platform uses a secure knowledge graph to combine internal and external sources of data, including all the raw data from customer interactions, your CRM, product usage, and more, plus public sources of data across the web.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Scaling Code-Repair Agents with Reinforcement Learning: Extending OpenHands for Real-World Repositories",
+      "date": "2025-11-24",
+      "url": "https://www.cerebras.ai/blog/scaling-code-repair-agents-with-reinforcement-learning-extending-openhands-for-real-world",
+      "summary": "By: Harsh Gupta , Nishit Neema , Shivashish Naithani , Srinjoy Mukherjee , Sapan Shah , David Bick , Gokul Ramakrishnan , Ganesh Venkatesh",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "Agentic RL"
+      ]
+    },
+    {
+      "title": "Scaling SWE Agent Data Collection with Dockerized Environments for Execution",
+      "date": "2025-11-24",
+      "url": "https://www.cerebras.ai/blog/scaling-swe-agent-data-collection-with-dockerized-environments-for-execution",
+      "summary": "By : Gune S , Sahil Lathiya , APOORV PANDEY , Mritunjai Chandra , Vijay Srinivas , Ganesh Venkatesh",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "The world’s fastest GLM-4.6 – now available on Cerebras",
+      "date": "2025-11-18",
+      "url": "https://www.cerebras.ai/blog/glm",
+      "summary": "Today, Cerebras is releasing GLM-4.6 — our most capable model yet on the Cerebras Inference API. GLM-4.6 brings major upgrades across reasoning, tool use, and coding, combining exceptional intelligence with an unmatched speed of 1,000 tokens per second on Cerebras. For many tasks, GLM-4.6 is comparable to Sonnet 4.5 in…",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Faster inference from Cerebras, Beats Blackwell",
+      "date": "2025-11-06",
+      "url": "https://www.cerebras.ai/blog/blackwell-vs-cerebras",
+      "summary": "Nvidia Blackwell is upgrade over Hopper, with top speed of GPU inference by 2-3x and leapfrogging small-chip AI competitors. Cerebras outperforms Nvidia,",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Building Instant RL Loops with Meta Llama Tools and Cerebras",
+      "date": "2025-10-27",
+      "url": "https://www.cerebras.ai/blog/rlloops",
+      "summary": "In this post, we’ll show how to use two open-source tools from Meta’s Llama ecosystem, Prompt-Ops and Synthetic-Data-Kit , with Cerebras Inference to build fast, RL-style workflows that optimize prompts and distill reasoning datasets in real time.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "REAP: One-Shot Pruning for Trillion-Parameter Mixture-of-Experts Models",
+      "date": "2025-10-16",
+      "url": "https://www.cerebras.ai/blog/reap",
+      "summary": "TL;DR: We introduce REAP (Router-weighted Expert Activation Pruning), a new one-shot method for compressing Mixture-of-Experts (MoE) language models. Our key finding is that for generative tasks like code generation pruning low-impact experts is fundamentally better than merging them. REAP removes up to 50% of experts…",
+      "source": "Blog",
+      "topics": [
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Cerebras Inference: Now Available via Pay Per Token",
+      "date": "2025-10-13",
+      "url": "https://www.cerebras.ai/blog/cerebras-inference-now-available-via-pay-per-token",
+      "summary": "Today, we’re making Cerebras Inference available to everyone through pay-per-token pricing. Start building on the world’s fastest AI infrastructure for as little as $10 — no contracts, no friction, just add your credit card and go.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Cerebras - new datacenter in Oklahoma City",
+      "date": "2025-09-22",
+      "url": "https://www.cerebras.ai/blog/okc",
+      "summary": "Cerebras inference - the fastest inference API for generative AI.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Cerebras - Partner Program for LLM API Providers",
+      "date": "2025-09-22",
+      "url": "https://www.cerebras.ai/blog/cerebras-api-certification-partner-program-for-llm-api-providers",
+      "summary": "Cerebras inference - the fastest inference API for generative AI.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Cerebras CS-3 vs. Groq LPU",
+      "date": "2025-09-19",
+      "url": "https://www.cerebras.ai/blog/cerebras-cs-3-vs-groq-lpu",
+      "summary": "The Cerebras CS-3 outperforms Groq’s LPU-based solution across almost all key metrics, delivering ~6x higher inference speeds on frontier LLMs, enabling more generation in the same amount of time, with higher accuracy and lower power consumption – at similar cost. With Cerebras, developers can build the fastest and…",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Cerebras CS-3 vs. Nvidia DGX B200 Blackwell",
+      "date": "2025-09-19",
+      "url": "https://www.cerebras.ai/blog/cerebras-cs-3-vs-nvidia-dgx-b200-blackwell",
+      "summary": "The Cerebras CS-3 system is 21x faster, 1/3 lower cost, and 1/3 lower power than Nvidia’s flagship DGX B200 Blackwell GPU—making previously impractical use cases a reality, including conversational AI, real-time code generation, instant reasoning, and agentic applications.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Cerebras and Docker: Speed Meets Safety",
+      "date": "2025-09-17",
+      "url": "https://www.cerebras.ai/blog/DockerCompose",
+      "summary": "AI Developers run Cerebras inference inside Docker containers, with Docker Compose, to create safe environments for AI-generated code and inference speed",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "对齐与安全",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "OpenAI GPT OSS 120B Runs Fastest on Cerebras",
+      "date": "2025-08-06",
+      "url": "https://www.cerebras.ai/blog/openai-gpt-oss-120b-runs-fastest-on-cerebras",
+      "summary": "OpenAI’sGPT OSS 120B model is now available on Cerebras. The first open weight reasoning model by OpenAI, OSS 120B delivers model accuracy that rivals o4-mini while running at up to 3,000 tokens per second on the Cerebras Inference Cloud. Reasoning tasks that take up to a minute to complete on GPUs finish in just one…",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Cerebras Launches OpenAI’s gpt-oss-120B at a Blistering 3,000 tokens/sec",
+      "date": "2025-08-05",
+      "url": "https://www.cerebras.ai/blog/cerebras-launches-openai-s-gpt-oss-120b-at-a-blistering-3-000-tokens-sec",
+      "summary": "Cerebras is a day one launch partner for OpenAI’s new open-weight model, gpt-oss-120B , now available on Cerebras Cloud. Developers can run the model at 3000 tokens per second at full 128k context with streaming, high-throughput inference that scales from prototype to production.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "上下文与记忆",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Router Wars: Which MoE Routing Strategy Actually Works",
+      "date": "2025-08-04",
+      "url": "https://www.cerebras.ai/blog/moe-guide-router",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "From Zero to Sudoku Hero: An RL Adventure",
+      "date": "2025-08-01",
+      "url": "https://www.cerebras.ai/blog/from-zero-to-sudoku-hero-an-rl-adventure",
+      "summary": "To tackle complex, real-world problems, Large Language Models (LLMs) need to learn how to reason, plan, and adapt. Our recent work on test-time scaling, CePO, demonstrated that even medium-sized models (<= 32B parameters) can outperform much larger frontier models by using adaptive planning, tool use, and…",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introducing Cerebras Code: Fast AI Code Generation",
+      "date": "2025-08-01",
+      "url": "https://www.cerebras.ai/blog/introducing-cerebras-code",
+      "summary": "See how Cerebras Code brought high-speed, OpenAI-compatible code generation to developer tools for more responsive coding and agentic workflows.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Qwen3 Coder 480B is Live on Cerebras",
+      "date": "2025-08-01",
+      "url": "https://www.cerebras.ai/blog/qwen3-coder-480b-is-live-on-cerebras",
+      "summary": "Alibaba's Qwen3 Coder 480B Instruct model is now available on Cerebras.",
+      "source": "Blog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Qwen3 235B 2507 Instruct Now Available on Cerebras",
+      "date": "2025-07-29",
+      "url": "https://www.cerebras.ai/blog/qwen3-235b-2507-instruct-now-available-on-cerebras",
+      "summary": "Alibaba's Qwen3 235B 2507 Instruct model is now available on Cerebras. The world’s leading non-reasoning model – Qwen3 235B Instruct runs at over 1,400 tokens per second – 11x faster than the leading GPU cloud. We serve the model with 131K context and FP8 weights from our US based data centers. Priced at $0.60 per…",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "上下文与记忆",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "MoE Fundamentals: Why Sparse Models Are the Future of AI",
+      "date": "2025-07-22",
+      "url": "https://www.cerebras.ai/blog/moe-guide-why-moe",
+      "summary": "MoE models use under 10% of parameters per token—enabling trillion-parameter scaling without trillion-token compute. Discover how routing changes everything.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "NinjaTech AI: Powering the One-Size-Fits-All AI Agent",
+      "date": "2025-07-02",
+      "url": "https://www.cerebras.ai/blog/ninjatech-ai-powering-the-one-size-fits-all-ai-agent",
+      "summary": "Ninja is your A𝗹𝗹-𝗶𝗻-O𝗻𝗲 Autonomous 𝗔𝘀𝘀𝗶𝘀𝘁𝗮𝗻𝘁 𝘄𝗶𝘁𝗵 𝟭𝟲 𝘀𝗽𝗲𝗰𝗶𝗮𝗹𝗶𝘇𝗲𝗱 𝗔𝗜 𝗔𝗴𝗲𝗻𝘁𝘀 handling everything from writing and coding to file analysis, image generation & editing, to deep-research, reasoning & more.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "The Cerebras Scaling Law: Faster Inference Is Smarter AI",
+      "date": "2025-06-11",
+      "url": "https://www.cerebras.ai/blog/the-cerebras-scaling-law-faster-inference-is-smarter-ai",
+      "summary": "For decades, AI hardware companies focused on increasing speed while ML researchers focused on improving model quality. When we started Cerebras, we shared that assumption. We believed that if we could build the world’s largest chip, it would allow ML applications to run much faster than GPUs. We realized that goal in…",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "预训练与数据",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Bringing Cerebras Inference to Quora Poe’s Fast Growing AI Ecosystem",
+      "date": "2025-05-20",
+      "url": "https://www.cerebras.ai/blog/bringing-cerebras-inference-to-quora-poe-s-fast-growing-ai-ecosystem",
+      "summary": "Now live on Poe: Cerebras, delivering the fastest inference in the world. Build your own bots on Poe with Cerebras",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Reasoning in one second – Try Qwen3-32B on Cerebras",
+      "date": "2025-05-15",
+      "url": "https://www.cerebras.ai/blog/reasoning-in-one-second-try-qwen3-32b-on-cerebras",
+      "summary": "Cerebras launches Qwen-3",
+      "source": "Blog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Humanizing Digital Technology with Norby",
+      "date": "2025-05-08",
+      "url": "https://www.cerebras.ai/blog/humanizing-digital-technology-with-norby",
+      "summary": "The devices meant to simplify our lives have become sources of constant interruption, pulling us away from focused work and meaningful engagement with the world around us. Norby is pioneering a new means of human-computer interaction through voice, creating an AI companion that feels more like talking to a person than…",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Cerebras and IBM to Accelerate Enterprise AI Adoption",
+      "date": "2025-05-06",
+      "url": "https://www.cerebras.ai/blog/cerebras-partners-with-ibm-to-accelerate-enterprise-ai-adoption",
+      "summary": "Artificial intelligence, especially generative AI, is reshaping industries right before our eyes. We see incredible potential every day. But we also hear from many of you about the real-world hurdles: How do you harness the power of these massive, cutting-edge models within the complex, secure environments your…",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Sei AI - Revolutionizing Financial Services Support with Cerebras-Powered Agents",
+      "date": "2025-04-25",
+      "url": "https://www.cerebras.ai/blog/sei-ai-revolutionizing-financial-services-support-with-cerebras-powered-agents",
+      "summary": "The performance gains from Cerebras have enabled Sei AI to expand its capabilities in ways that weren't previously possible. The voice AI agent can also now handle more complex conversational scenarios that are highly latency-sensitive, and more metrics of compliance review can now be provided by the evaluation agent.…",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "评测",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "NinjaTech AI and Cerebras launch fastest Deep Research",
+      "date": "2025-04-09",
+      "url": "https://www.cerebras.ai/blog/ninjatechdeepresearch",
+      "summary": "NinjaTech AI Unveils World’s Fastest Deep Research: Revolutionizing AI-Powered Information Analysis",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Breaking the Boundaries of Presence: Delphi's Digital Mind Technology",
+      "date": "2025-03-26",
+      "url": "https://www.cerebras.ai/blog/breaking-the-boundaries-of-presence-delphi-s-digital-mind-technology",
+      "summary": "In a world where expertise is valuable but time is finite, thought leaders and specialists find themselves unable to meet the growing demand for their knowledge. Delphi is shattering these limitations through its revolutionary \"Digital Mind\" platform, creating authentic digital representations that think, speak, and…",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Compressing KV cache memory by half with sparse attention",
+      "date": "2025-03-24",
+      "url": "https://www.cerebras.ai/blog/compressing-kv-cache-memory-by-half-with-sparse-attention",
+      "summary": "The modern large language model (LLM) landscape relies heavily on dense transformer decoders for their strong performance across diverse tasks. However, extending models to longer contexts—critical for domain-specific data and extended chat histories—creates a major KV cache memory bottleneck, spurring architectural…",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "上下文与记忆",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "CePO Update: Turbocharging Reasoning Models’ capability using test-time planning",
+      "date": "2025-03-17",
+      "url": "https://www.cerebras.ai/blog/cepo-update-turbocharging-reasoning-models-capability-using-test-time-planning",
+      "summary": "We are happy to announce an upcoming update to CePO (Cerebras Planning and Optimization framework) [1] that turbocharges the capabilities of the open-source reasoning models – DeepSeek R1 [2] and QwQ 32B [3]. While these recently released reasoning models have clearly demonstrated very impressive accuracy for complex…",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "LongCePO: Empowering LLMs to efficiently leverage infinite context",
+      "date": "2025-03-17",
+      "url": "https://www.cerebras.ai/blog/longcepo",
+      "summary": "Cerebras continues to push the boundaries of large language model capabilities with the introduction of LongCePO (Long-Context Cerebras Planning and Optimization) , an extension of our CePO framework [1]. Building upon the original CePO’s ability to enhance the reasoning prowess of the Llama family through…",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Alex - iOS Development with AI and Cerebras Inference",
+      "date": "2025-03-06",
+      "url": "https://www.cerebras.ai/blog/alex-ios-development-with-ai-and-cerebras-inference",
+      "summary": "Building software should feel effortless, but for iOS and Mac developers, the process of integrating AI into their workflow often introduces more friction than efficiency. Alex, an AI-powered toolkit designed to work seamlessly within Xcode, aims to change that. By combining intelligent code generation, real-time web…",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Dolphin - Efficient Data Curation at Cognitive Computations with Cerebras",
+      "date": "2025-02-25",
+      "url": "https://www.cerebras.ai/blog/dolphin-efficient-data-curation-at-cognitive-computations-with-cerebras",
+      "summary": "Cognitive Computations is the creator of the Dolphin and Samantha large language model series. Dolphin 3.0 models are instruct-based open source models and range from 1B to 8B parameters. The Dolphin series stand out as versatile AI models designed without built-in refusals, embodying the belief that ethical alignment…",
+      "source": "Blog",
+      "topics": [
+        "预训练与数据",
+        "对齐与安全",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Extending LLM context with 99% less training tokens",
+      "date": "2025-02-25",
+      "url": "https://www.cerebras.ai/blog/extending-llm-context-with-99-less-training-tokens",
+      "summary": "Long-context capability is essential for LLM performance and highly desirable for real-world applications like document summarization, retrieval-augmented generation (RAG), and conversational AI. However, training LLMs to handle long contexts is computationally expensive—typically requiring hundreds of billions of…",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Visualizing Knowledge at Lightning Speed with Cerebras at Tako",
+      "date": "2025-02-11",
+      "url": "https://www.cerebras.ai/blog/tako-visualizing-knowledge-at-lightning-speed-with-cerebras-at-tako",
+      "summary": "Tako is transforming the way we search for and visualize knowledge with real-time Knowledge Cards that support factual and persuasive storytelling, now enhanced by Cerebras Inference!",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Cerebras brings instant inference to Mistral Le Chat",
+      "date": "2025-02-06",
+      "url": "https://www.cerebras.ai/blog/mistral-le-chat",
+      "summary": "Cerebras January update: Fastest DeepSeek R1-70B, Mayo Clinic genomic model, Davos appearance, and more! Learn how we're accelerating AI with real-time inference, machine learning, and case studies.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Cerebras: January 2025 Happenings",
+      "date": "2025-01-31",
+      "url": "https://www.cerebras.ai/blog/cerebras-january-2025-happenings",
+      "summary": "Cerebras January update: Fastest DeepSeek R1-70B, Mayo Clinic genomic model, Davos appearance, and more! Learn how we're accelerating AI with real-time inference, machine learning, and case studies.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Cerebras Launches World Fastest DeepSeek R1 Llama-70B Inference",
+      "date": "2025-01-29",
+      "url": "https://www.cerebras.ai/blog/cerebras-launches-worlds-fastest-deepseek-r1-llama-70b-inference",
+      "summary": "Cerebras launches fastest DeepSeek",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Building Real-Time AI-Powered Contact Centers with Cerebras at OpenCall",
+      "date": "2025-01-21",
+      "url": "https://www.cerebras.ai/blog/building-real-time-ai-powered-contact-centers-with-cerebras-at-opencall",
+      "summary": "OpenCall gives businesses an enterprise grade AI contact center, helping them handle complex workflows – like appointment booking or identity verification – over the phone for customers. By integrating OpenCall, businesses can answer customer phone calls 24/7, triage callers, route them appropriately, and even process…",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "100x Defect Tolerance: How Cerebras Solved the Yield Problem",
+      "date": "2025-01-13",
+      "url": "https://www.cerebras.ai/blog/100x-defect-tolerance-how-cerebras-solved-the-yield-problem",
+      "summary": "Conventional wisdom in semiconductor manufacturing has long held that bigger chips mean worse yields. Yet at Cerebras, we’ve successfully built and commercialized a chip 50x larger than the largest computer chips – and achieved comparable yields. This seeming paradox is one of our most frequently asked questions: how…",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Building Real Time Digital Twin with Cerebras at Tavus",
+      "date": "2025-01-07",
+      "url": "https://www.cerebras.ai/blog/building-real-time-digital-twin-with-cerebras-at-tavus",
+      "summary": "Tavus.io is an innovative AI video research company that specializes in APIs for building digital twin video experiences. Their cutting-edge Phoenix-2 model excels in generating lifelike replicas with synchronized facial movements and expressions, which can be applied to asynchronous video generation or real-time…",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Five Reasons to Join Cerebras in 2024",
+      "date": "2025-01-01",
+      "url": "https://www.cerebras.ai/blog/5-reasons-to-join-cerebras",
+      "summary": "Today, Cerebras proudly revealed our pivotal role as a founding member of the AI Alliance , an initiative orchestrated by IBM and Meta. Comprising leading organizations spanning industry, startups, academia, research, and government, the AI Alliance is a beacon of open innovation and science in AI.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Announcing Cerebras Inference Research Grant",
+      "date": "2024-12-10",
+      "url": "https://www.cerebras.ai/blog/grantfrp",
+      "summary": "AIBI (AI Bot Interviewer) is the first end-to-end AI interview bot that delivers a seamless, real-time interview experience.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "CePO: Empowering Llama with Reasoning using Test-Time Compute",
+      "date": "2024-12-10",
+      "url": "https://www.cerebras.ai/blog/cepo",
+      "summary": "Cerebras is proud to introduce CePO (Cerebras Planning and Optimization), a framework that adds sophisticated reasoning capabilities to the Llama family of models. Through test-time computation techniques, we enable Llama to tackle complex reasoning tasks with unprecedented accuracy. While models like OpenAI o1 and…",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Memo-ry: Simplifying Daily Tasks for People with Memory Loss",
+      "date": "2024-12-09",
+      "url": "https://www.cerebras.ai/blog/memo-ry-simplifying-daily-tasks-for-people-with-memory-loss",
+      "summary": "AIBI (AI Bot Interviewer) is the first end-to-end AI interview bot that delivers a seamless, real-time interview experience.Memo-ry is an application that listens to conversations, transcribes them into text, and extracts actionable tasks to generate a clear, user-friendly to-do list. Designed to empower individuals…",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "AIBI: Revolutionizing Interviews with AI (AI interviews aren't really a thing yet)",
+      "date": "2024-12-04",
+      "url": "https://www.cerebras.ai/blog/aibi-revolutionizing-ai-interviewing",
+      "summary": "AIBI (AI Bot Interviewer) is the first end-to-end AI interview bot that delivers a seamless, real-time interview experience.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Chatting Your Way Through 4500 NeurIPS papers with Cerebras",
+      "date": "2024-11-20",
+      "url": "https://www.cerebras.ai/blog/chatting-your-way-through-4500-neurips-papers-with-cerebras",
+      "summary": "A helpful directory of all the papers from NEURIPS 2024, powered with lightning fast inference from Cerebras.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Llama 3.1 405B now runs at 969 tokens/s on Cerebras Inference",
+      "date": "2024-11-18",
+      "url": "https://www.cerebras.ai/blog/llama-405b-inference",
+      "summary": "Llama 3.1 405B on Cerebras is by far the fastest frontier model in the world – 12x faster than GPT-4o and 18x faster than Claude 3.5 Sonnet.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Guii: An Interactive Coding Companion for Creative Frontend Development",
+      "date": "2024-11-12",
+      "url": "https://www.cerebras.ai/blog/guii-an-interactive-coding-companion-for-creative-frontend-development",
+      "summary": "Guii offers a development experience similar to drawing on a canvas. By adding Guii Devtools to your codebase, you can interact directly on a webpage—selecting visual elements like boxes, text, or areas, and making real-time modifications. It’s more than a copilot; it’s a way to merge visual design and coding…",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Building an AI-Powered Search Assistant for Zoom Team Chat",
+      "date": "2024-11-08",
+      "url": "https://www.cerebras.ai/blog/building-an-ai-powered-search-assistant-for-zoom-team-chat",
+      "summary": "Imagine a workday where all the answers you need are just a message away. No more switching between apps, no more digging through files and folders, no more endless searches. Just ask, and the information finds you. That’s the future we’re building with our AI-powered chatbot for Zoom Team Chat.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Cerebras Inference now 3x faster: Llama3.1-70B breaks 2,100 tokens/s",
+      "date": "2024-10-24",
+      "url": "https://www.cerebras.ai/blog/cerebras-inference-3x-faster",
+      "summary": "Today we’re announcing the biggest update to Cerebras Inference since launch. Cerebras Inference now runs Llama 3.1-70B at an astounding 2,100 tokens per second – a 3x performance boost over the prior release. For context, this performance is:",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Simulating Human Behavior with Cerebras",
+      "date": "2024-10-14",
+      "url": "https://www.cerebras.ai/blog/simulating-human-behavior-with-cerebras",
+      "summary": "LlamaSim is a multi-LLM framework that aims to simulate human behavior at scale. Given a specific environment (e.g., voters in Pennsylvania, students at CMU), we simulate how target groups would respond to important questions/events. This allows us to more accurately predict event and condition outcomes.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The Practitioner’s Guide to the Maximal Update Parameterization",
+      "date": "2024-09-23",
+      "url": "https://www.cerebras.ai/blog/the-practitioners-guide-to-the-maximal-update-parameterization",
+      "summary": "Maximal Update Parameterization (µP) offers significant advantages for neural network training, but its adoption has been limited due to the complexity of the underlying math and the challenges in implementation. This guide aims to lower those barriers by providing a clear and practical overview of µP. By using µP, you…",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Integrating LLMs and Software Engineering for Self-Refining Copy Creation",
+      "date": "2024-08-28",
+      "url": "https://www.cerebras.ai/blog/integrating-llms-and-software-engineering-for-self-refining-copy-creation",
+      "summary": "Discover how to build an AI agent that generates marketing copy efficiently using the Cerebras SDK. This blog post walks you through combining large language models with traditional software engineering techniques to create a powerful, self-refining system.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Llama3.1 Model Quality Evaluation: Cerebras, Groq, SambaNova, Together, and Fireworks",
+      "date": "2024-08-28",
+      "url": "https://www.cerebras.ai/blog/llama3.1-model-quality-evaluation-cerebras-groq-together-and-fireworks",
+      "summary": "Cerebras' new inference solution redefines AI performance, offering unmatched speed without sacrificing the quality and reliability essential for industry-leading results.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "评测",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "ReadAgent: Bringing Gist Memory to AI",
+      "date": "2024-08-28",
+      "url": "https://www.cerebras.ai/blog/readagent-bringing-gist-memory-to-ai",
+      "summary": "Learn how gist memory improves long context handling for large language models. This blog post explores building an AI agents with gist memory using the Cerebras Inference SDK, demonstrating how fast inference can make complex LLM-based workflows more efficient and practical for real-world applications.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "上下文与记忆",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introducing Cerebras Inference: AI at Instant Speed",
+      "date": "2024-08-27",
+      "url": "https://www.cerebras.ai/blog/introducing-cerebras-inference-ai-at-instant-speed",
+      "summary": "We are excited to announce the release of Cerebras DocChat, our first iteration of models designed for document-based conversational question answering. This series includes two models: Cerebras Llama3-DocChat, a large language model (LLM), and Cerebras Dragon-DocChat, a multi-turn retriever model.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introducing DocChat: GPT-4 Level Conversational QA Trained In a Few Hours",
+      "date": "2024-08-21",
+      "url": "https://www.cerebras.ai/blog/train-a-gpt-4-level-conversational-qa-in-a-few-hours",
+      "summary": "We are excited to announce the release of Cerebras DocChat, our first iteration of models designed for document-based conversational question answering. This series includes two models: Cerebras Llama3-DocChat, a large language model (LLM), and Cerebras Dragon-DocChat, a multi-turn retriever model.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Cerebras Wafer-Scale Engine Achieves 210x Speedup Over NVIDIA H100",
+      "date": "2024-08-16",
+      "url": "https://www.cerebras.ai/blog/cerebras-wafer-scale-engine-outperforms-nvidia-h100-in-carbon-capture-simulations",
+      "summary": "Researchers from Rice University and TotalEnergies have introduced a dataflow matrix-free finite volume solver for the Cerebras (WSE) that achieves a 210x speedup over NVIDIA H100 GPU. This type of solver is crucial for fast and accurate numerical simulations, which are essential tools for designing geological carbon…",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "New Tool Generates Stencil Codes Two Orders of Magnitude Faster on Cerebras WSE Than on GPUs",
+      "date": "2024-08-09",
+      "url": "https://www.cerebras.ai/blog/new-tool-generates-stencil-codes-two-orders-of-magnitude-faster-on-cerebras-wse-than-on-gpus",
+      "summary": "Scientific computing, particularly in fields like seismic imaging, weather forecasting, and computational fluid dynamics, heavily relies on stencil computations. While stencil computations are conceptually simple, achieving high performance across different hardware architectures is challenging. Researchers at Rice…",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "US DOE Achieves 88x Performance Speedup with Cerebras CS-2 Over H100 in Materials Modeling",
+      "date": "2024-06-25",
+      "url": "https://www.cerebras.ai/blog/netl-achieves-88x-performance-on-materials-modeling",
+      "summary": "Using the Cerebras CS-2, NETL implements the venerable Ising model to achieve a 88x performance over a highly optimized CUDA code running on an NVIDIA H100",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Cerebras Breaks Exascale Record for Molecular Dynamics Simulations",
+      "date": "2024-05-17",
+      "url": "https://www.cerebras.ai/blog/cerebras-breaks-exascale-record-for-molecular-dynamics-simulations",
+      "summary": "Cerebras has set a new record for molecular dynamics simulation speed that goes far beyond the exascale level. While this breakthrough has wide-ranging impacts for materials modeling, we initially focused on a problem relevant to commercializing nuclear fusion. This achievement demonstrates how Cerebras's wafer-scale…",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Introducing Sparse Llama: 70% Smaller, 3x Faster, Full Accuracy",
+      "date": "2024-05-15",
+      "url": "https://www.cerebras.ai/blog/introducing-sparse-llama-70-smaller-3x-faster-full-accuracy",
+      "summary": "Cerebras and Neural Magic have achieved a major milestone in the field of large language models (LLMs). By combining state-of-the-art pruning techniques, sparse pretraining, and purpose-built hardware, we have unlocked unprecedented levels of sparsity in LLMs, enabling up to 70% parameter reduction without compromising…",
+      "source": "Blog",
+      "topics": [
+        "预训练与数据",
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Supercharge your HPC Research with the Cerebras SDK",
+      "date": "2024-05-01",
+      "url": "https://www.cerebras.ai/blog/supercharge-your-hpc-research-with-the-cerebras-sdk",
+      "summary": "Cerebras SDK 1.1.0, our second publicly available release, includes initial support for the WSE-3. Check out what researchers have been doing with the SDK, and learn how to get access.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Cerebras CS-3 vs. NVIDIA DGX B200: AI Inference Comparison",
+      "date": "2024-04-12",
+      "url": "https://www.cerebras.ai/blog/cerebras-cs-3-vs-nvidia-b200-2024-ai-accelerators-compared",
+      "summary": "Compare Cerebras CS-3 and NVIDIA DGX B200 Blackwell on AI inference speed, cost, energy use, scaling, reliability and ecosystem tradeoffs.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Cerebras CS-3: the world’s fastest and most scalable AI accelerator",
+      "date": "2024-03-12",
+      "url": "https://www.cerebras.ai/blog/cerebras-cs3",
+      "summary": "Today Cerebras is introducing the CS-3, our third-generation wafer-scale AI accelerator purposely built to train the most advanced AI models. With over 4 trillion transistors – 57x more than the largest GPU – the CS-3 is 2x faster than its predecessor and sets records in training large language and multi-modal models.…",
+      "source": "Blog",
+      "topics": [
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Cerebras and Qualcomm Unleash ~10X Inference Performance Boost with Hardware-Aware LLM Training",
+      "date": "2024-03-11",
+      "url": "https://www.cerebras.ai/blog/cerebras-qualcomm-10x-inference-aware-training",
+      "summary": "Generative AI networks such as large language models (LLMs) have exponentially grown in number of parameters to achieve improved accuracy and multi-modal capabilities. New Enterprise use-cases can be unlocked by scaling LLM model to 70B parameters and beyond. However, a 70B model in FP32 requires over 280GB of memory…",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "上下文与记忆",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Key Insights from the 1st Multilingual Workshop",
+      "date": "2024-02-05",
+      "url": "https://www.cerebras.ai/blog/key-insights-from-the-1st-multilingual-workshop",
+      "summary": "At NeurIPS 2023, we kicked off our inaugural workshop on multilingual models, where experts and enthusiasts alike converged to exchange insights and progress in the realm of multilingual models.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Sparsity Made Easy – Introducing the Cerebras PyTorch Sparsity Library",
+      "date": "2024-02-05",
+      "url": "https://www.cerebras.ai/blog/sparsity-made-easy-introducing-the-cerebras-pytorch-sparsity-library",
+      "summary": "We release our PyTorch-based sparsity library allowing ML researchers and developers to access the Cerebras CS-2’s unique capability to accelerate unstructured weight sparse training of large language models.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Cerebras announces support for NSF’s NAIRR Pilot, aimed at advancing our nation's leadership in AI computing and research",
+      "date": "2024-01-24",
+      "url": "https://www.cerebras.ai/blog/cerebras-announces-support-for-nsfs-nairr-pilot-aimed-at-advancing-our-nations-leadership-in-ai-computing-and-research",
+      "summary": "Supporting the NAIRR Pilot is just one facet of our extensive efforts to accelerate national interest in AI. By providing exceptional AI computing resources and expertise, we not only showcase the capabilities of our systems for large-scale AI research but also reinforce our status as a leader in U.S. AI technology.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Cerebras 2024 Predictions for Generative AI, LLMs, and HPC",
+      "date": "2023-12-29",
+      "url": "https://www.cerebras.ai/blog/cerebras-2024-predictions-for-generative-ai-llms-and-hpc",
+      "summary": "As we step into 2024, we’ve gathered the Cerebras Machine Learning team to make its top predictions for generative AI, Large Language Models (LLMs), and High-Performance Computing (HPC) for the coming year. We believe 2024 will be marked by a move away from a single hardware vendor toward a diverse ecosystem of…",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Fine-Tuning Language Models Using Direct Preference Optimization",
+      "date": "2023-12-29",
+      "url": "https://www.cerebras.ai/blog/fine-tuning-language-models-using-direct-preference-optimization",
+      "summary": "Today, Cerebras proudly revealed our pivotal role as a founding member of the AI Alliance , an initiative orchestrated by IBM and Meta. Comprising leading organizations spanning industry, startups, academia, research, and government, the AI Alliance is a beacon of open innovation and science in AI.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introducing gigaGPT: GPT-3 sized models in 565 lines of code",
+      "date": "2023-12-29",
+      "url": "https://www.cerebras.ai/blog/introducing-gigagpt-gpt-3-sized-models-in-565-lines-of-code",
+      "summary": "GigaGPT is Cerebras’ implementation of Andrei Karpathy’s nanoGPT – the simplest and most compact code base to train and fine-tune GPT models.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Cerebras Pioneers Ethical AI Development through Collaborative AI Initiatives",
+      "date": "2023-12-05",
+      "url": "https://www.cerebras.ai/blog/cerebras-drives-collaborative-ai-initiatives-for-an-ethically-grounded-future",
+      "summary": "Today, Cerebras proudly revealed our pivotal role as a founding member of the AI Alliance , an initiative orchestrated by IBM and Meta. Comprising leading organizations spanning industry, startups, academia, research, and government, the AI Alliance is a beacon of open innovation and science in AI.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Cerebras Software Release 2.0: 50% Faster Training, PyTorch 2.0 Support, Diffusion Transformers, and More",
+      "date": "2023-11-10",
+      "url": "https://www.cerebras.ai/blog/cerebras-software-release-2.0-50-faster-training-pytorch-2.0-support-diffusion-transformers-and-more",
+      "summary": "Today we are excited to announce Cerebras software release 2.0. R2.0 is the biggest software update to our platform this year, bringing a generational leap in performance, programmability, and model support.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How we fine-tuned Llama2-70B to pass the US Medical License Exam in a week",
+      "date": "2023-10-12",
+      "url": "https://www.cerebras.ai/blog/how-we-fine-tuned-llama2-70b-to-pass-the-us-medical-license-exam-in-a-week",
+      "summary": "New open-access model by M42 outperforms GPT-3.5 in standardized medical exam.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Jais: a New Pinnacle in Open Arabic NLP",
+      "date": "2023-09-05",
+      "url": "https://www.cerebras.ai/blog/jais-a-new-pinnacle-in-open-arabic-nlp",
+      "summary": "Introducing a new state-of-the-art bi-lingual Arabic-English AI large language model.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "BTLM-3B-8K: 7B Performance in a 3 Billion Parameter Model",
+      "date": "2023-07-24",
+      "url": "https://www.cerebras.ai/blog/btlm-3b-8k-7b-performance-in-a-3-billion-parameter-model",
+      "summary": "Cerebras and Opentensor introduce a new standard for compact large language models",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Accelerating Large Language Model Training with Variable Sparse Pre-training and Dense Fine-tuning",
+      "date": "2023-07-22",
+      "url": "https://www.cerebras.ai/blog/accelerating-llm-training-with-variable-sparse-pre-training-and-dense-fine-tuning",
+      "summary": "We reduced pre-training FLOPs by 64% using sparsity. To the best of our knowledge, this is the largest GPT model trained with unstructured weight sparsity while matching the quality of dense training.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "预训练与数据",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Variable Sequence Length Training for Long-Context Large Language Models",
+      "date": "2023-07-22",
+      "url": "https://www.cerebras.ai/blog/variable-sequence-length-training-for-long-context-large-language-models",
+      "summary": "We show it is possible to accelerate the training for large language models with long context capabilities using a simple staged training method. Faster to train, same model quality!",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introducing Condor Galaxy 1: a 4 exaFLOPS Supercomputer for Generative AI",
+      "date": "2023-07-20",
+      "url": "https://www.cerebras.ai/blog/introducing-condor-galaxy-1-a-4-exaflop-supercomputer-for-generative-ai",
+      "summary": "Cerebras, in partnership with G42 unveils CG-1, a 4 exaFLOPS AI supercomputer for training large generative models.",
+      "source": "Blog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "SlimPajama: A 627B token, cleaned and deduplicated version of RedPajam",
+      "date": "2023-06-09",
+      "url": "https://www.cerebras.ai/blog/slimpajama-a-627b-token-cleaned-and-deduplicated-version-of-redpajama",
+      "summary": "Today we are releasing SlimPajama – the largest deduplicated, multi-corpora, open-source, dataset for training large language models.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Efficient Large-Scale GPT Training Using a Cerebras Wafer-Scale Cluster",
+      "date": "2023-05-23",
+      "url": "https://www.cerebras.ai/blog/efficient-large-scale-gpt-training-using-a-cerebras-wafer-scale-cluster",
+      "summary": "Cerebras has built a platform for push-button training of large language models that can accelerate time to insights without having to orchestrate across a large cluster of small devices.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Cerebras Architecture Deep Dive: First Look Inside the HW/SW Co-Design for Deep Learning [Updated]",
+      "date": "2023-05-22",
+      "url": "https://www.cerebras.ai/blog/cerebras-architecture-deep-dive-first-look-inside-the-hw-sw-co-design-for-deep-learning",
+      "summary": "With this ML-optimized architecture, by enabling the largest models to run on a single device. With data parallel-only scale out and native unstructured sparsity acceleration, Cerebras is making large models available to everyone. (Talk from Hot Chips 34.)",
+      "source": "Blog",
+      "topics": [
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Fine-Tuning with Cerebras AI Model Studio Launchpad",
+      "date": "2023-04-17",
+      "url": "https://www.cerebras.ai/blog/fine-tuning-with-cerebras-ai-model-studio",
+      "summary": "Cerebras shares research showing smaller foundation models that are fine-tuned on domain-specific tasks outperform larger foundation models.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Cerebras-GPT: A Family of Open, Compute-efficient, Large Language Models",
+      "date": "2023-03-28",
+      "url": "https://www.cerebras.ai/blog/cerebras-gpt-a-family-of-open-compute-efficient-large-language-models",
+      "summary": "Cerebras open sources seven GPT-3 models from 111 million to 13 billion parameters. Trained using the Chinchilla formula, these models set new benchmarks for accuracy and compute efficiency.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "评测",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Can Sparsity Make AI Models More Accurate?",
+      "date": "2023-03-22",
+      "url": "https://www.cerebras.ai/blog/can-sparsity-make-ai-models-more-accurate",
+      "summary": "Cerebras introduces Sparse-IFT, a technique that, through sparsification, increases accuracy without increasing training FLOPs. Same time to train, higher accuracy!",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Accelerating Large GPT Training with Sparse Pre-Training and Dense Fine-Tuning [Updated]",
+      "date": "2023-03-21",
+      "url": "https://www.cerebras.ai/blog/accelerating-large-gpt-training-with-sparse-pre-training-and-dense-fine-tuning",
+      "summary": "We have shown it is possible to reduce the training compute for large GPT models using high degrees of weight sparsity while still preserving downstream task accuracy with dense fine-tuning.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "预训练与数据",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Cerebras Announces Fine-Tuning on the Cerebras AI Model Studio",
+      "date": "2023-02-16",
+      "url": "https://www.cerebras.ai/blog/cerebras-announces-fine-tuning-on-the-cerebras-ai-model-studio",
+      "summary": "Announcing the addition of fine-tuning capabilities for large language models to our dedicated cloud service, the Cerebras AI Model Studio.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "What’s New in R0.6 of the Cerebras SDK",
+      "date": "2023-02-15",
+      "url": "https://www.cerebras.ai/blog/whats-new-in-r0.6-of-the-cerebras-sdk",
+      "summary": "The latest release of our SDK includes a host of new features to improve usability and boost performance.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Unlocking High-Resolution Computer Vision with Wafer-Scale Technology",
+      "date": "2023-02-13",
+      "url": "https://www.cerebras.ai/blog/unlocking-high-resolution-computer-vision-with-wafer-scale-technology",
+      "summary": "We have built a platform for accelerating CV workloads that allows users to easily scale CNN based models to large images and volumes without having to orchestrate across a large cluster.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Real-Time Computational Physics with Wafer-Scale Processing [updated]",
+      "date": "2023-02-07",
+      "url": "https://www.cerebras.ai/blog/real-time-computational-physics-with-wafer-scale-processing",
+      "summary": "Cerebras and NETL achieve two orders of magnitude performance improvements for computational physics using a simple Python API for the Wafer-Scale Engine. [Updated February 2023 with exciting new results!]",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "To Bfloat or not to Bfloat? That is the Question!",
+      "date": "2023-01-30",
+      "url": "https://www.cerebras.ai/blog/to-bfloat-or-not-to-bfloat-that-is-the-question",
+      "summary": "The bfloat16 data format for deep learning shortens training time, while preserving accuracy level.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "More Pixels, More Context, More Insight!",
+      "date": "2023-01-27",
+      "url": "https://www.cerebras.ai/blog/more-pixels-more-context-more-insight",
+      "summary": "The Cerebras architecture is designed to overcome the limitations of GPUs and allow users to train large computer vision models on high-resolution, 25 megapixel images.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Cerebras Software Platform R1.7 is Out!",
+      "date": "2023-01-17",
+      "url": "https://www.cerebras.ai/blog/cerebras-software-platform-r1.7-is-out",
+      "summary": "Our new release expands PyTorch support, releases code repositories for a range of extreme-scale GPT-style models, and introduces unique computer vision capabilities.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "SC22 is a Wrap!",
+      "date": "2022-11-30",
+      "url": "https://www.cerebras.ai/blog/sc22-is-a-wrap",
+      "summary": "At this year’s supercomputing show in Dallas, we announced a groundbreaking AI supercomputer, we talked ourselves hoarse, and we won awards!",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "The Cerebras AI Model Studio brings Wafer-Scale Cluster Acceleration to the Cloud",
+      "date": "2022-11-29",
+      "url": "https://www.cerebras.ai/blog/the-cerebras-ai-model-studio-brings-wafer-scale-cluster-acceleration-to-the-cloud",
+      "summary": "Announcing our dedicated cloud service which makes large language model training accessible to a broader audience.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Creating Sparse GPT-3 Models with Iterative Pruning",
+      "date": "2022-11-28",
+      "url": "https://www.cerebras.ai/blog/creating-sparse-gpt-3-models-with-iterative-pruning",
+      "summary": "We have trained extremely sparse GPT-3 1.3B parameter models on the Cerebras CS-2 system, including an 83.8% sparse model with 3x reduction in inference FLOPs and no degradation in loss.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Harnessing the Power of Sparsity for Large GPT AI Models",
+      "date": "2022-11-28",
+      "url": "https://www.cerebras.ai/blog/harnessing-the-power-of-sparsity-for-large-gpt-ai-models",
+      "summary": "Enabling innovation of novel sparse ML techniques to accelerate training and inference on large-scale language models.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Genomics in Unparalleled Resolution: Cerebras Wafer-Scale Cluster Trains Large Language Models on the Full COVID Genome Sequence",
+      "date": "2022-11-14",
+      "url": "https://www.cerebras.ai/blog/genomics-in-unparalleled-resolution-cerebras-wafer-scale-cluster-trains-large-language-models-on-the-full-covid-genome-sequence",
+      "summary": "Cerebras and NETL achieve two orders of magnitude performance improvements for computational physics using a simple Python API for the Wafer-Scale Engine.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Cerebras Goes Massive at Supercomputing 2022",
+      "date": "2022-10-19",
+      "url": "https://www.cerebras.ai/blog/cerebras-goes-massive-at-supercomputing-2022",
+      "summary": "Visit our booth for unique hardware, expert AI and HPC staffers, and new performance results that will knock your socks off!",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Linear Scaling Made Possible with Weight Streaming",
+      "date": "2022-09-14",
+      "url": "https://www.cerebras.ai/blog/linear-scaling-made-possible-with-weight-streaming",
+      "summary": "In a single keystroke, Cerebras can scale large language models from a single CS-2 system to 192 CS-2s in a Cerebras Wafer-Scale Cluster.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The Complete Guide to Scale-Out on Cerebras Wafer-Scale Clusters",
+      "date": "2022-09-14",
+      "url": "https://www.cerebras.ai/blog/the-complete-guide-to-scale-out-on-cerebras-wafer-scale-clusters",
+      "summary": "Cerebras’ appliance mode offers users easy linear scaling on Cerebras Wafer-Scale Clusters of up to 192 CS-2 systems.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "What is Appliance Mode?",
+      "date": "2022-09-14",
+      "url": "https://www.cerebras.ai/blog/what-is-appliance-mode",
+      "summary": "We created Appliance Mode for simplicity, ease of use, and robustness in training massive natural language AI models on the Cerebras Wafer-Scale Cluster.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Context is Everything: Why Maximum Sequence Length Matters",
+      "date": "2022-08-15",
+      "url": "https://www.cerebras.ai/blog/context-is-everything-why-maximum-sequence-length-matters",
+      "summary": "GPU Impossible™ sequence lengths on Cerebras systems may enable breakthroughs in Natural Language Understanding, drug discovery and genomics.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Cerebras Wafer-Scale Engine Inducted into the Computer History Museum",
+      "date": "2022-08-03",
+      "url": "https://www.cerebras.ai/blog/cerebras-wafer-scale-engine-inducted-into-the-computer-history-museum",
+      "summary": "Today was a proud day for the entire Cerebras family.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Cerebras Makes It Easy to Harness the Predictive Power of GPT-J",
+      "date": "2022-06-22",
+      "url": "https://www.cerebras.ai/blog/cerebras-makes-it-easy-to-harness-the-predictive-power-of-gpt-j",
+      "summary": "A look at why this open-source language model is so popular, how it works and how simple it is to train on a single Cerebras system.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Cerebras Sets Record for Largest AI Models Ever Trained on Single Device",
+      "date": "2022-06-22",
+      "url": "https://www.cerebras.ai/blog/cerebras-sets-record-for-largest-ai-models-ever-trained-on-single-device",
+      "summary": "Our customers can easily train and reconfigure GPT-3 and GPT-J language models with up to 20 billion parameters on a single CS-2 system",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How to Harness the Predictive Power of GPT-J",
+      "date": "2022-06-22",
+      "url": "https://www.cerebras.ai/blog/how-to-harness-the-predictive-power-of-gpt-j",
+      "summary": "A look at why this open-source language model is so popular, how it works and how simple it is to train on a single Cerebras system.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Training Multi-Billion-Parameter Models on a Single Cerebras System is Easy",
+      "date": "2022-06-22",
+      "url": "https://www.cerebras.ai/blog/training-multi-billion-parameter-models-on-a-single-cerebras-system-is-easy",
+      "summary": "Changing model size is trivial on Cerebras, rather than a major science project using conventional graphics accelerators.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Multi-Billion-Parameter Model Training Made Easy with CSoft R1.3",
+      "date": "2022-06-01",
+      "url": "https://www.cerebras.ai/blog/multi-billion-parameter-model-training-made-easy-with-csoft-r1-3",
+      "summary": "CSoft R1.3 delivers GPT-J continuous pre-training, more reference model implementations in PyTorch and even faster training with Variable Tensor Shape computations and multi-replica data parallel distribution.",
+      "source": "Blog",
+      "topics": [
+        "预训练与数据"
+      ]
+    },
+    {
+      "title": "Multimodal Machine Learning for Government",
+      "date": "2022-04-26",
+      "url": "https://www.cerebras.ai/blog/multimodal-machine-learning-for-government",
+      "summary": "Strategic decision-makers aren’t just challenged by too-little data. Today, the problem of too much data can be an equally critical problem. As the total amount of available information grows, processing and using this information effectively is more challenging and critical than ever before.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Getting Started with PyTorch BERT Models",
+      "date": "2022-04-14",
+      "url": "https://www.cerebras.ai/blog/getting-started-with-pytorch-bert-models-on-the-cerebras-cs-2-system",
+      "summary": "This walk through shows how easy it is to adapt and run PyTorch models on a Cerebras system using the many convenient wrappers exposed in our API.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "TotalEnergies and Cerebras Create Massively Scalable Stencil Algorithm",
+      "date": "2022-04-14",
+      "url": "https://www.cerebras.ai/blog/totalenergies-and-cerebras-create-massively-scalable-stencil-algorithm",
+      "summary": "TotalEnergies used the Cerebras CS-2 system to turn a problem long accepted to be memory-bound into compute-bound. On a benchmark case inspired by a seismic kernel used to image the Earth, the CS-2 delivered more than 200x performance compared to a NVIDIA® A100 GPU.",
+      "source": "Blog",
+      "topics": [
+        "评测",
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Cerebras Software Platform R1.2 is Out!",
+      "date": "2022-04-13",
+      "url": "https://www.cerebras.ai/blog/cerebras-software-platform-r1.2-is-out",
+      "summary": "Our new release expands PyTorch support and unlocks Cerebras Weight-Streaming for extreme-scale models.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Supporting PyTorch on the Cerebras Wafer-Scale Engine",
+      "date": "2022-04-13",
+      "url": "https://www.cerebras.ai/blog/supporting-pytorch-on-the-cerebras-wafer-scale-engine",
+      "summary": "The Cerebras Stack | PyTorch Integration | Cerebras Backend | Cerebras Runtime | User Experience | Learn More",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "When Time is Money: Accelerating NLP Model Training at a Leading Financial Institution",
+      "date": "2022-03-21",
+      "url": "https://www.cerebras.ai/blog/when-time-is-money-accelerating-nlp-model-training-at-a-major-financial-institution",
+      "summary": "Our CS-2 system delivered the compute performance of more than 120 AI-optimized GPUs, making it possible to train large BERT models from scratch using financial terminology for the first time.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Celebrating International Women’s Day",
+      "date": "2022-03-08",
+      "url": "https://www.cerebras.ai/blog/celebrating-international-womens-day",
+      "summary": "At Cerebras Systems, we’re on a mission to revolutionize the artificial intelligence (AI) compute landscape with extraordinary people for global impact! Diverse perspectives, curiosity, and ensuring everyone has the opportunity to contribute are key pillars of our culture.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "TotalEnergies and Cerebras: Accelerating into a Multi-Energy Future (Updated)",
+      "date": "2022-03-02",
+      "url": "https://www.cerebras.ai/blog/accelerating-into-a-multi-energy-future",
+      "summary": "Cerebras is helping TotalEnergies to advance their clean energy roadmap by delivering >200X speedup on a finite difference workload.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "GlaxoSmithKline and Cerebras are Advancing the State of the Art in AI for Drug Discovery",
+      "date": "2022-01-26",
+      "url": "https://www.cerebras.ai/blog/glaxosmithkline-and-cerebras-are-advancing-the-state-of-the-art-in-ai-for-drug-discovery",
+      "summary": "Kim Branson, SVP & Global Head of Artificial Intelligence and Machine Learning, Meredith Trotter, and Stephen Young, GSK. Natalia Vassilieva, […]",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "A Big Chip for Big Science: Watching the COVID-19 Virus in Action",
+      "date": "2021-12-14",
+      "url": "https://www.cerebras.ai/blog/a-big-chip-for-big-science-watching-the-covid-19-virus-in-action",
+      "summary": "It’s hard to imagine a better example of “AI for good” than figuring out how the virus that causes COVID-19 works. If we know how it works, we can develop ways to prevent the virus replicating and end a global scourge. I was fortunate to co-author, along with my colleagues Jessica Liu and Tanveer Raza, a massive…",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Cerebras Goes Big at Supercomputing 2021",
+      "date": "2021-11-16",
+      "url": "https://www.cerebras.ai/blog/sc21",
+      "summary": "Rebecca Lewington, Technology Evangelist | November 16, 2021 There’s a lot to do at the Cerebras Virtual Experience The Supercomputing Conference is […]",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Announcing Cerebras Cloud @ Cirrascale, Democratizing High-Performance AI Compute",
+      "date": "2021-09-16",
+      "url": "https://www.cerebras.ai/blog/announcing-cerebras-cloud-cirrascale-democratizing-high-performance-ai-compute",
+      "summary": "Gil Haberman, Sr. Director of Product Marketing | September 16, 2021 Democratizing High-Performance AI Compute Today, we are thrilled […]",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Scaling Up and Out: Training Massive Models on Cerebras Systems using Weight Streaming",
+      "date": "2021-09-14",
+      "url": "https://www.cerebras.ai/blog/scaling-up-and-out-training-massive-models-on-cerebras-systems-using-weight-streaming",
+      "summary": "A look at how the Wafer-Scale Engine trains models much larger than even itself - approaching the scale of a human brain.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Announcing the Cerebras Architecture for Extreme-Scale AI",
+      "date": "2021-08-24",
+      "url": "https://www.cerebras.ai/blog/announcing-the-cerebras-architecture-for-extreme-scale-ai",
+      "summary": "Sean Lie, Co-Founder and Chief Hardware Architect | August 24, 2021 Today at the Hot Chips conference, we proudly unveiled […]",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "An AI Chip With Unprecedented Performance To Do the Unimaginable",
+      "date": "2021-08-17",
+      "url": "https://www.cerebras.ai/blog/an-ai-chip-with-unprecedented-performance-to-do-the-unimaginable",
+      "summary": "AI chips have made machine learning a reality. With unprecedented pace of demand increases the need for high performance and more efficient solutions.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "GSK (Dreaming Big with Cerebras): Dr. Kim Branson",
+      "date": "2021-07-07",
+      "url": "https://www.cerebras.ai/blog/gsk-dreaming-big-with-cerebras-dr-kim-branson",
+      "summary": "Dream big with Cerebras! GSK discovered Cerebras when they did a survey and Cerebras caught their attention because ‘they use […]",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Cerebras Systems Overview: Andy Hock, VP Product Management",
+      "date": "2021-07-02",
+      "url": "https://www.cerebras.ai/blog/cerebras-systems-overview-andy-hock-vp-product-management",
+      "summary": "Cerebras was founded because we saw an opportunity to transform the computing landscape by building the right computer system to […]",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "EPCC Edinburgh (Projects on CS-1): Professor Mark Parsons June 2021",
+      "date": "2021-07-02",
+      "url": "https://www.cerebras.ai/blog/epcc-edinburgh-projects-on-cs-1-professor-mark-parsons-june-2021",
+      "summary": "EPCC has been using the Cerebras CS-1 for about a month and has already made tremendous progress. One of the […]",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "EPCC Edinburgh (Why Cerebras): Professor Mark Parsons June 2021",
+      "date": "2021-07-02",
+      "url": "https://www.cerebras.ai/blog/epcc-edinburgh-why-cerebras-professor-mark-parsons-june-2021",
+      "summary": "Our Vice President of Product Andy Hock joins Mark Parsons of EPCC and Professor at University of Edinburgh to discuss […]",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Innovative AI Projects land in Edinburgh",
+      "date": "2021-06-17",
+      "url": "https://www.cerebras.ai/blog/innovative-ai-projects-land-in-edinburgh",
+      "summary": "Rupal Hollenbeck, Formerly CMO at Cerebras Systems | June 17, 2021 Data scientists and AI researchers from the private and […]",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Innovations in Virtual Drug Screening",
+      "date": "2021-06-16",
+      "url": "https://www.cerebras.ai/blog/ai-innovation-in-drug-screening",
+      "summary": "The development of new drugs is expensive and takes years, but virtual screening can reduce cost and time. Find out how Cerebras Systems accelerates research.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Customer Blog: Accelerating Drug Discovery with New AI Models",
+      "date": "2021-04-26",
+      "url": "https://www.cerebras.ai/blog/accelerating-drug-discovery-research-with-new-ai-models-a-look-at-the-astrazeneca-cerebras-collaboration",
+      "summary": "See the original article at: https://larslynnehansen.medium.com/accelerating-drug-discovery-research-with-new-ai-models-a-look-at-the-astrazeneca-cerebras-b72664d8783",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Beyond AI for Wafer Scale Compute: Setting Records in Computational Fluid Dynamics",
+      "date": "2020-11-17",
+      "url": "https://www.cerebras.ai/blog/beyond-ai-for-wafer-scale-compute-setting-records-in-computational-fluid-dynamics",
+      "summary": "In collaborations with researchers at the National Energy Technology Laboratory (NETL), Cerebras showed that a single wafer-scale Cerebras CS-1 can outperform one […]",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    }
+  ]
+}

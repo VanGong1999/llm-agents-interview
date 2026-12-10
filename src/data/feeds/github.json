@@ -1,0 +1,2059 @@
+{
+  "id": "github",
+  "fetchedAt": "2026-12-10",
+  "posts": [
+    {
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "date": "2026-12-07",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "summary": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "date": "2026-11-30",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+      "summary": "How Copilot code review combines independent AI reviewers to find more bugs with less noise.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "The latest on GitHub Copilot",
+      "date": "2026-11-30",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/",
+      "summary": "Explore comprehensive guides about GitHub Copilot, an AI-powered code completion tool, to enhance coding efficiency and accuracy with best practices, tips for maximizing Copilot's capabilities, and real-world examples. Want more technical information on GitHub Copilot? Head over to our documentation to learn more about…",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How to choose the next safe step in application modernization",
+      "date": "2026-11-25",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
+      "summary": "Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Build once, run on any agent: A practical guide to agent skills",
+      "date": "2026-11-12",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/",
+      "summary": "Agent skills capture repeatable engineering work in files teams can review and reuse, while tools, project context, and permissions remain specific to the host that runs them.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Beyond code generation: A developer’s guide to agentic engineering",
+      "date": "2026-11-06",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/beyond-code-generation-a-developers-guide-to-agentic-engineering/",
+      "summary": "Writing code got faster. The work around it didn’t. See how you can plan, write code, review changes, and investigate production issues with GitHub Copilot, and what work still needs your judgment.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How 3 Java Champions are using GitHub Copilot for increased productivity",
+      "date": "2026-10-20",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-3-java-champions-are-using-github-copilot-for-increased-productivity/",
+      "summary": "Three Java Champions share how they use GitHub Copilot to solve problems, accelerate development, and keep humans responsible for the results.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How to continue a GitHub Copilot app session in VS Code",
+      "date": "2026-10-19",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-continue-a-github-copilot-app-session-in-vs-code/",
+      "summary": "Learn how to move an agent session from the GitHub Copilot app into VS Code without losing the conversation, code changes, or working context.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "GitHub’s model for secret detection: Finding more secrets with less noise",
+      "date": "2026-10-13",
+      "url": "https://blog.github.com/ai-and-ml/githubs-model-for-secret-detection-finding-more-secrets-with-less-noise/",
+      "summary": "GitHub’s context-aware secret classifier improves detection quality, raises weighted acceptance by 11.5%, and reduces median scan execution time by 86%.",
+      "source": "AI & ML",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "GitHub Copilot app for Beginners: How to teach Copilot about your codebase",
+      "date": "2026-10-12",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/github-copilot-app-for-beginners-how-to-teach-copilot-about-your-codebase/",
+      "summary": "Learn how to add custom instructions and skills to your repository, use custom agents, and connect MCP servers like Playwright.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Secret protection must scale with software",
+      "date": "2026-10-07",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/secret-protection-must-scale-with-software/",
+      "summary": "Developers aren’t becoming more careless; they’re being outpaced. The tools that let developers create more software should also take on more of the work of protecting it.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "The latest on Generative AI",
+      "date": "2026-10-07",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/",
+      "summary": "Explore in-depth articles and tutorials on generative artificial intelligence (AI) models, such as GANs and transformers, techniques to improve performance with RAG, and practical applications for generative AI in your projects. Just getting started? Check out our guide on generative AI.",
+      "source": "AI & ML",
+      "topics": [
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "ReviewBench: An open benchmark for AI code review",
+      "date": "2026-10-05",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/reviewbench-an-open-benchmark-for-ai-code-review/",
+      "summary": "We’re launching ReviewBench, a benchmark for code review agents built on representative GitHub pull requests, multi-source ground truth, calibrated evaluation, and production-aligned metrics.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent",
+        "评测"
+      ]
+    },
+    {
+      "title": "AI is changing developer work. Here are three skills to strengthen.",
+      "date": "2026-10-02",
+      "url": "https://blog.github.com/ai-and-ml/ai-is-rewriting-the-developer-career-ladder-heres-how-to-stand-out/",
+      "summary": "Learn to direct AI agents, critically review their output, and keep technical judgment at the center of your workflow.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "GitHub Copilot app for Beginners: How to build custom workflows with canvases",
+      "date": "2026-09-25",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/github-copilot-app-for-beginners-how-to-build-custom-workflows-with-canvases/",
+      "summary": "Describe the interface you need in plain English, then let the agent build a live surface you can both use and update—so you spend less time adapting to tools and more time getting work done.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "When chat is the wrong UI",
+      "date": "2026-09-24",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/when-chat-is-the-wrong-ui/",
+      "summary": "What is a developer to do when they need something more tangible than a chat box? Enter canvases.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Rendering huge pull requests in the GitHub Copilot app",
+      "date": "2026-09-23",
+      "url": "https://blog.github.com/engineering/user-experience/rendering-huge-pull-requests-in-the-github-copilot-app/",
+      "summary": "How we rebuilt the diff surface in the GitHub Copilot app to open a million-line pull request with hundreds of inline review comments.",
+      "source": "Engineering",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Should you read the code, is RAG dead, and did Skills kill MCP?",
+      "date": "2026-09-18",
+      "url": "https://blog.github.com/ai-and-ml/should-you-read-the-code-is-rag-dead-and-did-skills-kill-mcp/",
+      "summary": "We dive into these questions and other AI hot takes on the latest episode of the GitHub Podcast.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Migrating the GitHub Copilot runtime to Rust, using Copilot",
+      "date": "2026-09-17",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/migrating-the-github-copilot-runtime-to-rust-using-copilot/",
+      "summary": "A rewrite this size wasn’t affordable before agents. Here’s what porting the Copilot agent runtime to 800,000 lines of production Rust actually took.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Marketing ops as code: Automating events from planning to follow-up on GitHub",
+      "date": "2026-09-11",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/marketing-ops-as-code-automating-events-from-planning-to-follow-up-on-github/",
+      "summary": "If you can write down how you do your work, you can automate it. Here’s what I did to support GitHub’s APAC marketing team.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "GitHub Copilot app for Beginners: Using the diff, terminal, and browser",
+      "date": "2026-09-10",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/github-copilot-app-for-beginners-using-the-diff-terminal-and-browser/",
+      "summary": "Checking agent-generated code usually means hopping between tabs. Learn how to view diffs, run terminal commands, and preview web apps side by side in the GitHub Copilot app.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Project HydraFusion: Frontier quality via multi-model orchestration",
+      "date": "2026-09-04",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/project-hydrafusion-frontier-quality-via-multi-model-orchestration/",
+      "summary": "In controlled offline evaluations, HydraFusion’s selective coding workflows matched or exceeded the evaluated Opus 5 baseline while reducing estimated workflow cost. Now available as a research preview in GitHub Copilot.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent",
+        "评测"
+      ]
+    },
+    {
+      "title": "The latest on LLMs",
+      "date": "2026-09-04",
+      "url": "https://blog.github.com/ai-and-ml/llms/",
+      "summary": "In-depth articles and tutorials on leveraging LLMs, including natural language processing, code generation, and data analysis, with insights into training, fine-tuning, and deploying LLMs. Curious how to get started? Check out our guide on architecting LLM-powered applications.",
+      "source": "AI & ML",
+      "topics": [
+        "后训练与 RL",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "GitHub Copilot app for Beginners: Run several agents at once",
+      "date": "2026-09-03",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/github-copilot-app-for-beginners-run-several-agents-at-once/",
+      "summary": "Learn how to run parallel agents in the GitHub Copilot app, and experience the moment it stops feeling scary and starts feeling powerful.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Decoding the new AI lingo: Loops, harnesses, squads, hill climbing… oh my!",
+      "date": "2026-09-02",
+      "url": "https://blog.github.com/ai-and-ml/decoding-the-new-ai-lingo-loops-harnesses-squads-hill-climbing-oh-my/",
+      "summary": "From loop engineering to harnesses, squads, and open weights, the GitHub Podcast breaks down the AI terms showing up in developer conversations.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "大模型研究",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "How we make AI coding more cost efficient without sacrificing task quality",
+      "date": "2026-09-02",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-we-make-ai-coding-more-cost-efficient-without-sacrificing-task-quality/",
+      "summary": "Why shorter outputs can cost more, and how GitHub Copilot reduces wasted work across the complete coding task.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "GitHub Copilot app for Beginners: Automate Dependabot pull request triage",
+      "date": "2026-08-26",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/github-copilot-app-for-beginners-automate-dependabot-pull-request-triage/",
+      "summary": "Managing library updates can be tedious at times. Learn how the GitHub Copilot app can handle this type of repetitive task.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How to evaluate LLMs before production",
+      "date": "2026-08-25",
+      "url": "https://blog.github.com/ai-and-ml/llms/how-to-evaluate-llms-before-production/",
+      "summary": "These are the lessons we learned evaluating LLMs for real-world secret scanning.",
+      "source": "AI & ML",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "GitHub Copilot app for Beginners: Managing your work",
+      "date": "2026-08-19",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/github-copilot-app-for-beginners-managing-your-work/",
+      "summary": "If you’re juggling multiple Copilot sessions, use the My work pane to track what’s in flight, what’s done, and what’s next.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How canvases make agentic workflows visible, steerable, and cost-efficient",
+      "date": "2026-08-17",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-canvases-make-agentic-workflows-visible-steerable-and-cost-efficient/",
+      "summary": "Chat is great for intent, but agent work gets lost in the scroll. Here is how I use canvases with my agentic workflows—and why your workflow also deserves a canvas.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How to bring your software delivery workflow into GitHub with agent apps",
+      "date": "2026-08-14",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-bring-your-software-delivery-workflow-into-github-with-agent-apps/",
+      "summary": "See how four GitHub agent apps can help you scope, secure, roll out, and ship a feature across the SDLC–all without leaving GitHub.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "GitHub Copilot app for Beginners: Write your first prompt",
+      "date": "2026-08-12",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/write-your-first-prompt-with-the-github-copilot-app/",
+      "summary": "Learn how to write your first prompt in the GitHub Copilot app, choose the right context and model, and start your first task with confidence.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "A guide to slash commands in the GitHub Copilot app",
+      "date": "2026-08-06",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/a-guide-to-slash-commands-in-the-github-copilot-app/",
+      "summary": "Go beyond chat in the GitHub Copilot app with these slash commands. They’ll help you plan, collaborate, automate, and customize your dev workflow.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How the GitHub legal team used Copilot CLI to streamline their workflows",
+      "date": "2026-08-04",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-the-github-legal-team-used-copilot-cli-to-streamline-their-workflows/",
+      "summary": "Learn how to build tools to simplify how you work—without writing a single line of code.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Stacked sessions and pull requests in the GitHub Copilot app",
+      "date": "2026-07-30",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/stacked-sessions-and-pull-requests-in-the-github-copilot-app/",
+      "summary": "Learn how I modernized an old codebase of mine using stacked sessions and pull requests in the GitHub Copilot app.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "GitHub Copilot app for Beginners: Getting started",
+      "date": "2026-07-27",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/github-copilot-app-for-beginners-getting-started/",
+      "summary": "New to the GitHub Copilot app? Learn how to start projects, work with AI agents, explore canvases, and streamline your development workflow.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "The harness is all you need (mostly)",
+      "date": "2026-07-27",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/the-harness-is-all-you-need-mostly/",
+      "summary": "A practical GitHub Copilot workflow for prototyping, planning, implementing, and reviewing software without chasing every new AI tool.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Copilot vs. raw API access: What are you actually paying for?",
+      "date": "2026-07-22",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/copilot-vs-raw-api-access-what-are-you-actually-paying-for/",
+      "summary": "Copilot now bills usage at listed API rates. Compare direct model access with the coding workflow, policy, and harness work around it.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How to build interactive experiences with canvases",
+      "date": "2026-07-21",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-build-interactive-experiences-with-canvases/",
+      "summary": "Canvases turn AI into interactive workspaces where you can visualize information, explore workflows, and take action across complex tasks.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Better tools made Copilot code review worse. Here’s how we actually improved it.",
+      "date": "2026-07-10",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/better-tools-made-copilot-code-review-worse-heres-how-we-actually-improved-it/",
+      "summary": "How migrating Copilot code review to shared Unix-style code exploration tools reduced review cost by reshaping agent workflows around pull request evidence.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Automating cross-repo documentation with GitHub Agentic Workflows",
+      "date": "2026-07-08",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/automating-cross-repo-documentation-with-github-agentic-workflows/",
+      "summary": "Explore how the Aspire team turns merged product changes into SME-reviewed docs pull requests, closing the gap between release and documentation.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How GitHub Copilot enables zero DNS configuration for GitHub Pages",
+      "date": "2026-07-08",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-enables-zero-dns-configuration-for-github-pages/",
+      "summary": "Go from an empty repository to a live custom domain with HTTPS in about 14 minutes, without manually editing a single DNS record.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "The latest on machine learning",
+      "date": "2026-07-08",
+      "url": "https://blog.github.com/ai-and-ml/machine-learning/",
+      "summary": "Resources and guides for developers focused on building, training, and deploying machine learning (ML) models. Get practical tools and best practices to enhance your work with ML on and off GitHub. You can also experiment with machine learning on GitHub— check out our docs to learn more.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Evaluating performance and efficiency of the GitHub Copilot agentic harness across models and tasks",
+      "date": "2026-06-25",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/evaluating-performance-and-efficiency-of-the-github-copilot-agentic-harness-across-models-and-tasks/",
+      "summary": "Explore how the GitHub Copilot agentic harness delivers strong results across multiple benchmarks and leading token efficiency, while maintaining flexibility to choose among more than 20 models.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent",
+        "评测"
+      ]
+    },
+    {
+      "title": "How we built an internal data analytics agent",
+      "date": "2026-06-19",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-we-built-an-internal-data-analytics-agent/",
+      "summary": "Qubot, our internal Copilot-powered analytics agent, allows any GitHub employee to ask questions about our data in plain language. Here’s what we learned as we built it.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Getting more from each token: How Copilot improves context handling and model routing",
+      "date": "2026-06-17",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/getting-more-from-each-token-how-copilot-improves-context-handling-and-model-routing/",
+      "summary": "How GitHub Copilot is making more of each session go toward useful work, so your credits go further.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "What are git worktrees, and why should I use them?",
+      "date": "2026-06-16",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/what-are-git-worktrees-and-why-should-i-use-them/",
+      "summary": "Git worktrees have been around since 2015, but it wasn’t until recently they became popular. Learn what they are, how to use them, and why you might.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Accelerating researchers and developers building multilingual AI with a new open dataset",
+      "date": "2026-06-15",
+      "url": "https://blog.github.com/ai-and-ml/llms/accelerating-researchers-and-developers-building-multilingual-ai-with-a-new-open-dataset/",
+      "summary": "A new repository-level dataset, published on GitHub under CC0-1.0, helps researchers and developers discover multilingual developer content across READMEs, issues, and pull requests.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "GitHub Copilot CLI for Beginners: Overview of common slash commands",
+      "date": "2026-06-15",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/github-copilot-cli-for-beginners-overview-of-common-slash-commands/",
+      "summary": "GitHub Copilot CLI for Beginners: Learn how to use slash commands to control your terminal AI agent.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How we made GitHub Copilot CLI more selective about delegation",
+      "date": "2026-06-12",
+      "url": "https://blog.github.com/ai-and-ml/how-we-made-github-copilot-cli-more-selective-about-delegation/",
+      "summary": "Better orchestration, fewer handoffs, faster progress, without a single new knob.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Give GitHub Copilot CLI real code intelligence with language servers",
+      "date": "2026-06-10",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/give-github-copilot-cli-real-code-intelligence-with-language-servers/",
+      "summary": "Install and configure LSP servers for GitHub Copilot CLI, replacing brute-force grep/decompile with real code intelligence.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "From one-off prompts to workflows: How to use custom agents in GitHub Copilot CLI",
+      "date": "2026-06-09",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/from-one-off-prompts-to-workflows-how-to-use-custom-agents-in-github-copilot-cli/",
+      "summary": "Custom agents let GitHub Copilot CLI understand your stack and team workflows, turning one-off terminal prompts into repeatable, reviewable processes.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "GitHub recognized as a Leader in the Gartner® Magic Quadrant™ for Enterprise AI Coding Agents for the third year in a row",
+      "date": "2026-05-22",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/github-recognized-as-a-leader-in-the-gartner-magic-quadrant-for-enterprise-ai-coding-agents-for-the-third-year-in-a-row/",
+      "summary": "We are committed to empowering every developer by building an open, secure, and AI-powered platform that defines the future of software development.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Building a general-purpose accessibility agent—and what we learned in the process",
+      "date": "2026-05-15",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/building-a-general-purpose-accessibility-agent-and-what-we-learned-in-the-process/",
+      "summary": "Learn about the experimental general-purpose accessibility agent that GitHub is piloting.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Dungeons & Desktops: Building a procedurally generated roguelike with GitHub Copilot CLI",
+      "date": "2026-05-12",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/dungeons-desktops-building-a-procedurally-generated-roguelike-with-github-copilot-cli/",
+      "summary": "Learn how one Hubber used GitHub Copilot CLI to build an extension that turns any codebase into a unique, roguelike dungeon.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Agent pull requests are everywhere. Here’s how to review them.",
+      "date": "2026-05-07",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/agent-pull-requests-are-everywhere-heres-how-to-review-them/",
+      "summary": "A practical guide to reviewing agent-generated pull requests: what to look for, where issues hide, and how to catch technical debt before it ships.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Improving token efficiency in GitHub Agentic Workflows",
+      "date": "2026-05-07",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/improving-token-efficiency-in-github-agentic-workflows/",
+      "summary": "Agentic workflows that run on every pull request can quietly accumulate large API bills. Here’s how we instrumented our own production workflows, found the inefficiencies, and built agents to fix them.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Validating agentic behavior when “correct” isn’t deterministic",
+      "date": "2026-05-06",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/validating-agentic-behavior-when-correct-isnt-deterministic/",
+      "summary": "How to build the “Trust Layer” for GitHub Copilot cloud agent without brittle scripts or black-box judgements by using dominatory analysis.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "GitHub Copilot CLI for Beginners: Interactive v. non-interactive mode",
+      "date": "2026-04-30",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/github-copilot-cli-for-beginners-interactive-v-non-interactive-mode/",
+      "summary": "Learn the difference between CLI interactive v. non-interactive modes.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Building an emoji list generator with the GitHub Copilot CLI",
+      "date": "2026-04-17",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/building-an-emoji-list-generator-with-the-github-copilot-cli/",
+      "summary": "See how we created an emoji list generator during the Rubber Duck Thursday stream.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Build a personal organization command center with GitHub Copilot CLI",
+      "date": "2026-04-15",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/build-a-personal-organization-command-center-with-github-copilot-cli/",
+      "summary": "Learn about the productivity tool one GitHub engineer built, and how AI supported the development process.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent",
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "GitHub Copilot CLI for Beginners: Getting started with GitHub Copilot CLI",
+      "date": "2026-04-10",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/github-copilot-cli-for-beginners-getting-started-with-github-copilot-cli/",
+      "summary": "GitHub for Beginners: Getting started with the GitHub Copilot CLI, a step-by-step tutorial.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "GitHub Copilot CLI combines model families for a second opinion",
+      "date": "2026-04-06",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/github-copilot-cli-combines-model-families-for-a-second-opinion/",
+      "summary": "Discover how Rubber Duck provides a different perspective to GitHub Copilot CLI.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Run multiple agents at once with /fleet in Copilot CLI",
+      "date": "2026-04-01",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/run-multiple-agents-at-once-with-fleet-in-copilot-cli/",
+      "summary": "/fleet lets Copilot CLI dispatch multiple agents in parallel. Learn how to write prompts that split work across files, declare dependencies, and avoid common pitfalls.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Agent-driven development in Copilot Applied Science",
+      "date": "2026-03-31",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/agent-driven-development-in-copilot-applied-science/",
+      "summary": "I used coding agents to build agents that automated part of my job. Here’s what I learned about working better with coding agents.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Building AI-powered GitHub issue triage with the Copilot SDK",
+      "date": "2026-03-24",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/building-ai-powered-github-issue-triage-with-the-copilot-sdk/",
+      "summary": "Learn how to integrate the Copilot SDK into a React Native app to generate AI-powered issue summaries, with production patterns for graceful degradation and caching.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How Squad runs coordinated AI agents inside your repository",
+      "date": "2026-03-19",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-squad-runs-coordinated-ai-agents-inside-your-repository/",
+      "summary": "An inside look at repository-native orchestration with GitHub Copilot and the design patterns behind multi-agent workflows that stay inspectable, predictable, and collaborative.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Continuous AI for accessibility: How GitHub transforms feedback into inclusion",
+      "date": "2026-03-12",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/continuous-ai-for-accessibility-how-github-transforms-feedback-into-inclusion/",
+      "summary": "AI automates triage for accessibility feedback, allowing us to focus on fixing barriers—turning a chaotic backlog into continuous, rapid resolutions.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "The era of “AI as text” is over. Execution is the new interface.",
+      "date": "2026-03-10",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/the-era-of-ai-as-text-is-over-execution-is-the-new-interface/",
+      "summary": "AI is shifting from prompt-response interactions to programmable execution. See how the GitHub Copilot SDK enables agentic workflows directly inside your applications.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Under the hood: Security architecture of GitHub Agentic Workflows",
+      "date": "2026-03-09",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/under-the-hood-security-architecture-of-github-agentic-workflows/",
+      "summary": "GitHub Agentic Workflows are built with isolation, constrained outputs, and comprehensive logging. Learn how our threat model and security architecture help teams run agents safely in GitHub Actions.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "60 million Copilot code reviews and counting",
+      "date": "2026-03-05",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/60-million-copilot-code-reviews-and-counting/",
+      "summary": "How Copilot code review helps teams keep up with AI-accelerated code changes.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Join or host a GitHub Copilot Dev Days event near you",
+      "date": "2026-03-03",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/join-or-host-a-github-copilot-dev-days-event-near-you/",
+      "summary": "GitHub Copilot Dev Days is a global series of hands-on, in-person, community-led events designed to help developers explore real-world, AI-assisted coding.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "From idea to pull request: A practical guide to building with GitHub Copilot CLI",
+      "date": "2026-02-27",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/from-idea-to-pull-request-a-practical-guide-to-building-with-github-copilot-cli/",
+      "summary": "A hands-on guide to using GitHub Copilot CLI to move from intent to reviewable changes, and how that work flows naturally into your IDE and GitHub.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "What’s new with GitHub Copilot coding agent",
+      "date": "2026-02-26",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/whats-new-with-github-copilot-coding-agent/",
+      "summary": "GitHub Copilot coding agent now includes a model picker, self-review, built-in security scanning, custom agents, and CLI handoff. Here’s what’s new and how to use it.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Multi-agent workflows often fail. Here’s how to engineer ones that don’t.",
+      "date": "2026-02-24",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/multi-agent-workflows-often-fail-heres-how-to-engineer-ones-that-dont/",
+      "summary": "Most multi-agent workflow failures come down to missing structure, not model capability. Learn the three engineering patterns that make agent systems reliable.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How AI is reshaping developer choice (and Octoverse data proves it)",
+      "date": "2026-02-19",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/how-ai-is-reshaping-developer-choice-and-octoverse-data-proves-it/",
+      "summary": "AI is rewiring developer preferences through convenience loops. Octoverse 2025 reveals how AI compatibility is becoming the new standard for technology choice.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Automate repository tasks with GitHub Agentic Workflows",
+      "date": "2026-02-13",
+      "url": "https://blog.github.com/ai-and-ml/automate-repository-tasks-with-github-agentic-workflows/",
+      "summary": "Discover GitHub Agentic Workflows, now in technical preview. Build automations using coding agents in GitHub Actions to handle triage, documentation, code quality, and more.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Continuous AI in practice: What developers can automate today with agentic CI",
+      "date": "2026-02-05",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/continuous-ai-in-practice-what-developers-can-automate-today-with-agentic-ci/",
+      "summary": "Think of Continuous AI as background agents that operate in your repository for tasks that require reasoning.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How to maximize GitHub Copilot’s agentic capabilities",
+      "date": "2026-02-02",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-maximize-github-copilots-agentic-capabilities/",
+      "summary": "A senior engineer’s guide to architecting and extending Copilot’s real-world applications.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Power agentic workflows in your terminal with GitHub Copilot CLI",
+      "date": "2026-01-26",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/power-agentic-workflows-in-your-terminal-with-github-copilot-cli/",
+      "summary": "Explore the GitHub Copilot CLI and try interacting with Copilot directly from your terminal.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "A cheat sheet to slash commands in GitHub Copilot CLI",
+      "date": "2026-01-21",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/a-cheat-sheet-to-slash-commands-in-github-copilot-cli/",
+      "summary": "Run tests, fix code, and get support—right in your workflow. Stay focused and let Copilot handle the busywork.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Building an agentic memory system for GitHub Copilot",
+      "date": "2026-01-15",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/building-an-agentic-memory-system-for-github-copilot/",
+      "summary": "Copilot’s cross-agent memory system lets agents learn and improve across your development workflow, starting with coding agent, CLI, and code review.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "What AI is actually good for, according to developers",
+      "date": "2026-01-13",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/what-ai-is-actually-good-for-according-to-developers/",
+      "summary": "AI is designed to help you do what you love most, not replace your expertise. Discover how developer feedback and real-world experience are shaping AI coding tools that keep you in control.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Want better AI outputs? Try context engineering.",
+      "date": "2026-01-12",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/want-better-ai-outputs-try-context-engineering/",
+      "summary": "Learn how custom instructions, reusable prompts, and custom agents help GitHub Copilot deliver more accurate results.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Why AI is pushing developers toward typed languages",
+      "date": "2026-01-08",
+      "url": "https://blog.github.com/ai-and-ml/llms/why-ai-is-pushing-developers-toward-typed-languages/",
+      "summary": "AI is settling the “typed vs. untyped” debate by turning type systems into the safety net for code you didn’t write yourself.",
+      "source": "AI & ML",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "WRAP up your backlog with GitHub Copilot coding agent",
+      "date": "2025-12-26",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/wrap-up-your-backlog-with-github-copilot-coding-agent/",
+      "summary": "An easy-to-remember acronym, WRAP will help you write effective issues, refine your instructions, and get the most out of Copilot coding agent.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Speed is nothing without control: How to keep quality high in the AI era",
+      "date": "2025-12-09",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/speed-is-nothing-without-control-how-to-keep-quality-high-in-the-ai-era/",
+      "summary": "AI can help you build faster than ever, but it can also produce bugs, issues, and problems. Use these strategies to keep your speed without losing control of your code.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How to use GitHub Copilot Spaces to debug issues faster",
+      "date": "2025-12-04",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-github-copilot-spaces-to-debug-issues-faster/",
+      "summary": "Follow this step-by-step guide to learn how to debug your issues using GitHub Copilot Spaces and Copilot coding agent.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How to orchestrate agents using mission control",
+      "date": "2025-12-01",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-orchestrate-agents-using-mission-control/",
+      "summary": "Run multiple Copilot agents from one place. Learn prompt techniques, how to spot drift early, and how to review agent work efficiently.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How GitHub’s agentic security principles make our AI agents as secure as possible",
+      "date": "2025-11-25",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-githubs-agentic-security-principles-make-our-ai-agents-as-secure-as-possible/",
+      "summary": "Learn more about the agentic security principles that we use to build secure AI products—and how you can apply them to your own agents.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Evolving GitHub Copilot’s next edit suggestions through custom model training",
+      "date": "2025-11-20",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/evolving-github-copilots-next-edit-suggestions-through-custom-model-training/",
+      "summary": "GitHub Copilot’s next edit suggestions just got faster, smarter, and more precise thanks to new data pipelines, reinforcement learning, and continuous model updates built for in-editor workflows.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent",
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "How to write a great agents.md: Lessons from over 2,500 repositories",
+      "date": "2025-11-19",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-write-a-great-agents-md-lessons-from-over-2500-repositories/",
+      "summary": "Learn how to write effective agents.md files for GitHub Copilot with practical tips, real examples, and templates from analyzing 2,500+ repositories.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How we’re making GitHub Copilot smarter with fewer tools",
+      "date": "2025-11-19",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-were-making-github-copilot-smarter-with-fewer-tools/",
+      "summary": "We’re using embedding-guided tool routing, adaptive clustering, and a streamlined 13-tool core to deliver faster experience in VS Code.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Unlocking the full power of Copilot code review: Master your instructions files",
+      "date": "2025-11-14",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/unlocking-the-full-power-of-copilot-code-review-master-your-instructions-files/",
+      "summary": "Discover practical tips, examples, and best practices for writing effective instructions files. Whether you’re new or experienced, you’ll find something to level up your code reviews.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How Copilot helps build the GitHub platform",
+      "date": "2025-11-12",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-copilot-helps-build-the-github-platform/",
+      "summary": "A breakdown of how Copilot coding agent has contributed to a better, more powerful GitHub.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "GitHub Copilot CLI 101: How to use GitHub Copilot from the command line",
+      "date": "2025-11-06",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot-cli-101-how-to-use-github-copilot-from-the-command-line/",
+      "summary": "Curious about using GitHub Copilot in your terminal? Here’s our guide to GitHub Copilot CLI, including a starter kit with the best prompts for a wide range of use cases.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "GitHub Copilot tutorial: How to build, test, review, and ship code faster (with real prompts)",
+      "date": "2025-11-05",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/a-developers-guide-to-writing-debugging-reviewing-and-shipping-code-faster-with-github-copilot/",
+      "summary": "How GitHub Copilot works today—including mission control—and how to get the most out of it. Here’s what you need to know.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Measuring what matters: How offline evaluation of GitHub MCP Server works",
+      "date": "2025-10-30",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/measuring-what-matters-how-offline-evaluation-of-github-mcp-server-works/",
+      "summary": "Take a look inside our automated pipeline for rapid, rigorous evaluation for the GitHub MCP Server.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent",
+        "评测"
+      ]
+    },
+    {
+      "title": "How to find, install, and manage MCP servers with the GitHub MCP Registry",
+      "date": "2025-10-24",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/how-to-find-install-and-manage-mcp-servers-with-the-github-mcp-registry/",
+      "summary": "Learn how to bring structure and security to your AI ecosystem with the GitHub MCP Registry, the single source of truth for managing and governing MCP servers.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "The road to better completions: Building a faster, smarter GitHub Copilot with a new custom model",
+      "date": "2025-10-23",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/the-road-to-better-completions-building-a-faster-smarter-github-copilot-with-a-new-custom-model/",
+      "summary": "Find out about the latest custom models powering the completions experience in GitHub Copilot.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How to update community health files with AI",
+      "date": "2025-10-21",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-update-community-health-files-with-ai/",
+      "summary": "Have you ever thought about using AI to update community health files for your repositories? This blog shares actionable next steps for doing just that, including a starter kit with a checklist and tutorials on how to create three useful files.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Copilot: Faster, smarter, and built for how you work now",
+      "date": "2025-10-15",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/copilot-faster-smarter-and-built-for-how-you-work-now/",
+      "summary": "Discover how GitHub Copilot has evolved from a high-powered autocomplete tool to a powerful, multi-model agentic assistant.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How GitHub Copilot and AI agents are saving legacy systems",
+      "date": "2025-10-14",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-and-ai-agents-are-saving-legacy-systems/",
+      "summary": "GitHub Copilot and AI agents are making legacy COBOL systems accessible to modern developers.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "GitHub Copilot CLI: How to get started",
+      "date": "2025-10-13",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/github-copilot-cli-how-to-get-started/",
+      "summary": "Discover how to use GitHub Copilot directly in the terminal. From cloning a repository to opening a pull request, here’s how to streamline your workflow with Copilot CLI.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How to build reliable AI workflows with agentic primitives and context engineering",
+      "date": "2025-10-13",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-build-reliable-ai-workflows-with-agentic-primitives-and-context-engineering/",
+      "summary": "See how this three-part framework will turn AI into a repeatable and reliable engineering practice.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "How GitHub Copilot enabled accessibility governance process improvements in record time",
+      "date": "2025-10-07",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-we-automated-accessibility-compliance-in-five-hours-with-github-copilot/",
+      "summary": "See how we turned weekly accessibility signals into an automated, accountable remediation workflow—powered by GitHub Copilot and cross‑functional collaboration.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "The developer role is evolving. Here’s how to stay ahead.",
+      "date": "2025-10-06",
+      "url": "https://blog.github.com/ai-and-ml/the-developer-role-is-evolving-heres-how-to-stay-ahead/",
+      "summary": "AI is changing how software gets built. Explore the skills you need to keep up and stand out.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Spec-driven development: Using Markdown as a programming language when building with AI",
+      "date": "2025-09-30",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/spec-driven-development-using-markdown-as-a-programming-language-when-building-with-ai/",
+      "summary": "I coded my latest app entirely in Markdown and let GitHub Copilot compile it into Go. This resulted in cleaner specs, faster iteration, and no more context loss. ✨",
+      "source": "AI & ML",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "A step-by-step guide to modernizing Java projects with GitHub Copilot agent mode",
+      "date": "2025-09-23",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/a-step-by-step-guide-to-modernizing-java-projects-with-github-copilot-agent-mode/",
+      "summary": "Learn how to use GitHub Copilot agent mode to modernize legacy Java projects with guided upgrades, automated fixes, and cloud-ready migrations.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Gartner positions GitHub as a Leader in the 2025 Magic Quadrant for AI Code Assistants for the second year in a row",
+      "date": "2025-09-22",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/gartner-positions-github-as-a-leader-in-the-2025-magic-quadrant-for-ai-code-assistants-for-the-second-year-in-a-row/",
+      "summary": "Our commitment is to empower every developer and stay true to our north star by building an open, secure, and AI-powered platform that defines the future of software development.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "5 ways to integrate GitHub Copilot coding agent into your workflow",
+      "date": "2025-09-18",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/5-ways-to-integrate-github-copilot-coding-agent-into-your-workflow/",
+      "summary": "Already know the basics of GitHub Copilot coding agent? Here are five ways to offload chores, tackle tech debt, and keep your workflow moving fast.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Meet the GitHub MCP Registry: The fastest way to discover MCP Servers",
+      "date": "2025-09-16",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/meet-the-github-mcp-registry-the-fastest-way-to-discover-mcp-servers/",
+      "summary": "This is your new home base for discovering MCP servers. Learn how we’re working with the broader community on MCP publication and discovery.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "GitHub Copilot coding agent 101: Getting started with agentic workflows on GitHub",
+      "date": "2025-09-11",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/github-copilot-coding-agent-101-getting-started-with-agentic-workflows-on-github/",
+      "summary": "Delegate it a task, and coding agent can independently write, run, and test code. Here’s how you can make the most of it.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How to debug a web app with Playwright MCP and GitHub Copilot",
+      "date": "2025-09-05",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-debug-a-web-app-with-playwright-mcp-and-github-copilot/",
+      "summary": "Reproduce and debug web app issues with ease using the Playwright MCP server and GitHub Copilot.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Building smarter interactions with MCP elicitation: From clunky tool calls to seamless user experiences",
+      "date": "2025-09-04",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/building-smarter-interactions-with-mcp-elicitation-from-clunky-tool-calls-to-seamless-user-experiences/",
+      "summary": "Explore how MCP elicitation transforms AI tool interactions by gathering missing information upfront.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "5 tips for writing better custom instructions for Copilot",
+      "date": "2025-09-03",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/5-tips-for-writing-better-custom-instructions-for-copilot/",
+      "summary": "This guide offers five essential tips for writing effective GitHub Copilot custom instructions, covering project overview, tech stack, coding guidelines, structure, and resources, to help developers get better code suggestions.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Spec-driven development with AI: Get started with a new open source toolkit",
+      "date": "2025-09-02",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/spec-driven-development-with-ai-get-started-with-a-new-open-source-toolkit/",
+      "summary": "Developers can use their AI tool of choice for spec-driven development with this open source toolkit.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Under the hood: Exploring the AI models powering GitHub Copilot",
+      "date": "2025-08-29",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/under-the-hood-exploring-the-ai-models-powering-github-copilot/",
+      "summary": "Learn how GitHub Copilot’s evolving models and infrastructure center developer choice and power agentic workflows.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How we accelerated Secret Protection engineering with Copilot",
+      "date": "2025-08-28",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-we-accelerated-secret-protection-engineering-with-copilot/",
+      "summary": "Learn how the Secret Protection engineering team collaborated with GitHub Copilot coding agent to expand validity check coverage.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How to use GitHub Copilot on github.com: A power user’s guide",
+      "date": "2025-08-27",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-github-copilot-on-github-com-a-power-users-guide/",
+      "summary": "Explore how to use GitHub Copilot on github.com to automate tasks, assign agents, prototype ideas, and streamline your entire workflow — all without an IDE.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Building your first MCP server: How to extend AI tools with custom capabilities",
+      "date": "2025-08-22",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/building-your-first-mcp-server-how-to-extend-ai-tools-with-custom-capabilities/",
+      "summary": "Learn Model Context Protocol by building a turn-based game server that shows how to extend GitHub Copilot with custom tools, resources, and prompts.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "GPT-5 in GitHub Copilot: How I built a game in 60 seconds",
+      "date": "2025-08-14",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/gpt-5-in-github-copilot-how-i-built-a-game-in-60-seconds/",
+      "summary": "How GitHub’s new MCP server and GPT-5 are revolutionizing developer workflows — with live build examples.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "How to use GitHub Copilot to level up your code reviews and pull requests",
+      "date": "2025-08-08",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-github-copilot-to-level-up-your-code-reviews-and-pull-requests/",
+      "summary": "Discover practical ways GitHub Copilot streamlines code reviews, pull requests, and daily engineering tasks with real prompts, examples, and workflow tips from our engineering team.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Junior developers aren’t obsolete: Here’s how to thrive in the age of AI",
+      "date": "2025-08-07",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/junior-developers-arent-obsolete-heres-how-to-thrive-in-the-age-of-ai/",
+      "summary": "The role of junior developer is evolving. If you’re at this stage in your career, here’s how to keep up and stand out.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Automate your project with GitHub Models in Actions",
+      "date": "2025-08-04",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/automate-your-project-with-github-models-in-actions/",
+      "summary": "Learn how to integrate AI features with GitHub Models directly in GitHub Actions workflows.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Onboarding your AI peer programmer: Setting up GitHub Copilot coding agent for success",
+      "date": "2025-07-31",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/onboarding-your-ai-peer-programmer-setting-up-github-copilot-coding-agent-for-success/",
+      "summary": "Learn how to configure Copilot coding agent’s environment, optimize project structure, use custom instructions, and extend its capabilities with MCP servers.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "A practical guide on how to use the GitHub MCP server",
+      "date": "2025-07-30",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/a-practical-guide-on-how-to-use-the-github-mcp-server/",
+      "summary": "Upgrade from a local MCP Docker image to GitHub’s hosted server and automate pull requests, continuous integration, and security triage in minutes — no tokens required.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How to build secure and scalable remote MCP servers",
+      "date": "2025-07-25",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/how-to-build-secure-and-scalable-remote-mcp-servers/",
+      "summary": "More context can mean more attack surfaces for your projects. Be prepared for what lies ahead with this guide.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Solving the inference problem for open source AI projects with GitHub Models",
+      "date": "2025-07-23",
+      "url": "https://blog.github.com/ai-and-ml/llms/solving-the-inference-problem-for-open-source-ai-projects-with-github-models/",
+      "summary": "How using GitHub’s free inference API can make your AI-powered open source software more accessible.",
+      "source": "AI & ML",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Debugging UI with AI: GitHub Copilot agent mode meets MCP servers",
+      "date": "2025-07-22",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/debugging-ui-with-ai-github-copilot-agent-mode-meets-mcp-servers/",
+      "summary": "Explore how I use agentic tools like GitHub Copilot agent mode and the Playwright MCP server to accelerate troubleshooting and debugging of UI issues, while revisiting the importance of clear requirements.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "From chaos to clarity: Using GitHub Copilot agents to improve developer workflows",
+      "date": "2025-07-15",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/from-chaos-to-clarity-using-github-copilot-agents-to-improve-developer-workflows/",
+      "summary": "Explore how you can set Copilot coding agent up for success with custom instruction and Copilot setup steps.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Code review in the age of AI: Why developers will always own the merge button",
+      "date": "2025-07-14",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/code-review-in-the-age-of-ai-why-developers-will-always-own-the-merge-button/",
+      "summary": "When it comes to merging code, developers will always make the final decision. But we’re rethinking how tools like GitHub Copilot can help.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Beyond prompt crafting: How to be a better partner for your AI pair programmer",
+      "date": "2025-07-09",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/beyond-prompt-crafting-how-to-be-a-better-partner-for-your-ai-pair-programmer/",
+      "summary": "Ensuring quality code suggestions from Copilot goes beyond the perfect prompt. Context is key to success when working with your AI pair programmer.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "5 ways to transform your workflow using GitHub Copilot and MCP",
+      "date": "2025-07-02",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/5-ways-to-transform-your-workflow-using-github-copilot-and-mcp/",
+      "summary": "Learn how to streamline your development workflow with five different MCP use cases.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "From idea to PR: A guide to GitHub Copilot’s agentic workflows",
+      "date": "2025-07-01",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/from-idea-to-pr-a-guide-to-github-copilots-agentic-workflows/",
+      "summary": "A practical guide to GitHub Copilot’s agentic coding agent, chat modes, and remote MCP server so you turn issues into tested PRs with clear steps (and no hype).",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "GitHub Copilot Spaces: Bring the right context to every suggestion",
+      "date": "2025-06-18",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/github-copilot-spaces-bring-the-right-context-to-every-suggestion/",
+      "summary": "Learn how to build your first space in minutes and customize Copilot to match your team’s unique coding style and workflows.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "5 tips for using GitHub Copilot with issues to boost your productivity",
+      "date": "2025-06-17",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/5-tips-for-using-github-copilot-with-issues-to-boost-your-productivity/",
+      "summary": "Reduce context-switching, minimize manual work, and accelerate resolution times with these new AI-powered features.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "How the GitHub billing team uses the coding agent in GitHub Copilot to continuously burn down technical debt",
+      "date": "2025-06-12",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-the-github-billing-team-uses-the-coding-agent-in-github-copilot-to-continuously-burn-down-technical-debt/",
+      "summary": "Tech debt is a big problem that no one has time to solve. GitHub Copilot coding agent can help.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "GitHub for Beginners: Code review and refactoring with GitHub Copilot",
+      "date": "2025-06-09",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/github-for-beginners-code-review-and-refactoring-with-github-copilot/",
+      "summary": "Learn how to use GitHub Copilot to help review and polish your code.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Assigning and completing issues with coding agent in GitHub Copilot",
+      "date": "2025-06-06",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/assigning-and-completing-issues-with-coding-agent-in-github-copilot/",
+      "summary": "Have you tried the new coding agent in GitHub Copilot? Here’s how developers are using it to work more efficiently.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "GitHub for Beginners: Test-driven development (TDD) with GitHub Copilot",
+      "date": "2025-05-26",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/github-for-beginners-test-driven-development-tdd-with-github-copilot/",
+      "summary": "See how to use GitHub Copilot to engage in some test-driven development.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Agent mode 101: All about GitHub Copilot’s powerful mode",
+      "date": "2025-05-22",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/agent-mode-101-all-about-github-copilots-powerful-mode/",
+      "summary": "A full look at agent mode in GitHub Copilot, including what it can do, when to use it, and best practices.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Vibe coding: Your roadmap to becoming an AI developer",
+      "date": "2025-05-16",
+      "url": "https://blog.github.com/ai-and-ml/vibe-coding-your-roadmap-to-becoming-an-ai-developer/",
+      "summary": "Learn how to go from curious coder to AI wizard—with a little help from GitHub.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "GitHub for Beginners: Building a React App with GitHub Copilot",
+      "date": "2025-05-12",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/github-for-beginners-building-a-react-app-with-github-copilot/",
+      "summary": "Follow along and build a frontend client using React and Copilot Chat.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Real‑world video demo: Using different AI models in GitHub Copilot",
+      "date": "2025-05-10",
+      "url": "https://blog.github.com/ai-and-ml/real-world-video-demo-using-different-ai-models-in-github-copilot/",
+      "summary": "Curious about how AI models perform in real-world scenarios with GitHub Copilot? Same. We made a live video demo to find out, and wrote up our key takeaways.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Copilot ask, edit, and agent modes: What they do and when to use them",
+      "date": "2025-05-02",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/copilot-ask-edit-and-agent-modes-what-they-do-and-when-to-use-them/",
+      "summary": "An introduction to the three distinct modes of GitHub Copilot and a practical guide for integrating them effectively into your workflow.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "The AI-powered DevOps revolution: Redefining developer collaboration",
+      "date": "2025-05-01",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/the-ai-powered-devops-revolution-redefining-developer-collaboration/",
+      "summary": "Collaboration is crucial to successful software delivery. Let’s dive into how AI can help your development teams decrease their time to delivery, and foster better communication and collaboration using GitHub Copilot.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "GitHub for Beginners: Building a REST API with Copilot",
+      "date": "2025-04-28",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/github-for-beginners-building-a-rest-api-with-copilot/",
+      "summary": "See how you can use GitHub Copilot to build an API.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "A guide to deciding what AI model to use in GitHub Copilot",
+      "date": "2025-04-24",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/a-guide-to-deciding-what-ai-model-to-use-in-github-copilot/",
+      "summary": "What to look for with each model and how to test them in your workflows—with tips, tricks, and pointers.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "From prompt to production: Building a landing page with Copilot agent mode",
+      "date": "2025-04-23",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/from-prompt-to-production-building-a-landing-page-with-copilot-agent-mode/",
+      "summary": "See how I built a developer-focused landing page in under 30 minutes using GitHub Copilot agent mode and Claude 3.5 Sonnet—with just screenshots and prompts.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Which AI model should I use with GitHub Copilot?",
+      "date": "2025-04-17",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/which-ai-model-should-i-use-with-github-copilot/",
+      "summary": "Ever wondered which AI model is the best fit for your GitHub Copilot project? Here are some things to consider.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "GitHub for Beginners: Security best practices with GitHub Copilot",
+      "date": "2025-04-14",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/github-for-beginners-security-best-practices-with-github-copilot/",
+      "summary": "Learn how to leverage GitHub Copilot to make your code more secure.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "What the heck is MCP and why is everyone talking about it?",
+      "date": "2025-04-11",
+      "url": "https://blog.github.com/ai-and-ml/llms/what-the-heck-is-mcp-and-why-is-everyone-talking-about-it/",
+      "summary": "Everyone’s talking about MCP these days when it comes to large language models (LLMs)—here’s what you need to know.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "GitHub for Beginners: How to get LLMs to do what you want",
+      "date": "2025-03-31",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/github-for-beginners-how-to-get-llms-to-do-what-you-want/",
+      "summary": "Learn how to write effective prompts and troubleshoot results in this installment of our GitHub for Beginners series.",
+      "source": "AI & ML",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Mastering GitHub Copilot: When to use AI agent mode",
+      "date": "2025-03-25",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/mastering-github-copilot-when-to-use-ai-agent-mode/",
+      "summary": "Discover the differences between agent mode and Copilot Edits with GitHub Copilot—and when to use them in your workflows.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "GitHub for Beginners: Essential features of GitHub Copilot",
+      "date": "2025-03-17",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/github-for-beginners-essential-features-of-github-copilot/",
+      "summary": "Get the most out of Copilot with code completion, inline chat, slash commands, Copilot code review, and more.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Not just for developers: How product and security teams can use GitHub Copilot",
+      "date": "2025-03-05",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/not-just-for-developers-how-product-and-security-teams-can-use-github-copilot/",
+      "summary": "GitHub Copilot isn’t just for developers! Discover how product managers, security professionals, scrum masters, and more use GitHub Copilot to streamline tasks, automate workflows, and boost productivity across teams.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Finding leaked passwords with AI: How we built Copilot secret scanning",
+      "date": "2025-03-04",
+      "url": "https://blog.github.com/engineering/platform-security/finding-leaked-passwords-with-ai-how-we-built-copilot-secret-scanning/",
+      "summary": "Passwords are notoriously difficult to detect with conventional programming approaches. AI can help us find passwords better because it understands context. This blog post will explore the technical challenges we faced with building the feature and the novel and creative ways we solved them.",
+      "source": "Engineering",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "GitHub for Beginners: How to get started with GitHub Copilot",
+      "date": "2025-03-03",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/github-for-beginners-how-to-get-started-with-github-copilot/",
+      "summary": "Get started with GitHub Copilot and navigate features like Copilot Chat in this installment of the GitHub for Beginners series.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How to debug code with GitHub Copilot",
+      "date": "2025-02-21",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-debug-code-with-github-copilot/",
+      "summary": "GitHub Copilot can streamline your debugging process by troubleshooting in your IDE, analyzing pull requests, and more, helping you tackle issues faster and more robustly.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How to refactor code with GitHub Copilot",
+      "date": "2025-02-11",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-refactor-code-with-github-copilot/",
+      "summary": "Discover how to use GitHub Copilot to refactor your code and see samples of it in action.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Open source AI is already finding its way into production",
+      "date": "2025-01-28",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/open-source-ai-is-already-finding-its-way-into-production/",
+      "summary": "Open source AI models are in widespread use, enabling developers around the world to build custom AI solutions and host them where they choose.",
+      "source": "AI & ML",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Modernizing legacy code with GitHub Copilot: Tips and examples",
+      "date": "2025-01-22",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/modernizing-legacy-code-with-github-copilot-tips-and-examples/",
+      "summary": "Learn how to modernize legacy code with GitHub Copilot with real-world examples.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How we evaluate AI models and LLMs for GitHub Copilot",
+      "date": "2025-01-17",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/how-we-evaluate-models-for-github-copilot/",
+      "summary": "We share some of the GitHub Copilot team’s experience evaluating AI models, with a focus on our offline evaluations—the tests we run before making any change to our production environment.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent",
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Documenting and explaining legacy code with GitHub Copilot: Tips and examples",
+      "date": "2025-01-15",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/documenting-and-explaining-legacy-code-with-github-copilot-tips-and-examples/",
+      "summary": "Learn how to document and explain legacy code with GitHub Copilot with real-world examples.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How to use GitHub Copilot: What it can do and real-world examples",
+      "date": "2025-01-08",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/what-can-github-copilot-do-examples/",
+      "summary": "How Copilot can generate unit tests, refactor code, create documentation, perform multi-file edits, and much more.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "So many tokens, so little time: Introducing a faster, more flexible byte-pair tokenizer",
+      "date": "2024-12-12",
+      "url": "https://blog.github.com/ai-and-ml/llms/so-many-tokens-so-little-time-introducing-a-faster-more-flexible-byte-pair-tokenizer/",
+      "summary": "We released a new open source byte-pair tokenizer that is faster and more flexible than popular alternatives.",
+      "source": "AI & ML",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How to generate unit tests with GitHub Copilot: Tips and examples",
+      "date": "2024-12-05",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-generate-unit-tests-with-github-copilot-tips-and-examples/",
+      "summary": "Learn how to generate unit tests with GitHub Copilot and get specific examples, a tutorial, and best practices.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How developers spend the time they save thanks to AI coding tools",
+      "date": "2024-11-14",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/how-developers-spend-the-time-they-save-thanks-to-ai-coding-tools/",
+      "summary": "Developers tell us how GitHub Copilot and other AI coding tools are transforming their work and changing how they spend their days.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "5 tips and tricks when using GitHub Copilot Workspace",
+      "date": "2024-10-09",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/5-tips-and-tricks-when-using-github-copilot-workspace/",
+      "summary": "GitHub Next launched the technical preview for GitHub Copilot Workspace in April 2024. Since then, we’ve been listening to the community, learning, and have some tips to share on how to get the most out of it!",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How students teamed up to decode 2,000-year-old texts using AI",
+      "date": "2024-10-03",
+      "url": "https://blog.github.com/ai-and-ml/machine-learning/how-students-teamed-up-to-decode-2000-year-old-texts-using-ai/",
+      "summary": "Students used GitHub Copilot to decode ancient texts buried in Mount Vesuvius, achieving a groundbreaking historical breakthrough. This is their journey, the technology behind it, and the power of collaboration.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "What are AI agents and why do they matter?",
+      "date": "2024-08-13",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/what-are-ai-agents-and-why-do-they-matter/",
+      "summary": "Learn how AI agents and agentic AI systems use generative AI models and large language models to autonomously perform tasks on behalf of end users.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "What’s new with GitHub Copilot: July 2024",
+      "date": "2024-07-31",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/whats-new-with-github-copilot-july-2024/",
+      "summary": "To enhance your coding experience, AI tools should excel at saving you time with repetitive, administrative tasks, while providing accurate solutions to assist developers. Today, we’re spotlighting three updates designed to increase efficiency and boost developer creativity.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How GitHub harnesses AI to transform customer feedback into action",
+      "date": "2024-07-30",
+      "url": "https://blog.github.com/ai-and-ml/machine-learning/how-github-harnesses-ai-to-transform-customer-feedback-into-action/",
+      "summary": "Learn how we’re experimenting with open source AI models to systematically incorporate customer feedback to supercharge our product roadmaps.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Unlocking the power of unstructured data with RAG",
+      "date": "2024-06-13",
+      "url": "https://blog.github.com/ai-and-ml/llms/unlocking-the-power-of-unstructured-data-with-rag/",
+      "summary": "Unstructured data holds valuable information about codebases, organizational best practices, and customer feedback. Here are some ways you can leverage it with RAG, or retrieval-augmented generation.",
+      "source": "AI & ML",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "How AI enhances static application security testing (SAST)",
+      "date": "2024-05-09",
+      "url": "https://blog.github.com/ai-and-ml/llms/how-ai-enhances-static-application-security-testing-sast/",
+      "summary": "Here’s how SAST tools combine generative AI with code scanning to help you deliver features faster and keep vulnerabilities out of code.",
+      "source": "AI & ML",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "What is retrieval-augmented generation, and what does it do for generative AI?",
+      "date": "2024-04-04",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/what-is-retrieval-augmented-generation-and-what-does-it-do-for-generative-ai/",
+      "summary": "Here’s how retrieval-augmented generation, or RAG, uses a variety of data sources to keep AI models fresh with up-to-date information and organizational knowledge.",
+      "source": "AI & ML",
+      "topics": [
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Customizing and fine-tuning LLMs: What you need to know",
+      "date": "2024-02-28",
+      "url": "https://blog.github.com/ai-and-ml/llms/customizing-and-fine-tuning-llms-what-you-need-to-know/",
+      "summary": "Learn how your organization can customize its LLM-based solution through retrieval augmented generation and fine-tuning.",
+      "source": "AI & ML",
+      "topics": [
+        "后训练与 RL",
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How AI code generation works",
+      "date": "2024-02-22",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/how-ai-code-generation-works/",
+      "summary": "Explore the capabilities and benefits of AI code generation, and how it can improve the developer experience for your enterprise.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Fixing security vulnerabilities with AI",
+      "date": "2024-02-14",
+      "url": "https://blog.github.com/engineering/platform-security/fixing-security-vulnerabilities-with-ai/",
+      "summary": "A peek under the hood of GitHub Advanced Security code scanning autofix.",
+      "source": "Engineering",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "How we’re experimenting with LLMs to evolve GitHub Copilot",
+      "date": "2023-12-06",
+      "url": "https://blog.github.com/ai-and-ml/llms/how-were-experimenting-with-llms-to-evolve-github-copilot/",
+      "summary": "Learn how we’re experimenting with generative AI models to extend GitHub Copilot across the developer lifecycle.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The architecture of today’s LLM applications",
+      "date": "2023-10-30",
+      "url": "https://blog.github.com/ai-and-ml/llms/the-architecture-of-todays-llm-applications/",
+      "summary": "Here’s everything you need to know to build your first LLM app and problem spaces you can start exploring today.",
+      "source": "AI & ML",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Demystifying LLMs: How they can do things they weren’t trained to do",
+      "date": "2023-10-27",
+      "url": "https://blog.github.com/ai-and-ml/llms/demystifying-llms-how-they-can-do-things-they-werent-trained-to-do/",
+      "summary": "Explore how LLMs generate text, why they sometimes hallucinate information, and the ethical implications surrounding their incredible capabilities.",
+      "source": "AI & ML",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "A developer’s guide to open source LLMs and generative AI",
+      "date": "2023-10-05",
+      "url": "https://blog.github.com/ai-and-ml/llms/a-developers-guide-to-open-source-llms-and-generative-ai/",
+      "summary": "Open source generative AI projects are a great way to build new AI-powered features and apps.",
+      "source": "AI & ML",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How to build an enterprise LLM application: Lessons from GitHub Copilot",
+      "date": "2023-09-06",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-build-an-enterprise-llm-application-lessons-from-github-copilot/",
+      "summary": "The team behind GitHub Copilot shares its lessons for building an LLM app that delivers value to both individuals and enterprise users at scale.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "A guide to designing and shipping AI developer tools",
+      "date": "2023-08-08",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/a-guide-to-designing-and-shipping-ai-developer-tools/",
+      "summary": "GitHub’s design experts share 10 tips and lessons for designing magical user experiences for AI applications and AI coding tools.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "A developer’s guide to prompt engineering and LLMs",
+      "date": "2023-07-17",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/prompt-engineering-guide-generative-ai-llms/",
+      "summary": "Prompt engineering is the art of communicating with a generative AI model. In this article, we’ll cover how we approach prompt engineering at GitHub, and how you can use it to build your own LLM-based application.",
+      "source": "AI & ML",
+      "topics": [
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How GitHub Copilot is getting better at understanding your code",
+      "date": "2023-05-17",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-is-getting-better-at-understanding-your-code/",
+      "summary": "With a new Fill-in-the-Middle paradigm, GitHub engineers improved the way GitHub Copilot contextualizes your code. By continuing to develop and test advanced retrieval algorithms, they’re working on making our AI tool even more advanced.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Inside GitHub: Working with the LLMs behind GitHub Copilot",
+      "date": "2023-05-17",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/inside-github-working-with-the-llms-behind-github-copilot/",
+      "summary": "Developers behind GitHub Copilot discuss what it was like to work with OpenAI’s large language model and how it informed the development of Copilot as we know it today.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How companies are boosting productivity with generative AI",
+      "date": "2023-05-09",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/how-companies-are-boosting-productivity-with-generative-ai/",
+      "summary": "Explore how generative AI coding tools are changing the way developers and companies build software.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How generative AI is changing the way developers work",
+      "date": "2023-04-14",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/how-generative-ai-is-changing-the-way-developers-work/",
+      "summary": "Rapid advancements in generative AI coding tools like GitHub Copilot are accelerating the next wave of software development. Here’s what you need to know.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "What developers need to know about generative AI",
+      "date": "2023-04-07",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/what-developers-need-to-know-about-generative-ai/",
+      "summary": "Generative AI has been dominating the news lately—but what exactly is it? Here’s what you need to know, and what it means for developers.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Responsible AI pair programming with GitHub Copilot",
+      "date": "2023-02-22",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/responsible-ai-pair-programming-with-github-copilot/",
+      "summary": "GitHub Copilot boosts developer productivity, but using it responsibly still requires good developer and DevSecOps practices.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent",
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "GitHub Copilot now has a better AI model and new capabilities",
+      "date": "2023-02-14",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/github-copilot-now-has-a-better-ai-model-and-new-capabilities/",
+      "summary": "We’re launching new improvements to GitHub Copilot to make it more powerful and more responsive for developers.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Preview: referencing public code in GitHub Copilot",
+      "date": "2022-11-01",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/preview-referencing-public-code-in-github-copilot/",
+      "summary": "We will begin to introduce several new capabilities to GitHub Copilot in 2023 to continue delivering responsible innovation and true happiness at the keyboard.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "GitHub Copilot research recitation",
+      "date": "2021-06-30",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/github-copilot-research-recitation/",
+      "summary": "GitHub Copilot: Parrot or Crow? A first look at rote learning in GitHub Copilot suggestions.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How MLOps can drive governance for machine learning: A conversation with Algorithmia",
+      "date": "2021-03-11",
+      "url": "https://blog.github.com/ai-and-ml/machine-learning/mlops-governance-for-machine-learning-algorithmia/",
+      "summary": "This post features a guest interview with Diego M. Oppenheimer, CEO at Algorithmia",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Using GitHub Actions for MLOps & Data Science",
+      "date": "2020-06-17",
+      "url": "https://blog.github.com/ai-and-ml/machine-learning/using-github-actions-for-mlops-data-science/",
+      "summary": "Machine Learning Operations (or MLOps) enables Data Scientists to work in a more collaborative fashion, by providing testing, lineage, versioning, and historical information in an automated way. Beca…",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "C# or Java? TypeScript or JavaScript? Machine learning based classification of programming languages",
+      "date": "2019-07-02",
+      "url": "https://blog.github.com/ai-and-ml/machine-learning/c-or-java-typescript-or-javascript-machine-learning-based-classification-of-programming-languages/",
+      "summary": "To make language detection more robust and maintainable in the long run, we developed a machine learning classifier named OctoLingua based on an Artificial Neural Network (ANN) architecture which can handle language predictions in tricky scenarios.",
+      "source": "AI & ML",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Towards Natural Language Semantic Code Search",
+      "date": "2018-09-18",
+      "url": "https://blog.github.com/ai-and-ml/machine-learning/towards-natural-language-semantic-code-search/",
+      "summary": "Our machine learning scientists have been researching ways to enable the semantic search of code.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    }
+  ]
+}

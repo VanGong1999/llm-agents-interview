@@ -1,0 +1,208 @@
+{
+  "id": "qdrant",
+  "fetchedAt": "2026-12-10",
+  "posts": [
+    {
+      "title": "Embedding at the Speed of Light",
+      "date": "2026-11-04",
+      "url": "https://qdrant.tech/articles/embedding-at-the-speed-of-light/",
+      "summary": "How static embedding models turn tokenization into the only bottleneck, how we embedded 32.9M passages in 35 minutes on a laptop CPU with FastEmbed, and what you give up in recall.",
+      "source": "技术文章",
+      "topics": [
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Embeddings & Machine Learning",
+      "date": "2026-11-04",
+      "url": "https://qdrant.tech/articles/embedding-research/",
+      "summary": "Explore embedding models, sparse retrieval, late interaction, and metric learning.",
+      "source": "技术文章",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "miniCOIL EN-ES: Sparse Neural Retrieval Across the Language Barrier",
+      "date": "2026-10-08",
+      "url": "https://qdrant.tech/articles/minicoil-en-es/",
+      "summary": "miniCOIL goes bilingual: concept-based exact matching for English and Spanish, research preview.",
+      "source": "技术文章",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Why Hyperbolic Embeddings Matter for Hierarchical Data",
+      "date": "2026-09-08",
+      "url": "https://qdrant.tech/articles/hyperbolic-embeddings-qdrant/",
+      "summary": "What hyperbolic embeddings buy you on hierarchical data, where they break, and how to search them in Qdrant today.",
+      "source": "技术文章",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Is RAG Dead? Why Long Context Windows Don't Replace RAG",
+      "date": "2026-08-04",
+      "url": "https://qdrant.tech/articles/rag-is-dead/",
+      "summary": "Is RAG dead? Compare long context windows and retrieval with sourced measurements of quality, cost, and latency, and learn when each approach fits.",
+      "source": "技术文章",
+      "topics": [
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "RAG & Agents",
+      "date": "2026-08-04",
+      "url": "https://qdrant.tech/articles/rag-and-agents/",
+      "summary": "Understand retrieval in language-model applications and agent systems.",
+      "source": "技术文章",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Predicting Weak Retrieval Without an LLM",
+      "date": "2026-06-24",
+      "url": "https://qdrant.tech/articles/predicting-weak-retrieval/",
+      "summary": "Detect weak retrieval with cheap signals from the result, no extra model call. Which one predicts failure depends on your corpus, so test it on your data.",
+      "source": "技术文章",
+      "topics": [
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "TurboQuant in Qdrant",
+      "date": "2026-05-13",
+      "url": "https://qdrant.tech/articles/turboquant-quantization/",
+      "summary": "TurboQuant — a new rotation-based vector quantization algorithm from Google Research — now ships in Qdrant 1.18, with extensions that make it work on real embeddings.",
+      "source": "技术文章",
+      "topics": [
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "MUVERA: Making Multivectors More Performant",
+      "date": "2025-09-05",
+      "url": "https://qdrant.tech/articles/muvera-embeddings/",
+      "summary": "Multi-vector representations are superior to single-vector embeddings in many benchmarks. MUVERA embeddings aim to solve the problem of slow multi-vector search by creating a single-vector representation that approximates the multi-vector representation. This single vector can be used for fast initial retrieval using…",
+      "source": "技术文章",
+      "topics": [
+        "评测",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "miniCOIL: on the Road to Usable Sparse Neural Retrieval",
+      "date": "2025-05-13",
+      "url": "https://qdrant.tech/articles/minicoil/",
+      "summary": "Introducing miniCOIL, a lightweight sparse neural retriever capable of generalization.",
+      "source": "技术文章",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Relevance Feedback in Information Retrieval",
+      "date": "2025-03-27",
+      "url": "https://qdrant.tech/articles/search-feedback-loop/",
+      "summary": "Relevance feedback: from ancient history to LLMs. Why relevance feedback techniques are good on paper but not popular in neural search, and what we can do about it.",
+      "source": "技术文章",
+      "topics": [
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Vector Search Fundamentals",
+      "date": "2025-02-17",
+      "url": "https://qdrant.tech/articles/vector-search-fundamentals/",
+      "summary": "Understand vector search concepts, embeddings, and the trade-offs behind retrieval systems.",
+      "source": "技术文章",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "What is Agentic RAG? Building Agents with Qdrant",
+      "date": "2024-11-22",
+      "url": "https://qdrant.tech/articles/agentic-rag/",
+      "summary": "Agents are a new paradigm in AI, and they are changing how we build RAG systems. Learn how to build agents with Qdrant and which framework to choose.",
+      "source": "技术文章",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Modern Sparse Neural Retrieval: From DeepCT to SPLADE++",
+      "date": "2024-10-23",
+      "url": "https://qdrant.tech/articles/modern-sparse-neural-retrieval/",
+      "summary": "A comprehensive guide to modern sparse neural retrievers: COIL, TILDEv2, SPLADE, and more. Find out how they work and when to choose them.",
+      "source": "技术文章",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "What is a Vector Database?",
+      "date": "2024-10-09",
+      "url": "https://qdrant.tech/articles/what-is-a-vector-database/",
+      "summary": "Discover how vector databases power semantic search by understanding the meaning behind your data. This guide breaks down how they work and why they've become the backbone of modern AI search.",
+      "source": "技术文章",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Late Interaction Retrieval with Dense Token Embeddings",
+      "date": "2024-08-14",
+      "url": "https://qdrant.tech/articles/late-interaction-models/",
+      "summary": "We recently discovered that embedding models can become late interaction models & can perform surprisingly well in some scenarios. See what we learned here.",
+      "source": "技术文章",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "BM42: Attention-Based Sparse Embeddings for Hybrid Search",
+      "date": "2024-07-01",
+      "url": "https://qdrant.tech/articles/bm42/",
+      "summary": "Introducing BM42 - a new sparse embedding approach, which combines the benefits of exact keyword search with the intelligence of transformers.",
+      "source": "技术文章",
+      "topics": [
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Understanding Retrieval-Augmented Generation (RAG)",
+      "date": "2024-03-19",
+      "url": "https://qdrant.tech/articles/what-is-rag-in-ai/",
+      "summary": "Explore how RAG enables LLMs to retrieve and utilize relevant external data when generating responses, rather than being limited to their original training data alone.",
+      "source": "技术文章",
+      "topics": [
+        "预训练与数据",
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Vector Embeddings Explained: How They Work in ML & Search",
+      "date": "2024-02-06",
+      "url": "https://qdrant.tech/articles/what-are-embeddings/",
+      "summary": "Discover the power of vector embeddings. Learn how to harness the potential of numerical machine learning representations to create a neural search service.",
+      "source": "技术文章",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "id": "deepseek",
+  "fetchedAt": "2026-12-10",
+  "posts": [
+    {
+      "title": "The full DeepSeek App experience, now via API",
+      "date": "2026-11-13",
+      "url": "https://api-docs.deepseek.com/news/news261113/",
+      "summary": "Search, files, links, safety, and voice. The capabilities behind the DeepSeek App are now available through the DeepSeek API.",
+      "source": "官方技术公告",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "DeepSeek-V4.1-Flash-1017: Wish-Driven Programming Made Real",
+      "date": "2026-10-31",
+      "url": "https://api-docs.deepseek.com/news/news261017/",
+      "summary": "🚀 DeepSeek-V4.1-Flash-1017 is here!",
+      "source": "官方技术公告",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "DeepSeek-V4.1-Flash: Smarter, Faster, More Efficient",
+      "date": "2026-09-14",
+      "url": "https://api-docs.deepseek.com/news/news260910/",
+      "summary": "🚀 Introducing DeepSeek-V4.1-Flash: smarter, faster, more efficient.",
+      "source": "官方技术公告",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "DeepSeek-V4-Flash-Vision-Exp Release: Multimodal API Now Live",
+      "date": "2026-08-21",
+      "url": "https://api-docs.deepseek.com/news/news260821/",
+      "summary": "DeepSeek-V4-Flash-Vision-Exp is now live on the DeepSeek API Platform! 🚀",
+      "source": "官方技术公告",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "DeepSeek-V4-Pro GA Release",
+      "date": "2026-08-16",
+      "url": "https://api-docs.deepseek.com/news/news260813/",
+      "summary": "We’re launching DeepSeek-V4-Pro today! 🚀",
+      "source": "官方技术公告",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "DeepSeek V4 Preview Release",
+      "date": "2026-07-24",
+      "url": "https://api-docs.deepseek.com/news/news260424/",
+      "summary": "🚀 DeepSeek-V4 Preview is officially live & open-sourced! Welcome to the era of cost-effective 1M context length.",
+      "source": "官方技术公告",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "DeepSeek-V3.2 Release",
+      "date": "2025-12-15",
+      "url": "https://api-docs.deepseek.com/news/news251201/",
+      "summary": "🚀 Launching DeepSeek-V3.2 & DeepSeek-V3.2-Speciale — Reasoning-first models built for agents!",
+      "source": "官方技术公告",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Introducing DeepSeek-V3.2-Exp",
+      "date": "2025-10-15",
+      "url": "https://api-docs.deepseek.com/news/news250929/",
+      "summary": "🚀 Introducing DeepSeek-V3.2-Exp — our latest experimental model!",
+      "source": "官方技术公告",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "DeepSeek-V3.1-Terminus",
+      "date": "2025-09-22",
+      "url": "https://api-docs.deepseek.com/news/news250922/",
+      "summary": "🚀 DeepSeek-V3.1 → DeepSeek-V3.1-Terminus",
+      "source": "官方技术公告",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "DeepSeek-V3.1 Release",
+      "date": "2025-09-05",
+      "url": "https://api-docs.deepseek.com/news/news250821/",
+      "summary": "Introducing DeepSeek-V3.1: our first step toward the agent era! 🚀",
+      "source": "官方技术公告",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "DeepSeek-R1-0528 Release",
+      "date": "2025-05-28",
+      "url": "https://api-docs.deepseek.com/news/news250528/",
+      "summary": "🚀 DeepSeek-R1-0528 is here!",
+      "source": "官方技术公告",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "DeepSeek-V3-0324 Release",
+      "date": "2025-03-25",
+      "url": "https://api-docs.deepseek.com/news/news250325/",
+      "summary": "* 🔹 Major boost in reasoning performance",
+      "source": "官方技术公告",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "DeepSeek-R1 Release",
+      "date": "2025-01-20",
+      "url": "https://api-docs.deepseek.com/news/news250120/",
+      "summary": "* ⚡ Performance on par with OpenAI-o1",
+      "source": "官方技术公告",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introducing DeepSeek App",
+      "date": "2025-01-15",
+      "url": "https://api-docs.deepseek.com/news/news250115/",
+      "summary": "* 💡 Powered by world-class DeepSeek-V3",
+      "source": "官方技术公告",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "🚀 Introducing DeepSeek-V3",
+      "date": "2024-12-26",
+      "url": "https://api-docs.deepseek.com/news/news1226/",
+      "summary": "Biggest leap forward yet",
+      "source": "官方技术公告",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "🚀 DeepSeek V2.5: The Grand Finale 🎉",
+      "date": "2024-12-10",
+      "url": "https://api-docs.deepseek.com/news/news1210/",
+      "summary": "🌐 Internet Search is now live on the web! Visit https://chat.deepseek.com/ and toggle “Internet Search” for real-time answers. 🕒",
+      "source": "官方技术公告",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "🚀 DeepSeek-R1-Lite-Preview is now live: unleashing supercharged reasoning power!",
+      "date": "2024-11-20",
+      "url": "https://api-docs.deepseek.com/news/news1120/",
+      "summary": "🔍 o1-preview-level performance on AIME & MATH benchmarks.",
+      "source": "官方技术公告",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "DeepSeek-V2.5: A New Open-Source Model Combining General and Coding Capabilities",
+      "date": "2024-09-05",
+      "url": "https://api-docs.deepseek.com/news/news0905/",
+      "summary": "We’ve officially launched DeepSeek-V2.5 – a powerful combination of DeepSeek-V2-0628 and DeepSeek-Coder-V2-0724! This new version not only retains the general conversational capabilities of the Chat model and the robust code processing power of the Coder model but also better aligns with human preferences.…",
+      "source": "官方技术公告",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "DeepSeek API introduces Context Caching on Disk, cutting prices by an order of magnitude",
+      "date": "2024-08-02",
+      "url": "https://api-docs.deepseek.com/news/news0802/",
+      "summary": "In large language model API usage, a significant portion of user inputs tends to be repetitive. For instance, user prompts often include repeated references, and in multi-turn conversations, previous content is frequently re-entered.",
+      "source": "官方技术公告",
+      "topics": [
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "DeepSeek API Upgrade",
+      "date": "2024-07-25",
+      "url": "https://api-docs.deepseek.com/news/news0725/",
+      "summary": "Now Supporting Chat Prefix Completion, FIM, Function Calling and JSON Output",
+      "source": "官方技术公告",
+      "topics": [
+        "Agent"
+      ]
+    }
+  ]
+}

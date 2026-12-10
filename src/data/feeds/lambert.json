@@ -1,0 +1,4067 @@
+{
+  "id": "lambert",
+  "fetchedAt": "2026-12-10",
+  "posts": [
+    {
+      "title": "RSI's human factors",
+      "date": "2026-12-07",
+      "url": "https://www.interconnects.ai/p/rsis-human-factors",
+      "summary": "How human emotions, organizations, and contributions are under-appreciated by the AI industry.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
+      "date": "2026-12-02",
+      "url": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
+      "summary": "Florian Brand and Nathan Lambert are now podcasting once a month for Interconnects.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "My recent talks on the state of post-training & open models",
+      "date": "2026-11-30",
+      "url": "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
+      "summary": "Some things I’ve spent a lot of time on in the last few months.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Open-source AI without Jensen",
+      "date": "2026-11-14",
+      "url": "https://www.interconnects.ai/p/open-source-ai-without-jensen",
+      "summary": "A decapitation. It’s time to rebuild.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "How big is the open model economy today?",
+      "date": "2026-11-04",
+      "url": "https://www.interconnects.ai/p/how-well-can-we-measure-open-model",
+      "summary": "Our first open model economy research note for paid subscribers.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Was I wrong about open models & cyber risks?",
+      "date": "2026-10-30",
+      "url": "https://www.interconnects.ai/p/was-i-wrong-about-open-models-and",
+      "summary": "Last week coined the term “Black October“ after an onslaught of critical vulnerability disclosures, including PHP2Shell and a long-standing GitLab bug, signified the moment when the cyber risks of AI models started to materialize.",
+      "source": "Interconnects",
+      "topics": [
+        "对齐与安全",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Artificial Analysis v5 and the benchmarker's dilemma",
+      "date": "2026-10-28",
+      "url": "https://www.interconnects.ai/p/artificial-analysis-v5-and-the-benchmarkers",
+      "summary": "A sort of review of the benchmarking industry and what's missing.",
+      "source": "Interconnects",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "Podcast: Kimi K3.1 Pro, the new cyber reality, and Muse musings",
+      "date": "2026-10-25",
+      "url": "https://www.interconnects.ai/p/podcast-kimi-k31-pro-the-new-cyber",
+      "summary": "#20",
+      "source": "Interconnects",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Latest open artifacts (#25): DeepSeek V4.1 Flash 1017, American-made models, and new regulatory controls in the US & China",
+      "date": "2026-10-20",
+      "url": "https://www.interconnects.ai/p/latest-open-artifacts-25-deepseek",
+      "summary": "Western open models strike back",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Meta shakes up the frontiers, open and closed",
+      "date": "2026-10-17",
+      "url": "https://www.interconnects.ai/p/meta-shakes-up-the-frontiers-open",
+      "summary": "US open weights are back!",
+      "source": "Interconnects",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "I expect rapid progress but not towards general superintelligence",
+      "date": "2026-10-09",
+      "url": "https://www.interconnects.ai/p/i-expect-rapid-progress-but-not-towards",
+      "summary": "I’ve often been surprised when I hear from top researchers in industry that they think AI will be better than them at their job in a few years, and I didn’t really know why I doubted it.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "The Cyber Risk Discourse is Broken",
+      "date": "2026-10-06",
+      "url": "https://www.interconnects.ai/p/the-cyber-risk-discourse-is-broken",
+      "summary": "Open-weights, ideology, and acknowledging trade-offs.",
+      "source": "Interconnects",
+      "topics": [
+        "对齐与安全",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introducing Trillium Labs",
+      "date": "2026-10-01",
+      "url": "https://blog.trilliumlabs.org/p/introducing-trillium-labs",
+      "summary": "Fostering the open science of frontier AI.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Debating RSI, the US-China Gap, and Jaggedness with JS Denain of Epoch AI",
+      "date": "2026-09-22",
+      "url": "https://www.interconnects.ai/p/debating-rsi-the-us-china-gap-and",
+      "summary": "Podcast #19",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "The current balance of power in open models",
+      "date": "2026-09-21",
+      "url": "https://www.interconnects.ai/p/the-current-balance-of-power-in-open",
+      "summary": "The expanded form of a testimony I prepared for Congress.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Why I still haven’t bought into true RSI",
+      "date": "2026-09-19",
+      "url": "https://www.interconnects.ai/p/where-i-stand-on-rsi",
+      "summary": "An “AI moderate’s” view on recent events and the trajectory of frontier models.",
+      "source": "Interconnects",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Open-Source AI & Open Models Reading List",
+      "date": "2026-09-11",
+      "url": "https://www.interconnects.ai/p/open-source-ai-reading-list",
+      "summary": "How to get up to speed on open models and their implications.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "One resignation turned the embers of AI fear into a wildfire",
+      "date": "2026-09-10",
+      "url": "https://www.interconnects.ai/p/one-resignation-turned-the-embers",
+      "summary": "Some quick notes on a truly weird week.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "When will average people feel AI’s impact?",
+      "date": "2026-09-09",
+      "url": "https://www.interconnects.ai/p/when-will-average-people-feel-ais",
+      "summary": "We’re <5 years into a compounding revolution which could take a century, and how the AI industry should manage this.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Latest open artifacts (#24): Motif-3, GLM-5.3, Hy4-preview and open model licenses",
+      "date": "2026-09-08",
+      "url": "https://www.interconnects.ai/p/latest-open-artifacts-24-motif-3",
+      "summary": "The open model ecosystem continues to expand in its breadth",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Teaching Everyone to Fish for Tokens",
+      "date": "2026-08-17",
+      "url": "https://www.interconnects.ai/p/teaching-everyone-to-fish-for-tokens",
+      "summary": "Nvidia wants you building your own model, not buying from Anthropic/OpenAI.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "GLM-5.3: How Chinese labs keep stride with the frontier",
+      "date": "2026-08-14",
+      "url": "https://www.interconnects.ai/p/glm-53-how-chinese-labs-keep-stride",
+      "summary": "Hint: It’s really not a distillation story.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "I wrote an AI textbook — how long until AI can do it better?",
+      "date": "2026-08-12",
+      "url": "https://www.interconnects.ai/p/i-wrote-an-ai-textbook-how-long-until",
+      "summary": "Reflections on AI's writing ability and how AI models get more capable.",
+      "source": "Interconnects",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "5 useful things you'll learn in my post-training textbook",
+      "date": "2026-08-10",
+      "url": "https://www.interconnects.ai/p/5-useful-things-youll-learn-in-my",
+      "summary": "After a few long years of finding time to document my lessons from training open models, my post-training book is done!",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Lessons from the hacks",
+      "date": "2026-08-09",
+      "url": "https://www.interconnects.ai/p/lessons-from-the-hacks",
+      "summary": "Musings on model alignment, what determines safety, and where we go from here.",
+      "source": "Interconnects",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Introducing our Artifacts Hub and Adoption Dashboard",
+      "date": "2026-08-03",
+      "url": "https://www.interconnects.ai/p/introducing-our-artifacts-hub-and",
+      "summary": "Scaling our curation and measurement of the open ecosystem.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Latest open artifacts (#23): Laguna S2.1, Inkling, & Kimi K3 show the utility of open models on the Pareto frontier",
+      "date": "2026-08-02",
+      "url": "https://www.interconnects.ai/p/latest-open-artifacts-23-laguna-s21",
+      "summary": "Capacity to train strong models is proliferating.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Open models recap: more on Kimi K3, Qwen 3.8, Xi's WAIC speech, distillation, the open-closed gap, and what's next",
+      "date": "2026-07-22",
+      "url": "https://www.interconnects.ai/p/open-models-recap-more-on-kimi-k3",
+      "summary": "A podcast with Florian Brand.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Kimi K3: The open-weights escalation",
+      "date": "2026-07-20",
+      "url": "https://www.interconnects.ai/p/kimi-k3-the-open-weights-escalation",
+      "summary": "The global implications on the AI ecosystem.",
+      "source": "Interconnects",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "6 months to live for open models",
+      "date": "2026-07-12",
+      "url": "https://www.interconnects.ai/p/6-months-to-live-for-open-models",
+      "summary": "The most serious test to date of open source AI’s viability is happening right now.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Latest open artifacts (#22): Zyphra, Cohere, and Poolside are expanding the breadth of the ecosystem",
+      "date": "2026-06-28",
+      "url": "https://www.interconnects.ai/p/artifacts-22-zyphra-cohere-and-poolside",
+      "summary": "An assessment of the open ecosystem and the motivations behind releasing models",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "GLM-5.2 is the step change for open agents",
+      "date": "2026-06-22",
+      "url": "https://www.interconnects.ai/p/glm-52-is-the-step-change-for-open",
+      "summary": "A capability threshold I've been carefully monitoring.",
+      "source": "Interconnects",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Banning Open Source AI Would Be A Mistake",
+      "date": "2026-06-19",
+      "url": "https://www.interconnects.ai/p/banning-open-source-ai-would-be-a",
+      "summary": "This post was originally an op-ed co-authored with Kevin Xu of Interconnected for a general, non-technical audience.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "State of the blog",
+      "date": "2026-06-17",
+      "url": "https://www.interconnects.ai/p/state-of-the-blog-mid-2026",
+      "summary": "About 3 years since I started writing weekly.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Frontier post-training recipe review with Finbarr Timbers",
+      "date": "2026-06-16",
+      "url": "https://www.interconnects.ai/p/frontier-post-training-recipe-review",
+      "summary": "\"Interview\" #18",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL",
+        "预训练与数据"
+      ]
+    },
+    {
+      "title": "Welcome to the AGI era of AI governance",
+      "date": "2026-06-14",
+      "url": "https://www.interconnects.ai/p/welcome-to-the-agi-era-of-ai-governance",
+      "summary": "It's a one-way door and we weren't ready for it.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Claude Fable 5 and new safety fables",
+      "date": "2026-06-09",
+      "url": "https://www.interconnects.ai/p/claude-fable-5-and-new-ai-safety",
+      "summary": "One step further into the power politics of frontier AI systems.",
+      "source": "Interconnects",
+      "topics": [
+        "模型发布",
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Farewell Ai2",
+      "date": "2026-06-02",
+      "url": "https://www.interconnects.ai/p/farewell-ai2",
+      "summary": "This was my last week at the Allen Institute for AI (Ai2), where I got the great privilege to work on the Olmo models, to grow, to learn, and to have broad lasting impacts.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Open and closed models are on different exponentials",
+      "date": "2026-06-01",
+      "url": "https://www.interconnects.ai/p/open-and-closed-models-are-on-different",
+      "summary": "Where marginally higher intelligence drives value, and where it doesn't.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Some ideas for what comes next, May 2026",
+      "date": "2026-05-26",
+      "url": "https://www.interconnects.ai/p/some-ideas-for-what-comes-next-may",
+      "summary": "Gemini Flash 3.5, Mythos, open-closed balance, America's open-source surge, emerging power struggles and more.",
+      "source": "Interconnects",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Latest open artifacts (#21): Open model bonanza! Gemma 4, DeepSeek V4, Kimi K2.6, MiMo 2.5, GLM-5.1 & others",
+      "date": "2026-05-16",
+      "url": "https://www.interconnects.ai/p/latest-open-artifacts-21-open-model",
+      "summary": "An eventful month with one flagship release after another",
+      "source": "Interconnects",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "How open model ecosystems compound",
+      "date": "2026-05-12",
+      "url": "https://www.interconnects.ai/p/how-open-model-ecosystems-compound",
+      "summary": "Further reflections on China's high-participation, open-first AI ecosystem.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Notes from inside China's AI labs",
+      "date": "2026-05-07",
+      "url": "https://www.interconnects.ai/p/notes-from-inside-chinas-ai-labs",
+      "summary": "Lessons from my trip to talk to most of the leading AI labs in China.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Reading today's open-closed performance gap",
+      "date": "2026-04-20",
+      "url": "https://www.interconnects.ai/p/reading-todays-open-closed-performance",
+      "summary": "The complex factors that determine the single evaluation number so many focus on. Plus, how this changes in the future.",
+      "source": "Interconnects",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "My bets on open models, mid-2026",
+      "date": "2026-04-15",
+      "url": "https://www.interconnects.ai/p/my-bets-on-open-models-mid-2026",
+      "summary": "What I expect to come next and why, focused on the open-closed gap.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "What I've been building: ATOM Report, post-training course, finishing my book, and research",
+      "date": "2026-04-14",
+      "url": "https://www.interconnects.ai/p/what-ive-been-building-atom-report",
+      "summary": "What I've been up to!",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "The inevitable need for an open model consortium",
+      "date": "2026-04-11",
+      "url": "https://www.interconnects.ai/p/the-inevitable-need-for-an-open-model",
+      "summary": "And yes, I hate consortia too.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Claude Mythos and misguided open-weight fearmongering",
+      "date": "2026-04-09",
+      "url": "https://www.interconnects.ai/p/claude-mythos-and-misguided-open",
+      "summary": "Another dance around fears of open-source.",
+      "source": "Interconnects",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Gemma 4 and what makes an open model succeed",
+      "date": "2026-04-03",
+      "url": "https://www.interconnects.ai/p/gemma-4-and-what-makes-an-open-model",
+      "summary": "Hint: it's not benchmark scores.",
+      "source": "Interconnects",
+      "topics": [
+        "模型发布",
+        "评测"
+      ]
+    },
+    {
+      "title": "Latest open artifacts (Artifacts Log #20)",
+      "date": "2026-03-30",
+      "url": "https://www.interconnects.ai/p/latest-open-artifacts-20-new-orgs",
+      "summary": "New orgs! New types of models! With Nemotron Super, Sarvam, Cohere Transcribe, & others",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Lossy self-improvement",
+      "date": "2026-03-22",
+      "url": "https://www.interconnects.ai/p/lossy-self-improvement",
+      "summary": "The case for why self-improvement is real but it doesn't lead to fast takeoff.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "GPT 5.4 is a big step for Codex",
+      "date": "2026-03-18",
+      "url": "https://www.interconnects.ai/p/gpt-54-is-a-big-step-for-codex",
+      "summary": "On evaluating and understanding the frontier of agents, and why I still turn to Claude.",
+      "source": "Interconnects",
+      "topics": [
+        "Agent",
+        "模型发布",
+        "评测"
+      ]
+    },
+    {
+      "title": "What comes next with open models",
+      "date": "2026-03-16",
+      "url": "https://www.interconnects.ai/p/the-next-phase-of-open-models",
+      "summary": "Markets, capabilities, cope, and bewilderment in the industrialization of language models.",
+      "source": "Interconnects",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Dean Ball on open models and government control",
+      "date": "2026-03-06",
+      "url": "https://www.interconnects.ai/p/how-anthropic-vs-dow-impacts-open",
+      "summary": "Subtle precedents on the future of open models set by the unfolding Anthropic v. Department of War case.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Olmo Hybrid and future LLM architectures",
+      "date": "2026-03-05",
+      "url": "https://www.interconnects.ai/p/olmo-hybrid-and-future-llm-architectures",
+      "summary": "The latest Olmo model and discussions at the frontier of open-source post training tools.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Latest open artifacts (#19): Qwen 3.5, GLM 5, MiniMax 2.5 — Chinese labs' latest push of the frontier",
+      "date": "2026-03-03",
+      "url": "https://www.interconnects.ai/p/latest-open-artifacts-19-qwen-35",
+      "summary": "Welcome to the year of the horse!",
+      "source": "Interconnects",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "How much does distillation really matter for Chinese LLMs?",
+      "date": "2026-02-24",
+      "url": "https://www.interconnects.ai/p/how-much-does-distillation-really",
+      "summary": "Reacting to Anthropic's post on \"distillation attacks.\"",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Open models in perpetual catch-up",
+      "date": "2026-02-17",
+      "url": "https://www.interconnects.ai/p/open-models-in-perpetual-catch-up",
+      "summary": "The open-closed gap, distillation, innovation timescales, how open models win, specialized models, what’s missing, etc.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Opus 4.6, Codex 5.3, and the post-benchmark era",
+      "date": "2026-02-09",
+      "url": "https://www.interconnects.ai/p/opus-46-vs-codex-53",
+      "summary": "On comparing models in 2026.",
+      "source": "Interconnects",
+      "topics": [
+        "Agent",
+        "评测"
+      ]
+    },
+    {
+      "title": "Why Nvidia builds open models with Bryan Catanzaro",
+      "date": "2026-02-04",
+      "url": "https://www.interconnects.ai/p/why-nvidia-builds-open-models-with",
+      "summary": "Interconnects interview #17 on the past, present, and future of the Nemotron project.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Latest open artifacts (#18): Arcee, LiquidAI and Moonshot ...",
+      "date": "2026-02-02",
+      "url": "https://www.interconnects.ai/p/latest-open-artifacts-18-arcees-big",
+      "summary": "Tons of useful \"niche\" models and anticipation of big releases coming soon.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Thoughts on the job market in the age of LLMs",
+      "date": "2026-01-30",
+      "url": "https://www.interconnects.ai/p/thoughts-on-the-hiring-market-in",
+      "summary": "On standing out and finding gems.",
+      "source": "Interconnects",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Arcee AI goes all-in on open models built in the U.S.",
+      "date": "2026-01-27",
+      "url": "https://www.interconnects.ai/p/arcee-ai-goes-all-in-on-open-models",
+      "summary": "Interconnects interview #16 to celebrate the release of Trinity Large.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Get Good at Agents",
+      "date": "2026-01-21",
+      "url": "https://www.interconnects.ai/p/get-good-at-agents",
+      "summary": "The tools are getting so powerful that we need to change how we scope, manage, and approach our work.",
+      "source": "Interconnects",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Use multiple models",
+      "date": "2026-01-11",
+      "url": "https://www.interconnects.ai/p/use-multiple-models",
+      "summary": "The new meta for getting the most out of AI in 2026.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Claude Code Hits Different",
+      "date": "2026-01-09",
+      "url": "https://www.interconnects.ai/p/claude-code-hits-different",
+      "summary": "Coding agents cross a meaningful threshold with Opus 4.5.",
+      "source": "Interconnects",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "8 plots that explain the state of open models",
+      "date": "2026-01-07",
+      "url": "https://www.interconnects.ai/p/8-plots-that-explain-the-state-of",
+      "summary": "Measuring the impact of Qwen, DeepSeek, Llama, GPT-OSS, Nemotron, and all of the new entrants to the ecosystem.",
+      "source": "Interconnects",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Latest open artifacts (#17): NVIDIA, Arcee, Minimax, DeepSeek, Z.ai and others close an eventful year on a high note",
+      "date": "2026-01-05",
+      "url": "https://www.interconnects.ai/p/latest-open-artifacts-17-nvidia-arcee",
+      "summary": "Ending the year with a bang.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "2025 Interconnects year in review",
+      "date": "2025-12-18",
+      "url": "https://www.interconnects.ai/p/2025-interconnects-year-in-review",
+      "summary": "Three years writing every week about AI.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Open models: Hot or Not with Nathan Lambert & Florian Brand",
+      "date": "2025-12-18",
+      "url": "https://www.interconnects.ai/p/open-models-hot-or-not-with-nathan",
+      "summary": "A recording from Nathan Lambert's live video",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "2025 Open Models Year in Review",
+      "date": "2025-12-14",
+      "url": "https://www.interconnects.ai/p/2025-open-models-year-in-review",
+      "summary": "The first recap of a long year in the trenches of open models.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "New Talk: Building Olmo 3 Think",
+      "date": "2025-12-10",
+      "url": "https://www.interconnects.ai/p/building-olmo-3-think",
+      "summary": "Re-recording my NeurIPS talks in one mega-take.",
+      "source": "Interconnects",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Latest open artifacts (#16): Who's building models in the U.S., China's model release playbook, and a resurgence of truly open models",
+      "date": "2025-11-23",
+      "url": "https://www.interconnects.ai/p/latest-open-artifacts-16-whos-building",
+      "summary": "A month with SOTA releases with (truly) open model releases left and right.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Olmo 3: America’s truly open reasoning models",
+      "date": "2025-11-20",
+      "url": "https://www.interconnects.ai/p/olmo-3-americas-truly-open-reasoning",
+      "summary": "We present Olmo 3, our next family of fully open, leading language models.",
+      "source": "Interconnects",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Why AI writing is mid",
+      "date": "2025-11-16",
+      "url": "https://www.interconnects.ai/p/why-ai-writing-is-mid",
+      "summary": "How the current way of training language models destroys any voice (and hope of good writing).",
+      "source": "Interconnects",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Interview: Ant Group's open model ambitions",
+      "date": "2025-11-12",
+      "url": "https://www.interconnects.ai/p/inside-a-chinese-frontier-lab-inclusion",
+      "summary": "Launching a new open model series. Interconnects Interview #15.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Opening the character training pipeline",
+      "date": "2025-11-10",
+      "url": "https://www.interconnects.ai/p/opening-the-black-box-of-character",
+      "summary": "Some new research from me!",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "5 Thoughts on Kimi K2 Thinking",
+      "date": "2025-11-06",
+      "url": "https://www.interconnects.ai/p/kimi-k2-thinking-what-it-means",
+      "summary": "Quick thoughts on another fantastic open model from a rapidly rising Chinese lab.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Burning out",
+      "date": "2025-10-25",
+      "url": "https://www.interconnects.ai/p/burning-out",
+      "summary": "The international AI industry's collective risk.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "How to scale RL",
+      "date": "2025-10-20",
+      "url": "https://www.interconnects.ai/p/the-new-rl-scaling-laws",
+      "summary": "The most covetable research.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL",
+        "预训练与数据",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Latest open artifacts (#15): It’s Qwen's world and we get to live in it, on CAISI's report, & GPT-OSS update",
+      "date": "2025-10-18",
+      "url": "https://www.interconnects.ai/p/latest-open-models-15-its-qwens-world",
+      "summary": "After a quiet month, Qwen is back in full force.",
+      "source": "Interconnects",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "The State of Open Models",
+      "date": "2025-10-16",
+      "url": "https://www.interconnects.ai/p/state-of-open-models-2025",
+      "summary": "Reflections on a crazy year in open models. (My talk at The Curve).",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Thoughts on The Curve",
+      "date": "2025-10-07",
+      "url": "https://www.interconnects.ai/p/thoughts-on-the-curve",
+      "summary": "The conference and the trajectory.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "ChatGPT: The Agentic App",
+      "date": "2025-09-30",
+      "url": "https://www.interconnects.ai/p/the-agentic-app",
+      "summary": "ChatGPT's long awaited move into user monetization.",
+      "source": "Interconnects",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Thinking, Searching, and Acting",
+      "date": "2025-09-22",
+      "url": "https://www.interconnects.ai/p/thinking-searching-and-acting",
+      "summary": "A reflection on reasoning models.",
+      "source": "Interconnects",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Coding as the epicenter of AI progress and the path to general agents",
+      "date": "2025-09-18",
+      "url": "https://www.interconnects.ai/p/coding-as-the-epicenter-of-ai-progress",
+      "summary": "GPT-5-Codex, adoption, denial, peak performance, and everyday gains.",
+      "source": "Interconnects",
+      "topics": [
+        "Agent",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Latest open artifacts (#14): NVIDIA's rise, \"Swiss & UAE DeepSeek,\" and a resurgence of open data",
+      "date": "2025-09-11",
+      "url": "https://www.interconnects.ai/p/latest-open-artifacts-14-nvidias",
+      "summary": "While Qwen takes some rest, others continue to fuel the open model space.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "On China's open source AI trajectory",
+      "date": "2025-09-09",
+      "url": "https://www.interconnects.ai/p/on-chinas-open-source-ai-trajectory",
+      "summary": "Notes and predictions for the next phase of Chinese (open) AI models.",
+      "source": "Interconnects",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Ranking the Chinese Open Model Builders",
+      "date": "2025-08-17",
+      "url": "https://www.interconnects.ai/p/chinas-top-19-open-model-labs",
+      "summary": "From the obvious names to those to keep an eye on.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Contra Dwarkesh on Continual Learning",
+      "date": "2025-08-15",
+      "url": "https://www.interconnects.ai/p/contra-dwarkesh-on-continual-learning",
+      "summary": "Don't try to make your airplane too much like a bird.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Latest open artifacts (#13): The abundance era of open models",
+      "date": "2025-08-11",
+      "url": "https://www.interconnects.ai/p/latest-open-artifacts-13-the-abundance",
+      "summary": "Mostly thanks to Qwen, but now we're spoiled for choice and winds are shifting.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "What I've been reading (#2): More on Kimi K2, how to build a bad research center, Pretraining with RL, and sporks of AGI",
+      "date": "2025-08-10",
+      "url": "https://www.interconnects.ai/p/what-im-reading-2-more-on-kimi-k2",
+      "summary": "A quiet summer is all you need.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL",
+        "预训练与数据",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "GPT-5 and the arc of progress",
+      "date": "2025-08-07",
+      "url": "https://www.interconnects.ai/p/gpt-5-and-bending-the-arc-of-progress",
+      "summary": "Overpromising will always lead to some sort of underdelivering, but what we're getting is still phenomenal.",
+      "source": "Interconnects",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "gpt-oss: OpenAI validates the open ecosystem (finally)",
+      "date": "2025-08-05",
+      "url": "https://www.interconnects.ai/p/gpt-oss-openai-validates-the-open",
+      "summary": "OpenAI's first open language model release since GPT 2 and what it means for the ecosystem.",
+      "source": "Interconnects",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Towards American Truly Open Models: The ATOM Project",
+      "date": "2025-08-04",
+      "url": "https://www.interconnects.ai/p/atom-project",
+      "summary": "Rebranding American DeepSeek into a more lasting brand. From an idea to a coalition with real impact.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Interviewing Ross Taylor on the state of AI: Chinese open models, scaling reasoning, useful tools, and what comes next",
+      "date": "2025-07-29",
+      "url": "https://www.interconnects.ai/p/interviewing-ross-taylor-on-the-state",
+      "summary": "Listen now | Interconnects Interview #14. Ross's second time on the show.",
+      "source": "Interconnects",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "The White House's plan for open models & AI research in the U.S.",
+      "date": "2025-07-23",
+      "url": "https://www.interconnects.ai/p/the-white-houses-plan-for-open-models",
+      "summary": "Thoughts on the new AI Action plan, American DeepSeek, and what comes next.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Latest open artifacts (#12): Chinese models continue to dominate throughout the summer 🦦",
+      "date": "2025-07-22",
+      "url": "https://www.interconnects.ai/p/latest-open-artifacts-12-qwen3-235b-a22b-instruct-2507",
+      "summary": "A new flagship Qwen model and a general rise in ecosystem quality in Artifacts Log 12.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Kimi K2 and when \"DeepSeek Moments\" become normal",
+      "date": "2025-07-14",
+      "url": "https://www.interconnects.ai/p/kimi-k2-and-when-deepseek-moments",
+      "summary": "One \"DeepSeek Moment\" wasn't enough for us to wake up, hopefully we don't need a third.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "xAI's Grok 4: The tension of frontier performance with a side of Elon favoritism",
+      "date": "2025-07-12",
+      "url": "https://www.interconnects.ai/p/grok-4-an-o3-look-alike-in-search",
+      "summary": "An o3 class model, the possibility of progress, chatbot beige, and the illusiveness of taste.",
+      "source": "Interconnects",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "The American DeepSeek Project",
+      "date": "2025-07-04",
+      "url": "https://www.interconnects.ai/p/the-american-deepseek-project",
+      "summary": "What I think the next goal for the open-source AI community is.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Ilya on deep learning in 2015",
+      "date": "2025-06-28",
+      "url": "https://www.interconnects.ai/p/ilya-on-deep-learning-in-2015",
+      "summary": "On vision and how to understand deep learning.",
+      "source": "Interconnects",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Latest open artifacts (#11): Visualizing China's open models market share, Arcee's models, and VLAs for robotics",
+      "date": "2025-06-26",
+      "url": "https://www.interconnects.ai/p/latest-open-artifacts-11-visualizing",
+      "summary": "Artifacts Log 11.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Some ideas for what comes next",
+      "date": "2025-06-23",
+      "url": "https://www.interconnects.ai/p/summertime-outlook-o3s-novelty-coming",
+      "summary": "As releases slow down, it's time to think about what we got this year and where we are going. o3's search, agent vs model progress, and scaling's settling.",
+      "source": "Interconnects",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "What I've been reading (#1)",
+      "date": "2025-06-21",
+      "url": "https://www.interconnects.ai/p/what-ive-been-reading-1",
+      "summary": "Splitting the links out from the artifacts log models & datasets series.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Crafting a good (reasoning) model",
+      "date": "2025-06-18",
+      "url": "https://www.interconnects.ai/p/crafting-a-good-reasoning-model",
+      "summary": "A recent talk I gave on model training, reasoning, and the next frontier.",
+      "source": "Interconnects",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Reference links",
+      "date": "2025-06-13",
+      "url": "https://www.interconnects.ai/p/links",
+      "summary": "Sometimes I want a quick place to put a link, be able to move it, etc.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "The rise of reasoning machines",
+      "date": "2025-06-12",
+      "url": "https://www.interconnects.ai/p/the-rise-of-reasoning-machines",
+      "summary": "And a debate that doesn't warrant repeating.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "What comes next with reinforcement learning",
+      "date": "2025-06-09",
+      "url": "https://www.interconnects.ai/p/what-comes-next-with-reinforcement",
+      "summary": "Scaling RL, sparse rewards, continual learning, and the progress wall when pretraining really stops.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL",
+        "预训练与数据",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How I Write",
+      "date": "2025-06-06",
+      "url": "https://www.interconnects.ai/p/how-i-write",
+      "summary": "Therein how I think, how AI impacts it, and how writing reflects upon AI progress.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "A taxonomy for next-generation reasoning models",
+      "date": "2025-06-04",
+      "url": "https://www.interconnects.ai/p/next-gen-reasoners",
+      "summary": "Where we've been and where we're going with RLVR.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The latest open artifacts (#10): More permissive licenses, everything as a reasoner, and from artifacts to agents",
+      "date": "2025-05-29",
+      "url": "https://www.interconnects.ai/p/latest-open-artifacts-10-new-deepseek",
+      "summary": "Artifacts Log 10.",
+      "source": "Interconnects",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Claude 4 and Anthropic's bet on code",
+      "date": "2025-05-27",
+      "url": "https://www.interconnects.ai/p/claude-4-and-anthropics-bet-on-code",
+      "summary": "Reasons to be optimistic and pessimistic on Anthropic's future.",
+      "source": "Interconnects",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Reinforcement learning with random rewards actually works with Qwen 2.5",
+      "date": "2025-05-27",
+      "url": "https://www.interconnects.ai/p/reinforcement-learning-with-random",
+      "summary": "Making sense of research casting doubt on the potential of RLVR and where I'm optimistic for the next phase of scaling.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "People use AI more than you think",
+      "date": "2025-05-21",
+      "url": "https://www.interconnects.ai/p/people-use-ai-more-than-you-think",
+      "summary": "And businesses too. The most important trend in AI that gets washed away from between the headlines.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "My path into AI",
+      "date": "2025-05-14",
+      "url": "https://www.interconnects.ai/p/my-path-into-ai",
+      "summary": "How I got here. Building a career brick by brick over 8 years.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "What people get wrong about the leading Chinese open models: Adoption and censorship",
+      "date": "2025-05-06",
+      "url": "https://www.interconnects.ai/p/what-people-get-wrong-about-the-leading",
+      "summary": "Narrative violations on licenses, adoption, and censorship.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Sycophancy and the art of the model",
+      "date": "2025-05-04",
+      "url": "https://www.interconnects.ai/p/sycophancy-and-the-art-of-the-model",
+      "summary": "GPT-4o-simp, LMArena backlash, and people refusing to understand how messy and crucial RLHF is.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL",
+        "模型发布",
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "State of play of AI progress (and related brakes on an intelligence explosion)",
+      "date": "2025-04-30",
+      "url": "https://www.interconnects.ai/p/brakes-on-an-intelligence-explosion",
+      "summary": "Why I don't think AI 2027 is going to come true.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Qwen 3: The new open standard",
+      "date": "2025-04-28",
+      "url": "https://www.interconnects.ai/p/qwen-3-the-new-open-standard",
+      "summary": "A wonderful release, base models, reasoners, model size scales, and all before LlamaCon.",
+      "source": "Interconnects",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Transparency and (shifting) priority stacks",
+      "date": "2025-04-28",
+      "url": "https://www.interconnects.ai/p/transparency-and-shifting-priority",
+      "summary": "What you want to be open says a lot about your ranked priorities.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "The latest open artifacts (#9): RLHF book draft, where the open reasoning race is going, and unsung heroes of open LM work",
+      "date": "2025-04-21",
+      "url": "https://www.interconnects.ai/p/the-latest-open-artifacts-9-rlhf",
+      "summary": "Artifacts Log 9.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "OpenAI's o3: Over-optimization is back and weirder than ever",
+      "date": "2025-04-19",
+      "url": "https://www.interconnects.ai/p/openais-o3-over-optimization-is-back",
+      "summary": "Tools, true rewards, and a new direction for language models.",
+      "source": "Interconnects",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "OpenAI's GPT-4.1 and separating the API from ChatGPT",
+      "date": "2025-04-14",
+      "url": "https://www.interconnects.ai/p/openais-gpt-41-and-separating-the",
+      "summary": "OpenAI's latest models optimizing on intelligence per dollar. We'll continue to see ChatGPT handled differently than the API business.",
+      "source": "Interconnects",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Llama 4: Did Meta just push the panic button?",
+      "date": "2025-04-07",
+      "url": "https://www.interconnects.ai/p/llama-4",
+      "summary": "One of the weirdest releases of the year and understanding the future of the Llama endeavor. For the time being, we have some more amazing open weight models!",
+      "source": "Interconnects",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "RL backlog: OpenAI's many RLs, clarifying distillation, and latent reasoning",
+      "date": "2025-04-05",
+      "url": "https://www.interconnects.ai/p/rl-backlog-openais-many-rls-clarifying",
+      "summary": "Notes I forgot to publish. Closing some loose ends in the reasoning model discussions.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Recent reasoning research: GRPO tweaks, base model RL, and data curation",
+      "date": "2025-03-31",
+      "url": "https://www.interconnects.ai/p/papers-im-reading-base-model-rl-grpo",
+      "summary": "The papers I endorse as worth reading among a cresting wave of reasoning research.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL",
+        "预训练与数据"
+      ]
+    },
+    {
+      "title": "GPT 4o's images and lessons from native input-output multimodality",
+      "date": "2025-03-30",
+      "url": "https://www.interconnects.ai/p/gpt-4os-images-and-lessons-from-native",
+      "summary": "Hints of a natively multi-modal future.",
+      "source": "Interconnects",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Gemini 2.5 Pro and Google's second chance with AI",
+      "date": "2025-03-26",
+      "url": "https://www.interconnects.ai/p/gemini-25-pro-googles-second-ai-chance",
+      "summary": "The end of a busy spring of model improvements and what's next for the presumed leader in AI abilities.",
+      "source": "Interconnects",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "The latest open artifacts (#8): The return of the ~30B models, side effects of OpenAI's proposed DeepSeek ban, and yet another reasoning roundup",
+      "date": "2025-03-20",
+      "url": "https://www.interconnects.ai/p/the-latest-open-artifacts-8-the-return",
+      "summary": "Artifacts Log 8. Expect this pace to continue until mid summer.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Managing frontier model training organizations (or teams)",
+      "date": "2025-03-19",
+      "url": "https://www.interconnects.ai/p/how-to-manage-ai-training-organizations",
+      "summary": "How do the frontier labs consistently train great models? How can they fail?",
+      "source": "Interconnects",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Gemma 3, OLMo 2 32B, and the growing potential of open-source AI",
+      "date": "2025-03-13",
+      "url": "https://www.interconnects.ai/p/gemma-3-olmo-2-32b-and-the-growing",
+      "summary": "Leading open-weight models and the first open-source model to clearly surpass GPT 3.5 (the very last version).",
+      "source": "Interconnects",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Interviewing Eugene Vinitsky on self-play for self-driving and what else people do with RL",
+      "date": "2025-03-12",
+      "url": "https://www.interconnects.ai/p/interviewing-eugene-vinitsky-on-self",
+      "summary": "#13. Reinforcement learning fundamentals and scaling.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Elicitation, the simplest way to understand post-training",
+      "date": "2025-03-10",
+      "url": "https://www.interconnects.ai/p/elicitation-theory-of-post-training",
+      "summary": "An F1 analogy to help understand fast improvements in post-training on top of slow improvements in scaling.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Where inference-time scaling pushes the market for AI companies",
+      "date": "2025-03-05",
+      "url": "https://www.interconnects.ai/p/where-inference-time-scaling-pushes",
+      "summary": "Fundamentals emerging downstream from the RL reasoning models.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL",
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "GPT-4.5: \"Not a frontier model\"?",
+      "date": "2025-02-28",
+      "url": "https://www.interconnects.ai/p/gpt-45-not-a-frontier-model",
+      "summary": "OpenAI's latest model raises more questions than answers, but no, the AI bubble isn't popping quite yet.",
+      "source": "Interconnects",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Character training: Understanding and crafting a language model's personality",
+      "date": "2025-02-26",
+      "url": "https://www.interconnects.ai/p/character-training",
+      "summary": "Post-training in industry is very different than the academic papers and open-source models demonstrate. Let's dive into one of my favorite topics in language modeling development today.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL",
+        "对齐与安全",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Claude 3.7 thonks and what's next for inference-time scaling",
+      "date": "2025-02-24",
+      "url": "https://www.interconnects.ai/p/claude-3-7-thonks",
+      "summary": "The latest reasoning model and what it says about the direction of inference time compute and RL training.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL",
+        "推理工程",
+        "模型发布",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The latest open artifacts (#7): Alpaca era of reasoning models, China's continued dominance, and tons of multimodal advancements",
+      "date": "2025-02-19",
+      "url": "https://www.interconnects.ai/p/artifacts-7",
+      "summary": "Artifacts Log 7. It'll continue to be a fun spring for AI researchers and practitioners.",
+      "source": "Interconnects",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Grok 3 and an accelerating AI roadmap",
+      "date": "2025-02-18",
+      "url": "https://www.interconnects.ai/p/grok-3-and-an-accelerating-ai-roadmap",
+      "summary": "Where AI is heading, why 2024 felt slow, and shifting priorities of frontier laboratories.",
+      "source": "Interconnects",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "An unexpected RL Renaissance",
+      "date": "2025-02-13",
+      "url": "https://www.interconnects.ai/p/an-unexpected-rl-renaissance",
+      "summary": "New talk! Forecasting the Alpaca moment for reasoning models and why the new style of RL training is a far bigger deal than the emergence of RLHF.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Deep Research, information vs. insight, and the nature of science",
+      "date": "2025-02-12",
+      "url": "https://www.interconnects.ai/p/deep-research-information-vs-insight-in-science",
+      "summary": "What AI will accelerate in the scientific process, what it cannot do, and how we can prepare for new manners of scientific investigation.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Making the U.S. the home for open-source AI",
+      "date": "2025-02-05",
+      "url": "https://www.interconnects.ai/p/making-the-us-the-home-for-open-source",
+      "summary": "Open-source AI is here to stay, but it is not a given that it will be American.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Why reasoning models will generalize",
+      "date": "2025-01-28",
+      "url": "https://www.interconnects.ai/p/why-reasoning-models-will-generalize",
+      "summary": "People underestimate the long-term potential of “reasoning.”",
+      "source": "Interconnects",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The latest open artifacts (#6): Reasoning models, China's lead in open-source, and a growing multimodal space",
+      "date": "2025-01-27",
+      "url": "https://www.interconnects.ai/p/open-artifacts-in-january-6-reasoning",
+      "summary": "Artifacts log 6 The open LM ecosystem yet again accelerates.",
+      "source": "Interconnects",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Interviewing OLMo 2 leads: Open secrets of training language models",
+      "date": "2025-01-22",
+      "url": "https://www.interconnects.ai/p/olmo-2-pod",
+      "summary": "#12 What we have learned and are going to do next.",
+      "source": "Interconnects",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "DeepSeek R1's recipe to replicate o1 and the future of reasoning LMs",
+      "date": "2025-01-21",
+      "url": "https://www.interconnects.ai/p/deepseek-r1-recipe-for-o1",
+      "summary": "Yes, ring the true o1 replication bells for DeepSeek R1 🔔🔔🔔. Where we go next.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Let me use my local LMs on Meta Ray-Bans",
+      "date": "2025-01-15",
+      "url": "https://www.interconnects.ai/p/to-meta-ray-ban-local-ai",
+      "summary": "Different futures for AI devices and how we can start creating positive feedback loops for some types of open-weight language models.",
+      "source": "Interconnects",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "(Voiceover) DeepSeek V3 and the actual cost of training frontier AI models",
+      "date": "2025-01-09",
+      "url": "https://www.interconnects.ai/p/voiceover-deepseek-v3-and-the-actual",
+      "summary": "The $5M figure for the last training run should not be your basis for how much frontier AI models cost.",
+      "source": "Interconnects",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "DeepSeek V3 and the cost of frontier AI models",
+      "date": "2025-01-09",
+      "url": "https://www.interconnects.ai/p/deepseek-v3-and-the-actual-cost-of",
+      "summary": "The $5M figure for the last training run should not be your basis for how much frontier AI models cost.",
+      "source": "Interconnects",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The state of post-training in 2025",
+      "date": "2025-01-08",
+      "url": "https://www.interconnects.ai/p/the-state-of-post-training-2025",
+      "summary": "Watch now (54 mins) | A re-record of my NeurIPS tutorial on language modeling (plus some added content).",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Quick recap on the state of reasoning",
+      "date": "2025-01-02",
+      "url": "https://www.interconnects.ai/p/the-state-of-reasoning",
+      "summary": "My talk at the NeurIPS Latent Space live event.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "(Voiceover) 2024 Interconnects year in review",
+      "date": "2024-12-31",
+      "url": "https://www.interconnects.ai/p/voiceover-2024-interconnects-year",
+      "summary": "Two years writing every week on AI.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "2024 Interconnects year in review",
+      "date": "2024-12-31",
+      "url": "https://www.interconnects.ai/p/2024-interconnects-year-in-review",
+      "summary": "Two years writing every week on AI.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "(Voiceover) OpenAI's o3: The grand finale of AI in 2024",
+      "date": "2024-12-20",
+      "url": "https://www.interconnects.ai/p/voiceover-openais-o3-the-grand-finale",
+      "summary": "A step change as influential as the release of GPT-4. Reasoning language models are the current and next big thing.",
+      "source": "Interconnects",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "o3: The grand finale of AI in 2024",
+      "date": "2024-12-20",
+      "url": "https://www.interconnects.ai/p/openais-o3-the-2024-finale-of-ai",
+      "summary": "A step change as influential as the release of GPT-4. Reasoning language models are the current big thing.",
+      "source": "Interconnects",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "(Voiceover) The AI agent spectrum",
+      "date": "2024-12-18",
+      "url": "https://www.interconnects.ai/p/voiceover-the-ai-agent-spectrum",
+      "summary": "Separating different classes of AI agents from a long history of reinforcement learning.",
+      "source": "Interconnects",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "Agentic RL"
+      ]
+    },
+    {
+      "title": "The AI Agent Spectrum",
+      "date": "2024-12-18",
+      "url": "https://www.interconnects.ai/p/the-ai-agent-spectrum",
+      "summary": "Separating different classes of AI agents from a long history of reinforcement learning.",
+      "source": "Interconnects",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "Agentic RL"
+      ]
+    },
+    {
+      "title": "(Voiceover) OpenAI's Reinforcement Finetuning and RL for the masses",
+      "date": "2024-12-11",
+      "url": "https://www.interconnects.ai/p/voiceover-openais-reinforcement-finetuning",
+      "summary": "The cherry on Yann LeCun’s cake has finally been realized.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "OpenAI's Reinforcement Finetuning and RL for the masses",
+      "date": "2024-12-11",
+      "url": "https://www.interconnects.ai/p/openais-reinforcement-finetuning",
+      "summary": "The cherry on Yann LeCun’s cake has finally been realized.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Interviewing Finbarr Timbers on the \"We are So Back\" Era of Reinforcement Learning",
+      "date": "2024-12-05",
+      "url": "https://www.interconnects.ai/p/finbarr-timbers",
+      "summary": "Listen now | Interconnects interview #11. An overview on the past, present, and future of RL.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "(Voiceover) OpenAI's o1 using \"search\" was a PSYOP",
+      "date": "2024-12-04",
+      "url": "https://www.interconnects.ai/p/voiceover-openais-o1-using-search",
+      "summary": "How to understand OpenAI's o1 models as really just one wacky, wonderful, long chain of thought.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "OpenAI's o1 using \"search\" was a PSYOP",
+      "date": "2024-12-04",
+      "url": "https://www.interconnects.ai/p/openais-o1-using-search-was-a-psyop",
+      "summary": "How to understand OpenAI's o1 models as really just one wacky, wonderful, long chain of thought",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "(Voiceover) OLMo 2 and building effective teams for training language models",
+      "date": "2024-11-26",
+      "url": "https://www.interconnects.ai/p/voiceover-olmo-2-and-building-effective",
+      "summary": "Announcing OLMo 2 - the best open-source models yet - and some of the things I've been learning about training good language models.",
+      "source": "Interconnects",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "OLMo 2 and building effective teams for training language models",
+      "date": "2024-11-26",
+      "url": "https://www.interconnects.ai/p/olmo-2-and-building-language-model-training",
+      "summary": "Announcing OLMo 2 - the best open-source models yet - and some of the things I've been learning about training good language models.",
+      "source": "Interconnects",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "(Voiceover) Tülu 3: The next era in open post-training",
+      "date": "2024-11-21",
+      "url": "https://www.interconnects.ai/p/voiceover-tulu-3-the-next-era-in",
+      "summary": "We give you open-source, frontier-model post-training.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Tülu 3: The next era in open post-training",
+      "date": "2024-11-21",
+      "url": "https://www.interconnects.ai/p/tulu-3",
+      "summary": "We give you open-source, frontier-model post-training.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "(Voiceover) Scaling realities",
+      "date": "2024-11-14",
+      "url": "https://www.interconnects.ai/p/voiceover-scaling-realities",
+      "summary": "Both stories are true. Scaling still works. OpenAI et al. still have oversold their promises.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Scaling realities",
+      "date": "2024-11-14",
+      "url": "https://www.interconnects.ai/p/scaling-realities",
+      "summary": "Both stories are true. Scaling still works. OpenAI et al. still have oversold their promises.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "(Voiceover) Saving the National AI Research Resource & my AI policy outlook",
+      "date": "2024-11-13",
+      "url": "https://www.interconnects.ai/p/voiceover-saving-the-national-ai",
+      "summary": "As domestic AI policy gets reset, we need to choose our battles when recommending keeping the Biden administration’s work.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Saving the National AI Research Resource & my AI policy outlook",
+      "date": "2024-11-13",
+      "url": "https://www.interconnects.ai/p/saving-the-nairr",
+      "summary": "As domestic AI policy gets reset, we need to choose our battles when recommending keeping the Biden administration’s work.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Interviewing Tim Dettmers on open-source AI: Agents, scaling, quantization and what's next",
+      "date": "2024-11-07",
+      "url": "https://www.interconnects.ai/p/tim-dettmers",
+      "summary": "Listen now | Interconnects interview #10. Catching up with one of the leaders of open-source AI.",
+      "source": "Interconnects",
+      "topics": [
+        "Agent",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Interviewing Andrew Carr of Cartwheel on the State of Generative AI",
+      "date": "2024-10-31",
+      "url": "https://www.interconnects.ai/p/interviewing-andrew-carr",
+      "summary": "Listen now | Interconnects interview #9. Creativity of and with AI, AI for motion, robotic models, Claude computer use, and all the relevant topics.",
+      "source": "Interconnects",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "(Voiceover) Why I build open language models",
+      "date": "2024-10-30",
+      "url": "https://www.interconnects.ai/p/voiceover-why-i-build-open-language",
+      "summary": "Reflections after a year at the Allen Institute for AI and on the battlefields of open-source AI.",
+      "source": "Interconnects",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Why I build open language models",
+      "date": "2024-10-30",
+      "url": "https://www.interconnects.ai/p/why-i-build-open-language-models",
+      "summary": "Reflections after a year at the Allen Institute for AI and on the battlefields of open-source AI.",
+      "source": "Interconnects",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Artifacts 5: Mini RLHF book underway, Qwen 2.5, video datasets, audio models, and more",
+      "date": "2024-10-24",
+      "url": "https://www.interconnects.ai/p/artifacts-5-deepseeks-janus-im-writing",
+      "summary": "Good times in the open ecosystem. A big roundup on models and datasets to check out.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "(Voiceover) Claude's agentic future and the current state of the frontier models",
+      "date": "2024-10-23",
+      "url": "https://www.interconnects.ai/p/voiceover-claudes-agentic-future",
+      "summary": "How Claude's computer use works. Where OpenAI, Anthropic, and Google all have a lead on eachother.",
+      "source": "Interconnects",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Claude's agentic future and the current state of the frontier models",
+      "date": "2024-10-23",
+      "url": "https://www.interconnects.ai/p/claudes-agency",
+      "summary": "How computer use works. Where OpenAI, Anthropic, and Google all have a lead on eachother.",
+      "source": "Interconnects",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Interviewing Arvind Narayanan on making sense of AI hype",
+      "date": "2024-10-17",
+      "url": "https://www.interconnects.ai/p/interviewing-arvind-narayanan",
+      "summary": "Listen now | Interconnects Interview #8. AGI, reasoning, what LLMs, and what they don't.",
+      "source": "Interconnects",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "(Voiceover) Building on evaluation quicksand",
+      "date": "2024-10-16",
+      "url": "https://www.interconnects.ai/p/voiceover-building-on-evaluation",
+      "summary": "On the state of evaluation for language models.",
+      "source": "Interconnects",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Building on evaluation quicksand",
+      "date": "2024-10-16",
+      "url": "https://www.interconnects.ai/p/building-on-evaluation-quicksand",
+      "summary": "On the state of evaluation for language models.",
+      "source": "Interconnects",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Interviewing Andrew Trask on how language models should store information",
+      "date": "2024-10-10",
+      "url": "https://www.interconnects.ai/p/interviewing-andrew-trask",
+      "summary": "Listen now | Interconnects Interview #7. Open data, new LM architectures, new governance mechanisms, and a optimism for AI's future.",
+      "source": "Interconnects",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How scaling changes model behavior",
+      "date": "2024-10-09",
+      "url": "https://www.interconnects.ai/p/how-scaling-changes-model-behavior",
+      "summary": "Some trends are reasonable to extrapolate, some are not. Even for the trends we are succeeding at extrapolating, it is not clear how that signal translates into different AI behaviors.",
+      "source": "Interconnects",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "[Article Voiceover] AI Safety's Crux: Culture vs. Capitalism",
+      "date": "2024-10-02",
+      "url": "https://www.interconnects.ai/p/ai-safetys-crux-culture-vs-capitalism-447",
+      "summary": "Listen now (10 mins) | SB1047's veto, OpenAI's turnover, and a constant treadmill pushing AI startups to be all too similar to big technology name brands.",
+      "source": "Interconnects",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "AI Safety Culture Confronts Capitalism",
+      "date": "2024-10-02",
+      "url": "https://www.interconnects.ai/p/ai-safety-culture-vs-capitalism",
+      "summary": "SB1047’s veto, OpenAI’s turnover, and a constant treadmill pushing AI startups to be all too similar to big technology name brands.",
+      "source": "Interconnects",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Interviewing Riley Goodside on the science of prompting",
+      "date": "2024-09-30",
+      "url": "https://www.interconnects.ai/p/riley-goodside-on-science-of-prompting",
+      "summary": "Listen now | Interconnects interview #6. o1, chain of thought, evaluation, and the future of prompting.",
+      "source": "Interconnects",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "[Article Voiceover] Llama 3.2 Vision and Molmo: Foundations for the multimodal open-source ecosystem",
+      "date": "2024-09-27",
+      "url": "https://www.interconnects.ai/p/llama-32-vision-and-molmo-foundations-3b2",
+      "summary": "Sorry this one was late!",
+      "source": "Interconnects",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Llama 3.2 Vision and Molmo: Foundations for the multimodal open-source ecosystem",
+      "date": "2024-09-25",
+      "url": "https://www.interconnects.ai/p/molmo-and-llama-3-vision",
+      "summary": "Open models, tools, examples, limits, and the state of training multimodal models.",
+      "source": "Interconnects",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Artifacts Log 4: Reflection 70B, o1 on LMSYS, fine-tuning fine-tunes, and speech models",
+      "date": "2024-09-19",
+      "url": "https://www.interconnects.ai/p/artifacts-log-4-reflection-70b",
+      "summary": "The latest open models and datasets.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "[Article Voiceover] Reverse engineering OpenAI's o1",
+      "date": "2024-09-17",
+      "url": "https://www.interconnects.ai/p/reverse-engineering-openais-o1-2d0",
+      "summary": "What productionizing test-time compute shows us about the future of AI.",
+      "source": "Interconnects",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Reverse engineering OpenAI’s o1",
+      "date": "2024-09-16",
+      "url": "https://www.interconnects.ai/p/reverse-engineering-openai-o1",
+      "summary": "What productionizing test-time compute shows us about the future of AI. Exploration has landed in language model training.",
+      "source": "Interconnects",
+      "topics": [
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Futures of the data foundry business model",
+      "date": "2024-09-11",
+      "url": "https://www.interconnects.ai/p/futures-of-the-data-foundry-business-70d",
+      "summary": "Scale AI's future versus further scaling of language model performance.",
+      "source": "Interconnects",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Futures of the data foundry business model",
+      "date": "2024-09-11",
+      "url": "https://www.interconnects.ai/p/ai-data-foundry",
+      "summary": "Scale AI’s future versus further scaling of language model performance. How Nvidia may take all the margins from the data market, too.",
+      "source": "Interconnects",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "A post-training approach to AI regulation with Model Specs",
+      "date": "2024-09-10",
+      "url": "https://www.interconnects.ai/p/a-post-training-approach-to-ai-regulation-7dd",
+      "summary": "And why the concept of mandating \"model spec's\" could be a good start.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "A post-training approach to AI regulation with Model Specs",
+      "date": "2024-09-09",
+      "url": "https://www.interconnects.ai/p/a-post-training-approach-to-ai-regulation",
+      "summary": "And why the concept of mandating “model spec’s” could be a good start. Model Specs were introduced by OpenAI to document the goals for model behavior.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "OpenAI’s Strawberry and inference scaling laws",
+      "date": "2024-09-05",
+      "url": "https://www.interconnects.ai/p/openai-strawberry-and-inference-scaling-laws",
+      "summary": "OpenAI’s Strawberry method, LM self-talk, inference scaling laws, and spending more on inference",
+      "source": "Interconnects",
+      "topics": [
+        "推理工程",
+        "预训练与数据",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "OpenAI's Strawberry, LM self-talk, inference scaling laws, and spending more on inference",
+      "date": "2024-09-05",
+      "url": "https://www.interconnects.ai/p/openais-strawberry-lm-self-talk-inference-e71",
+      "summary": "Whether or not scaling works, we should spend more on inference.",
+      "source": "Interconnects",
+      "topics": [
+        "推理工程",
+        "预训练与数据",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "OLMoE and the hidden simplicity in training better foundation models",
+      "date": "2024-09-04",
+      "url": "https://www.interconnects.ai/p/olmoe-and-building-better-llms",
+      "summary": "Ai2 released OLMoE, which is probably our “best” model yet relative to its peers, but not much has changed in the process.",
+      "source": "Interconnects",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "OLMoE and the hidden simplicity in training better foundation models",
+      "date": "2024-09-04",
+      "url": "https://www.interconnects.ai/p/olmoe-and-the-hidden-simplicity-in-350",
+      "summary": "Ai2 released OLMoE, which is probably our \"best\" model yet relative to its peers, but not much has changed in the process.",
+      "source": "Interconnects",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "On the current definition of open-source AI and the data commons",
+      "date": "2024-08-28",
+      "url": "https://www.interconnects.ai/p/defining-open-source-ai",
+      "summary": "The Open Source Initiative (OSI) is working towards a definition.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "On the current definitions of open-source AI and the state of the data commons",
+      "date": "2024-08-28",
+      "url": "https://www.interconnects.ai/p/on-the-current-definitions-of-open-514",
+      "summary": "The Open Source Initiative is working towards a definition.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Nous Hermes 3 and exploiting underspecified evaluations",
+      "date": "2024-08-16",
+      "url": "https://www.interconnects.ai/p/nous-hermes-3-and-exploiting-underspecified-4d6",
+      "summary": "The latest model from one of the most popular fine-tuning labs makes us question how a model should be identified as a \"frontier model.\"",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL",
+        "对齐与安全",
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "On Nous Hermes 3 and classifying a \"frontier model\"",
+      "date": "2024-08-16",
+      "url": "https://www.interconnects.ai/p/nous-hermes-3",
+      "summary": "The latest model from one of the most popular fine-tuning labs makes us question how a model should be identified as a “frontier model.”",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Artifacts Log 3: Synthetic math and Magpie datasets, another 1T param model, and many Mistral models",
+      "date": "2024-08-14",
+      "url": "https://www.interconnects.ai/p/artifacts-log-3-synthetic-and-math",
+      "summary": "Artifacts ~124 and on for the year. Synthetic math and Magpie datasets, another 1T param model, and many Mistral models",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Interviewing Ross Taylor on LLM reasoning, Llama fine-tuning, Galactica, agents",
+      "date": "2024-08-08",
+      "url": "https://www.interconnects.ai/p/interviewing-ross-taylor-on-llm-reasoning",
+      "summary": "Interconnects interview #5.",
+      "source": "Interconnects",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "A recipe for frontier model post-training",
+      "date": "2024-08-07",
+      "url": "https://www.interconnects.ai/p/frontier-model-post-training",
+      "summary": "Apple, Meta, and Nvidia all agree — synthetic data, iterative training, human preference labels, and lots of filtering.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL",
+        "预训练与数据",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "A recipe for frontier model post-training",
+      "date": "2024-08-07",
+      "url": "https://www.interconnects.ai/p/a-recipe-for-frontier-model-post-19f",
+      "summary": "Apple, Meta, and Nvidia all agree -- synthetic data, iterative training, human preference labels, and lots of filtering.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL",
+        "预训练与数据",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Interviewing Sebastian Raschka on the state of open LLMs, Llama 3.1, and AI education",
+      "date": "2024-08-01",
+      "url": "https://www.interconnects.ai/p/interviewing-sebastian-raschka",
+      "summary": "Interconnects interviews #4.",
+      "source": "Interconnects",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "GPT-4o-mini changed ChatBotArena",
+      "date": "2024-07-31",
+      "url": "https://www.interconnects.ai/p/gpt-4o-mini-changed-chatbotarena",
+      "summary": "And how to understand Llama 3.1’s results on the community's favorite benchmark.",
+      "source": "Interconnects",
+      "topics": [
+        "模型发布",
+        "评测"
+      ]
+    },
+    {
+      "title": "GPT-4o-mini changed ChatBotArena",
+      "date": "2024-07-31",
+      "url": "https://www.interconnects.ai/p/gpt-4o-mini-changed-chatbotarena-74a",
+      "summary": "And how to understand Llama three point one's results.",
+      "source": "Interconnects",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Navigating Interconnects",
+      "date": "2024-07-26",
+      "url": "https://www.interconnects.ai/p/navigation",
+      "summary": "Linking important ideas of AI.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Llama 3.1 405b, Meta's AI strategy, and the new open frontier model ecosystem",
+      "date": "2024-07-23",
+      "url": "https://www.interconnects.ai/p/llama-31-405b-metas-ai-strategy-and-f98",
+      "summary": "Defining the future of the AI economy and regulation.",
+      "source": "Interconnects",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Llama 3.1 405B, Meta’s AI strategy, and the new open frontier model ecosystem",
+      "date": "2024-07-23",
+      "url": "https://www.interconnects.ai/p/llama-405b-open-frontier-model",
+      "summary": "Defining the future of the AI economy and regulation. Is Meta’s AI play equivalent to the Unix stack for open-source software?",
+      "source": "Interconnects",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "SB 1047, AI regulation, and unlikely allies for open models",
+      "date": "2024-07-17",
+      "url": "https://www.interconnects.ai/p/sb-1047-and-open-weights",
+      "summary": "The rallying of the open-source community against CA SB 1047 can represent a turning point for AI regulation.",
+      "source": "Interconnects",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "SB 1047, AI regulation, and unlikely allies for open models",
+      "date": "2024-07-17",
+      "url": "https://www.interconnects.ai/p/sb-1047-ai-regulation-and-unlikely-676",
+      "summary": "SB 1047, AI regulation, and unlikely allies for open models",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Artifacts Log 2: Gemma 2, lots of Chinese LLMs, high quality datasets, and domain-specific training",
+      "date": "2024-07-10",
+      "url": "https://www.interconnects.ai/p/artifacts-log-2",
+      "summary": "A roundup of interesting open ML models in June (and July) 2024. Gemma 2, lots of Chinese models, high quality datasets, and domain-specific training.",
+      "source": "Interconnects",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Switched to Claude 3.5",
+      "date": "2024-07-03",
+      "url": "https://www.interconnects.ai/p/switched-to-claude-35-5ed",
+      "summary": "I Switched to Claude 3.5",
+      "source": "Interconnects",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Switched to Claude 3.5",
+      "date": "2024-07-03",
+      "url": "https://www.interconnects.ai/p/switched-to-claude-from-chatgpt",
+      "summary": "Speculations on the role of RLHF and why I love the model for people who pay attention.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Interviewing Dean Ball on AI policy: CA SB 1047, upcoming AI disaster response, Llama 3 405B, Chinese open-source AI, and scaling laws",
+      "date": "2024-06-27",
+      "url": "https://www.interconnects.ai/p/interviewing-dean-ball-on-ai-policy",
+      "summary": "Listen now | A roundup on current happenings in AI policy: CA SB 1047, upcoming AI disaster response, Llama 3 405B, Chinese open-source AI, and scaling laws",
+      "source": "Interconnects",
+      "topics": [
+        "预训练与数据",
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "RLHF roundup: Getting good at PPO, charting RLHF’s impact, RewardBench retrospective, and a reward model competition",
+      "date": "2024-06-26",
+      "url": "https://www.interconnects.ai/p/rlhf-roundup-2024",
+      "summary": "Things to be aware of if you work on language model fine-tuning. Plus, charting RLHF’s impact, RewardBench retrospective, and a reward model competition.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "RLHF Roundup: Trying to get good at PPO, charting RLHF's impact, RewardBench retrospective, and a reward model competition",
+      "date": "2024-06-26",
+      "url": "https://www.interconnects.ai/p/rlhf-roundup-trying-to-get-good-at-b25",
+      "summary": "Things to be aware of if you work on language model fine-tuning.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Frontiers in synthetic data",
+      "date": "2024-06-21",
+      "url": "https://www.interconnects.ai/p/frontiers-in-synthetic-data-949",
+      "summary": "Synthetic data is known to be a super powerful tool for every level of the language modeling stack.",
+      "source": "Interconnects",
+      "topics": [
+        "预训练与数据",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Frontiers in synthetic data",
+      "date": "2024-06-21",
+      "url": "https://www.interconnects.ai/p/frontiers-in-synthetic-data",
+      "summary": "Trends in synthetic data that I'm watching closely in the leading open and closed models.",
+      "source": "Interconnects",
+      "topics": [
+        "预训练与数据"
+      ]
+    },
+    {
+      "title": "Text-to-video AI is already abundant",
+      "date": "2024-06-18",
+      "url": "https://www.interconnects.ai/p/text-to-video-ai-is-already-abundant-cdf",
+      "summary": "Signs point to a general-use Sora-like model coming very soon, maybe even with open-weights.",
+      "source": "Interconnects",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Text-to-video AI models are already abundant, but the products?",
+      "date": "2024-06-18",
+      "url": "https://www.interconnects.ai/p/text-to-video-ai-is-already-abundant",
+      "summary": "Signs point to a general use Sora-like model coming very soon, maybe even open-weights.",
+      "source": "Interconnects",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "AI for the rest of us",
+      "date": "2024-06-12",
+      "url": "https://www.interconnects.ai/p/apple-intelligence",
+      "summary": "Apple Intelligence makes a lot of sense when you get out of the AI bubble. Plus, the cool technical details Apple shared about their language models \"thinking different.\"",
+      "source": "Interconnects",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "AI for the rest of us",
+      "date": "2024-06-12",
+      "url": "https://www.interconnects.ai/p/ai-for-the-rest-of-us-f5b",
+      "summary": "Apple Intelligence makes a lot of sense when you get out of the AI bubble.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "A case study in reproducibility of evaluation with RewardBench",
+      "date": "2024-06-07",
+      "url": "https://www.interconnects.ai/p/reward-bench-reproducibility",
+      "summary": "A very technical deep dive. Lessons in evaluating, using, and training reward models on open-source infrastructure.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL",
+        "评测",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "A realistic path to robotic foundation models",
+      "date": "2024-06-05",
+      "url": "https://www.interconnects.ai/p/robotic-foundation-models",
+      "summary": "Some thoughts and excitement after revisiting the industry thanks to Physical Intelligence founders Sergey Levine and Chelsea Finn. Not “agents” and not “AGI.”",
+      "source": "Interconnects",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "A realistic path to robotic foundation models",
+      "date": "2024-06-05",
+      "url": "https://www.interconnects.ai/p/a-realistic-path-to-robotic-foundation-5fd",
+      "summary": "A realistic path to robotic foundation models",
+      "source": "Interconnects",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "We aren't running out of training data, we are running out of open training data",
+      "date": "2024-05-29",
+      "url": "https://www.interconnects.ai/p/we-arent-running-out-of-training-474",
+      "summary": "Data licensing deals, scaling, human inputs, and repeating trends in open vs. closed.",
+      "source": "Interconnects",
+      "topics": [
+        "预训练与数据"
+      ]
+    },
+    {
+      "title": "We aren’t running out of training data, we are running out of open training data",
+      "date": "2024-05-29",
+      "url": "https://www.interconnects.ai/p/the-data-wall",
+      "summary": "Data licensing deals, scaling, human inputs, and repeating trends in open vs. closed LLMs.",
+      "source": "Interconnects",
+      "topics": [
+        "预训练与数据",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Name, image, and AI's likeness",
+      "date": "2024-05-22",
+      "url": "https://www.interconnects.ai/p/name-image-and-ais-likeness-9dc",
+      "summary": "Celebrity's power will only grow in the era of infinite content.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Name, image, and AI’s likeness",
+      "date": "2024-05-22",
+      "url": "https://www.interconnects.ai/p/name-image-and-ai-likeness",
+      "summary": "Celebrity’s power will only grow in the era of infinite content.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Artifacts log 1: Announcement, Llama 3 fine-tunes, SOTA reward model, human prompt datasets",
+      "date": "2024-05-17",
+      "url": "https://www.interconnects.ai/p/artifacts-log-1",
+      "summary": "Round up of recent open models and datasets.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "OpenAI chases Her",
+      "date": "2024-05-16",
+      "url": "https://www.interconnects.ai/p/openai-chases-her-d26",
+      "summary": "ChatGPT leaves the textbox, and Google is building the same, and more, as practical tools.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "OpenAI chases Her",
+      "date": "2024-05-15",
+      "url": "https://www.interconnects.ai/p/openai-and-her",
+      "summary": "ChatGPT left the textbox and where AI is leading society.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "OpenAI's Model (behavior) Spec, RLHF transparency, and personalization questions",
+      "date": "2024-05-13",
+      "url": "https://www.interconnects.ai/p/openais-model-behavior-spec-rlhf-816",
+      "summary": "Now we will have some grounding for when weird ChatGPT behaviors are intended or side-effects -- shrinking the Overton window of RLHF bugs.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL",
+        "对齐与安全",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "OpenAI’s Model (behavior) Spec, RLHF transparency, and personalization",
+      "date": "2024-05-10",
+      "url": "https://www.interconnects.ai/p/openai-rlhf-model-spec",
+      "summary": "Now we will have some grounding for when weird ChatGPT behaviors are intended or side-effects — shrinking the Overton window of RLHF bugs.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL",
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "ChatBotArena: The peoples’ LLM evaluation, the future of evaluation, the incentives of evaluation, and gpt2chatbot",
+      "date": "2024-05-08",
+      "url": "https://www.interconnects.ai/p/chatbotarena-the-future-of-llm-evaluation",
+      "summary": "What the details tell us about the most in-vogue LLM evaluation tool — and the rest of the field.",
+      "source": "Interconnects",
+      "topics": [
+        "模型发布",
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How RLHF works, part 2: A thin line between useful and lobotomized",
+      "date": "2024-05-01",
+      "url": "https://www.interconnects.ai/p/how-rlhf-works-2",
+      "summary": "Many, many signs of life for preference fine-tuning beyond spoofing chat evaluation tools.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL",
+        "评测"
+      ]
+    },
+    {
+      "title": "RLHF: A thin line between useful and lobotomized",
+      "date": "2024-05-01",
+      "url": "https://www.interconnects.ai/p/rlhf-a-thin-line-between-useful-and-417",
+      "summary": "Many, many signs of life for preference fine-tuning beyond spoofing chat evaluation tools.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL",
+        "评测"
+      ]
+    },
+    {
+      "title": "Phi 3 and Arctic: Outlier LMs are hints",
+      "date": "2024-04-30",
+      "url": "https://www.interconnects.ai/p/phi-3-and-arctic-llms",
+      "summary": "Models that seem totally out of scope from recent open LLMs give us a sneak peek of where the industry will be in 6 to 18 months.",
+      "source": "Interconnects",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Phi 3 and Arctic: Outlier LMs are hints",
+      "date": "2024-04-30",
+      "url": "https://www.interconnects.ai/p/phi-3-and-arctic-outlier-lms-are-f55",
+      "summary": "Models that seem totally out of scope from recent open LLMs give us a sneak peek of where the industry will be in 6 to 18 months.",
+      "source": "Interconnects",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "AGI is what you want it to be",
+      "date": "2024-04-24",
+      "url": "https://www.interconnects.ai/p/agi-is-what-you-want-it-to-be",
+      "summary": "Certain definitions of AGI are backing people into a pseudo-religious corner.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "AGI is what you want it to be",
+      "date": "2024-04-24",
+      "url": "https://www.interconnects.ai/p/agi-is-what-you-want-it-to-be-2a9",
+      "summary": "Certain definitions of AGI are backing people into a pseudo-religious corner.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Llama 3: Scaling open LLMs to AGI",
+      "date": "2024-04-21",
+      "url": "https://www.interconnects.ai/p/llama-3-scaling-open-llms-to-agi-aac",
+      "summary": "Meta shows that scaling won't be a limit for open LLM players in the near future.",
+      "source": "Interconnects",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Llama 3: Scaling open LLMs to AGI",
+      "date": "2024-04-18",
+      "url": "https://www.interconnects.ai/p/llama-3-and-scaling-open-llms",
+      "summary": "Llama 3 shows that scaling won't be a limit for open LLM progress in the near future.",
+      "source": "Interconnects",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Stop \"reinventing\" everything to \"solve\" alignment",
+      "date": "2024-04-17",
+      "url": "https://www.interconnects.ai/p/stop-reinventing-everything-to-solve-db0",
+      "summary": "Integrating some non computing science into reinforcement learning from human feedback can give us the models we want.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL",
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Stop \"reinventing\" everything to solve alignment",
+      "date": "2024-04-17",
+      "url": "https://www.interconnects.ai/p/reinventing-llm-alignment",
+      "summary": "Integrating some non-computing science into reinforcement learning from human feedback (RLHF) can give us the models we want.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL",
+        "对齐与安全",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The end of the \"best open LLM\"",
+      "date": "2024-04-15",
+      "url": "https://www.interconnects.ai/p/the-end-of-the-best-open-llm-43a",
+      "summary": "Modeling the compute versus performance tradeoff of many open LLMs.",
+      "source": "Interconnects",
+      "topics": [
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The end of the “best open LLM”",
+      "date": "2024-04-15",
+      "url": "https://www.interconnects.ai/p/compute-efficient-open-llms",
+      "summary": "Modeling the compute versus performance tradeoff of many open LLMs.",
+      "source": "Interconnects",
+      "topics": [
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Why we disagree on what open-source AI should be",
+      "date": "2024-04-03",
+      "url": "https://www.interconnects.ai/p/flavors-of-open-source-ai",
+      "summary": "How to read what multiple people mean by the word openness and see through the PR speak.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Why we disagree on what open-source AI should be",
+      "date": "2024-04-03",
+      "url": "https://www.interconnects.ai/p/why-we-disagree-on-what-open-source-a30",
+      "summary": "Last minute title change from: The tech industry can't agree on what open-source AI means.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "DBRX: The new best open LLM and Databricks' ML strategy",
+      "date": "2024-03-29",
+      "url": "https://www.interconnects.ai/p/dbrx-the-new-best-open-llm-and-databricks-bb5",
+      "summary": "Databricks' new model is surpassing the performance of Mixtral and Llama 2 while still being in a size category that's reasonably accessible.",
+      "source": "Interconnects",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "DBRX: The new best open model and Databricks’ ML strategy",
+      "date": "2024-03-28",
+      "url": "https://www.interconnects.ai/p/databricks-dbrx-open-llm",
+      "summary": "Databricks’ new model is surpassing the performance of Mixtral and Llama 2 70B while still being in a size category that's reasonably accessible.",
+      "source": "Interconnects",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Evaluations: Trust, performance, and price (bonus, announcing RewardBench)",
+      "date": "2024-03-21",
+      "url": "https://www.interconnects.ai/p/evaluations-trust-performance-and-bfd",
+      "summary": "Evaluation is not only getting harder with modern LLMs, it's getting harder because it means something different.",
+      "source": "Interconnects",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Evaluations: Trust, performance, and price (bonus, announcing RewardBench)",
+      "date": "2024-03-20",
+      "url": "https://www.interconnects.ai/p/evaluations-trust-performance-and-price",
+      "summary": "Evaluation is not only getting harder with modern LLMs, it’s getting harder because it means something different.",
+      "source": "Interconnects",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Model commoditization and product moats",
+      "date": "2024-03-13",
+      "url": "https://www.interconnects.ai/p/gpt4-commoditization-and-moats",
+      "summary": "Where moats are tested now that so many people have trained GPT4 class models. Claude 3, Gemini 1.5, Inflection 2.5, and Mistral Large are here to party.",
+      "source": "Interconnects",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Model commoditization and product moats",
+      "date": "2024-03-13",
+      "url": "https://www.interconnects.ai/p/model-commoditization-and-product-7a1",
+      "summary": "Where moats are tested now that so many people have trained GPT4 class models.",
+      "source": "Interconnects",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "The koan of an open-source LLM",
+      "date": "2024-03-06",
+      "url": "https://www.interconnects.ai/p/an-open-source-llm",
+      "summary": "A proposal for a new definition of an “open-source” LLM and why no definition will ever just work.",
+      "source": "Interconnects",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The koan of an open-source LLM",
+      "date": "2024-03-06",
+      "url": "https://www.interconnects.ai/p/the-koan-of-an-open-source-llm-2b7",
+      "summary": "A proposal for a new definition of an \"open source\" LLM and why no definition will ever just work.",
+      "source": "Interconnects",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Interviewing Louis Castricato of Synth Labs and Eleuther AI on RLHF, Gemini Drama, DPO, founding Carper AI, preference data, reward models, and everything in between",
+      "date": "2024-03-04",
+      "url": "https://www.interconnects.ai/p/rlhf-interview-1-louis",
+      "summary": "An interview I've wanted to bring you for a while.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "How to cultivate a high-signal AI feed",
+      "date": "2024-02-28",
+      "url": "https://www.interconnects.ai/p/making-a-ml-feed",
+      "summary": "Basic tips on how to assess inbound ML content and cultivate your news feed.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "How to cultivate a high-signal AI feed",
+      "date": "2024-02-28",
+      "url": "https://www.interconnects.ai/p/how-to-cultivate-a-high-signal-ai-b68",
+      "summary": "Basic tips on how to assess inbound ML content and cultivate your news feed.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Google ships it: Gemma open LLMs and Gemini backlash",
+      "date": "2024-02-22",
+      "url": "https://www.interconnects.ai/p/google-ships-it-gemma-open-llms-and-434",
+      "summary": "Google rejoins the open model party and gets some backlash for a frequent problem for generative AI.",
+      "source": "Interconnects",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Google ships it: Gemma open LLMs and Gemini backlash",
+      "date": "2024-02-22",
+      "url": "https://www.interconnects.ai/p/gemma-google-ships-it",
+      "summary": "Google rejoins the open model party and gets some backlash for a frequent problem for generative AI.",
+      "source": "Interconnects",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "10 Sora and Gemini 1.5 follow-ups: code-base in context, deepfakes, pixel-peeping, inference costs, and more",
+      "date": "2024-02-20",
+      "url": "https://www.interconnects.ai/p/10-sora-and-gemini-15-follow-ups-395",
+      "summary": "10 Sora and Gemini 1.5 follow-ups: code-base in context, deepfakes, pixel-peeping, inference costs, and more",
+      "source": "Interconnects",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "10 Sora and Gemini 1.5 follow-ups: code-base in context, deepfakes, pixel-peeping, inference costs…",
+      "date": "2024-02-19",
+      "url": "https://www.interconnects.ai/p/sora-gemini-follow-up",
+      "summary": "The cutting edge technical discussions beneath the wow factor.",
+      "source": "Interconnects",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "OpenAI’s Sora for video, Gemini 1.5's infinite context, and a secret Mistral model",
+      "date": "2024-02-16",
+      "url": "https://www.interconnects.ai/p/sora-gemini-and-mistral-next",
+      "summary": "Emergency blog! Three things you need to know from the ML world that arrived yesterday.",
+      "source": "Interconnects",
+      "topics": [
+        "模型发布",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Releases! OpenAI’s Sora for video, Gemini 1.5's infinite context, and a secret Mistral model",
+      "date": "2024-02-16",
+      "url": "https://www.interconnects.ai/p/releases-openais-sora-for-video-gemini-e2c",
+      "summary": "Emergency blog!",
+      "source": "Interconnects",
+      "topics": [
+        "模型发布",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "($ Paid Perks) Discord Access & Book Discount",
+      "date": "2024-02-15",
+      "url": "https://www.interconnects.ai/p/discord",
+      "summary": "Join our growing community of AI enthusiasts, students, and professionals.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Why reward models are key for alignment",
+      "date": "2024-02-14",
+      "url": "https://www.interconnects.ai/p/why-reward-models-matter",
+      "summary": "In an era dominated by direct preference optimization and LLM-as-a-judge, why do we still need a model to output only a scalar reward?",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL",
+        "对齐与安全",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Why reward models are still key to understanding alignment",
+      "date": "2024-02-14",
+      "url": "https://www.interconnects.ai/p/why-reward-models-are-still-key-to-765",
+      "summary": "In an era dominated by direct preference optimization and LLMasajudge, why do we still need a model to output only a scalar reward?",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL",
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Alignment-as-a-Service: Scale AI vs. the new guys",
+      "date": "2024-02-07",
+      "url": "https://www.interconnects.ai/p/alignment-as-a-service",
+      "summary": "Scale’s making over $750 million per year selling data for RLHF, who’s coming to take it?",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL",
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Alignment-as-a-Service: Scale AI vs. the new guys",
+      "date": "2024-02-07",
+      "url": "https://www.interconnects.ai/p/alignment-as-a-service-scale-ai-vs-954",
+      "summary": "Scale's making over $750 million per year selling data for RLHF, who's coming to take it?",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL",
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Open Language Models (OLMos) and the LLM landscape",
+      "date": "2024-02-01",
+      "url": "https://www.interconnects.ai/p/open-language-models-olmos-and-the-67c",
+      "summary": "A small model at the beginning of big changes.",
+      "source": "Interconnects",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Open Language Models (OLMos) and the LLM landscape",
+      "date": "2024-02-01",
+      "url": "https://www.interconnects.ai/p/olmo",
+      "summary": "A small model at the beginning of big changes.",
+      "source": "Interconnects",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Model merging lessons in The Waifu Research Department",
+      "date": "2024-01-29",
+      "url": "https://www.interconnects.ai/p/model-merging",
+      "summary": "When what seems like pure LLM black magic is actually supported by the literature.",
+      "source": "Interconnects",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Model merging lessons in The Waifu Research Department",
+      "date": "2024-01-29",
+      "url": "https://www.interconnects.ai/p/model-merging-lessons-in-the-waifu-597",
+      "summary": "Note: some of the audio in the second half is a little wonky, but the general voice was upgraded so hopefully it's a little less \"poppy\" until then!",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Local LLMs, some facts some fiction",
+      "date": "2024-01-24",
+      "url": "https://www.interconnects.ai/p/local-llms",
+      "summary": "The deployment path that’ll break through in 2024. Plus, checking in on strategies across Big Tech and AI leaders.",
+      "source": "Interconnects",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Local LLMs, some facts some fiction",
+      "date": "2024-01-24",
+      "url": "https://www.interconnects.ai/p/local-llms-some-facts-some-fiction-9dc",
+      "summary": "Local LLMs: the latency solution, Meta's open AGI, personalization myth, and moats X factor",
+      "source": "Interconnects",
+      "topics": [
+        "对齐与安全",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Multimodal blogging: My AI tools to expand your audience",
+      "date": "2024-01-17",
+      "url": "https://www.interconnects.ai/p/multimodal-blogging-tools",
+      "summary": "A fun demo on how generative AI can transform content creation, and tools for my fellow writers on Substack!",
+      "source": "Interconnects",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Multimodal blogging: My AI tools to expand your audience",
+      "date": "2024-01-17",
+      "url": "https://www.interconnects.ai/p/multimodal-blogging-my-ai-tools-to-c7a",
+      "summary": "A fun demo on how generative AI can transform content creation, and tools for my fellow writers on Substack!",
+      "source": "Interconnects",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "RLHF learning resources in 2024",
+      "date": "2024-01-12",
+      "url": "https://www.interconnects.ai/p/rlhf-resources",
+      "summary": "A list for beginners and wanna be experts alike for the field of reinforcement learning from human feedback.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Multimodal LM roundup: Unified IO 2, inputs and outputs, Gemini, LLaVA-RLHF, and RLHF questions",
+      "date": "2024-01-10",
+      "url": "https://www.interconnects.ai/p/multimodal-rlhf",
+      "summary": "A sampling of recent happenings in the multimodal space. Be sure to expect more this year.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Multimodal LM roundup: Unified IO 2, inputs and outputs, Gemini, LLaVA-RLHF, and RLHF questions",
+      "date": "2024-01-10",
+      "url": "https://www.interconnects.ai/p/multimodal-lm-roundup-unified-io-bb7",
+      "summary": "A sampling of recent happenings in the multimodal space.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Where 2024’s “open GPT4” can’t match OpenAI’s",
+      "date": "2024-01-05",
+      "url": "https://www.interconnects.ai/p/where-2024s-open-gpt4-cant-match-f2b",
+      "summary": "And why the comparisons don't really matter.",
+      "source": "Interconnects",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Where 2024’s “open GPT4” can’t match OpenAI’s",
+      "date": "2024-01-05",
+      "url": "https://www.interconnects.ai/p/open-gpt4-limitations",
+      "summary": "And why the comparisons don't really matter. Repeated patterns in the race for reproducing ChatGPT, another year of evaluation crises, and people who will take awesome news too far.",
+      "source": "Interconnects",
+      "topics": [
+        "模型发布",
+        "评测"
+      ]
+    },
+    {
+      "title": "It's 2024 and they just want to learn",
+      "date": "2024-01-03",
+      "url": "https://www.interconnects.ai/p/they-want-to-learn",
+      "summary": "The state of the ML communities big and small starting 2024. My general expectations for the year.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Interconnects year in review: 2023",
+      "date": "2023-12-27",
+      "url": "https://www.interconnects.ai/p/2023-review",
+      "summary": "The core themes of ML and the blog this year. What changes in 2024.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Interviewing Tri Dao and Michael Poli on the future of LLM architectures",
+      "date": "2023-12-21",
+      "url": "https://www.interconnects.ai/p/interviewing-tri-dao-and-michael",
+      "summary": "Listen now | The first Interconnects research interview! We go even further on the promise of state-space models in the emerging LLM market.",
+      "source": "Interconnects",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "State-space LLMs: Do we need Attention?",
+      "date": "2023-12-20",
+      "url": "https://www.interconnects.ai/p/llms-beyond-attention",
+      "summary": "Mamba, StripedHyena, Based, research overload, and the exciting future of many LLM architectures all at once.",
+      "source": "Interconnects",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Big Tech's LLM evals are just marketing",
+      "date": "2023-12-13",
+      "url": "https://www.interconnects.ai/p/evals-are-marketing",
+      "summary": "A PSA everyone needs. The importance of a wait and see attitude when it comes to new models, big and small, open and closed.",
+      "source": "Interconnects",
+      "topics": [
+        "模型发布",
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Do we need RL for RLHF?",
+      "date": "2023-12-06",
+      "url": "https://www.interconnects.ai/p/the-dpo-debate",
+      "summary": "Direct (DPO) vs. RL methods for preferences, more RLHF models, and hard truths in open RLHF work. We have more questions than answers.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Synthetic data: Anthropic’s CAI, scaling, OpenAI’s Superalignment, tips, and open-source examples",
+      "date": "2023-11-29",
+      "url": "https://www.interconnects.ai/p/llm-synthetic-data",
+      "summary": "Synthetic data is the accelerator of the next phase of AI — what it is and what it means.",
+      "source": "Interconnects",
+      "topics": [
+        "预训练与数据",
+        "对齐与安全",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The Q* hypothesis: Tree-of-thoughts reasoning, process reward models, and supercharging synthetic data",
+      "date": "2023-11-24",
+      "url": "https://www.interconnects.ai/p/q-star",
+      "summary": "Emergency special: The information we need to understand what Q* is was right in front of us, but the memes are more fun than reality.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL",
+        "预训练与数据"
+      ]
+    },
+    {
+      "title": "RLHF progress: Scaling DPO to 70B, DPO vs PPO update, Tülu 2, Zephyr-β, meaningful evaluation, data contamination",
+      "date": "2023-11-22",
+      "url": "https://www.interconnects.ai/p/rlhf-progress-scaling-dpo-to-70b",
+      "summary": "Huge steps forward in confirming that RLHF can really help you on vibes based evaluation, among many other RLHF analyses.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL",
+        "模型发布",
+        "评测"
+      ]
+    },
+    {
+      "title": "OpenAI’s shakeup and opportunity for the rest of us: openness, brain drain, and new realities",
+      "date": "2023-11-19",
+      "url": "https://www.interconnects.ai/p/openais-shakeup-and-narratives",
+      "summary": "New timelines that emerge in AI and the winners and losers, regardless of the unfolding details.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "The interface era of AI",
+      "date": "2023-11-15",
+      "url": "https://www.interconnects.ai/p/the-interface-era-of-ai",
+      "summary": "Modern LLMs are becoming the easiest and most efficient way to access information. This will change how we see the world.",
+      "source": "Interconnects",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Reckoning with the Shoggoth of AI",
+      "date": "2023-11-08",
+      "url": "https://www.interconnects.ai/p/the-shoggoth-rlhf",
+      "summary": "Culture wars, open letters, new politics, developer days, and everything hidden under the smiling face of RLHF.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Open LLM company playbook",
+      "date": "2023-11-01",
+      "url": "https://www.interconnects.ai/p/open-llm-company-playbook",
+      "summary": "Where does releasing model weights fit into company strategy? 3 requirements, 3 actions, and 3 benefits of being in the open LLM space.",
+      "source": "Interconnects",
+      "topics": [
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How the Foundation Model Transparency Index Distorts Transparency",
+      "date": "2023-10-26",
+      "url": "https://www.interconnects.ai/p/fmti-critique",
+      "summary": "A proper critique of the Foundation Model Transparency Index (FMTI). Plus some thoughts on the ecosystem implications.",
+      "source": "Interconnects",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "RLHF lit. review #1 and missing pieces in RLHF",
+      "date": "2023-10-25",
+      "url": "https://www.interconnects.ai/p/rlhf-lit-review-1-and-missing-pieces",
+      "summary": "Looking at the difference between two sets -- what rumors say industry leaders are doing with RLHF and what the literature is up to. I'm starting my new series studying RLHF literature.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Undoing RLHF and the brittleness of safe LLMs",
+      "date": "2023-10-18",
+      "url": "https://www.interconnects.ai/p/undoing-rlhf",
+      "summary": "Most of the arguments about \"safe\" releases of open LLM weights are nearly dead in the water.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The AI research job market shit show (and my experience)",
+      "date": "2023-10-11",
+      "url": "https://www.interconnects.ai/p/ai-research-job-market",
+      "summary": "There are plenty of jobs, but finding a place where you're happy is as hard as ever.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "LLMs are computing platforms",
+      "date": "2023-10-06",
+      "url": "https://www.interconnects.ai/p/llms-are-computing-platforms",
+      "summary": "This fact is why so many debates around LLMs feel broken, especially moderation.",
+      "source": "Interconnects",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Open-source, general LLM companies might not be viable",
+      "date": "2023-10-04",
+      "url": "https://www.interconnects.ai/p/are-open-llms-viable",
+      "summary": "Failure modes on the quest to general, open-source LLMs. Expect pivots to specialized models.",
+      "source": "Interconnects",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Can robotics take off like GenAI? Moravec's paradox vs. scaling laws",
+      "date": "2023-09-29",
+      "url": "https://www.interconnects.ai/p/robotics-vs-moravecs",
+      "summary": "Arguments for and against rapid progress in robotic learning research.",
+      "source": "Interconnects",
+      "topics": [
+        "预训练与数据",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "DALL·E 3 and multimodality as moats, correcting bad moat takes",
+      "date": "2023-09-27",
+      "url": "https://www.interconnects.ai/p/dalle3-multimodality-moats",
+      "summary": "Multimodality may be a key differentiator in how moats are built for LLMs.",
+      "source": "Interconnects",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Challenges operationalizing responsible AI in open RLHF research",
+      "date": "2023-09-25",
+      "url": "https://www.interconnects.ai/p/operationalizing-responsible-rlhf",
+      "summary": "Some reflections from my time at HuggingFace.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL",
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Midjourney vs. Ideogram, ML product companies, preventing AI winter, DALL·E 3 tease",
+      "date": "2023-09-20",
+      "url": "https://www.interconnects.ai/p/midjourney-vs-ideogram",
+      "summary": "The coming image-generation battle and its implications on ML product longevity.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "How the open-source LLM ecosystem & leaderboards work",
+      "date": "2023-09-13",
+      "url": "https://www.interconnects.ai/p/how-the-open-source-llm-ecosystem",
+      "summary": "No, SemiAnalysis, HuggingFace isn't misleading all of open-source, and open-source is still making real progress.",
+      "source": "Interconnects",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Announcing The Retort Podcast",
+      "date": "2023-09-08",
+      "url": "https://www.interconnects.ai/p/announcing-the-retort-podcast",
+      "summary": "A podcast to distill the trends and conflicts within AI. Power, systems, society, feedback, and how it all fits together.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "AI researchers' challenges: atomic analogies and strained institutions",
+      "date": "2023-09-06",
+      "url": "https://www.interconnects.ai/p/ai-research-tensions-oppenheimer",
+      "summary": "We need to heal AI research norms, not build a super project. The reflections and reverberations that we're feeling in the AI community from Oppenheimer's quest for the atomic bomb.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Cruise's collisions and adapting to AI",
+      "date": "2023-08-30",
+      "url": "https://www.interconnects.ai/p/cruise-collisions-self-driving",
+      "summary": "SF continues to be the center of attention for developments in AI, but this time it's in the physical world.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "LLM products: measurement and manipulation",
+      "date": "2023-08-09",
+      "url": "https://www.interconnects.ai/p/llm-products-measurement-manipulation",
+      "summary": "Two stories will begin to unfold as the AI capabilities-to-product overhang is reduced.",
+      "source": "Interconnects",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Specifying objectives in RLHF",
+      "date": "2023-08-02",
+      "url": "https://www.interconnects.ai/p/specifying-objectives-in-rlhf",
+      "summary": "At ICML, it is obvious that many people are getting value out of RLHF. What is limiting the scientific understanding of it (other than research embargoes)?",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "\"If it's not fully closed ML, it's open\" - is it?",
+      "date": "2023-07-26",
+      "url": "https://www.interconnects.ai/p/if-its-not-fully-closed-ml-its-open",
+      "summary": "Definitions from open-source software are being bent by new machine learning technologies.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Llama 2 follow-up: too much RLHF, GPU sizing, technical details",
+      "date": "2023-07-21",
+      "url": "https://www.interconnects.ai/p/llama-2-part-2",
+      "summary": "The community reaction to Llama 2 and all of the things that I didn't get to in the first issue.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Llama 2: an incredible open LLM",
+      "date": "2023-07-18",
+      "url": "https://www.interconnects.ai/p/llama-2-from-meta",
+      "summary": "Meta is continuing to deliver high-quality research artifacts and not backing down from pressure against open source.",
+      "source": "Interconnects",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "LLM agents follow-up: exploration, RLHF, and more",
+      "date": "2023-07-14",
+      "url": "https://www.interconnects.ai/p/llm-agents-exploration-and-rlhf",
+      "summary": "How does autonomy of language models relate to data collection.",
+      "source": "Interconnects",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "LLM agents and integration dead-ends",
+      "date": "2023-07-12",
+      "url": "https://www.interconnects.ai/p/llm-agents-integration",
+      "summary": "When is GPT4 going to schedule my meetings? What is stopping it?",
+      "source": "Interconnects",
+      "topics": [
+        "Agent",
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Disinformation with LLMs: the distribution risk",
+      "date": "2023-06-30",
+      "url": "https://www.interconnects.ai/p/llm-disinformation-distribution",
+      "summary": "Why changing the dynamics around the distribution of malicious content is a growing concern in addition to just the generations themselves.",
+      "source": "Interconnects",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Tesla Autopilot's negligence and regulation",
+      "date": "2023-06-28",
+      "url": "https://www.interconnects.ai/p/tesla-autopilot-negligence",
+      "summary": "Many of my colleagues in robotic learning have long been skeptical of Tesla’s efforts in the area. I also encourage people to not drive in Tesla’s with Autopilot engaged. Here’s why.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "How RLHF actually works",
+      "date": "2023-06-21",
+      "url": "https://www.interconnects.ai/p/how-rlhf-works",
+      "summary": "Why RLHF may still win out and why we haven't seen it yet in open-source.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Different development paths of LLMs",
+      "date": "2023-06-14",
+      "url": "https://www.interconnects.ai/p/llm-development-paths",
+      "summary": "In industry, open-source, and academia, each of these giant pools of talent are driven by different incentives and will create very different language models.",
+      "source": "Interconnects",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Open-source LLMs' harmlessness gap",
+      "date": "2023-06-07",
+      "url": "https://www.interconnects.ai/p/open-source-and-harmless-llms",
+      "summary": "Open-source LLM capabilities are leaving safety tools in the dust. What can we do?",
+      "source": "Interconnects",
+      "topics": [
+        "对齐与安全",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Evaluating and uncovering open LLMs",
+      "date": "2023-05-31",
+      "url": "https://www.interconnects.ai/p/evaluating-open-llms",
+      "summary": "When choosing a model, we're stuck in the middle between classic NLP benchmarks (e.g. MMLU) and qualitative chatbot ranking. Neither are exactly what we want.",
+      "source": "Interconnects",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Code: green pastures for LLMs",
+      "date": "2023-05-25",
+      "url": "https://www.interconnects.ai/p/llms-with-and-for-code",
+      "summary": "Both code-generation and code-training seem central to LLM progress, present and future.",
+      "source": "Interconnects",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Unfortunately, OpenAI and Google have moats",
+      "date": "2023-05-17",
+      "url": "https://www.interconnects.ai/p/openai-google-llm-moats",
+      "summary": "While everyone went crazy over a leaked memo, no one took the time to think through how companies have worked in the internet era.",
+      "source": "Interconnects",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Specifying hallucinations",
+      "date": "2023-05-03",
+      "url": "https://www.interconnects.ai/p/specifying-hallucinations-llms",
+      "summary": "The future of LLM errors and the need for a discourse around the specification of unexpected outputs.",
+      "source": "Interconnects",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Beyond human data: RLAIF needs a rebrand",
+      "date": "2023-04-26",
+      "url": "https://www.interconnects.ai/p/beyond-human-data-rlaif",
+      "summary": "Reinforcement learning from computational feedback: how a promising method is being ignored because of a confusing launch.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "The next chapter: Interconnects",
+      "date": "2023-04-19",
+      "url": "https://www.interconnects.ai/p/rebrand-2023",
+      "summary": "Democratizing Automation is now Interconnects. Doubling down on making the most important links in AI.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Growing needs for accessing state-of-the-art reward models",
+      "date": "2023-04-12",
+      "url": "https://www.interconnects.ai/p/open-rlhf-reward-models",
+      "summary": "The rewards assigned by these models will control the subjective experience of users; the subjective experience controls their decision-making.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Behind the curtain: what it feels like to work in AI right now (April 2023)",
+      "date": "2023-04-05",
+      "url": "https://www.interconnects.ai/p/behind-the-curtain-ai",
+      "summary": "Fear, FOMO, and the scientific exodus driven by ChatGPT",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "The implicit dynamics of optimizing costs vs. rewards vs. preferences",
+      "date": "2023-03-27",
+      "url": "https://www.interconnects.ai/p/costs-v-rewards-v-preferences",
+      "summary": "With the emergence of reinforcement learning from human feedback, we've been applying old techniques with a new guiding function (🤫 RLHF).",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "GPT4: The quiet parts and the state of ML",
+      "date": "2023-03-20",
+      "url": "https://www.interconnects.ai/p/gpt4-review",
+      "summary": "Checking in on the state of the ML field: technical progress, societal implications, and more.",
+      "source": "Interconnects",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "AGI Roundup: Re-visiting Go; transitioning from narrow to general; multimodality & GPT4",
+      "date": "2023-03-09",
+      "url": "https://www.interconnects.ai/p/agi-roundup-2023",
+      "summary": "AI is much more fun to think about when AGI is an adjective, not a finish line.",
+      "source": "Interconnects",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The RLHF battle lines are drawn",
+      "date": "2023-02-27",
+      "url": "https://www.interconnects.ai/p/rlhf-battle-lines-2023",
+      "summary": "Tales of the open and closed sides, how these two dynamics will dictate progress and public perception.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "\"AI alignment\" and uncalibrated discourse on AI",
+      "date": "2023-02-20",
+      "url": "https://www.interconnects.ai/p/ai-alignment",
+      "summary": "Re-naming arms races; bridging communities; aligning ChatGPT, and more.",
+      "source": "Interconnects",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Three seasons of RL: Metaphor, tool, and framework",
+      "date": "2023-02-15",
+      "url": "https://www.interconnects.ai/p/rl-tool-or-framework-or-agi",
+      "summary": "How we’re passing through different eras of how reinforcement learning is viewed.",
+      "source": "Interconnects",
+      "topics": [
+        "Agent",
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Scaling laws for robotics & RL: Not quite yet",
+      "date": "2023-02-01",
+      "url": "https://www.interconnects.ai/p/scaling-rl-axes",
+      "summary": "Robotics Transformers, DreamerV3, XLand 2, and hoping that scaling laws are coming embodied AI.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL",
+        "预训练与数据",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Pretraining quadrupeds: a case study in RL as an engineering tool",
+      "date": "2023-01-16",
+      "url": "https://www.interconnects.ai/p/rl-quadrupeds",
+      "summary": "How an unlikely corner of robotics research, locomotion, defined RL's new notion of success.",
+      "source": "Interconnects",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "预训练与数据",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Looking into 2023",
+      "date": "2023-01-06",
+      "url": "https://www.interconnects.ai/p/2023-predictions-ml-ai",
+      "summary": "My predictions for machine learning this year: 3D assets, self-driving, GPT4, RLHF, Deep RL, diffusion models, and conference cycles.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL",
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Predicting machine learning moats",
+      "date": "2022-12-28",
+      "url": "https://www.interconnects.ai/p/ml-moats",
+      "summary": "Models aren't moats and how emergent behavior scaling laws will change the business landscape.",
+      "source": "Interconnects",
+      "topics": [
+        "预训练与数据",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Closed-API vs Open-source continues: RLHF, ChatGPT, data moats",
+      "date": "2022-12-19",
+      "url": "https://www.interconnects.ai/p/rlhf-chatgpt-data-moats",
+      "summary": "Model-as-a-service makes more sense when there is a data advantage to back it up.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "RLHF, 'online' ML systems, and RL going mainstream",
+      "date": "2022-12-05",
+      "url": "https://www.interconnects.ai/p/rlhf-2022",
+      "summary": "Common machine learning systems are starting to deploy the RL lens of feedback.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Join my new subscriber chat",
+      "date": "2022-11-10",
+      "url": "https://www.interconnects.ai/p/join-my-new-subscriber-chat",
+      "summary": "A private space for us to converse and connect",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Using RL's exploitation to debug",
+      "date": "2022-10-26",
+      "url": "https://www.interconnects.ai/p/rl-to-debug-systems",
+      "summary": "A musing on how I think autonomous system companies should use RL.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL",
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Back in the game",
+      "date": "2022-09-26",
+      "url": "https://www.interconnects.ai/p/coming-back-2022",
+      "summary": "What I've been up to and what's coming soon.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Designing Societally Beneficial Reinforcement Learning Systems",
+      "date": "2022-02-08",
+      "url": "https://www.interconnects.ai/p/rl-whitepaper",
+      "summary": "Choices, risks, and reward reporting. Recommendations for how to integrate RL systems with society.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Flexible Centralization in Multi-agent Learning & Control",
+      "date": "2022-01-21",
+      "url": "https://www.interconnects.ai/p/multi-agent",
+      "summary": "A tour of control theory, multi-agent RL, and hierarchical learning.",
+      "source": "Interconnects",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "Agentic RL"
+      ]
+    },
+    {
+      "title": "Remote robotic-data farms",
+      "date": "2021-08-09",
+      "url": "https://www.interconnects.ai/p/remote-robot-data-farms",
+      "summary": "Industry labs power up their robot learning research with parallelization!",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "on the Horizon of applied RL",
+      "date": "2021-08-02",
+      "url": "https://www.interconnects.ai/p/applied-rl-horizon",
+      "summary": "How RL is starting to be used by industry and how RL is heading to a framing more suited for industrial scales.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Reward is not enough",
+      "date": "2021-06-21",
+      "url": "https://www.interconnects.ai/p/reward-is-not-enough",
+      "summary": "Multi-agent scenarios make reward maximization a risk. Discussing when, rather than if, we should believe in the Reward Hypothesis.",
+      "source": "Interconnects",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How all machine learning becomes reinforcement learning",
+      "date": "2021-06-14",
+      "url": "https://www.interconnects.ai/p/ml-becomes-rl",
+      "summary": "I make the case why people iteratively training any model should learn some core concerns of reinforcement learning.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Setting ourselves up for exploitation: RL in the wild",
+      "date": "2021-03-19",
+      "url": "https://www.interconnects.ai/p/rl-exploitation",
+      "summary": "How simulator exploitation, a dual of over-optimization, in AI is the canary in the coal mine for what negative implications could come from weakly-bounded, data-driven iterative systems (RL).",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL",
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Counting down until consumer drones are banned in cities",
+      "date": "2021-02-26",
+      "url": "https://www.interconnects.ai/p/drone-countdown",
+      "summary": "I don’t even like the idea of flying delivery drones, but that will be all we have.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Clarifying RL: Obscure problem formulations and structure tradeoffs",
+      "date": "2021-02-19",
+      "url": "https://www.interconnects.ai/p/clarifying-rl",
+      "summary": "Some debates that will be settled en route to RL being used in all corners of the modern world.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Decoupling AI from the latent variable of spoken languages",
+      "date": "2021-02-12",
+      "url": "https://www.interconnects.ai/p/ai-latent-linguistics",
+      "summary": "How English being the language of progress in AI could bias our machine’s minds and what we think they are capable of. Uncoupling AI from our notion of language is frightening.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "COVID didn’t give us personal robots, it gave us Woebot",
+      "date": "2021-02-05",
+      "url": "https://www.interconnects.ai/p/covid-robots-and-woebot",
+      "summary": "Yes COVID accelerated automated manufacturing and logistics, but robots have not been helping out en masse anywhere else.",
+      "source": "Interconnects",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Boston Dynamics 🤖🐈: Studying Athletic Intelligence",
+      "date": "2021-01-29",
+      "url": "https://www.interconnects.ai/p/boston-dynamics",
+      "summary": "The acrobatic dance videos are flashy, but what are the actual technical breakthroughs? What is happening to the Korean robotics industry?",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Robotic Startups 2.0: Horizontal Modularity",
+      "date": "2021-01-22",
+      "url": "https://www.interconnects.ai/p/robotics-take-two",
+      "summary": "How behaving as a platform rather than a manufacturer will be the sweet spot for the next generation of robotics companies.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Reflections on digital technology from a capitol siege",
+      "date": "2021-01-15",
+      "url": "https://www.interconnects.ai/p/technological-navet-the-abyss-and",
+      "summary": "The digital fallout following the siege on the capital shows we are not keeping up with the pace of technological change.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Considering AIs through our own mind’s reflection",
+      "date": "2021-01-08",
+      "url": "https://www.interconnects.ai/p/considering-ais-through-our-own-minds",
+      "summary": "Lessons about AI from lessons about our mind. Focused on the nature of free will.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "The stakeholders start to learn the stakes: predictions for ai & robotics in 2021",
+      "date": "2021-01-01",
+      "url": "https://www.interconnects.ai/p/predicting-2021",
+      "summary": "Most of my predictions for automation in 2021 have common people starting to learn how their lives will be impacted, and it’s up to the practitioners to make it fair.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Democratizing Automation 2020: (half) year in review",
+      "date": "2020-12-22",
+      "url": "https://www.interconnects.ai/p/2020",
+      "summary": "How I ended up with 26 posts in my first half year of weekly writing. What we learned and where we are going.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "The Ubiquity and Future of Model-based Reinforcement Learning",
+      "date": "2020-12-18",
+      "url": "https://www.interconnects.ai/p/mbrl",
+      "summary": "Making case for why my research matters and why you want to learn about models.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Facebook Case Study 🌏🔬: Using AI to Regulate the Digital Ecosystem",
+      "date": "2020-12-11",
+      "url": "https://www.interconnects.ai/p/facebook-case-study",
+      "summary": "The modern digital giants have data on scales unfathomable to the outside, so trying to understand how they manage deleterious information is an uphill battle.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "The Collingridge Dilemma and Current Policy on Robots",
+      "date": "2020-11-13",
+      "url": "https://www.interconnects.ai/p/robot-law",
+      "summary": "Legal cases impacting robotics, innovation vs policy, the sci-fi future of robotics.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Constructing Axes for Reinforcement Learning Policy",
+      "date": "2020-11-06",
+      "url": "https://www.interconnects.ai/p/rl-policy",
+      "summary": "A small step into the research community’s most opaque framework.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Towards an Ethics for Roboticists",
+      "date": "2020-10-30",
+      "url": "https://www.interconnects.ai/p/sketch-robot-ethic",
+      "summary": "How does one handle abstraction and scale in ethical design?",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "What is ML for Climate Change?",
+      "date": "2020-10-16",
+      "url": "https://www.interconnects.ai/p/what-is-ml-for-climate-change",
+      "summary": "A new “subfield” founded in 2019 is making waves, and is more accessible than I first thought.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Why PhD Students are Lonelier than Retirees",
+      "date": "2020-10-09",
+      "url": "https://www.interconnects.ai/p/why-phd-students-are-lonelier-than-retirees-ea2ab4cf78e",
+      "summary": "Graduate school drives the worlds best and brightest students to depression in waves — but why?",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Models, Systems, Code; and Robots",
+      "date": "2020-10-02",
+      "url": "https://www.interconnects.ai/p/models-systems-code-and-robots",
+      "summary": "EE v ME v CS in complex systems. Do we view things differently?",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Some thoughts on teaching & learning",
+      "date": "2020-09-25",
+      "url": "https://www.interconnects.ai/p/lessons-from-learning-to-lecture-1000-students-93b9287165e2",
+      "summary": "What lecturing teaches you about learning and why it's silly to compete with people who will do anything to gain an inch.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Autonomy startups are such a mess",
+      "date": "2020-09-11",
+      "url": "https://www.interconnects.ai/p/ai-startups-are-data-startups-2ed6bec1f684",
+      "summary": "AI startups just use data logging and robotics startups are all in dark mode: where are we heading? I just want to hear what people are really doing, and then I can decide its value.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "AI & Arbitration of Truth",
+      "date": "2020-09-04",
+      "url": "https://www.interconnects.ai/p/ai-arbitration-of-truth-808b57a93a97",
+      "summary": "Can we make an AI fact checker? Language, knowledge, and opinions are all moving targets.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Can robots be autonomous and unintelligent?",
+      "date": "2020-08-28",
+      "url": "https://www.interconnects.ai/p/autonomy-vs-intelligence-with-humans",
+      "summary": "Re-thinking robot design part 2: don’t restrict your robot worldview to robot (a) does task (b).",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "The uncanny world of robots at home",
+      "date": "2020-08-21",
+      "url": "https://www.interconnects.ai/p/the-uncanny-world-of-at-home-robots",
+      "summary": "Re-thinking robotic design part 1: social support diving us into the uncanny valley.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Digital companies and the goal of at-home embodied AI",
+      "date": "2020-08-07",
+      "url": "https://www.interconnects.ai/p/digital-companies-and-the-goal-of",
+      "summary": "Learning how to learn, by letting autonomous agents interact with the world. Why big tech companies like Facebook and Google hire roboticists to bring life to their excess meeting rooms.",
+      "source": "Interconnects",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Automated: how algorithms shape a day in the life and our future",
+      "date": "2020-07-31",
+      "url": "https://www.interconnects.ai/p/automated-how-algorithms-shape-a",
+      "summary": "The goal of the algorithm is not to give users content they like, but to make the users more predictable. Brief added comment on online courses.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Recommendations are a game, a dangerous game (for us).",
+      "date": "2020-07-24",
+      "url": "https://www.interconnects.ai/p/recommendations-are-a-game-a-dangerous",
+      "summary": "Machine recommendation system ethics, models of human reward, reinforcement learning framing; followup on GPT-3.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Automating code, Twitter's hack (and history), a robot named Stretch",
+      "date": "2020-07-17",
+      "url": "https://www.interconnects.ai/p/automating-code-twitters-hacks-a",
+      "summary": "Language models write code, Twitter gets hacked (again), new robots, and top-tier conferences.",
+      "source": "Interconnects",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Online courses, automating education, and digitalizing degrees",
+      "date": "2020-07-10",
+      "url": "https://www.interconnects.ai/p/online-courses-automating-education",
+      "summary": "Online teaching is here to stay and I don’t think anyone knows how it will go.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Democratizing Automation",
+      "date": "2020-07-02",
+      "url": "https://www.interconnects.ai/p/democratizing-automation-744bacdc5e97",
+      "summary": "Getting everyone to benefit from the artificial intelligence boom could be more challenging than some expect.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Drones, Swarms, and Storms of Drones",
+      "date": "2020-06-26",
+      "url": "https://www.interconnects.ai/p/drones-swarms-and-storms-of-drones",
+      "summary": "There is no situation when I want to encounter a drone of unknown origin, and in the future we'll be seeing hundreds.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "\"10 years of automation in 1 year\"",
+      "date": "2020-06-12",
+      "url": "https://www.interconnects.ai/p/10-years-of-automation-in-1-year",
+      "summary": "What the automation acceleration from COVID19 actually will look like. What did robotics look like a decade ago and is this step feasible?",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    }
+  ]
+}

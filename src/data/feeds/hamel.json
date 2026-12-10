@@ -1,0 +1,141 @@
+{
+  "id": "hamel",
+  "fetchedAt": "2026-12-09",
+  "posts": [
+    {
+      "title": "Claude’s new auto eval tool",
+      "date": "2026-09-30",
+      "url": "https://hamel.dev/blog/posts/claude-auto-evals/index.html",
+      "summary": "Reflections on trying Anthropic’s new eval plugin for Claude.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "评测"
+      ]
+    },
+    {
+      "title": "“It’s Hard to Eval” Is a Product Smell",
+      "date": "2026-06-29",
+      "url": "https://hamel.dev/blog/posts/eval-smell/index.html",
+      "summary": "Your product should make it easy to verify AI outputs.",
+      "source": "Blog",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "The Revenge of the Data Scientist",
+      "date": "2026-03-26",
+      "url": "https://hamel.dev/blog/posts/revenge/index.html",
+      "summary": "AI eval mistakes and the data science practices that fix them.",
+      "source": "Blog",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "Evals Skills for Coding Agents",
+      "date": "2026-03-02",
+      "url": "https://hamel.dev/blog/posts/evals-skills/index.html",
+      "summary": "Teach your coding agent how to run product evals.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "评测"
+      ]
+    },
+    {
+      "title": "Why I Stopped Using nbdev",
+      "date": "2026-01-18",
+      "url": "https://hamel.dev/blog/posts/ai-stack/index.html",
+      "summary": "What I learned about choosing tools in the age of AI.",
+      "source": "Blog",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "Selecting The Right AI Evals Tool",
+      "date": "2025-10-01",
+      "url": "https://hamel.dev/blog/posts/eval-tools/index.html",
+      "summary": "An example of how to assess AI eval tools like Langsmith, Braintrust, and Arize Phoenix.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "评测"
+      ]
+    },
+    {
+      "title": "A Field Guide to Rapidly Improving AI Products",
+      "date": "2025-03-24",
+      "url": "https://hamel.dev/blog/posts/field-guide/index.html",
+      "summary": "Evaluation methods, data-driven improvement, and experimentation techniques from 30+ production implementations.",
+      "source": "Blog",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "Using LLM-as-a-Judge For Evaluation: A Complete Guide",
+      "date": "2024-10-29",
+      "url": "https://hamel.dev/blog/posts/llm-judge/index.html",
+      "summary": "A step-by-step guide to building an LLM judge and validating it against human labels.",
+      "source": "Blog",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "An Open Course on LLMs, Led by Practitioners",
+      "date": "2024-07-29",
+      "url": "https://hamel.dev/blog/posts/course/index.html",
+      "summary": "A free survey course on LLMs, taught by practitioners.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Debugging AI With Adversarial Validation",
+      "date": "2024-04-12",
+      "url": "https://hamel.dev/blog/posts/drift/index.html",
+      "summary": "Quickly detect a common bug in AI products using an automated technique.",
+      "source": "Blog",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "Your AI Product Needs Evals",
+      "date": "2024-03-29",
+      "url": "https://hamel.dev/blog/posts/evals/index.html",
+      "summary": "How to construct domain-specific LLM evaluation systems.",
+      "source": "Blog",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Fuck You, Show Me The Prompt.",
+      "date": "2024-02-14",
+      "url": "https://hamel.dev/blog/posts/prompt/index.html",
+      "summary": "Quickly understand inscrutable LLM frameworks by intercepting API calls.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Why Should ML Engineers Learn Kubernetes?",
+      "date": "2023-01-16",
+      "url": "https://hamel.dev/blog/posts/k8s/index.html",
+      "summary": "Learning K8s can give you an unreasonable advantage as an MLE and unblock your team.",
+      "source": "Blog",
+      "topics": [
+        "评测"
+      ]
+    }
+  ]
+}

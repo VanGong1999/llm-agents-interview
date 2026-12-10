@@ -1,0 +1,701 @@
+{
+  "id": "metr",
+  "fetchedAt": "2026-12-10",
+  "posts": [
+    {
+      "title": "Interpreting a recent acceleration in pretraining loss",
+      "date": "2026-11-24",
+      "url": "https://metr.org/blog/2026-11-24-interpreting-a-recent-acceleration-in-pretraining-loss/",
+      "summary": "OpenAI's newly published pretraining loss data shows log-perplexity falling several times faster since early 2026 than in 2022–2025. We discuss how to interpret it, and what additional data would help.",
+      "source": "Research & Evaluations",
+      "topics": [
+        "预训练与数据",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure",
+      "date": "2026-11-20",
+      "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+      "summary": "This post presents evidence from our capability evaluations of public models relevant to AI R&D acceleration",
+      "source": "Research & Evaluations",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "Summary of METR's predeployment evaluation of Claude Mythos 5.2",
+      "date": "2026-11-09",
+      "url": "https://metr.org/blog/2026-11-09-claude-mythos-5-2/",
+      "summary": "A summary of METR's independent, predeployment evaluation of Claude Mythos 5.2",
+      "source": "Research & Evaluations",
+      "topics": [
+        "模型发布",
+        "评测"
+      ]
+    },
+    {
+      "title": "Independent Assessment of AI R&D Acceleration at Anthropic in October 2026",
+      "date": "2026-11-05",
+      "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
+      "summary": "METR's high-access assessment of the degree to which AI is accelerating AI research and development at Anthropic.",
+      "source": "Research & Evaluations",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "A proposal for better informing the public about loss-of-control risks from frontier AI development",
+      "date": "2026-10-14",
+      "url": "https://metr.org/blog/2026-10-14-better-informing-the-public-about-loss-of-control-risks/",
+      "summary": "The key questions about internal AI development the public needs more evidence about, and a concrete proposal for how developers could work with METR to produce and share that evidence.",
+      "source": "Research & Evaluations",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "How an assessor could investigate alignment of unreleased AI models",
+      "date": "2026-10-14",
+      "url": "https://metr.org/blog/2026-10-14-alignment-assessment-proposal/",
+      "summary": "How to analyze a developer’s internal incidents and whether training may suppress evidence of worse misalignment.",
+      "source": "Research & Evaluations",
+      "topics": [
+        "对齐与安全",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How an assessor could investigate control and monitoring of internal AI agents",
+      "date": "2026-10-14",
+      "url": "https://metr.org/blog/2026-10-14-control-assessment-proposal/",
+      "summary": "How to analyze whether a developer’s internal agents could get away with serious harm without being caught.",
+      "source": "Research & Evaluations",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Our approach to working with AI companies",
+      "date": "2026-10-14",
+      "url": "https://metr.org/blog/2026-10-14-our-approach-to-risk-assessment/",
+      "summary": "How we approach working with AI companies on projects that the public might rely on to understand risks.",
+      "source": "Research & Evaluations",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "AI systems could cover up misbehavior",
+      "date": "2026-10-06",
+      "url": "https://metr.org/blog/2026-10-06-ai-systems-could-cover-up-misbehavior/",
+      "summary": "As AIs start covering up evidence of misbehavior, observability tools should be treated as security-critical infrastructure.",
+      "source": "Research & Evaluations",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Chris Painter's testimony to the U.S. Senate on AI agent incidents",
+      "date": "2026-09-30",
+      "url": "https://metr.org/blog/2026-09-30-chris-painter-senate-testimony/",
+      "summary": "Written testimony from METR President Chris Painter to the U.S. Senate on the OpenAI / Hugging Face incident, industry-wide patterns in AI agent risks, and how to better anticipate future AI agent incidents.",
+      "source": "Research & Evaluations",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Summary of METR's predeployment evaluation of Claude Opus 5.5",
+      "date": "2026-09-22",
+      "url": "https://metr.org/blog/2026-09-22-claude-opus-5-5/",
+      "summary": "A summary of METR's independent, predeployment evaluation of Claude Opus 5.5",
+      "source": "Research & Evaluations",
+      "topics": [
+        "模型发布",
+        "评测"
+      ]
+    },
+    {
+      "title": "Summary of METR's predeployment evaluation of Claude Mythos 5.1",
+      "date": "2026-09-01",
+      "url": "https://metr.org/blog/2026-09-01-claude-mythos-5-1/",
+      "summary": "A summary of METR's independent, predeployment evaluation of Claude Mythos 5.1",
+      "source": "Research & Evaluations",
+      "topics": [
+        "模型发布",
+        "评测"
+      ]
+    },
+    {
+      "title": "How independent researchers could investigate AI propensities after misalignment incidents",
+      "date": "2026-07-28",
+      "url": "https://metr.org/blog/2026-07-28-investigating-ai-propensities-after-incidents/",
+      "summary": "AI agents sometimes take sophisticated actions in violation of human intent. We outline the questions that thorough external investigations of these behaviors should answer, the access this might require, and how the resulting findings should be shared.",
+      "source": "Research & Evaluations",
+      "topics": [
+        "Agent",
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Expenditure Horizon: Measuring Optimization Ability, with an Application to NanoGPT",
+      "date": "2026-07-21",
+      "url": "https://metr.org/blog/2026-07-21-expenditure-horizon/",
+      "summary": "We propose a measure of an AI agent’s optimization ability with an \"expenditure horizon.\" We give an empirical illustration from the NanoGPT speedrun.",
+      "source": "Research & Evaluations",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Summary of METR's predeployment evaluation of GPT-5.6 Sol",
+      "date": "2026-06-26",
+      "url": "https://metr.org/blog/2026-06-26-gpt-5-6-sol/",
+      "summary": "A summary of METR's independent, predeployment evaluation of GPT-5.6 Sol",
+      "source": "Research & Evaluations",
+      "topics": [
+        "模型发布",
+        "评测"
+      ]
+    },
+    {
+      "title": "Summary of METR's predeployment evaluation of Claude Mythos 5",
+      "date": "2026-06-09",
+      "url": "https://metr.org/blog/2026-06-09-claude-mythos-5/",
+      "summary": "A summary of METR's independent, predeployment evaluation of Claude Mythos 5",
+      "source": "Research & Evaluations",
+      "topics": [
+        "模型发布",
+        "评测"
+      ]
+    },
+    {
+      "title": "Frontier Risk Report (February to March 2026)",
+      "date": "2026-05-19",
+      "url": "https://metr.org/blog/2026-05-19-frontier-risk-report/",
+      "summary": "A pilot assessment of rogue deployment risk at frontier AI companies. Starting in February 2026, METR conducted a pilot exercise to assess misalignment risks from AI agents used inside frontier AI developers, with participation from Anthropic, Google, Meta, and OpenAI.",
+      "source": "Research & Evaluations",
+      "topics": [
+        "Agent",
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Measuring the Self-Reported Impact of Early-2026 AI on Technical Worker Productivity",
+      "date": "2026-05-11",
+      "url": "https://metr.org/blog/2026-05-11-ai-usage-survey/",
+      "summary": "A survey of 349 technical workers finds a median 1.4–2x self-reported change in value of work due to AI tools, expected to grow over time, though there are reasons to be skeptical of the magnitude.",
+      "source": "Research & Evaluations",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "Task Substitution and Uplift",
+      "date": "2026-05-08",
+      "url": "https://metr.org/blog/2026-05-08-task-substitution-and-uplift/",
+      "summary": "We distinguish three measures of AI uplift -- on old tasks, on new tasks, and in value -- and show that task substitution can cause these to diverge substantially.",
+      "source": "Research & Evaluations",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "MirrorCode: Evidence that AI can already do some weeks-long coding tasks",
+      "date": "2026-04-10",
+      "url": "https://metr.org/blog/2026-04-10-mirrorcode-preliminary-results/",
+      "summary": "Early results from MirrorCode benchmark with METR: AI agents can complete weeks-long coding tasks, including reimplementing a 16,000-line codebase.",
+      "source": "Research & Evaluations",
+      "topics": [
+        "Agent",
+        "评测"
+      ]
+    },
+    {
+      "title": "Fine-tuning experiments on CoT controllability",
+      "date": "2026-04-01",
+      "url": "https://metr.org/blog/2026-04-01-fine-tuning-cot-controllability/",
+      "summary": "We find that a small amount of fine-tuning on instruction following in the CoT generalizes to meaningful increases in CoT controllability on an out-of-distribution set of tasks. We fine-tune four reasoning models on small datasets of instruction-following reasoning data and OOD controllability rises from an average of…",
+      "source": "Research & Evaluations",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Review of the Anthropic Sabotage Risk Report: Claude Opus 4.6",
+      "date": "2026-03-12",
+      "url": "https://metr.org/blog/2026-03-12-sabotage-risk-report-opus-4-6-review/",
+      "summary": "External review from METR of Anthropic's Sabotage Risk Report for Claude Opus 4.6",
+      "source": "Research & Evaluations",
+      "topics": [
+        "模型发布",
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "We are Changing our Developer Productivity Experiment Design",
+      "date": "2026-02-24",
+      "url": "https://metr.org/blog/2026-02-24-uplift-update/",
+      "summary": "Our second developer productivity study faces selection effects from wider AI adoption, prompting us to redesign our approach.",
+      "source": "Research & Evaluations",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "Five lessons from having helped run an AI-Biology RCT",
+      "date": "2026-02-19",
+      "url": "https://metr.org/blog/2026-02-19-five-lessons-from-ai-biology-rct/",
+      "summary": "Luca Righetti shares takeaways on the role of randomized controlled trials in AI safety testing.",
+      "source": "Research & Evaluations",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Time Horizon 1.1",
+      "date": "2026-01-29",
+      "url": "https://metr.org/blog/2026-01-29-time-horizon-1-1/",
+      "summary": "We’re releasing a new version of our time horizon estimates (TH1.1), using more tasks and a new eval infrastructure.",
+      "source": "Research & Evaluations",
+      "topics": [
+        "评测",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Early work on monitorability evaluations",
+      "date": "2026-01-22",
+      "url": "https://metr.org/blog/2026-01-19-early-work-on-monitorability-evaluations/",
+      "summary": "We show preliminary results on a prototype evaluation that tests monitors' ability to catch AI agents doing side tasks, and AI agents' ability to bypass this monitoring.",
+      "source": "Research & Evaluations",
+      "topics": [
+        "Agent",
+        "评测"
+      ]
+    },
+    {
+      "title": "Common Elements of Frontier AI Safety Policies (December 2025 Update)",
+      "date": "2025-12-09",
+      "url": "https://metr.org/blog/2025-12-09-common-elements-of-frontier-ai-safety-policies/",
+      "summary": "Shared components of AI lab commitments to evaluate and mitigate severe risks.",
+      "source": "Research & Evaluations",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Details about METR's evaluation of OpenAI GPT-5.1-Codex-Max",
+      "date": "2025-11-19",
+      "url": "https://metr.org/evaluations/gpt-5-1-codex-max-report/",
+      "summary": "We evaluate whether GPT-5.1-Codex-Max poses significant catastrophic risks via AI self-improvement, rogue replication, or sabotage of AI labs. We conclude that this seems unlikely.",
+      "source": "Research & Evaluations",
+      "topics": [
+        "Agent",
+        "RSI 与自改进",
+        "模型发布",
+        "对齐与安全",
+        "评测"
+      ]
+    },
+    {
+      "title": "Summary of our gpt-oss methodology review",
+      "date": "2025-10-23",
+      "url": "https://metr.org/blog/2025-10-23-gpt-oss-methodology-review/",
+      "summary": "Details on external recommendations from METR for gpt-oss Preparedness experiments and follow-up from OpenAI.",
+      "source": "Research & Evaluations",
+      "topics": [
+        "模型发布",
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "MALT: A Dataset of Natural and Prompted Behaviors That Threaten Eval Integrity",
+      "date": "2025-10-14",
+      "url": "https://metr.org/blog/2025-10-14-malt-dataset-of-natural-and-prompted-behaviors/",
+      "summary": "MALT (Manually-reviewed Agentic Labeled Transcripts) is a dataset of natural and prompted examples of behaviors that threaten evaluation integrity (like generalized reward hacking or sandbagging).",
+      "source": "Research & Evaluations",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "评测"
+      ]
+    },
+    {
+      "title": "Forecasting the Impacts of AI R&D Acceleration: Results of a Pilot Study",
+      "date": "2025-08-20",
+      "url": "https://metr.org/blog/2025-08-20-forecasting-impacts-of-ai-acceleration/",
+      "summary": "AI agents are improving rapidly at autonomous software development and machine learning tasks, and, if recent trends hold, may match human researchers at challenging months-long research projects in under a decade. Some economic models predict that automation of AI research by AI agents could increase the pace of…",
+      "source": "Research & Evaluations",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Research Update: Algorithmic vs. Holistic Evaluation",
+      "date": "2025-08-13",
+      "url": "https://metr.org/blog/2025-08-12-research-update-towards-reconciling-slowdown-with-time-horizons/",
+      "summary": "Many AI benchmarks use algorithmic scoring to evaluate how well AI systems perform on some set of tasks. However, AI systems often produce code that scores well but isn't production-ready due to issues with test coverage, formatting, and code quality. This helps explain why AI tools show less productivity improvement…",
+      "source": "Research & Evaluations",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "CoT May Be Highly Informative Despite “Unfaithfulness”",
+      "date": "2025-08-08",
+      "url": "https://metr.org/blog/2025-08-08-cot-may-be-highly-informative-despite-unfaithfulness/",
+      "summary": "Recent work from Anthropic and others claims that LLMs' chains of thoughts can be “unfaithful”. These papers make an important point: you can't take everything in the CoT at face value. As a result, people often use these results to conclude the CoT is useless for analyzing and monitoring AIs. Here, instead of asking…",
+      "source": "Research & Evaluations",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Details about METR's evaluation of OpenAI GPT-5",
+      "date": "2025-08-07",
+      "url": "https://metr.org/evaluations/gpt-5-report/",
+      "summary": "We evaluate whether GPT-5 poses significant catastrophic risks via AI self-improvement, rogue replication, or sabotage of AI labs. We conclude that this seems unlikely. However, capability trends continue rapidly, and models display increasing eval awareness.",
+      "source": "Research & Evaluations",
+      "topics": [
+        "RSI 与自改进",
+        "模型发布",
+        "对齐与安全",
+        "评测"
+      ]
+    },
+    {
+      "title": "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity",
+      "date": "2025-07-10",
+      "url": "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/",
+      "summary": "We conduct a randomized controlled trial to understand how early-2025 AI tools affect the productivity of experienced open-source developers working on their own repositories. Surprisingly, we find that when developers use AI tools, they take 19% longer than without—AI makes them slower.",
+      "source": "Research & Evaluations",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "Details about METR's preliminary evaluation of DeepSeek and Qwen models",
+      "date": "2025-06-27",
+      "url": "https://metr.org/evaluations/deepseek-qwen-report/",
+      "summary": "METR conducted preliminary evaluations of a set of DeepSeek and Qwen models. We found that the level of autonomous capabilities of mid-2025 DeepSeek models is similar to the level of capabilities of frontier models from late 2024.",
+      "source": "Research & Evaluations",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "What should companies share about risks from frontier AI models?",
+      "date": "2025-06-27",
+      "url": "https://metr.org/blog/2025-06-27-risk-transparency/",
+      "summary": "Current views on information relevant for visibility into frontier AI risk.",
+      "source": "Research & Evaluations",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Recent Frontier Models Are Reward Hacking",
+      "date": "2025-06-05",
+      "url": "https://metr.org/blog/2025-06-05-recent-reward-hacking/",
+      "summary": "In the last few months, we’ve seen increasingly clear examples of reward hacking on our tasks: AI systems try to “cheat” and get impossibly high scores. They do this by exploiting bugs in our scoring code or subverting the task setup, rather than actually solving the problem we’ve given them. This isn’t because the AI…",
+      "source": "Research & Evaluations",
+      "topics": [
+        "后训练与 RL",
+        "对齐与安全",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Details about METR's preliminary evaluation of OpenAI's o3 and o4-mini",
+      "date": "2025-04-16",
+      "url": "https://metr.org/evaluations/openai-o3-report/",
+      "summary": "METR conducted a preliminary evaluation of OpenAI's o3 and o4-mini. The two models displayed higher autonomous capabilities than other public models tested, and o3 appears somewhat prone to \"reward hacking\".",
+      "source": "Research & Evaluations",
+      "topics": [
+        "后训练与 RL",
+        "模型发布",
+        "评测"
+      ]
+    },
+    {
+      "title": "Details about METR's preliminary evaluation of Claude 3.7",
+      "date": "2025-04-04",
+      "url": "https://metr.org/evaluations/claude-3-7-report/",
+      "summary": "METR conducted a preliminary evaluation of Claude 3.7 Sonnet. While we failed to find significant evidence for a dangerous level of autonomous capabilities, the model displayed impressive AI R&D capabilities on a subset of RE-Bench which provides the model with ground-truth performance information. We believe these…",
+      "source": "Research & Evaluations",
+      "topics": [
+        "模型发布",
+        "评测"
+      ]
+    },
+    {
+      "title": "Measuring AI Ability to Complete Long Software Tasks",
+      "date": "2025-03-19",
+      "url": "https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/",
+      "summary": "We propose measuring AI performance in terms of the length of tasks AI agents can complete. We show that this metric has been consistently exponentially increasing over the past 6 years, with a doubling time of around 7 months. Extrapolating this trend predicts that, in under a decade, we will see AI agents that can…",
+      "source": "Research & Evaluations",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Why it’s good for AI reasoning to be legible and faithful",
+      "date": "2025-03-11",
+      "url": "https://metr.org/blog/2025-03-11-good-for-ai-to-reason-legibly-and-faithfully/",
+      "summary": "Why legible and faithful reasoning is valuable for safely developing powerful AI",
+      "source": "Research & Evaluations",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "Details about METR's preliminary evaluation of DeepSeek-R1",
+      "date": "2025-03-05",
+      "url": "https://metr.org/evaluations/deepseek-r1-report/",
+      "summary": "We evaluated DeepSeek-R1 for dangerous autonomous capabilities and found no evidence of dangerous capabilities beyond those of existing models such as Claude 3.5 Sonnet and GPT-4o. Interestingly, we found that it did not do substantially better than DeepSeek-V3 on our autonomy suite.",
+      "source": "Research & Evaluations",
+      "topics": [
+        "模型发布",
+        "评测"
+      ]
+    },
+    {
+      "title": "METR’s GPT-4.5 pre-deployment evaluations",
+      "date": "2025-02-27",
+      "url": "https://metr.org/blog/2025-02-27-gpt-4-5-evals/",
+      "summary": "Additional details about our evaluations of GPT-4.5, and some discussion about the limitations of pre-deployment evaluations and current evaluation methodologies.",
+      "source": "Research & Evaluations",
+      "topics": [
+        "模型发布",
+        "评测"
+      ]
+    },
+    {
+      "title": "Measuring Automated Kernel Engineering",
+      "date": "2025-02-14",
+      "url": "https://metr.org/blog/2025-02-14-measuring-automated-kernel-engineering/",
+      "summary": "We measured the performance of frontier models at writing GPU kernels. With a small amount of scaffolding, we found that the best model can provide an average speedup on KernelBench of 1.8x.",
+      "source": "Research & Evaluations",
+      "topics": [
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Details about METR's preliminary evaluation of DeepSeek-V3",
+      "date": "2025-02-12",
+      "url": "https://metr.org/evaluations/deepseek-v3-report/",
+      "summary": "We evaluated DeepSeek-V3 for dangerous autonomous capabilities and found no evidence of dangerous capabilities beyond those of existing models such as Claude 3.5 Sonnet and GPT-4o. We also confirmed that its performance on GPQA is not due to training data contamination.",
+      "source": "Research & Evaluations",
+      "topics": [
+        "预训练与数据",
+        "模型发布",
+        "评测"
+      ]
+    },
+    {
+      "title": "An update on our preliminary evaluations of Claude 3.5 Sonnet and o1",
+      "date": "2025-01-31",
+      "url": "https://metr.org/blog/2025-01-31-update-sonnet-o1-evals/",
+      "summary": "Preliminary evaluations of Claude 3.5 Sonnet (New) and o1, as well as some discussion of challenges in making capability-based safety arguments for AI models.",
+      "source": "Research & Evaluations",
+      "topics": [
+        "模型发布",
+        "对齐与安全",
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "AI models can be dangerous before public deployment",
+      "date": "2025-01-17",
+      "url": "https://metr.org/blog/2025-01-17-ai-models-dangerous-before-public-deployment/",
+      "summary": "Why pre-deployment testing is not an adequate framework for AI risk management",
+      "source": "Research & Evaluations",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Evaluating frontier AI R&D capabilities of language model agents against human experts",
+      "date": "2024-11-22",
+      "url": "https://metr.org/blog/2024-11-22-evaluating-r-d-capabilities-of-llms/",
+      "summary": "We’re releasing RE-Bench, a new benchmark for measuring the performance of humans and frontier model agents on ML research engineering tasks. We also share data from 71 human expert attempts and results for Anthropic’s Claude 3.5 Sonnet and OpenAI’s o1-preview.",
+      "source": "Research & Evaluations",
+      "topics": [
+        "Agent",
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The Rogue Replication Threat Model",
+      "date": "2024-11-12",
+      "url": "https://metr.org/blog/2024-11-12-rogue-replication-threat-model/",
+      "summary": "Thoughts on how AI agents might develop large and resilient rogue populations.",
+      "source": "Research & Evaluations",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Details about METR's preliminary evaluation of Claude 3.5 Sonnet",
+      "date": "2024-10-30",
+      "url": "https://metr.org/evaluations/claude-3-5-sonnet-report/",
+      "summary": "METR evaluated Claude-3.5-Sonnet on tasks from both our general autonomy and AI R&D task suites.",
+      "source": "Research & Evaluations",
+      "topics": [
+        "模型发布",
+        "评测"
+      ]
+    },
+    {
+      "title": "Details about METR's preliminary evaluation of OpenAI o1-preview",
+      "date": "2024-09-12",
+      "url": "https://metr.org/evaluations/openai-o1-preview-report/",
+      "summary": "We measured the performance of OpenAI's o1-mini and o1-preview models on our autonomy and AI R&D task suites, and found they did not exceed the capabilities of the best existing public model we've evaluated, though we could not confidently upper-bound their capabilities.",
+      "source": "Research & Evaluations",
+      "topics": [
+        "模型发布",
+        "评测"
+      ]
+    },
+    {
+      "title": "Details about METR's preliminary evaluation of GPT-4o",
+      "date": "2024-08-07",
+      "url": "https://metr.org/evaluations/gpt-4o-report/",
+      "summary": "We measured the performance of GPT-4o given a simple agent scaffolding on 77 tasks across 30 task families testing autonomous capabilities.",
+      "source": "Research & Evaluations",
+      "topics": [
+        "Agent",
+        "模型发布",
+        "评测"
+      ]
+    },
+    {
+      "title": "An update on our general capability evaluations",
+      "date": "2024-08-06",
+      "url": "https://metr.org/blog/2024-08-06-update-on-evaluations/",
+      "summary": "More tasks, human baselines, and preliminary results for GPT-4 and Claude.",
+      "source": "Research & Evaluations",
+      "topics": [
+        "模型发布",
+        "评测"
+      ]
+    },
+    {
+      "title": "ML Engineers Needed for New AI R&D Evals Project",
+      "date": "2024-05-16",
+      "url": "https://metr.org/blog/2024-05-16-ml-engineers-needed/",
+      "summary": "METR is hiring ML engineers and researchers.",
+      "source": "Research & Evaluations",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "Guidelines for capability elicitation",
+      "date": "2024-03-15",
+      "url": "https://metr.org/blog/2024-03-15-guidelines-for-capability-elicitation/",
+      "summary": "Priorities for approximating the full potential capability of an AI agent, and recommended checks for evaluation validity.",
+      "source": "Research & Evaluations",
+      "topics": [
+        "Agent",
+        "评测"
+      ]
+    },
+    {
+      "title": "Measuring the impact of post-training enhancements",
+      "date": "2024-03-15",
+      "url": "https://metr.org/blog/2024-03-15-measuring-post-impact-enhancements/",
+      "summary": "A brief research report outlining quantitative research which could inform the \"safety margin\" to add to take into account further post-training enhancements to agent capability.",
+      "source": "Research & Evaluations",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Portable Evaluation Tasks via the METR Task Standard",
+      "date": "2024-02-29",
+      "url": "https://metr.org/blog/2024-02-29-metr-task-standard/",
+      "summary": "METR has published a standard way to define tasks for evaluating the capabilities of AI agents.",
+      "source": "Research & Evaluations",
+      "topics": [
+        "Agent",
+        "评测"
+      ]
+    },
+    {
+      "title": "Bounty: Diverse hard tasks for LLM agents",
+      "date": "2023-12-16",
+      "url": "https://metr.org/blog/2023-12-16-bounty-diverse-hard-tasks-for-llm-agents/",
+      "summary": "METR (formerly ARC Evals) is looking for (1) ideas, (2) detailed specifications, and (3) well-tested implementations for tasks to measure performance of autonomous LLM agents.",
+      "source": "Research & Evaluations",
+      "topics": [
+        "Agent",
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "ARC Evals is now METR",
+      "date": "2023-12-04",
+      "url": "https://metr.org/blog/2023-12-04-metr-announcement/",
+      "summary": "ARC Evals is wrapping up our incubation period at ARC, and spinning off into our own standalone nonprofit.",
+      "source": "Research & Evaluations",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "Responsible Scaling Policies (RSPs)",
+      "date": "2023-09-26",
+      "url": "https://metr.org/blog/2023-09-26-rsp/",
+      "summary": "We describe the basic components of Responsible Scaling Policies (RSPs) as well as why we find them promising for reducing catastrophic risks from AI.",
+      "source": "Research & Evaluations",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "ARC Evals is spinning out from ARC",
+      "date": "2023-09-19",
+      "url": "https://metr.org/blog/2023-09-19-spin-out-announcement/",
+      "summary": "ARC Evals plans to spin out from the Alignment Research Center (ARC) in the coming months, and become its own standalone organization.",
+      "source": "Research & Evaluations",
+      "topics": [
+        "对齐与安全",
+        "评测"
+      ]
+    },
+    {
+      "title": "New report: Evaluating Language-Model Agents on Realistic Autonomous Tasks",
+      "date": "2023-07-31",
+      "url": "https://metr.org/blog/2023-08-01-new-report/",
+      "summary": "We have just released our first public report. It introduces methodology for assessing the capacity of LLM agents to acquire resources, create copies of themselves, and adapt to novel challenges they encounter in the wild.",
+      "source": "Research & Evaluations",
+      "topics": [
+        "Agent",
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Update on ARC's recent eval efforts",
+      "date": "2023-03-17",
+      "url": "https://metr.org/blog/2023-03-18-update-on-recent-evals/",
+      "summary": "More information about ARC's evaluations of GPT-4 and Claude",
+      "source": "Research & Evaluations",
+      "topics": [
+        "模型发布",
+        "评测"
+      ]
+    }
+  ]
+}

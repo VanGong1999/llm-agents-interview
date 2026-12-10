@@ -1,0 +1,149 @@
+{
+  "id": "awsml",
+  "fetchedAt": "2026-12-10",
+  "posts": [
+    {
+      "title": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay",
+      "date": "2026-12-09",
+      "url": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
+      "summary": "AgentCore payments, a capability of Amazon Bedrock AgentCore, now supports agentic commerce. Merchants can build shopping agents that complete a sale inside a chat window, with Stripe, PayPal, and Amazon Pay at launch, while the buyer approves every charge.",
+      "source": "ML Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Enable safe agentic payments through your agent with AgentCore payments",
+      "date": "2026-12-09",
+      "url": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/",
+      "summary": "Amazon Bedrock AgentCore payments brings agentic checkout to your shopping agent. Add payments across Stripe, PayPal, and Amazon Pay through one API, with hosted buyer approval, signed mandates, and built-in observability, so your agent can complete a purchase in the same conversation.",
+      "source": "ML Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime",
+      "date": "2026-12-08",
+      "url": "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/",
+      "summary": "Strands Box now runs on Amazon Bedrock AgentCore, so you can run your agent in the same policy-governed sandbox locally and in production. This post walks through building an agent with the AgentCore CLI, testing it locally, adding a GitHub tool through the gateway, and deploying it to AgentCore runtime - without the…",
+      "source": "ML Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200",
+      "date": "2026-12-08",
+      "url": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/",
+      "summary": "World models demand real-time inference, making latency a product constraint. Learn how Odyssey, working with AWS Forward Deployed Engineering, closed the performance gap migrating real-time world model inference from NVIDIA H100 to NVIDIA B200 on Amazon EC2 P6-B200 instances, improving the Blackwell speedup over…",
+      "source": "ML Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Agentic OS: How AWS Quick runs and coordinates agents",
+      "date": "2026-12-07",
+      "url": "https://aws.amazon.com/blogs/machine-learning/agentic-os-how-aws-quick-runs-and-coordinates-agents/",
+      "summary": "AWS Quick runs its agents on an agentic OS: a deterministic coordinator over isolated workers and durable, append-only event-log sessions that keep long-running agents alive, crash-tolerant, and coordinated. This post walks through how it works, from the coordinator to deep research, and how we open-sourced it in…",
+      "source": "ML Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Best practices for reducing image summarization costs with prompt engineering strategies",
+      "date": "2026-12-07",
+      "url": "https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies/",
+      "summary": "These prompt engineering strategies reduced image summarization inference costs while improving quality: task decomposition, anti-fabrication guardrails, and tier-specific prompt tuning. The post also shares a multi-judge evaluation framework for validating quality improvements in vision-language pipelines.",
+      "source": "ML Blog",
+      "topics": [
+        "推理工程",
+        "评测",
+        "上下文与记忆",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Governed AI access to file data with Nasuni and Amazon Bedrock AgentCore",
+      "date": "2026-12-07",
+      "url": "https://aws.amazon.com/blogs/machine-learning/governed-ai-access-to-file-data-with-nasuni-and-amazon-bedrock-agentcore/",
+      "summary": "Nasuni built AI Activate to give AI agents governed, permission-aware access to petabytes of enterprise file data. It uses Amazon Bedrock AgentCore to host Model Context Protocol (MCP) servers that enforce each file's existing permissions before results are returned, with no data duplication and no new governance…",
+      "source": "ML Blog",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "How to use prompt caching for LLMs on Amazon SageMaker AI",
+      "date": "2026-12-07",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-to-use-prompt-caching-for-llms-on-amazon-sagemaker-ai/",
+      "summary": "Prompt caching is a property of the inference engine, not only a managed-API feature. This post shows how to turn on SGLang prefix caching for open-weight LLMs on Amazon SageMaker AI, and measures the time-to-first-token, throughput, and cost savings on real-time endpoints.",
+      "source": "ML Blog",
+      "topics": [
+        "推理工程",
+        "上下文与记忆",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
+      "date": "2026-12-07",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
+      "summary": "Amazon SageMaker HyperPod now brings training job submission, model deployment, and observability into Amazon SageMaker Studio. Data scientists can submit PyTorch and Ray training jobs, deploy models, and diagnose workloads through single-page forms and embedded metrics and logs, without writing Kubernetes manifests or…",
+      "source": "ML Blog",
+      "topics": [
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Migrate your Microsoft Copilot agents to AWS Quick",
+      "date": "2026-12-07",
+      "url": "https://aws.amazon.com/blogs/machine-learning/migrate-your-microsoft-copilot-agents-to-aws-quick/",
+      "summary": "If you have built agents in Microsoft Copilot, that investment doesn't have to be stranded when you move to AWS Quick. This post shows how to use the Agent To Quick Skill workflow to adapt a Copilot agent for AWS Quick: choosing a skill or an agent, capturing the source configuration, remapping knowledge and tools, and…",
+      "source": "ML Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Optimize biomedical database agents on AgentCore with reinforcement learning",
+      "date": "2026-12-07",
+      "url": "https://aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning/",
+      "summary": "AWS and Phylo used Amazon Bedrock AgentCore and the AgentCore RL Toolkit to train two biomedical database agents with reinforcement learning, then exposed them as MCP tools for frontier agents. Reinforcement learning raised accuracy from 47.8% to 73.2%, and delegating database tasks cut frontier-model token usage by…",
+      "source": "ML Blog",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "Agentic RL"
+      ]
+    },
+    {
+      "title": "Phoenix AWS Quick User Group gets hands-on with agentic AI",
+      "date": "2026-12-07",
+      "url": "https://aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai/",
+      "summary": "The Phoenix Area AWS Quick User Group met at the Amazon PHX12 office in Tempe, Arizona for a live, hands-on workshop. Attendees built agents, schedules, and workflows in AWS Quick, worked through the latest releases, and shared their own use cases. This post recaps the day and shows how to find or start a user group in…",
+      "source": "ML Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Unify multi-service authentication for AI agents with AgentCore Gateway",
+      "date": "2026-12-07",
+      "url": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/",
+      "summary": "If you build AI agents that reach multiple backend services, you juggle a different credential for each one. Amazon Bedrock AgentCore Gateway unifies them behind a single MCP endpoint using three outbound authentication strategies (3LO, 2LO, and IAM), so your agent code handles no credentials.",
+      "source": "ML Blog",
+      "topics": [
+        "Agent"
+      ]
+    }
+  ]
+}

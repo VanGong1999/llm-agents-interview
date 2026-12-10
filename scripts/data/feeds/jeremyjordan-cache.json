@@ -1,0 +1,278 @@
+{
+  "excluded": [
+    {
+      "title": "Exploring the age of continuous work.",
+      "date": "2026-06-17",
+      "url": "https://www.jeremyjordan.me/continuous-work/",
+      "summary": "A few weeks ago, I was swimming laps after work, reflecting on my day. This eventually led to a spark of inspiration for a potential project, and I spent the rest of my workout mulling over this idea. As I biked home, I opened up my voice notes app and",
+      "source": "Blog"
+    },
+    {
+      "title": "Understanding the attention mechanism in sequence models",
+      "date": "2023-03-01",
+      "url": "https://www.jeremyjordan.me/attention/",
+      "summary": "In this blog post, we'll discuss a key innovation in sequence-to-sequence model architectures: the attention mechanism. This architecture innovation dramatically improved model performance for sequence-to-sequence tasks such as machine translation and text summarization. Moreover, the success of this attention…",
+      "source": "Blog"
+    },
+    {
+      "title": "Terraform configuration: quick reference",
+      "date": "2022-07-27",
+      "url": "https://www.jeremyjordan.me/terraform-quick-reference/",
+      "summary": "This page contains a quick reference for writing Terraform configuration.",
+      "source": "Blog"
+    },
+    {
+      "title": "An introduction to Kubernetes.",
+      "date": "2019-11-27",
+      "url": "https://www.jeremyjordan.me/kubernetes/",
+      "summary": "This blog post will provide an introduction to Kubernetes so that you can understand the motivation behind the tool, what it is, and how you can use it. In a follow-up post, I'll discuss how we can leverage Kubernetes to power data science workloads using more concrete (data science) examples.",
+      "source": "Blog"
+    },
+    {
+      "title": "Scaling nearest neighbors search with approximate methods.",
+      "date": "2019-02-04",
+      "url": "https://www.jeremyjordan.me/scaling-nearest-neighbors-search-with-approximate-methods/",
+      "summary": "In this blog post, I'll cover a couple of techniques used for approximate nearest neighbors search. This post will not cover approximate nearest neighbors methods exhaustively, but hopefully you'll be able to understand how people generally approach this problem and how to apply these techniques",
+      "source": "Blog"
+    },
+    {
+      "title": "Lessons learned from attempting to launch a startup.",
+      "date": "2018-05-09",
+      "url": "https://www.jeremyjordan.me/mobius/",
+      "summary": "In Fall 2017, I made the decision to walk down the entrepreneurial path and dedicate a full-time effort towards launching a startup venture. I secured a healthy seed round of funding from a local angel investor and recruited three of my peers to join me in this effort. By",
+      "source": "Blog"
+    },
+    {
+      "title": "Variational autoencoders.",
+      "date": "2018-03-19",
+      "url": "https://www.jeremyjordan.me/variational-autoencoders/",
+      "summary": "A variational autoencoder (VAE) provides a probabilistic manner for describing an observation in latent space. Thus, rather than building an encoder which outputs a single value to describe each latent state attribute, we'll formulate our encoder to describe a probability distribution",
+      "source": "Blog"
+    },
+    {
+      "title": "New Year's Resolutions 2018",
+      "date": "2018-01-19",
+      "url": "https://www.jeremyjordan.me/new-years-resolutions-2018/",
+      "summary": "After revisiting my 2017 resolutions and evaluating how well I adhered each resolution, I'd like to set forth my resolutions for the coming year. This year, I'll set more measurable goals so that I can more effectively evaluate my performance at the end of this year.",
+      "source": "Blog"
+    },
+    {
+      "title": "What the heck is blockchain?",
+      "date": "2017-10-17",
+      "url": "https://www.jeremyjordan.me/blockchain-introduction/",
+      "summary": "Lately, I've been talking more and more about blockchain and its potential impact. As I've been learning more about the technology and sharing what I've learned with my friends, I've decided it would be useful to write an introductory post to the technology, paving the way",
+      "source": "Blog"
+    },
+    {
+      "title": "SQL for data analysis.",
+      "date": "2017-07-30",
+      "url": "https://www.jeremyjordan.me/sql/",
+      "summary": "As a data scientist, you deal with a lot of data. For small datasets, maybe you just store this information in a CSV file and load it into Pandas [https://pandas.pydata.org/]. However, this isn't really a scalable solution and won't do too well if you're",
+      "source": "Blog"
+    },
+    {
+      "title": "Planning in a stochastic environment.",
+      "date": "2017-07-24",
+      "url": "https://www.jeremyjordan.me/markov-decision-process/",
+      "summary": "In this post, I'll be discussing how to calculate the best set of actions to complete a task whilst operating in a known environment, otherwise known as planning. For this scenario, we have complete knowledge over the system's dynamics including the reward of each state and a probabilistic",
+      "source": "Blog"
+    },
+    {
+      "title": "Principal components analysis (PCA).",
+      "date": "2017-07-07",
+      "url": "https://www.jeremyjordan.me/principal-components-analysis/",
+      "summary": "Principal components analysis (PCA) is the most popular dimensionality reduction technique to date. It allows us to take an $n$-dimensional feature-space and reduce it to a $k$-dimensional feature-space while maintaining as much information from the original dataset as possible in the reduced dataset. Specifically, PCA…",
+      "source": "Blog"
+    },
+    {
+      "title": "Soft clustering with Gaussian mixed models (EM).",
+      "date": "2017-07-03",
+      "url": "https://www.jeremyjordan.me/gaussian-mixed-models/",
+      "summary": "Sometimes when we're performing clustering on a dataset, there exist points which don't belong strongly to any given cluster. If we were to use something like k-means clustering [https://www.jeremyjordan.me/grouping-data-points-with-k-means-clustering/], we're forced to make a decision as",
+      "source": "Blog"
+    },
+    {
+      "title": "Support vector machines.",
+      "date": "2017-06-20",
+      "url": "https://www.jeremyjordan.me/support-vector-machines/",
+      "summary": "Today we'll be talking about support vector machines (SVM); this classifier works well in complicated feature domains, albeit requiring clear separation between classes. SVMs don't work well with noisy data, and the algorithm scales roughly cubic $O(n^3)$ to input depending on your implementation (sklearn's SVM",
+      "source": "Blog"
+    },
+    {
+      "title": "Boosted trees.",
+      "date": "2017-06-19",
+      "url": "https://www.jeremyjordan.me/boosted-trees/",
+      "summary": "Boosting is an iterative ensembling process where models are trained in a sequential order. These models are known as \"weak learners\" as they are simple prediction rules which only perform slightly better than a random guess (ie. slightly better than 50% accuracy). The general concept behind boosting is to focus",
+      "source": "Blog"
+    },
+    {
+      "title": "Random forests.",
+      "date": "2017-06-19",
+      "url": "https://www.jeremyjordan.me/random-forests/",
+      "summary": "Decision trees [https://www.jeremyjordan.me/decision-trees/] are desirable in that they scale well to larger datasets, they are robust against irrelevant features, and it is very easy to visualize the rationalization between a decision tree's predictions. Further, decision trees have low bias as there is minimal…",
+      "source": "Blog"
+    },
+    {
+      "title": "Naive Bayes classification.",
+      "date": "2017-06-13",
+      "url": "https://www.jeremyjordan.me/naive-bayes-classification/",
+      "summary": "Naive Bayes classification methods are quite simple (in terms of model complexity) and commonly used for tasks such as document classification and spam filtering. This algorithm works well for datasets with a large amount of features (ex. a body of text where every word is treated as a feature) but",
+      "source": "Blog"
+    },
+    {
+      "title": "Logistic regression.",
+      "date": "2017-06-08",
+      "url": "https://www.jeremyjordan.me/logistic-regression/",
+      "summary": "The goal of logistic regression, as with any classifier, is to figure out some way to split the data to allow for an accurate prediction of a given observation's class using the information present in the features. (For instance, if we were examining the Iris flower dataset, our classifier",
+      "source": "Blog"
+    },
+    {
+      "title": "Polynomial regression.",
+      "date": "2017-06-03",
+      "url": "https://www.jeremyjordan.me/polynomial-regression/",
+      "summary": "Polynomial regression is very similar to linear regression, with a slight deviation in how we treat our feature-space. Confused? It'll make more sense in a minute, just bear with me. As a reminder, linear regression models are composed of a linear combination of inputs and weights. $${h _\\theta",
+      "source": "Blog"
+    },
+    {
+      "title": "Spring Break in Silicon Valley",
+      "date": "2017-03-14",
+      "url": "https://www.jeremyjordan.me/spring-break-in-silicon-valley/",
+      "summary": "This past week I was invited to spend my Spring Break in Silicon Valley meeting with startups founded or connected with NC State alumni. Here's a short description of each visit and my takeaways. General Remarks One of my favorite things about the Valley was a culture of people",
+      "source": "Blog"
+    },
+    {
+      "title": "On thinking critically and skepticism.",
+      "date": "2017-01-12",
+      "url": "https://www.jeremyjordan.me/on-thinking-critically-and-skepticism/",
+      "summary": "It really clicked for me sophomore year of high school. I had gained an interest in eating healthy and was doing a lot of research online to figure out the optimal healthy lifestyle. Now, the area of health can be quite a confusing one seeing as almost every food in",
+      "source": "Blog"
+    },
+    {
+      "title": "A guiding principle for life.",
+      "date": "2017-01-06",
+      "url": "https://www.jeremyjordan.me/a-guiding-principle-for-life/",
+      "summary": "One day, when I was a freshman in college, I walked into my mentor's office and he clasped his hands together at his fingertips, moving both hands forward as one. He asked me, \"what am I doing?\" to which I replied, \"I don't know.\" He proceeded to give",
+      "source": "Blog"
+    },
+    {
+      "title": "New Year's Resolutions 2017",
+      "date": "2017-01-02",
+      "url": "https://www.jeremyjordan.me/new-years-resolutions-2017/",
+      "summary": "Be more intentional with my time. When reading On the Shortness of Life by Seneca, I came across the following passage: It is not that we have a short time to live, but that we waste a lot of it. Life is long enough, and a sufficiently generous amount has",
+      "source": "Blog"
+    },
+    {
+      "title": "Strategies for understanding a concept.",
+      "date": "2016-12-17",
+      "url": "https://www.jeremyjordan.me/strategies-for-understanding-a-concept/",
+      "summary": "In my last post on learning (found here [https://www.jeremyjordan.me/on-learning-and-intrinsic-motivation/]), I presented a different way to think about the learning process. In this post, I'll focus mainly on the struggle phase and detail strategies for reaching your \"a ha\" moment. Think like",
+      "source": "Blog"
+    },
+    {
+      "title": "Grouping data points with k-means clustering.",
+      "date": "2016-12-16",
+      "url": "https://www.jeremyjordan.me/grouping-data-points-with-k-means-clustering/",
+      "summary": "K-means clustering is a simple method for partitioning $n$ data points in $k$ groups, or clusters. Essentially, the process goes as follows: 1. Select $k$ centroids. These will be the center point for each segment. 2. Assign data points to nearest centroid. 3. Reassign centroid value to be the",
+      "source": "Blog"
+    },
+    {
+      "title": "On happiness in life.",
+      "date": "2016-12-11",
+      "url": "https://www.jeremyjordan.me/on-happiness-in-life/",
+      "summary": "Life isn’t about happiness. Life is about feeling the full range of emotions. Life is about exploring the human capacity. Convenient happiness is a facade. Life presents its attributes in a dualistic nature. Pushing through pain allows us to experience bliss. Challenging ourselves, feeling weak and vulnerable, allows…",
+      "source": "Blog"
+    },
+    {
+      "title": "Harvesting energy from vibrations for powering small electronics.",
+      "date": "2016-12-07",
+      "url": "https://www.jeremyjordan.me/harvesting-energy-from-vibrations-for-powering-small-electronics/",
+      "summary": "Here's a paper I wrote examining piezoelectric vibration energy harvesters. Enjoy! Further reading (papers I didn't have time to read before turning this assignment in but would like to revisit): * Power transfer of piezoelectric generated energy [https://www.google.com/patents/US5703474] * Strategies for increasing…",
+      "source": "Blog"
+    },
+    {
+      "title": "Atomic force microscopy for studying surface topology.",
+      "date": "2016-11-23",
+      "url": "https://www.jeremyjordan.me/atomic-force-microscopy-for-studying-surface-topology/",
+      "summary": "Ever wonder what a surface looks like at the microscale? Atomic force microscopy is commonly used in materials science to visualize surface topology. While it is often considered to be quite slow, it is often a useful materials characterization technique. Image credit [http://staff.ustc.edu.cn/~bxlin/harvest_e.",
+      "source": "Blog"
+    },
+    {
+      "title": "Ductile to brittle transitions in materials.",
+      "date": "2016-11-10",
+      "url": "https://www.jeremyjordan.me/ductile-to-brittle-transitions-in-materials/",
+      "summary": "Understanding of fracture behavior is useful in selecting materials for product designs, and it is incredibly valuable to know if a material will experience a ductile-brittle transition and what temperature this transition occurs. Knowledge of a material's ductile-brittle transition temperature can prevent catastrophes…",
+      "source": "Blog"
+    },
+    {
+      "title": "On learning and intrinsic motivation.",
+      "date": "2016-11-05",
+      "url": "https://www.jeremyjordan.me/on-learning-and-intrinsic-motivation/",
+      "summary": "During a tutoring session last week, I was working with one of my students and could tell that while she could solve most of her homework problems, she still didn't feel confident with the subject. I encouraged her to take some time to dissect the concepts and try to",
+      "source": "Blog"
+    },
+    {
+      "title": "How does scanning electron microscopy work?",
+      "date": "2016-10-27",
+      "url": "https://www.jeremyjordan.me/scanning-electron-microscopy/",
+      "summary": "Ever wonder how we can see things so small, the human eye doesn't even know it exists? Today I'll be writing about how scanning electron microscopes allow us to see far beyond what traditional microscopes can provide. You see, optical microscopy (which uses visible light waves for imaging)",
+      "source": "Blog"
+    },
+    {
+      "title": "What is x-ray diffraction?",
+      "date": "2016-10-27",
+      "url": "https://www.jeremyjordan.me/what-is-x-ray-diffraction/",
+      "summary": "X-ray diffraction is a common materials characterization technique that allows for identification of crystal orientations and interatomic spacing. X-rays are used for this because the wavelength is on the same length scale as interatomic spacing and lattice parameter values. What's going on? An x-ray is generated",
+      "source": "Blog"
+    },
+    {
+      "title": "Identifying related bodies of text using TF-IDF vectorization.",
+      "date": "2016-10-07",
+      "url": "https://www.jeremyjordan.me/identifying-related-bodies-of-text-using-tf-idf-vectorization/",
+      "summary": "Term frequency-inverse document frequency (TF-IDF) vectorization is a mouthful to say, but it's also a simple and convenient way to characterize bodies of text. Due to its simplicity, this method scales better than some other topic modeling techniques (latent dirichlet allocation, probabilistic latent semantic…",
+      "source": "Blog"
+    },
+    {
+      "title": "Rejection is not a setback, it's a redirection.",
+      "date": "2016-09-20",
+      "url": "https://www.jeremyjordan.me/rejection-is-not-a-setback-its-a-redirection/",
+      "summary": "I decided to write this post after I found out that I was not selected to go on a trip sponsored and subsidized by my school. It was a really great opportunity to visit startups in New York that I was looking forward to, but there were only a limited",
+      "source": "Blog"
+    },
+    {
+      "title": "The lotus leaf: how nature makes water-repellent materials.",
+      "date": "2016-09-05",
+      "url": "https://www.jeremyjordan.me/lotus-leaf-how-nature-makes-water-repellant-materials/",
+      "summary": "Ever wonder what makes a material water-repellent? Hydrophobic materials can be useful in a myriad of applications, basically anywhere where you don't want your things to get wet. To figure out how to engineer materials with better hydrophobic properties, scientists have turned to nature (specifically, the lotus leaf)",
+      "source": "Blog"
+    },
+    {
+      "title": "Personal reflections on self-confidence.",
+      "date": "2016-04-18",
+      "url": "https://www.jeremyjordan.me/how-to-gain-confidence-in-your-self/",
+      "summary": "This past Friday night I went home to cook dinner with my mom and spend some time with her as the school semester is winding down. After dinner, we were chatting and I told her that I see myself following the entrepreneurial path after graduating college. I said, \"You know,",
+      "source": "Blog"
+    },
+    {
+      "title": "Life is not a linear progression.",
+      "date": "2016-03-16",
+      "url": "https://www.jeremyjordan.me/life-is-not-a-linear-progression/",
+      "summary": "Rather, it's a grand adventure. All too often during my college career, I find both my peers and myself under great pressure and stress trying to figure out what we want to do and how we want to live our lives. It's easy to find ourselves looking at",
+      "source": "Blog"
+    },
+    {
+      "title": "My whiteboard stand-up desk.",
+      "date": "2016-02-13",
+      "url": "https://www.jeremyjordan.me/my-whiteboard-stand-up-desk/",
+      "summary": "As a student who frequently spends long hours at my desk studying and doing homework, I often wish I could get up and move around or at least not be sitting all day. You've probably seen a number of articles detailing the negative health effects of sitting. So, this",
+      "source": "Blog"
+    }
+  ],
+  "ignored": [],
+  "aliases": {
+    "https://www.jeremyjordan.me/decision-trees-for-classification/": "https://www.jeremyjordan.me/decision-trees/",
+    "https://www.jeremyjordan.me/decision-trees-for-regression/": "https://www.jeremyjordan.me/decision-trees/"
+  },
+  "archives": [
+    "https://www.jeremyjordan.me/sitemap-posts.xml"
+  ]
+}

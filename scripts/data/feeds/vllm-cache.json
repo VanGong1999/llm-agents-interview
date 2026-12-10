@@ -1,0 +1,8 @@
+{
+  "excluded": [],
+  "ignored": [
+    "https://vllm.ai/blog/archive",
+    "https://vllm.ai/blog/tags"
+  ],
+  "aliases": {}
+}

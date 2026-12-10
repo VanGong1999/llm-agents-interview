@@ -1,0 +1,160 @@
+{
+  "id": "colah",
+  "fetchedAt": "2026-12-10",
+  "posts": [
+    {
+      "title": "Analogies between Biology and Deep Learning [rough note]",
+      "date": "2021-10-02",
+      "url": "https://colah.github.io/notes/bio-analogies/",
+      "summary": "There are a number of exciting connections between physics and deep learning. Perhaps the most discussed are scaling laws (e.g. Kaplan et al, 2020 ), but other connections are numerous (see e.g. Bahri et al, 2019 for a review).",
+      "source": "Blog",
+      "topics": [
+        "预训练与数据",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Interpretability vs Neuroscience [rough note]",
+      "date": "2021-03-12",
+      "url": "https://colah.github.io/notes/interp-v-neuro/",
+      "summary": "I study what goes on inside artificial neural networks. I don’t know anything much about actual neuroscience, but I'm sometimes struck by how much easier my job is than a neuroscientist's.",
+      "source": "Blog",
+      "topics": [
+        "可解释性",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Research Taste Exercises [rough note]",
+      "date": "2021-01-09",
+      "url": "https://colah.github.io/notes/taste/",
+      "summary": "One of the most important aspects of growing as a researcher is developing research taste -- roughly, the ability to chose good problems to work on. But it can be hard to explicitly work on developing taste, so I wanted to share some concrete, actionable exercises.",
+      "source": "Blog",
+      "topics": [
+        "可解释性"
+      ]
+    },
+    {
+      "title": "Collaboration & Credit Principles",
+      "date": "2019-05-30",
+      "url": "https://colah.github.io/posts/2019-05-Collaboration/",
+      "summary": "TL;DR: This essay makes a lot of suggestions, but the most useful/non-obvious/actionable are likely: (1) Be generous. (2) Use author contribution statements. (3) Put \"author order not finalized\" if it hasn't been.",
+      "source": "Blog",
+      "topics": [
+        "可解释性"
+      ]
+    },
+    {
+      "title": "Visual Information Theory",
+      "date": "2015-10-14",
+      "url": "https://colah.github.io/posts/2015-09-Visual-Information/",
+      "summary": "I love the feeling of having a new way to think about the world. I especially love when there’s some vague idea that gets formalized into a concrete concept. Information theory is a prime example of this.",
+      "source": "Blog",
+      "topics": [
+        "可解释性"
+      ]
+    },
+    {
+      "title": "Neural Networks, Types, and Functional Programming",
+      "date": "2015-09-03",
+      "url": "https://colah.github.io/posts/2015-09-NN-Types-FP/",
+      "summary": "Deep learning, despite its remarkable successes, is a young field. While models called artificial neural networks have been studied for decades, much of that work seems only tenuously connected to modern results.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Calculus on Computational Graphs: Backpropagation",
+      "date": "2015-08-31",
+      "url": "https://colah.github.io/posts/2015-08-Backprop/",
+      "summary": "Backpropagation is the key algorithm that makes training deep models computationally tractable. For modern neural networks, it can make training with gradient descent as much as ten million times faster, relative to a naive implementation. That’s the difference between a model taking a week to train and taking 200,000…",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Understanding LSTM Networks",
+      "date": "2015-08-27",
+      "url": "https://colah.github.io/posts/2015-08-Understanding-LSTMs/",
+      "summary": "Humans don’t start their thinking from scratch every second. As you read this essay, you understand each word based on your understanding of previous words. You don’t throw everything away and start thinking from scratch again. Your thoughts have persistence.",
+      "source": "Blog",
+      "topics": [
+        "可解释性"
+      ]
+    },
+    {
+      "title": "Visualizing Representations: Deep Learning and Human Beings",
+      "date": "2015-01-16",
+      "url": "https://colah.github.io/posts/2015-01-Visualizing-Representations/",
+      "summary": "data visualization , machine learning , word embeddings , neural networks , deep learning , user interface , wikipedia",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Groups & Group Convolutions",
+      "date": "2014-12-08",
+      "url": "https://colah.github.io/posts/2014-12-Groups-Convolution/",
+      "summary": "Consider a square. Is it symmetric? How is it symmetric? How much symmetry does it have? What kind of symmetry does it have?",
+      "source": "Blog",
+      "topics": [
+        "可解释性"
+      ]
+    },
+    {
+      "title": "Visualizing MNIST: An Exploration of Dimensionality Reduction",
+      "date": "2014-10-09",
+      "url": "https://colah.github.io/posts/2014-10-Visualizing-MNIST/",
+      "summary": "MNIST , data visualization , machine learning , word embeddings , neural networks , deep learning",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Understanding Convolutions",
+      "date": "2014-07-13",
+      "url": "https://colah.github.io/posts/2014-07-Understanding-Convolutions/",
+      "summary": "neural networks , convolutional neural networks , convolution , math , probability",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Conv Nets: A Modular Perspective",
+      "date": "2014-07-08",
+      "url": "https://colah.github.io/posts/2014-07-Conv-Nets-Modular/",
+      "summary": "neural networks , deep learning , convolutional neural networks , modular neural networks",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Deep Learning, NLP, and Representations",
+      "date": "2014-07-07",
+      "url": "https://colah.github.io/posts/2014-07-NLP-RNNs-Representations/",
+      "summary": "neural networks , deep learning , representations , NLP , recursive neural networks",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Neural Networks, Manifolds, and Topology",
+      "date": "2014-04-06",
+      "url": "https://colah.github.io/posts/2014-03-NN-Manifolds-Topology/",
+      "summary": "Recently, there’s been a great deal of excitement and interest in deep neural networks because they’ve achieved breakthrough results in areas such as computer vision. 1",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    }
+  ]
+}

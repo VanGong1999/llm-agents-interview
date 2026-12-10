@@ -1,0 +1,21 @@
+{
+  "excluded": [],
+  "ignored": [
+    "https://onnxruntime.ai/blogs/accelerating-phi-2",
+    "https://onnxruntime.ai/blogs/accelerating-phi-3",
+    "https://onnxruntime.ai/blogs/accelerating-phi-3-small-medium",
+    "https://onnxruntime.ai/blogs/arm-microsoft-kleidiai",
+    "https://onnxruntime.ai/blogs/deepseek-r1-on-device",
+    "https://onnxruntime.ai/blogs/goodnotes-scribble-to-erase",
+    "https://onnxruntime.ai/blogs/multilora",
+    "https://onnxruntime.ai/blogs/nimbleedge-x-onnxruntime",
+    "https://onnxruntime.ai/blogs/olive-cli",
+    "https://onnxruntime.ai/blogs/olive-quant-ft",
+    "https://onnxruntime.ai/blogs/olive-shared-cache",
+    "https://onnxruntime.ai/blogs/ort-1-17-release"
+  ],
+  "aliases": {},
+  "archives": [
+    "https://onnxruntime.ai/sitemap.xml"
+  ]
+}

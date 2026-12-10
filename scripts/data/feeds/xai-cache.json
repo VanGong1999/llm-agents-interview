@@ -1,0 +1,90 @@
+{
+  "excluded": [
+    {
+      "title": "Introducing the SpaceX Super Intelligence Partner Network",
+      "date": "2026-10-22",
+      "url": "https://spacexsi.com/news/partnernetworkannouncement",
+      "summary": "Our official program for companies building products, solutions, and services with Grok for our joint prospects and customers.",
+      "source": "News"
+    },
+    {
+      "title": "Grok on Amazon Bedrock",
+      "date": "2026-06-17",
+      "url": "https://spacexsi.com/news/grok-amazon-bedrock",
+      "summary": "Grok models are now available via Amazon Bedrock.",
+      "source": "News"
+    },
+    {
+      "title": "xAI joins SpaceX",
+      "date": "2026-02-02",
+      "url": "https://spacexsi.com/news/xai-joins-spacex",
+      "summary": "SpaceX announced today that it has acquired xAI.",
+      "source": "News"
+    },
+    {
+      "title": "xAI Raises $20B Series E",
+      "date": "2026-01-06",
+      "url": "https://spacexsi.com/news/series-e",
+      "summary": "xAI is rapidly accelerating its progress in building advanced AI.",
+      "source": "News"
+    },
+    {
+      "title": "Supporting the DOW's mission with AI",
+      "date": "2025-12-22",
+      "url": "https://spacexsi.com/news/us-gov-dept-of-war",
+      "summary": "xAI is proud to be selected by the US Department of War to deliver Frontier AI",
+      "source": "News"
+    },
+    {
+      "title": "xAI and El Salvador Pioneer the World's First Nationwide AI Education Program",
+      "date": "2025-12-11",
+      "url": "https://spacexsi.com/news/el-salvador-partnership",
+      "summary": "Announcing Our Transformative Partnership with the Government of El Salvador.",
+      "source": "News"
+    },
+    {
+      "title": "Grok goes Global with KSA",
+      "date": "2025-11-19",
+      "url": "https://spacexsi.com/news/grok-goes-global",
+      "summary": "Announcing Our Landmark Partnership with Saudi Arabia and HUMAIN",
+      "source": "News"
+    },
+    {
+      "title": "Expanding xAI for Government with GSA OneGov",
+      "date": "2025-09-25",
+      "url": "https://spacexsi.com/news/onegov",
+      "summary": "Expanding ‘xAI For Government’ with more accessible AI tools for the Federal Government",
+      "source": "News"
+    },
+    {
+      "title": "Announcing xAI for Government",
+      "date": "2025-07-14",
+      "url": "https://spacexsi.com/news/government",
+      "summary": "We are excited to announce xAI For Government – a suite of frontier AI products available first to United States Government customers.",
+      "source": "News"
+    },
+    {
+      "title": "xAI raises $6B Series C",
+      "date": "2024-12-23",
+      "url": "https://spacexsi.com/news/series-c",
+      "summary": "We are partnering with A16Z, Blackrock, Fidelity Management & Research Company, Kingdom Holdings, Lightspeed, MGX, Morgan Stanley, OIA, QIA, Sequoia Capital, Valor Equity Partners and Vy Capital, amongst others.",
+      "source": "News"
+    },
+    {
+      "title": "Series B funding round",
+      "date": "2024-05-26",
+      "url": "https://spacexsi.com/news/series-b",
+      "summary": "xAI is pleased to announce our series B funding round of $6 billion.",
+      "source": "News"
+    },
+    {
+      "title": "Announcing Grok",
+      "date": "2023-11-03",
+      "url": "https://spacexsi.com/news/grok",
+      "summary": "Grok is an AI modeled after the Hitchhiker’s Guide to the Galaxy. It is intended to answer almost anything and, far harder, even suggest what questions to ask!",
+      "source": "News"
+    }
+  ],
+  "ignored": [],
+  "aliases": {}
+}

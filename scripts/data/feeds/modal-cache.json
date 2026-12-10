@@ -1,0 +1,132 @@
+{
+  "excluded": [
+    {
+      "title": "How Kepler built a model factory on Modal to read every number in a firm's documents",
+      "date": "2026-12-03",
+      "url": "https://modal.com/blog/kepler-case-study",
+      "summary": "Learn how Kepler runs their entire ML lifecycle on Modal, from raw data prep and distributed training to evaluation and inference.",
+      "source": "Blog"
+    },
+    {
+      "title": "Modal crosses $1B in Annualized Run Rate and raises $750M Series D",
+      "date": "2026-10-14",
+      "url": "https://modal.com/blog/1-billion-annualized-run-rate-series-d",
+      "summary": "Modal has crossed $1B in annualized run rate and raised a $750M Series D led by Accel to build new infrastructure for AI applications. We can't think of a better time to be building software.",
+      "source": "Blog"
+    },
+    {
+      "title": "Modal is expanding in Europe with our new London office",
+      "date": "2026-09-02",
+      "url": "https://modal.com/blog/modal-europe-expansion",
+      "summary": "Modal is expanding, and hiring on all fronts across Europe.",
+      "source": "Blog"
+    },
+    {
+      "title": "Modal's Series C: Raising $355M at a $4.65B valuation",
+      "date": "2026-05-21",
+      "url": "https://modal.com/blog/modal-series-c",
+      "summary": "We've raised $355M at a $4.65B valuation to continue building the production cloud for AI.",
+      "source": "Blog"
+    },
+    {
+      "title": "How Ramp built a full context background coding agent on Modal",
+      "date": "2026-02-19",
+      "url": "https://modal.com/blog/how-ramp-built-a-full-context-background-coding-agent-on-modal",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "How Reducto improved enterprise-scale document processing latency by 3x",
+      "date": "2025-11-19",
+      "url": "https://modal.com/blog/reducto-case-study",
+      "summary": "Learn how Reducto used GPU memory snapshotting and flexible autoscaling to build fast multi-model pipelines.",
+      "source": "Blog"
+    },
+    {
+      "title": "How Decagon shipped real-time voice AI on Modal",
+      "date": "2025-11-13",
+      "url": "https://modal.com/blog/decagon-case-study",
+      "summary": "How Decagon and Modal made real-time voice AI possible, combining fine-tuned small models with a re-engineered inference runtime for sub-second latency.",
+      "source": "Blog"
+    },
+    {
+      "title": "Announcing our $87M Series B",
+      "date": "2025-09-29",
+      "url": "https://modal.com/blog/announcing-our-series-b",
+      "summary": "We’re excited to announce that we have raised more than $80M in a Series B round, led by Lux Capital. Our post-money valuation is $1.1B.",
+      "source": "Blog"
+    },
+    {
+      "title": "Justin Dignelli joins Modal as VP of Sales",
+      "date": "2025-09-22",
+      "url": "https://modal.com/blog/justin-dignelli",
+      "summary": "We're excited to welcome Justin Dignelli to Modal. As VP of Sales, he will be leading our GTM efforts.",
+      "source": "Blog"
+    },
+    {
+      "title": "How Quora uses Modal to run thousands of Python sandboxes simultaneously",
+      "date": "2025-06-30",
+      "url": "https://modal.com/blog/quora-case-study",
+      "summary": "Quora is building Poe, a platform where anyone can deploy a public AI chatbot. Quora uses Modal Sandboxes at scale to safely run LLM-generated code in the context of user chats.",
+      "source": "Blog"
+    },
+    {
+      "title": "Modal's serverless KV store gets its limit raised to infinity",
+      "date": "2025-05-20",
+      "url": "https://modal.com/blog/cache-dict-launch",
+      "summary": "We've supercharged our Dicts to support new caching and locking workflows—oh, and unlimited items.",
+      "source": "Blog"
+    },
+    {
+      "title": "How Lemon Slice built real-time generative video with Modal and Daily",
+      "date": "2025-04-24",
+      "url": "https://modal.com/blog/lemon-slice-case-study",
+      "summary": "Modal + Daily + Pipecat is the best-in-class infra stack for real-time inference pipelines.",
+      "source": "Blog"
+    },
+    {
+      "title": "How sync. uses Modal to lipsync 100 hours of video a day",
+      "date": "2025-04-18",
+      "url": "https://modal.com/blog/sync-labs-case-study",
+      "summary": "sync. is a research lab training foundational models to understand and manipulate humans in video. After outgrowing Google Colab, they partnered with Modal for efficient deployment, allowing rapid iteration and scaling to process over 100 hours of video daily.",
+      "source": "Blog"
+    },
+    {
+      "title": "Dogfooding Modal: What we learned at our internal hackathon",
+      "date": "2024-12-09",
+      "url": "https://modal.com/blog/modal-hackathon",
+      "summary": "Highlights from our 2024 internal hackathon, showcasing innovative projects built using Modal.",
+      "source": "Blog"
+    },
+    {
+      "title": "How a top tier European soccer team sped up their data processing and reduced costs by 50%",
+      "date": "2024-12-04",
+      "url": "https://modal.com/blog/sports-case-study",
+      "summary": "Find out how a top tier European soccer team uses Modal for computer vision on game data",
+      "source": "Blog"
+    },
+    {
+      "title": "How OpenArt scaled their Gen AI art platform on hundreds of GPUs",
+      "date": "2024-11-20",
+      "url": "https://modal.com/blog/openart-case-study",
+      "summary": "Find out how OpenArt uses Modal to deploy highly customized ComfyUI workflows used by millions of customers",
+      "source": "Blog"
+    },
+    {
+      "title": "Modal named to 2024 Enterprise Tech 30 list by Wing",
+      "date": "2024-04-10",
+      "url": "https://modal.com/blog/tech-30-list",
+      "summary": "Celebrating the best in enterprise tech.",
+      "source": "Blog"
+    },
+    {
+      "title": "Press release: Modal Labs announces Series A financing round",
+      "date": "2023-10-10",
+      "url": "https://modal.com/blog/general-availability-and-series-a-press-release",
+      "summary": "Modal Labs Announces Series A Financing Round, Securing $16 Million Investment to Launch Cloud-Based Infrastructure Platform, Build Towards End-to-End Enterprise Data Stack",
+      "source": "Blog"
+    }
+  ],
+  "ignored": [],
+  "aliases": {}
+}

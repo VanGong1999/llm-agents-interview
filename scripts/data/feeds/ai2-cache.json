@@ -1,0 +1,470 @@
+{
+  "excluded": [
+    {
+      "title": "Theorizer comes to Asta",
+      "date": "2026-11-19",
+      "url": "https://allenai.org/blog/theorizer-in-asta",
+      "summary": "Theorizer in Asta connects scientific literature to proposed explanations that researchers can examine and test.",
+      "source": "Blog"
+    },
+    {
+      "title": "Ai2 and Taylor Geospatial partner to make geospatial AI easier to compare, run, and build on",
+      "date": "2026-11-18",
+      "url": "https://allenai.org/blog/taylor-geospatial-partnership",
+      "summary": "Ai2 and Taylor Geospatial are partnering to make geospatial AI more accessible and useful for the public good through open models, shared benchmarks, and improved satellite imagery datasets for applications in conservation, agriculture, and humanitarian work.",
+      "source": "Blog"
+    },
+    {
+      "title": "Ai2 and Google collaborate on a new generation of climate models",
+      "date": "2026-11-04",
+      "url": "https://allenai.org/blog/google-climate-partnership",
+      "summary": "With funding from Google.org and technical support from Google Research, Ai2 is developing NeuralGCM+, an open-source model designed to combine physics and AI to simulate the atmosphere and ocean together for faster, more reliable long-term climate projections.",
+      "source": "Blog"
+    },
+    {
+      "title": "How researchers use olmOCR 2 for historical archives",
+      "date": "2026-10-28",
+      "url": "https://allenai.org/blog/olmocr-2-historical-archives",
+      "summary": "Researchers are adapting olmOCR 2 to make historical photo libraries searchable locally and improve transcription of handwritten archaeological records.",
+      "source": "Blog"
+    },
+    {
+      "title": "LitPivot: Developing research ideas through dynamic contextualization within the literature landscape",
+      "date": "2026-10-23",
+      "url": "https://allenai.org/blog/litpivot",
+      "summary": "LitPivot helps researchers refine early research ideas through literature-supported critiques and revisions as their proposals evolve.",
+      "source": "Blog"
+    },
+    {
+      "title": "HiRO-ACEv2: Simulating extreme weather at 3 km resolution for a fraction of the cost",
+      "date": "2026-10-14",
+      "url": "https://allenai.org/blog/hiro-acev2",
+      "summary": "HiRO-ACEv2 captures extreme rain, wind, and pressure events at 3 km resolution for about 1/300th the cost of X-SHiELD, making detailed global climate simulations more accessible to researchers.",
+      "source": "Blog"
+    },
+    {
+      "title": "How Goodfire used Ai2’s open post-training stack to trace unwanted model behavior",
+      "date": "2026-09-09",
+      "url": "https://allenai.org/blog/goodfire-olmo",
+      "summary": "Goodfire used Ai2’s fully open post-training stack to predict LLM behavioral changes, trace unwanted model behavior back to individual training examples, and test targeted fixes without sacrificing broader capability gains.",
+      "source": "Blog"
+    },
+    {
+      "title": "The hard parts of AI-assisted science",
+      "date": "2026-09-01",
+      "url": "https://allenai.org/blog/swedish-autodiscovery-recap",
+      "summary": "At an Ai2 event marking our expanded collaboration with Providence Swedish, researchers explored the hardest problems in AI-assisted science: keeping systems steerable, grounded in human judgment and sound methods, and responsive to new evidence and experiments.",
+      "source": "Blog"
+    },
+    {
+      "title": "Ai2 and Providence Swedish Cancer Institute partner to advance AI-assisted scientific discovery",
+      "date": "2026-08-27",
+      "url": "https://allenai.org/blog/swedish-autodiscovery-partnership",
+      "summary": "Ai2 and Providence Swedish Cancer Institute are expanding their collaboration after AutoDiscovery helped researchers uncover and validate a promising new immune signal in invasive lobular breast cancer.",
+      "source": "Blog"
+    },
+    {
+      "title": "How a Georgia Tech team used the open Olmo stack to trace social reasoning",
+      "date": "2026-08-21",
+      "url": "https://allenai.org/blog/olmo-capability-tracing",
+      "summary": "A Georgia Tech team used Ai2’s fully open Olmo stack to trace social reasoning back to the training data that shaped it, finding that dialogue-rich, interpersonal writing had an outsized influence on the capability.",
+      "source": "Blog"
+    },
+    {
+      "title": "Ai2 expands collaboration with Hugging Face to accelerate open science",
+      "date": "2026-08-06",
+      "url": "https://allenai.org/blog/hugging-face-partnership",
+      "summary": "Ai2 is expanding its partnership with Hugging Face to give its growing portfolio of fully open models, datasets, benchmarks, and applications the storage, bandwidth, and integrations needed to reach more researchers and developers.",
+      "source": "Blog"
+    },
+    {
+      "title": "Tracing distinctive language in AI-written text",
+      "date": "2026-07-31",
+      "url": "https://allenai.org/blog/infinigram-books",
+      "summary": "Stony Brook researchers used our infini-gram engine to trace distinctive phrases in AI-generated writing back to existing sources, finding that top-selling self-published books on Amazon with substantial detected AI text overlap more heavily with rare language from previously published works.",
+      "source": "Blog"
+    },
+    {
+      "title": "Who gets to understand AI?",
+      "date": "2026-07-24",
+      "url": "https://allenai.org/blog/who-gets-to-understand-ai",
+      "summary": "Why fully open models and research artifacts are essential to independent scrutiny, broader participation, and continued U.S. scientific leadership in AI.",
+      "source": "Blog"
+    },
+    {
+      "title": "MolmoAct 2 shows what open models can unlock for robotics",
+      "date": "2026-07-08",
+      "url": "https://allenai.org/blog/pham-molmoact2-testimonial",
+      "summary": "Robotics engineer Binh Pham used MolmoAct 2 to build a voice-controlled robot that won South Park Commons’ embodied AI hackathon.",
+      "source": "Blog"
+    },
+    {
+      "title": "How Domyn and AISquared built on Ai2's open releases",
+      "date": "2026-06-18",
+      "url": "https://allenai.org/blog/domyn-aisquared-testimonial",
+      "summary": "Domyn and AISquared show how Ai2’s open releases are helping AI labs build models for regulated industries, where transparency, provenance, licensing, and control are essential for customer trust and compliance.",
+      "source": "Blog"
+    },
+    {
+      "title": "MolmoMotion: Language-guided 3D motion forecasting",
+      "date": "2026-06-17",
+      "url": "https://allenai.org/blog/molmo-motion",
+      "summary": "MolmoMotion is an open, language-guided 3D motion forecasting model that predicts how object points will move in the future, enabling stronger motion prediction for robotics, video generation, and other systems that need to reason about what happens next.",
+      "source": "Blog"
+    },
+    {
+      "title": "What’s next for Ai2: A conversation with Interim CEO Peter Clark",
+      "date": "2026-05-01",
+      "url": "https://allenai.org/blog/peter-clark-qa",
+      "summary": "Interim CEO Peter Clark shares his thoughts on this moment for Ai2, our commitment to open science, and where the institute is headed next.",
+      "source": "Blog"
+    },
+    {
+      "title": "Molmo learns to point and act",
+      "date": "2026-04-29",
+      "url": "https://allenai.org/blog/molmo-learns-to-point-and-act",
+      "summary": "MolmoPoint and MolmoWeb extend the Molmo family from visual understanding to visual action, giving researchers open tools for models that can point, navigate, and interact with the world they see.",
+      "source": "Blog"
+    },
+    {
+      "title": "A decade of real-time intelligence for the planet",
+      "date": "2026-04-22",
+      "url": "https://allenai.org/blog/earth-day-2026",
+      "summary": "For the past 10 years, Ai2 has built open, real-time tools that help people protect wildlife, oceans, and ecosystems around the world.",
+      "source": "Blog"
+    },
+    {
+      "title": "Highlights from Ai2 at NVIDIA GTC 2026",
+      "date": "2026-03-23",
+      "url": "https://allenai.org/blog/gtc2026",
+      "summary": "A recap of Ai2's week at NVIDIA GTC 2026, covering panels on open models, live demos of Olmo Hybrid and Asta AutoDiscovery, and conversations on coding agents, hybrid architectures, and robotics.",
+      "source": "Blog"
+    },
+    {
+      "title": "Ai2 introduces open, simulation-first stack for physical AI, achieving zero-shot transfer to real robots",
+      "date": "2026-03-11",
+      "url": "https://allenai.org/blog/molmobot",
+      "summary": "Introducing MolmoBot and MolmoSpaces, an open foundation for training real-world robots to advance science.",
+      "source": "Blog"
+    },
+    {
+      "title": "How do researchers actually use AI-powered science tools? Lessons from 250,000+ queries",
+      "date": "2026-02-27",
+      "url": "https://allenai.org/blog/asta-interaction-dataset",
+      "summary": "The Asta Interaction Dataset (AID) contains real researcher queries revealing how scientists actually use AI-powered research tools, and where their habits diverge from what tool builders expect.",
+      "source": "Blog"
+    },
+    {
+      "title": "How researchers are using AutoDiscovery",
+      "date": "2026-02-12",
+      "url": "https://allenai.org/blog/autodiscovery-impact",
+      "summary": "Learn about how researchers are using AutoDiscovery, our scientific discovery tool, to make transformative impact across their fields.",
+      "source": "Blog"
+    },
+    {
+      "title": "Introducing AutoDiscovery: Automated scientific discovery, now in AstaLabs",
+      "date": "2026-02-12",
+      "url": "https://allenai.org/blog/autodiscovery",
+      "summary": "AutoDiscovery explores data autonomously, generating its own hypotheses to surface surprising findings that researchers might never have thought to look for.",
+      "source": "Blog"
+    },
+    {
+      "title": "MolmoSpaces, an open ecosystem for embodied AI",
+      "date": "2026-02-11",
+      "url": "https://allenai.org/blog/molmospaces",
+      "summary": "MolmoSpaces is our new open platform for embodied AI that provides physics-grounded scenes, objects, and grasp annotations to train and evaluate generalist robotic policies.",
+      "source": "Blog"
+    },
+    {
+      "title": "Theorizer: Turning thousands of papers into scientific laws",
+      "date": "2026-01-28",
+      "url": "https://allenai.org/blog/theorizer",
+      "summary": "Theorizer is a system that automatically reads scientific literature and synthesizes structured, testable theories.",
+      "source": "Blog"
+    },
+    {
+      "title": "HiRO-ACE: An accessible solution for kilometer-scale climate simulation",
+      "date": "2026-01-21",
+      "url": "https://allenai.org/blog/hiro-ace",
+      "summary": "HiRO-ACE is an AI framework that makes kilometer-scale climate simulation dramatically more accessible, generating decades of precipitation data for any region of the globe.",
+      "source": "Blog"
+    },
+    {
+      "title": "olmOCR 2: Unit test rewards for document OCR",
+      "date": "2025-10-22",
+      "url": "https://allenai.org/blog/olmocr-2",
+      "summary": "olmOCR 2, our latest document OCR model, achieves state-of-the-art performance for English-language digitized print documents.",
+      "source": "Blog"
+    },
+    {
+      "title": "SamudrACE: Highly efficient coupled global climate modeling with the Ai2 climate emulator",
+      "date": "2025-10-16",
+      "url": "https://allenai.org/blog/samudrace",
+      "summary": "SamudrACE couples 3D models of both the ocean and the atmosphere, giving it a deep understanding of global Earth system interactions.",
+      "source": "Blog"
+    },
+    {
+      "title": "Asta DataVoyager: Data-driven discovery and analysis",
+      "date": "2025-10-01",
+      "url": "https://allenai.org/blog/asta-datavoyager",
+      "summary": "DataVoyager is our new feature in Asta built to address the challenges scientists face in drilling down into structured datasets.",
+      "source": "Blog"
+    },
+    {
+      "title": "OLMoASR: A series of open speech recognition models",
+      "date": "2025-08-28",
+      "url": "https://allenai.org/blog/olmoasr",
+      "summary": "We release OLMoASR, a family of open automatic speech recognition (ASR) models trained from scratch on a curated, large-scale dataset.",
+      "source": "Blog"
+    },
+    {
+      "title": "NSF and NVIDIA award Ai2 a combined $152M to support building a national level fully open AI ecosystem",
+      "date": "2025-08-14",
+      "url": "https://allenai.org/blog/nsf-nvidia",
+      "summary": "Ai2 has been awarded a combined $152 million from the U.S. National Science Foundation (NSF) and NVIDIA as part of a jointly funded project to advance our research and develop truly open AI models and solutions that will accelerate scientific discovery.",
+      "source": "Blog"
+    },
+    {
+      "title": "AutoDS: A prototype engine for autonomous, open-ended scientific discovery",
+      "date": "2025-07-18",
+      "url": "https://allenai.org/blog/autods",
+      "summary": "AutoDS goes beyond standard data crunching by building upon its own findings and uncovering insights that may not be immediately apparent even to experienced researchers.",
+      "source": "Blog"
+    },
+    {
+      "title": "New applications of the Ai2 Climate Emulator (ACE) by the international climate modeling community",
+      "date": "2025-06-13",
+      "url": "https://allenai.org/blog/new-applications-of-ace2",
+      "summary": "Learn how ACE is being used for seasonal forecasts and understanding decadal variations in global warming.",
+      "source": "Blog"
+    },
+    {
+      "title": "Highlights from Ai2 at Google Cloud Next",
+      "date": "2025-04-18",
+      "url": "https://allenai.org/blog/ai2-google-next",
+      "summary": "Key moments from Google Cloud Next, including our partnership with Google Cloud, OLMoTrace, and more.",
+      "source": "Blog"
+    },
+    {
+      "title": "Ai2 and Google Cloud commit $20M to advance AI-powered research for the Cancer AI Alliance",
+      "date": "2025-04-04",
+      "url": "https://allenai.org/blog/cancer-ai-alliance",
+      "summary": "We announce partnership with the Cancer AI Alliance along with Google Cloud.",
+      "source": "Blog"
+    },
+    {
+      "title": "Introducing CodeScientist: A step toward automated scientific discovery",
+      "date": "2025-03-31",
+      "url": "https://allenai.org/blog/codescientist",
+      "summary": "Will there be a system that automatically identifies gaps in scientific knowledge and runs experiments?",
+      "source": "Blog"
+    },
+    {
+      "title": "Ai2’s Recommendations to OSTP to enable open-source innovation with the U.S. AI Action Plan",
+      "date": "2025-03-19",
+      "url": "https://allenai.org/blog/ostp",
+      "summary": "Ai2's recommendation in response to the White House’s Request for Information on an AI Action Plan.",
+      "source": "Blog"
+    },
+    {
+      "title": "Ai2 named one of Fast Company’s Most Innovative Companies for 2025",
+      "date": "2025-03-18",
+      "url": "https://allenai.org/blog/fast-company-2025",
+      "summary": "Ai2 is humbled to be included on Fast Company's 2025 most innovative companies list for making AI that are truly open.",
+      "source": "Blog"
+    },
+    {
+      "title": "Introducing Ai2 ScholarQA",
+      "date": "2025-01-21",
+      "url": "https://allenai.org/blog/ai2-scholarqa",
+      "summary": "Ai2 ScholarQA gives in-depth, detailed, and contextual answers to help with literature review.",
+      "source": "Blog"
+    },
+    {
+      "title": "The Ai2 Climate Emulator",
+      "date": "2024-12-10",
+      "url": "https://allenai.org/blog/ai2-climate-emulator",
+      "summary": "The Ai2 Climate Emulator: Fast, accurate AI-based atmospheric simulation for historical and future climates.",
+      "source": "Blog"
+    },
+    {
+      "title": "How many Van Goghs does it take to Van Gogh? Finding the imitation threshold",
+      "date": "2024-11-12",
+      "url": "https://allenai.org/blog/imitation-threshold",
+      "summary": "Meet MIMETIC^2: Finding the number of images required by text-to-image models for imitation of a concept.",
+      "source": "Blog"
+    },
+    {
+      "title": "Hybrid preferences: Learning to route instances for human vs. AI feedback",
+      "date": "2024-10-28",
+      "url": "https://allenai.org/blog/hybrid-preferences-learning-to-route-instances-for-human-vs-ai-feedback-6bed4b68c0a2",
+      "summary": "We introduce a routing framework that combines inputs from humans and LMs to achieve better annotation quality.",
+      "source": "Blog"
+    },
+    {
+      "title": "Applying theory of mind: Can AI understand and predict human behavior?",
+      "date": "2024-10-24",
+      "url": "https://allenai.org/blog/applying-theory-of-mind-can-ai-understand-and-predict-human-behavior-d32dd28d83d8",
+      "summary": "\"Theory of Mind\" is the ability to understand that others have their own thoughts and beliefs.",
+      "source": "Blog"
+    },
+    {
+      "title": "Data-driven discovery with large generative models",
+      "date": "2024-05-16",
+      "url": "https://allenai.org/blog/data-driven-discovery-with-large-generative-models-e1a062e99390",
+      "summary": "We believe AI can assist researchers in finding relevant preexisting work to expedite discoveries. Here's how.",
+      "source": "Blog"
+    },
+    {
+      "title": "Restoring Bahamas’ seas: CBS Mornings spotlights Skylight’s support",
+      "date": "2024-04-22",
+      "url": "https://allenai.org/blog/restoring-bahamas-seas-cbs-mornings-spotlights-skylight-s-support-731cc2b2b1b3",
+      "summary": "Through a mix of innovative partnerships and Skylight’s AI, learn how the country is protecting its ocean life.",
+      "source": "Blog"
+    },
+    {
+      "title": "Making a switch — Dolma moves to ODC-BY",
+      "date": "2024-04-15",
+      "url": "https://allenai.org/blog/making-a-switch-dolma-moves-to-odc-by-8f0e73852f44",
+      "summary": "We’re moving the Dolma dataset to the ODC-BY license. Here’s why.",
+      "source": "Blog"
+    },
+    {
+      "title": "Elaine Zhong awarded the 2024 Allen AI Outstanding Engineer Scholarship",
+      "date": "2024-03-29",
+      "url": "https://allenai.org/blog/elaine-zhong-awarded-the-2024-allen-ai-outstanding-engineer-scholarship-bacd2136d65c",
+      "summary": "We’re excited to announce that Elaine Zhong is Ai2’s 2024 *Allen AI Outstanding Engineer Scholarship* recipient.",
+      "source": "Blog"
+    },
+    {
+      "title": "Charting new waters: Skylight’s work to revolutionize maritime data annotation",
+      "date": "2024-02-23",
+      "url": "https://allenai.org/blog/charting-new-waters-skylights-work-to-revolutionize-maritime-data-annotation-4ced208755bb",
+      "summary": "How our work to create a first-of-its-kind tool helps accelerate the way AI can protect our ocean.",
+      "source": "Blog"
+    },
+    {
+      "title": "AI & climate: A first of its kind conversation on the hill",
+      "date": "2024-02-13",
+      "url": "https://allenai.org/blog/ai-climate-a-first-of-its-kind-conversation-on-the-hill-10baea2a0d13",
+      "summary": "Ai2 partnered with the Bezos Earth Fund on a landmark event focused on AI & Climate.",
+      "source": "Blog"
+    },
+    {
+      "title": "Ai2 is a founding partner of National AI Research Resource (NAIRR) to advance industry wide AI research and collaboration",
+      "date": "2024-01-24",
+      "url": "https://allenai.org/blog/ai2-listed-as-founding-partner-of-national-ai-research-resource-nairr-to-advance-industry-wide-ai-8907442965d8",
+      "summary": "Leading AI partners including Ai2 create a national infrastructure to provide open access to critical AI resources.",
+      "source": "Blog"
+    },
+    {
+      "title": "AI for Earth, 2023 in review",
+      "date": "2023-12-31",
+      "url": "https://allenai.org/blog/ai-for-earth-2023-in-review-49a27cb731a8",
+      "summary": "Environmental AI advancements in 2023 that joined the fight to protect the environment.",
+      "source": "Blog"
+    },
+    {
+      "title": "The CREATE AI Act is essential to AI innovation in the United States",
+      "date": "2023-12-15",
+      "url": "https://allenai.org/blog/the-create-ai-act-is-essential-to-ai-innovation-in-the-united-states-3426e6dd2e18",
+      "summary": "The CREATE AI Act is not just about technology; it's about democratizing opportunity.",
+      "source": "Blog"
+    },
+    {
+      "title": "Protecting marine life with AI",
+      "date": "2023-12-12",
+      "url": "https://allenai.org/blog/protecting-marine-life-with-ai-192529f8aa15",
+      "summary": "In environmental conservation, AI represents a paradigm shift that can be used as a powerful force for good.",
+      "source": "Blog"
+    },
+    {
+      "title": "Stable and fast: ACE, the Ai2 Climate Emulator",
+      "date": "2023-12-12",
+      "url": "https://allenai.org/blog/stable-and-fast-ace-the-ai2-climate-emulator-a2da5abe9cb5",
+      "summary": "We present ACE, a 200M-parameter, autoregressive machine learning emulator of an existing global atmospheric model.",
+      "source": "Blog"
+    },
+    {
+      "title": "Featured Ai2er: Jenna James",
+      "date": "2023-12-04",
+      "url": "https://allenai.org/blog/featured-ai2er-jenna-james-59a76096bf94",
+      "summary": "How Jenna James began to pursue UX Design, which led to her work on fighting wildfires via technology at Ai2.",
+      "source": "Blog"
+    },
+    {
+      "title": "Are you thirsty for social chitchat data?",
+      "date": "2023-11-28",
+      "url": "https://allenai.org/blog/are-you-thirsty-for-social-chitchat-data-64c0895c654d",
+      "summary": "We introduce SODA, the first million-scale high-quality social chitchat dataset.",
+      "source": "Blog"
+    },
+    {
+      "title": "EarthRanger names Mount Kenya Trust and Conservation X Labs as 2023 Conservation Technology Award winners",
+      "date": "2023-11-02",
+      "url": "https://allenai.org/blog/earthranger-names-mount-kenya-trust-and-conservation-x-labs-as-2023-conservation-technology-award-2d84a67abcbd",
+      "summary": "An interview with Ai2 Lead ML Engineer Patrick Beukema.",
+      "source": "Blog"
+    },
+    {
+      "title": "Case study: Iterative design for skimming support",
+      "date": "2023-10-06",
+      "url": "https://allenai.org/blog/case-study-iterative-design-for-skimming-support-5563dbe0899e",
+      "summary": "The Semantic Scholar team announces a skimming feature to help researchers keep up with the latest publications.",
+      "source": "Blog"
+    },
+    {
+      "title": "Ai2’s Wildlands team collaborates with FireWatch to increase community fire resilience",
+      "date": "2023-09-18",
+      "url": "https://allenai.org/blog/ai2s-wildlands-team-collaborates-with-firewatch-to-increase-community-fire-resilience-d1377ba1a935",
+      "summary": "The Wildlands and FireWatch are assisting homeowners and firefighters in preventing the spread of wildfires.",
+      "source": "Blog"
+    },
+    {
+      "title": "EarthRanger in augmented reality",
+      "date": "2023-02-13",
+      "url": "https://allenai.org/blog/earthranger-in-augmented-reality-36f600e488a7",
+      "summary": "A story from Ai2's Hackathon 2022.",
+      "source": "Blog"
+    },
+    {
+      "title": "The artist and AI: Familiar strangers",
+      "date": "2023-02-09",
+      "url": "https://allenai.org/blog/the-artist-and-ai-part-1-familiar-strangers-50a90acef62c",
+      "summary": "Many artists are skeptical about AI. But is AI really the monster, or a misunderstood artist’s assistant?",
+      "source": "Blog"
+    },
+    {
+      "title": "Featured Ai2er: Kiana Ehsani",
+      "date": "2023-02-01",
+      "url": "https://allenai.org/blog/featured-ai2er-kiana-ehsani-e9f43f4d3cca",
+      "summary": "Ai2 Research Scientist Kiana Ehsani shares her career path, her current work with the PRIOR team, and more.",
+      "source": "Blog"
+    },
+    {
+      "title": "America needs AI literacy now",
+      "date": "2023-01-19",
+      "url": "https://allenai.org/blog/american-needs-ai-literacy-now-141b8cd17a83",
+      "summary": "In late 2021, we conducted a survey of 1,547 US adults, and found that most Americans are ill-informed about AI.",
+      "source": "Blog"
+    },
+    {
+      "title": "Towards teachable reasoning systems",
+      "date": "2023-01-10",
+      "url": "https://allenai.org/blog/towards-teachable-reasoning-systems-dd16659fd9f8",
+      "summary": "Introducing TeachMe, a groundbreaking AI system that combines transparent reasoning with user feedback.",
+      "source": "Blog"
+    },
+    {
+      "title": "Introducing Ai2’s Beaker",
+      "date": "2022-10-24",
+      "url": "https://allenai.org/blog/beaker-ed617d5f4593",
+      "summary": "Introducing Beaker, a tool that helps our researchers with their experiments.",
+      "source": "Blog"
+    }
+  ],
+  "ignored": [
+    "https://allenai.org/blog/rebrand"
+  ],
+  "aliases": {}
+}

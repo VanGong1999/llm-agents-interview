@@ -1,0 +1,90 @@
+---
+import { repositoryActivity } from '../lib/repository.mjs';
+
+const { branch, repositoryUrl, commitsUrl, endpoint, commits } = repositoryActivity();
+const dateFormat = new Intl.DateTimeFormat('zh-CN', { timeZone: 'Asia/Shanghai', month: '2-digit', day: '2-digit' });
+const snapshot = commits[0];
+---
+<section class="home-repository" aria-labelledby="repository-heading" data-repository data-endpoint={endpoint} data-repository-url={repositoryUrl}>
+  <header class="home-repository-head">
+    <div>
+      <h2 id="repository-heading">仓库动态</h2>
+      {snapshot && <p>构建基于 <code>{snapshot.sha.slice(0, 7)}</code> <time datetime={snapshot.date}>{dateFormat.format(new Date(snapshot.date))}</time></p>}
+    </div>
+    {branch && <span class="home-branch">{branch}</span>}
+  </header>
+  <ul class="home-commits" data-commits hidden={!commits.length}>
+    {commits.map(commit => (
+      <li>
+        {repositoryUrl ? (
+          <a href={`${repositoryUrl}/commit/${commit.sha}`} target="_blank" rel="noreferrer">{commit.subject}</a>
+        ) : <span>{commit.subject}</span>}
+        <time datetime={commit.date}>{dateFormat.format(new Date(commit.date))}</time>
+      </li>
+    ))}
+  </ul>
+  <footer class="home-repository-foot">
+    <p role="status" data-commit-status>{commits.length ? '构建时的提交记录' : '暂无可用的提交记录'}</p>
+    {commitsUrl && <a href={commitsUrl} target="_blank" rel="noreferrer">{branch ? '全部提交' : 'GitHub 仓库'} ↗</a>}
+  </footer>
+</section>
+
+<script>
+  const panel = document.querySelector<HTMLElement>('[data-repository]');
+  const endpoint = panel?.dataset.endpoint;
+  if (panel && endpoint) {
+    const list = panel.querySelector<HTMLUListElement>('[data-commits]')!;
+    const status = panel.querySelector<HTMLElement>('[data-commit-status]')!;
+    const repositoryUrl = panel.dataset.repositoryUrl;
+    const interval = 5 * 60 * 1000;
+    const dateFormat = new Intl.DateTimeFormat('zh-CN', { timeZone: 'Asia/Shanghai', month: '2-digit', day: '2-digit' });
+    let lastAttempt = 0;
+
+    async function refresh() {
+      if (document.hidden || Date.now() - lastAttempt < interval) return;
+      lastAttempt = Date.now();
+      try {
+        const response = await fetch(endpoint!, { signal: AbortSignal.timeout(8000) });
+        if (!response.ok) throw new Error('GitHub commits unavailable');
+        const data: unknown = await response.json();
+        if (!Array.isArray(data)) throw new Error('Invalid GitHub commits response');
+
+        const rows = [];
+        for (const entry of data) {
+          const sha = entry?.sha;
+          const message = entry?.commit?.message;
+          const timestamp = entry?.commit?.committer?.date;
+          if (typeof timestamp !== 'string') continue;
+          const date = new Date(timestamp);
+          if (typeof sha !== 'string' || !/^[0-9a-f]{40}$/i.test(sha) ||
+              typeof message !== 'string' || Number.isNaN(date.getTime())) continue;
+
+          const row = document.createElement('li');
+          const link = document.createElement('a');
+          link.href = `${repositoryUrl}/commit/${sha}`;
+          link.target = '_blank';
+          link.rel = 'noreferrer';
+          link.textContent = message.trim().split(/\r?\n\s*\r?\n/, 1)[0].replace(/\s+/g, ' ') || sha.slice(0, 7);
+          const time = document.createElement('time');
+          time.dateTime = date.toISOString();
+          time.textContent = dateFormat.format(date);
+          row.append(link, time);
+          rows.push(row);
+        }
+        if (!rows.length) throw new Error('No valid GitHub commits');
+        // Preserve an active keyboard target when a background refresh completes.
+        if (!list.contains(document.activeElement)) {
+          list.replaceChildren(...rows);
+          list.hidden = false;
+          status.textContent = '来自 GitHub · 每 5 分钟检查';
+        }
+      } catch {
+        status.textContent = list.hidden ? '暂时无法读取 GitHub 提交' : '暂时无法刷新 · 显示上次可用记录';
+      }
+    }
+
+    void refresh();
+    window.setInterval(refresh, interval);
+    document.addEventListener('visibilitychange', refresh);
+  }
+</script>

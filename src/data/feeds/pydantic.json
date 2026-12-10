@@ -1,0 +1,1078 @@
+{
+  "id": "pydantic",
+  "fetchedAt": "2026-12-10",
+  "posts": [
+    {
+      "title": "Durable Pydantic AI agents with Hatchet",
+      "date": "2026-12-08",
+      "url": "https://pydantic.dev/articles/hatchet-pydantic-ai",
+      "summary": "Run Pydantic AI agents as Hatchet durable tasks. A killed worker resumes from the event log, and the steps that already finished are not run again.",
+      "source": "Engineering",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Pax: the Pydantic AI coding agent for your terminal",
+      "date": "2026-11-25",
+      "url": "https://pydantic.dev/articles/pax-harness-beta",
+      "summary": "Pax is the official Pydantic AI coding agent for your terminal. Every part is a plugin, it runs any model, and --agent runs your own Pydantic AI agent in it.",
+      "source": "Engineering",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Pydantic is now a CVE Numbering Authority (CNA)",
+      "date": "2026-11-19",
+      "url": "https://pydantic.dev/articles/pydantic-cve-numbering-authority",
+      "summary": "Pydantic is now a CVE Numbering Authority (CNA). We assign CVE IDs for Pydantic, Pydantic AI, Monty and httpx2, so the record can ship with the fix.",
+      "source": "Engineering",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Durable Pydantic AI agents with Azure Durable Task",
+      "date": "2026-11-16",
+      "url": "https://pydantic.dev/articles/azure-durable-task-pydantic-ai",
+      "summary": "Make Pydantic AI agents survive worker restarts with Azure Durable Task Scheduler. Model requests and tool calls run as activities by default.",
+      "source": "Engineering",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Coding agent tracing in Logfire: cost, skills and evals",
+      "date": "2026-11-13",
+      "url": "https://pydantic.dev/articles/coding-harness-tracing",
+      "summary": "Trace Claude Code, Codex and Cursor in Logfire to see where time and tokens go, reuse past sessions, turn failures into skills and compare harnesses with evals.",
+      "source": "Engineering",
+      "topics": [
+        "Agent",
+        "评测"
+      ]
+    },
+    {
+      "title": "Code mode vs sandboxes for AI agents",
+      "date": "2026-11-10",
+      "url": "https://pydantic.dev/articles/code-mode-vs-sandboxes",
+      "summary": "What code mode is, how it differs from a sandbox, and where the sandbox boundary goes: the whole agent, its tools, or its code. With Pydantic AI and Monty.",
+      "source": "Engineering",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Best Python Agent Harnesses in 2026",
+      "date": "2026-11-09",
+      "url": "https://pydantic.dev/articles/best-python-agent-harnesses",
+      "summary": "Compare Python agent harness SDKs in 2026 by models, sandboxes, durability and support: Pydantic AI Harness, Deep Agents, Claude Agent SDK, OpenHands and more.",
+      "source": "Engineering",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Pydantic AI is now a supported agent in AgentEnv Framework",
+      "date": "2026-11-06",
+      "url": "https://pydantic.dev/articles/agentenv-pydantic-ai",
+      "summary": "Run Pydantic AI inside AgentEnv Framework's realistic, reproducible environments and grade the outcome. Setup, a full task example, and why it matters.",
+      "source": "Engineering",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Best Python AI Agent Frameworks in 2026",
+      "date": "2026-11-02",
+      "url": "https://pydantic.dev/articles/best-python-ai-agent-frameworks",
+      "summary": "Compare Python AI agent frameworks: Pydantic AI, LangGraph, OpenAI Agents SDK, Google ADK, Microsoft, Strands Agents, CrewAI, Claude Agent SDK and Agno.",
+      "source": "Engineering",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Rendreal: conversational print ordering on Pydantic AI and MCP",
+      "date": "2026-10-30",
+      "url": "https://pydantic.dev/articles/rendreal-case-study",
+      "summary": "How Rendreal and Vstorm built print ordering on Pydantic AI for web chat, WhatsApp, and MCP assistants, with every order validated before a quote.",
+      "source": "Engineering",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Code mode vs tool calling: a 5,276-run benchmark",
+      "date": "2026-10-28",
+      "url": "https://pydantic.dev/articles/why-code-mode-is-the-future",
+      "summary": "Code mode vs tool calling across 5,276 graded Pydantic AI runs on eight models: on long tasks it was 58% cheaper, 51% faster and 16 points more often right.",
+      "source": "Engineering",
+      "topics": [
+        "Agent",
+        "评测"
+      ]
+    },
+    {
+      "title": "Pydantic AI + E2B: sandboxed coding agents in Python",
+      "date": "2026-10-22",
+      "url": "https://pydantic.dev/articles/pydantic-ai-e2b-sandboxes",
+      "summary": "Run Pydantic AI agents in E2B cloud sandboxes with the native E2BSandbox capability. Pause and resume between runs, and recover a Temporal worker crash.",
+      "source": "Engineering",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How Pydantic cut CI costs with RunsOn",
+      "date": "2026-10-16",
+      "url": "https://pydantic.dev/articles/ai-oh-my-ci",
+      "summary": "Pydantic's RunsOn case study: moving a million-minute CI workload to right-sized ARM and x64 EC2 runners with Spot capacity and caching inside our AWS account.",
+      "source": "Engineering",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Pydantic AI vs Claude Agent SDK: Who owns the agent?",
+      "date": "2026-10-05",
+      "url": "https://pydantic.dev/articles/pydantic-ai-vs-claude-agent-sdk",
+      "summary": "Compare Pydantic AI and Claude Agent SDK through control, inspectability, behavioral contracts, and explicit application architecture.",
+      "source": "Engineering",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "AI agent observability: the production layer you need",
+      "date": "2026-10-01",
+      "url": "https://pydantic.dev/articles/agent-observability-layer",
+      "summary": "Why traditional APM misses agent failures, what an agent observability layer must capture, and how to get full-stack tracing with Pydantic Logfire.",
+      "source": "Engineering",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Debug production from Cursor with the Logfire MCP server",
+      "date": "2026-09-30",
+      "url": "https://pydantic.dev/articles/debugging-production-with-logfire-mcp-and-cursor",
+      "summary": "Set up the Pydantic Logfire MCP server in Cursor, Claude Code, or Codex so your coding agent queries production traces in SQL, and see where it stops helping.",
+      "source": "Engineering",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Pydantic AI agents on Jev, traced in Logfire",
+      "date": "2026-09-29",
+      "url": "https://pydantic.dev/articles/jev-pydantic-ai-live-view",
+      "summary": "Run a Pydantic AI agent on TypeSafe's Jev and inspect every question, answer, and probability in Pydantic Logfire's Live view.",
+      "source": "Engineering",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "TypeSafe Jev in Pydantic AI Gateway",
+      "date": "2026-09-25",
+      "url": "https://pydantic.dev/articles/jev-pydantic-ai-gateway",
+      "summary": "Call TypeSafe's Jev through Pydantic AI Gateway: bring your own key, get metered cost and input guardrails, and use one gateway key for every model.",
+      "source": "Engineering",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Cheap AI scoring with Jev and Pydantic Evals",
+      "date": "2026-09-23",
+      "url": "https://pydantic.dev/articles/jev-evals",
+      "summary": "Build a Jev evaluator with categorical and numeric scores. Run it with Pydantic Evals and compare high-volume scoring costs in Logfire and Braintrust.",
+      "source": "Engineering",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "Generate images with Pydantic AI",
+      "date": "2026-09-14",
+      "url": "https://pydantic.dev/articles/image-generation",
+      "summary": "Generate images with OpenAI, Google, or xAI through Pydantic AI. Use ImageGenerator directly or from an agent, with OpenTelemetry tracing.",
+      "source": "Engineering",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Durable Pydantic AI agents on AWS Lambda",
+      "date": "2026-09-09",
+      "url": "https://pydantic.dev/articles/harness-aws-lambda",
+      "summary": "Make Pydantic AI agents resumable on AWS Lambda durable functions. AWSLambdaDurability checkpoints model requests and tool calls, so a retry resumes.",
+      "source": "Engineering",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Linguistic drift at the frontier",
+      "date": "2026-09-08",
+      "url": "https://pydantic.dev/articles/linguistic-drift-at-the-frontier",
+      "summary": "How one word went from 8,000 GitHub PRs a year to 685,000, why it spreads between models, and a Pydantic AI Capability that scores and rewrites drifting prose.",
+      "source": "Engineering",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "You.com is now a Pydantic AI capability",
+      "date": "2026-09-01",
+      "url": "https://pydantic.dev/articles/youdotcom-pydantic-ai-harness",
+      "summary": "Add web search, cited answers, and multi-step research to Pydantic AI agents with the YouSearch and YouResearch capabilities in Pydantic AI Harness.",
+      "source": "Engineering",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Best Langfuse Alternatives in 2026",
+      "date": "2026-08-26",
+      "url": "https://pydantic.dev/articles/best-langfuse-alternatives",
+      "summary": "Compare Langfuse alternatives in 2026: Pydantic Logfire, LangSmith, Braintrust, Arize Phoenix, Helicone, Laminar, and Confident AI, with licenses and pricing.",
+      "source": "Engineering",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Best LLM Evaluation Tools 2026",
+      "date": "2026-08-26",
+      "url": "https://pydantic.dev/articles/best-llm-evaluation-tools",
+      "summary": "Compare seven LLM evaluation tools in 2026: Pydantic Logfire, Braintrust, Langfuse, LangSmith, Arize Phoenix, Confident AI, and Galileo, priced and licensed.",
+      "source": "Engineering",
+      "topics": [
+        "Agent",
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Realtime voice agents in Pydantic AI",
+      "date": "2026-08-26",
+      "url": "https://pydantic.dev/articles/pydantic-ai-voice-agent",
+      "summary": "Pydantic AI supports realtime speech-to-speech with server-side tools, shared history, browser WebRTC, and Logfire tracing across OpenAI, Azure, Gemini, and xAI.",
+      "source": "Engineering",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Feature flags for production AI",
+      "date": "2026-08-18",
+      "url": "https://pydantic.dev/articles/feature-flags-for-production-ai",
+      "summary": "Pydantic Logfire brings feature flags to AI observability. Personalize production AI, control exposure, and measure results without redeploying.",
+      "source": "Engineering",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Crusoe is now a Pydantic AI model provider",
+      "date": "2026-08-14",
+      "url": "https://pydantic.dev/articles/crusoe-pydantic-ai-model-provider",
+      "summary": "Run Pydantic AI agents on Crusoe Managed Inference with one model string: streaming, tool calling, structured output, and per-family model profiles.",
+      "source": "Engineering",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "StackOne is now a Pydantic AI capability",
+      "date": "2026-08-13",
+      "url": "https://pydantic.dev/articles/stackone-pydantic-ai-harness",
+      "summary": "Give Pydantic AI agents access to Workday, Salesforce, and Zendesk actions through the StackOne capability in Pydantic AI Harness.",
+      "source": "Engineering",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Snowflake + Pydantic AI integration",
+      "date": "2026-08-10",
+      "url": "https://pydantic.dev/articles/snowflake-cortex-pydantic-ai",
+      "summary": "Run governed AI agents on your Snowflake data with Pydantic AI. SnowflakeProvider and SnowflakeModel enable secure, data-native inference through Cortex.",
+      "source": "Engineering",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Airbnb's three-layer eval workflow with Pydantic AI and Logfire",
+      "date": "2026-08-06",
+      "url": "https://pydantic.dev/articles/three-layer-evals-logfire",
+      "summary": "Follow Airbnb's eval workflow with programmatic checks, LLM judges, human review, experiment comparison, and prompt optimization in Logfire.",
+      "source": "Engineering",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Switch from Braintrust to Logfire without rewriting",
+      "date": "2026-08-05",
+      "url": "https://pydantic.dev/articles/switching-from-braintrust",
+      "summary": "Point verified Braintrust Python and TypeScript evals at Logfire's compatible endpoint, keep the eval suite, and switch back just as easily.",
+      "source": "Engineering",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "Focus on evals with Logfire, not score metering",
+      "date": "2026-08-04",
+      "url": "https://pydantic.dev/articles/focus-on-evals-with-logfire",
+      "summary": "Run evals with no separate score fee, then compare experiments, inspect failed cases, and open their source traces in Logfire.",
+      "source": "Engineering",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "When agents improve agents: loops that improve themselves",
+      "date": "2026-07-31",
+      "url": "https://pydantic.dev/articles/when-agents-improve-agents",
+      "summary": "A loop that supplies its own continue, searches its own history, and grades itself with a calibrated judge. With conversation search, evals, and Logfire.",
+      "source": "Engineering",
+      "topics": [
+        "Agent",
+        "评测"
+      ]
+    },
+    {
+      "title": "Best AI platform for building agents on Kubernetes in 2026",
+      "date": "2026-07-30",
+      "url": "https://pydantic.dev/articles/best-ai-platform-agents-kubernetes",
+      "summary": "Compare platforms for building and observing AI agents on Kubernetes in 2026. See which keep agent reasoning and cluster infrastructure in one OpenTelemetry trace, and which see only half.",
+      "source": "Engineering",
+      "topics": [
+        "Agent",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Best AI agent optimization platforms in 2026",
+      "date": "2026-07-29",
+      "url": "https://pydantic.dev/articles/best-ai-agent-optimization-platforms-2026",
+      "summary": "Compare the best AI agent optimization platforms in 2026. See which ones close the loop from a failing production run to a shipped fix, and which only watch.",
+      "source": "Engineering",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Official Pydantic skills for coding agents",
+      "date": "2026-07-29",
+      "url": "https://pydantic.dev/articles/pydantic-ai-logfire-claude-code-skills",
+      "summary": "Official skills for Pydantic Validation, Pydantic AI, and Logfire, built for Claude Code, Codex, Cursor, Gemini CLI, and other coding agents.",
+      "source": "Engineering",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Dynamic Workflows in Pydantic AI: agents that orchestrate agents",
+      "date": "2026-07-28",
+      "url": "https://pydantic.dev/articles/dynamic-workflows",
+      "summary": "The orchestration pattern behind Bun's 11-day Rust rewrite, brought to any Pydantic AI agent. Fan out sub-agents from one model-written script with DynamicWorkflow.",
+      "source": "Engineering",
+      "topics": [
+        "Agent",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Running AI agents against emulated AWS with Pydantic AI Harness and LocalStack",
+      "date": "2026-07-24",
+      "url": "https://pydantic.dev/articles/harness-localstack",
+      "summary": "Pair the LocalStack capability with DynamicWorkflow so a fan-out of Pydantic AI sub-agents each gets its own disposable, emulated AWS: build and test a rate-limiter design tournament in parallel, for free, with no blast radius.",
+      "source": "Engineering",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Running Pydantic AI Harness agents on Modal sandboxes",
+      "date": "2026-07-23",
+      "url": "https://pydantic.dev/articles/harness-modal",
+      "summary": "Three agents on Pydantic AI Harness: a Shell-based CVE-bump loop for one service, ModalSandbox as the fastest path to production for isolated cloud sandboxes, and ModalSandbox for racing candidate fixes across parallel containers.",
+      "source": "Engineering",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Reviewing agent-written code with Pydantic AI Harness and Macroscope",
+      "date": "2026-07-22",
+      "url": "https://pydantic.dev/articles/harness-macroscope",
+      "summary": "Three reviewers on Pydantic AI Harness: an LLM self-critic built from a second agent for the basic loop, the Macroscope capability for AST-aware structural review as the fastest path to production, and a composed agent that opens the PR only after the review has converged.",
+      "source": "Engineering",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Building a research agent with Pydantic AI Harness and Exa",
+      "date": "2026-07-21",
+      "url": "https://pydantic.dev/articles/harness-exa",
+      "summary": "Three copy-paste research agents on Pydantic AI: the built-in WebSearch capability for quick lookups, the harness's ExaAgent that delegates a full research pass to Exa's hosted Agent API, and a composed ExaSearch build for a customized deep research loop. Exa powers search for Cursor and Cognition's Devin.",
+      "source": "Engineering",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Harness Week: Pydantic AI Harness, the capability library for agents",
+      "date": "2026-07-20",
+      "url": "https://pydantic.dev/articles/harness-week",
+      "summary": "Pydantic AI Harness is the official capability library for Pydantic AI: code mode, file system, shell, memory, guardrails, and sub-agents as standalone building blocks. Harness Week builds one agent from parts across five days, with Modal, LocalStack, Macroscope, and Exa.",
+      "source": "Engineering",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Human annotations for agent runs in Pydantic Logfire",
+      "date": "2026-07-16",
+      "url": "https://pydantic.dev/articles/logfire-annotations",
+      "summary": "Annotations in Pydantic Logfire let humans grade agent runs with a pass/neutral/fail verdict, a failure category, and an expected output, stored durably and exportable to build eval datasets and fine-tuning sets.",
+      "source": "Engineering",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "评测"
+      ]
+    },
+    {
+      "title": "AI gateway with data loss prevention, failover, and spend caps in Pydantic Logfire",
+      "date": "2026-07-15",
+      "url": "https://pydantic.dev/articles/logfire-ai-gateway",
+      "summary": "The Pydantic Logfire AI gateway routes every provider through one key, scans prompts and completions for PII and secrets (data loss prevention), and adds priority failover, weighted load balancing, and hard per-key spending caps, observed on the same trace ID as the rest of your agent.",
+      "source": "Engineering",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Agent and LLM views in Pydantic Logfire",
+      "date": "2026-07-14",
+      "url": "https://pydantic.dev/articles/logfire-agents-llms-view",
+      "summary": "New Agents and LLMs views in Pydantic Logfire: per-agent run distributions with avg-vs-p90 tool-call charts, a Tools tab that reconstructs each run's config, and a per-provider-and-model inventory with latency, throughput, and open-source cost data.",
+      "source": "Engineering",
+      "topics": [
+        "Agent",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Agents Week: ship real agents and fix them from production traces",
+      "date": "2026-07-13",
+      "url": "https://pydantic.dev/articles/agents-week",
+      "summary": "Pydantic Logfire Agents Week: the agent and LLM views, the AI gateway, annotations, prompt optimization, and managed prompts. Ship an agent, learn what it should have been from production traces, and run the whole fleet from one place.",
+      "source": "Engineering",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Observability MCP comparison: Pydantic Logfire, ClickStack, LangSmith, Braintrust, Galileo, Phoenix, and Langfuse",
+      "date": "2026-07-02",
+      "url": "https://pydantic.dev/articles/observability-tools-agents-want",
+      "summary": "We tested observability MCPs, CLIs, SDKs, and APIs across Pydantic Logfire, ClickStack, LangSmith, Braintrust, Galileo, Arize Phoenix, and Langfuse to see which tools help AI agents answer debugging questions with the least reconstruction.",
+      "source": "Engineering",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Dispatches from the hallway track: what developers are actually talking about at conferences",
+      "date": "2026-06-30",
+      "url": "https://pydantic.dev/articles/hallway-track-2026",
+      "summary": "PyCon DE, PyCon Italia, and PyData London 2026 from the corridor: agents at 19% of sessions and rising, beginner content dropping sharply, RAG graduating quietly to infrastructure. On the loop-more orthodoxy, long planning smells, and why it's okay to be tired and cynical right now.",
+      "source": "Engineering",
+      "topics": [
+        "Agent",
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Applied generative AI maturity model for senior leaders",
+      "date": "2026-06-25",
+      "url": "https://pydantic.dev/articles/applied-generative-ai-maturity-model",
+      "summary": "A five-level, five-dimension maturity model for applied generative AI, built for CTOs and VPs of Engineering. Find the gap that's bleeding and close it first.",
+      "source": "Engineering",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Full-stack AI agent template with Pydantic AI and Logfire",
+      "date": "2026-06-24",
+      "url": "https://pydantic.dev/articles/full-stack-ai-agent-template-pydantic-ai",
+      "summary": "Skip months of scaffolding. This open-source template ships FastAPI, Next.js 15, Pydantic AI agents, streaming, auth, and Logfire observability in one command.",
+      "source": "Engineering",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Pydantic AI v2: capabilities, a leaner core, and the Harness",
+      "date": "2026-06-23",
+      "url": "https://pydantic.dev/articles/pydantic-ai-v2",
+      "summary": "Pydantic AI v2 is here: one capability primitive for instructions, tools, hooks, and settings, a slimmer core, and the Pydantic AI Harness.",
+      "source": "Engineering",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Skills on steroids: on-demand capabilities in Pydantic AI",
+      "date": "2026-06-22",
+      "url": "https://pydantic.dev/articles/pydantic-ai-capabilities",
+      "summary": "Pydantic AI's on-demand capabilities let agents progressively load tools, instructions, hooks, and model settings, keeping context lean and token costs down.",
+      "source": "Engineering",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Agents are the new services in Pydantic Logfire",
+      "date": "2026-06-15",
+      "url": "https://pydantic.dev/articles/agents-are-the-new-services",
+      "summary": "Production agents need more than LLM tracing. Pydantic Logfire unifies portable agent telemetry with optimization, evals, gateway, DLP, and infrastructure views.",
+      "source": "Engineering",
+      "topics": [
+        "Agent",
+        "评测",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "A $10 starter credit for Pydantic AI Gateway",
+      "date": "2026-06-12",
+      "url": "https://pydantic.dev/articles/ai-gateway-starter-credit",
+      "summary": "Team and Growth organizations now get a one-time $10 Pydantic AI Gateway starter credit for built-in provider usage.",
+      "source": "Engineering",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "AI spend is the new headcount: why cost control is an observability problem",
+      "date": "2026-06-09",
+      "url": "https://pydantic.dev/articles/ai-spend-is-the-new-headcount",
+      "summary": "AI spend behaves like headcount, not SaaS: usage-based, salary-sized, ungoverned. Why governing LLM and agent cost is an observability problem, and how to fix it with Pydantic AI Gateway and Logfire.",
+      "source": "Engineering",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Python ast Module Tutorial: Transform and Run Code at Runtime",
+      "date": "2026-06-08",
+      "url": "https://pydantic.dev/articles/eval-type-backport",
+      "summary": "Learn how to use Python's ast module to parse, transform, and execute code at runtime, using eval-type-backport as a real-world Python metaprogramming example.",
+      "source": "Engineering",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "Best AI Observability Platforms in 2026",
+      "date": "2026-06-04",
+      "url": "https://pydantic.dev/articles/best-ai-observability-platform",
+      "summary": "Compare seven AI observability platforms and tools in 2026: Pydantic Logfire, Langfuse, LangSmith, Braintrust, Confident AI, Arize, and Datadog.",
+      "source": "Engineering",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Why long-running AI agents need a harness, not a model",
+      "date": "2026-06-03",
+      "url": "https://pydantic.dev/articles/the-harness-thesis",
+      "summary": "Long-horizon AI agents need more than smarter models. They need a harness that makes agent work observable, governable, and reusable.",
+      "source": "Engineering",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "AI observability for agent products: how Atlas uses Logfire",
+      "date": "2026-06-02",
+      "url": "https://pydantic.dev/articles/atlas-ai-observability-for-agent-products",
+      "summary": "Atlas (8 engineers, 1,000 DAU, no analyst) uses OpenTelemetry, Pydantic Logfire's MCP server, and two markdown skills to ask production anything in plain English.",
+      "source": "Engineering",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Observe Codex with Logfire",
+      "date": "2026-06-01",
+      "url": "https://pydantic.dev/articles/codex-logfire-plugins",
+      "summary": "Export Codex sessions to Logfire, then let Codex query app telemetry through MCP to debug a real Pydantic AI regression.",
+      "source": "Engineering",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Pydantic Logfire vs LangSmith: AI observability that traces your whole app",
+      "date": "2026-05-28",
+      "url": "https://pydantic.dev/articles/langsmith-alternative-python",
+      "summary": "Compare Pydantic Logfire and LangSmith for AI observability. Pricing, features, migration stories, and why teams switch for full-stack tracing.",
+      "source": "Engineering",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Logfire Enterprise Dedicated: Single-Tenant AI Observability, Managed by Pydantic",
+      "date": "2026-05-26",
+      "url": "https://pydantic.dev/articles/logfire-enterprise-dedicated",
+      "summary": "Logfire Enterprise Dedicated provides fully managed, single-tenant observability infrastructure with dedicated VPC, Kubernetes, Postgres, and object storage in your chosen region, operated by Pydantic.",
+      "source": "Engineering",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Durable Runtime for Pydantic AI Agents",
+      "date": "2026-05-25",
+      "url": "https://pydantic.dev/articles/runtime-layer-pydantic-ai-kitaru",
+      "summary": "Add durable execution to Pydantic AI agents with Kitaru by ZenML: checkpoints, replay, resume, human-in-the-loop waits, and artifacts for production runs.",
+      "source": "Engineering",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Launch AI tools without storing API keys",
+      "date": "2026-05-18",
+      "url": "https://pydantic.dev/articles/logfire-gateway-launch",
+      "summary": "The new `logfire gateway launch` command runs your AI coding tools through the Logfire Gateway with short-lived OAuth tokens, server-side spend limits, and cross-provider routing.",
+      "source": "Engineering",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Build durable agents with Restate and Pydantic AI",
+      "date": "2026-05-12",
+      "url": "https://pydantic.dev/articles/restate-durable-execution-pydanticai",
+      "summary": "Restate integrates with Pydantic AI to add durable execution, stateful sessions, human-in-the-loop, and multi-agent orchestration to production AI agents.",
+      "source": "Engineering",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Online evals in Pydantic Logfire to monitor production AI",
+      "date": "2026-04-30",
+      "url": "https://pydantic.dev/articles/online-evals-pydantic-logfire",
+      "summary": "Pydantic Logfire now supports online evals: attach evaluators to live production traces to catch regressions and feed data back into your test suite.",
+      "source": "Engineering",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "Remote Work in the Age of AI: Why Distributed Teams Win",
+      "date": "2026-04-23",
+      "url": "https://pydantic.dev/articles/remote-work-ai-age",
+      "summary": "How AI tools are transforming remote collaboration, eliminating the historical tradeoffs of distributed teams, and why Pydantic believes remote-first is a competitive advantage in 2026.",
+      "source": "Engineering",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "OpenTelemetry LLM Tracing with Vercel AI SDK and Pydantic Logfire",
+      "date": "2026-04-14",
+      "url": "https://pydantic.dev/articles/vercel-ai-sdk-logfire-otel",
+      "summary": "Add OpenTelemetry LLM tracing to Vercel AI SDK apps with Pydantic Logfire. Token tracking, conversation replay, and streaming latency in a few lines of config.",
+      "source": "Engineering",
+      "topics": [
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "MCP Code Execution: Why Your Agent Would Rather Write Code",
+      "date": "2026-04-08",
+      "url": "https://pydantic.dev/articles/your-agent-would-rather-write-code",
+      "summary": "Pydantic Logfire replaced 40+ MCP tools with a single Python exec tool using Monty, cutting token usage by 90%. Learn the code-over-tools pattern for AI agents.",
+      "source": "Engineering",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Design Process Is Exhaust, Not Propulsion: On Intuition, AI, and Adaptive Software",
+      "date": "2026-04-03",
+      "url": "https://pydantic.dev/articles/lies-damn-lies-and-the-box-model-part-3",
+      "summary": "Why rigid design process survives when results don't — a critique of design methodology, a case for intuition, and a vision for software that adapts to users instead of the other way around.",
+      "source": "Engineering",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Lies, Damn Lies, and the Box Model (Part 1)",
+      "date": "2026-04-01",
+      "url": "https://pydantic.dev/articles/lies-damn-lies-and-the-box-model-part-1",
+      "summary": "A human and an AI debug a CSS layout issue together. A story about overflow, containing blocks, and the deceptive simplicity of the web platform.",
+      "source": "Engineering",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Logfire vs LangSmith vs Langfuse vs Arize: AI Observability Pricing Compared",
+      "date": "2026-03-31",
+      "url": "https://pydantic.dev/articles/ai-observability-pricing-comparison",
+      "summary": "Compare AI observability pricing across Logfire, LangSmith, Langfuse, and Arize AX. See why the billing unit matters more than the headline price — with real cost breakdowns at 5M, 50M, and 500M spans.",
+      "source": "Engineering",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Full-Stack Agent Observability with AgentSH + Pydantic Logfire",
+      "date": "2026-03-25",
+      "url": "https://pydantic.dev/articles/logfire-and-agentsh",
+      "summary": "See the full picture of your AI agents: Pydantic Logfire traces model calls and tool invocations while AgentSH audits file, network, and process activity at the OS boundary. Both meet via OpenTelemetry.",
+      "source": "Engineering",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Pydantic AI Gateway is Moving to Logfire",
+      "date": "2026-03-23",
+      "url": "https://pydantic.dev/articles/gateway-merging-into-logfire",
+      "summary": "The Pydantic AI Gateway is consolidating into Logfire. Here's why that's a good thing, and how to move over.",
+      "source": "Engineering",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Debugging Python memory issues in production with memray and AI",
+      "date": "2026-03-20",
+      "url": "https://pydantic.dev/articles/debugging-memory-with-memray-and-ai",
+      "summary": "How we used memray to attach to a running Kubernetes pod, found that serializing oversized query results was causing OOM kills, and used Claude Code to trace the fix.",
+      "source": "Engineering",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "OSS in the age of AI: PyAI panel with Guido, FastAPI, FastMCP & Pydantic",
+      "date": "2026-03-19",
+      "url": "https://pydantic.dev/articles/pyai-oss-panel",
+      "summary": "Panel summary from PyAI 2026: Guido van Rossum, Sebastián Ramírez, Jeremiah Lowin, and Samuel Colvin discuss AI-generated PRs, maintainer burnout, code review, and funding open source.",
+      "source": "Engineering",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "pydantic-deep: Production Deep Agents for Pydantic AI | Vstorm",
+      "date": "2026-03-18",
+      "url": "https://pydantic.dev/articles/pydantic-deep-agents",
+      "summary": "Vstorm introduces pydantic-deep, a framework for building deep agents with planning, sandboxing, and task delegation, built on Pydantic AI.",
+      "source": "Engineering",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Learning as a Developer in the Age of AI: Staying Sharp with Claude",
+      "date": "2026-03-17",
+      "url": "https://pydantic.dev/articles/learning-in-the-age-of-ai",
+      "summary": "A software engineer's honest account of losing connection with their codebase in an AI-first workflow, and one small thing that's helping.",
+      "source": "Engineering",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Scaling Open Source Code Review With AI",
+      "date": "2026-03-03",
+      "url": "https://pydantic.dev/articles/scaling-open-source-with-ai",
+      "summary": "How Pydantic's lead maintainer turned 4,668 PR review comments into 150 AGENTS.md rules using AI, creating a scalable open source code review workflow with braindump, Claude, and GitHub Actions.",
+      "source": "Engineering",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Pydantic Monty: A Minimal Python Sandbox for AI Agents",
+      "date": "2026-02-27",
+      "url": "https://pydantic.dev/articles/pydantic-monty",
+      "summary": "Meet Monty — a secure, minimal Python interpreter written in Rust for running AI-generated code. Learn where it sits between tool calling and full computer use, and why CodeMode matters for AI agents.",
+      "source": "Engineering",
+      "topics": [
+        "Agent",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Keeping docs in sync with your UI using Claude Code and browser automation",
+      "date": "2026-02-20",
+      "url": "https://pydantic.dev/articles/automating-logfire-docs",
+      "summary": "How Pydantic uses Vercel's agent-browser with Claude Code to automate documentation screenshots and keep docs accurate as the UI evolves.",
+      "source": "Engineering",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Build Reliable AI Agents with Durable Execution",
+      "date": "2026-02-19",
+      "url": "https://pydantic.dev/articles/pydantic-ai-dbos",
+      "summary": "Learn how to build fault-tolerant, durable AI agents in Python using Pydantic AI and DBOS. Crash-proof multi-agent workflows with end-to-end Logfire tracing.",
+      "source": "Engineering",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "The Human-in-the-Loop is Tired",
+      "date": "2026-02-18",
+      "url": "https://pydantic.dev/articles/the-human-in-the-loop-is-tired",
+      "summary": "On reward functions, dopamine, and what it actually feels like when the code starts writing itself",
+      "source": "Engineering",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Pydantic Just Hit 10 Billion Downloads | Open Source Python Data Validation",
+      "date": "2026-02-13",
+      "url": "https://pydantic.dev/articles/pydantic-validation-10-billion-downloads",
+      "summary": "Pydantic, the Python data validation library, crossed 10 billion downloads. From a 2017 side project to 550M monthly downloads, powering Logfire, Pydantic AI, and Monty.",
+      "source": "Engineering",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "LLM-as-a-Judge: A Practical Guide with Pydantic Evals",
+      "date": "2026-02-11",
+      "url": "https://pydantic.dev/articles/llm-as-a-judge",
+      "summary": "How to use LLM judges effectively for evaluating AI outputs — the critical distinction between one-size-fits-all and case-specific evaluators, writing good rubrics, and integrating with pydantic-evals.",
+      "source": "Engineering",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How to build a production agentic app, the Pydantic Way",
+      "date": "2026-02-03",
+      "url": "https://pydantic.dev/articles/building-agentic-application",
+      "summary": "A complete guide to building production-ready agentic applications using FastAPI, Pydantic AI, Logfire, and Pydantic Evals",
+      "source": "Engineering",
+      "topics": [
+        "Agent",
+        "评测"
+      ]
+    },
+    {
+      "title": "Automated Prompt Optimization with GEPA, Pydantic AI, and Pydantic Evals",
+      "date": "2026-02-02",
+      "url": "https://pydantic.dev/articles/prompt-optimization-with-gepa",
+      "summary": "Learn how to automate prompt engineering using evolutionary algorithms. Build a complete optimization pipeline with GEPA, pydantic-ai, and pydantic-evals.",
+      "source": "Engineering",
+      "topics": [
+        "评测",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Logfire MCP: AI-Native Debugging for your Applications",
+      "date": "2026-01-15",
+      "url": "https://pydantic.dev/articles/logfire-mcp-is-awesome",
+      "summary": "How to use the Logfire MCP server to give your LLM direct access to live production telemetry, enabling faster and more accurate debugging.",
+      "source": "Engineering",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Pydantic joins the Agentic AI Foundation",
+      "date": "2025-12-09",
+      "url": "https://pydantic.dev/articles/pydantic_agentic_ai",
+      "summary": "Pydantic joins the Linux Foundation's Agentic AI Foundation as a Silver Member to help advance open source standards for agent frameworks.",
+      "source": "Engineering",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Announcement: Launching Pydantic AI Gateway",
+      "date": "2025-11-13",
+      "url": "https://pydantic.dev/articles/pydantic-ai-gateway",
+      "summary": "Pydantic AI Gateway: Manage OpenAI, Anthropic, and other LLMs with one key. Real cost control, OpenTelemetry observability, and failover.",
+      "source": "Engineering",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Announcement: Pydantic AI support for Vercel AI Elements",
+      "date": "2025-11-05",
+      "url": "https://pydantic.dev/articles/pydantic-ai-ui-vercel-ai",
+      "summary": "Connect Pydantic AI agents to your React app with native streaming support. Build chat interfaces faster with automatic event protocol translation to Vercel AI Elements in Python.",
+      "source": "Engineering",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Introducing Py AI: Community events for Python AI builders",
+      "date": "2025-10-29",
+      "url": "https://pydantic.dev/articles/pydantic-events",
+      "summary": "Py AI is a series of events for Python AI developers with industry practitioners about AI framework tools. Events in San Francisco, New York, & London.",
+      "source": "Engineering",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Pydantic AI v1: A Predictable & Robust GenAI Framework",
+      "date": "2025-09-04",
+      "url": "https://pydantic.dev/articles/pydantic-ai-v1",
+      "summary": "Built by engineers, for engineers: Explore dependency injection, type safe, structured outputs, retries & observability for production-ready AI agents",
+      "source": "Engineering",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Introducing Pydantic’s New Brand Identity",
+      "date": "2025-08-29",
+      "url": "https://pydantic.dev/articles/pydantic-rebranding",
+      "summary": "We are refreshing our brand to reflect our evolution: Transforming into a unified platform for data validation, AI Agents, observability & more",
+      "source": "Engineering",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How to Integrate Hugging Face Inference in Pydantic AI",
+      "date": "2025-08-05",
+      "url": "https://pydantic.dev/articles/hugging-face-inference-providers-in-pydantic-ai",
+      "summary": "Step-by-step guide for integrating Hugging Face inference providers with Pydantic AI: Configuration, data model selection, agent setup & more",
+      "source": "Engineering",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Pydantic Logfire Updates: Dashboards, MCP, Evals & more",
+      "date": "2025-07-02",
+      "url": "https://pydantic.dev/articles/q2-2025-summary",
+      "summary": "Q2 2025 Highlights: Rebuilt dashboard engine, Logfire MCP server integration, improved Pydantic Evals Integration with Logfire & more",
+      "source": "Engineering",
+      "topics": [
+        "Agent",
+        "评测"
+      ]
+    },
+    {
+      "title": "How to Build an Elite Data Team Leveraging Pydantic AI",
+      "date": "2025-05-28",
+      "url": "https://pydantic.dev/articles/building-data-team-with-pydanticai",
+      "summary": "Lessons from building a data team running Pydantic AI: How to set up an AI agent, create integrations & benchmark for fast delivery & reliable results",
+      "source": "Engineering",
+      "topics": [
+        "Agent",
+        "评测"
+      ]
+    },
+    {
+      "title": "Pydantic Evals Launched: Open-source evals for AI models",
+      "date": "2025-04-02",
+      "url": "https://pydantic.dev/articles/q1-2025-summary",
+      "summary": "Q1 2025 Highlights: Introducing Pydantic Evals, Pydantic Logfire MCP Server and other enhancements for the Pydantic AI platform",
+      "source": "Engineering",
+      "topics": [
+        "Agent",
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Pydantic AI MCP Support & Logfire MCP Server Release",
+      "date": "2025-03-20",
+      "url": "https://pydantic.dev/articles/mcp-launch",
+      "summary": "We are excited to officially announce the launch of Pydantic AI Agents as MCP clients and the Pydantic Logfire MCP server",
+      "source": "Engineering",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Building a product search API with GPT-4 Vision, Pydantic, and FastAPI",
+      "date": "2024-02-29",
+      "url": "https://pydantic.dev/articles/llm-vision",
+      "summary": "Tutorial on how to use Pydantic with GPT-4 Vision & FastAPI to process user provided images, validate results & power a product search API for ecommerce apps",
+      "source": "Engineering",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How to Minimize LLM Hallucinations with Pydantic Validators",
+      "date": "2024-01-18",
+      "url": "https://pydantic.dev/articles/llm-validation",
+      "summary": "This guide shows how you can plug Pydantic validation into your AI pipeline to assert constraints on LLM models, use context to reduce errors & hallucinations",
+      "source": "Engineering",
+      "topics": [
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How to Use Pydantic for LLMs: Schema, Validation & Prompts",
+      "date": "2024-01-04",
+      "url": "https://pydantic.dev/articles/llm-intro",
+      "summary": "Practical guide on how to use Pydantic to work with large language models (LLMs): Define schemas and generate structured JSON, type-safe responses",
+      "source": "Engineering",
+      "topics": [
+        "大模型研究"
+      ]
+    }
+  ]
+}

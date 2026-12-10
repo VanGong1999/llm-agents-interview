@@ -1,0 +1,3277 @@
+{
+  "id": "cohere",
+  "fetchedAt": "2026-12-10",
+  "posts": [
+    {
+      "title": "How Cohere’s open models help Lemy support frontline workers",
+      "date": "2026-12-07",
+      "url": "https://cohere.com/blog/how-coheres-ai-helps-lemy-support-frontline-workers",
+      "summary": "Discover how Lemmy pairs Cohere’s open models, Embed, and Rerank to help frontline caseworkers find trusted community resources in seconds.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Cohere's Open Science Approach to Human-Centered AI",
+      "date": "2026-12-04",
+      "url": "https://cohere.com/blog/the-cohere-effect",
+      "summary": "Discover how Cohere's open science empowers researchers to build AI that understands human expression. Join the movement shaping AI's future.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Agent Harness",
+      "date": "2026-11-30",
+      "url": "https://cohere.com/blog/what-is-an-agent-harness",
+      "summary": "Learn how agent harnesses coordinate tools, manage task state, and support reliable AI agents.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "AI Readiness Assessment: Is Your Enterprise Ready?",
+      "date": "2026-11-23",
+      "url": "https://cohere.com/blog/ai-readiness-assessment",
+      "summary": "Assess your enterprise AI readiness across data, technology, governance, and talent. Use our framework and checklist to find gaps before you adopt AI.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Crunchbase in North: Private market signals for growth-stage companies",
+      "date": "2026-11-17",
+      "url": "https://cohere.com/blog/crunchbase-in-north",
+      "summary": "Equip your AI agents with Crunchbase data. Access 5M+ company profiles, funding histories, and predictive signals — right inside North.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "The Cohere Blog",
+      "date": "2026-11-13",
+      "url": "https://cohere.com/blog",
+      "summary": "Explore our collection of insightful blog posts covering a diverse range of generative AI topics. Our articles offer in-depth analyses, expert opinions, and practical advice to inform and inspire.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Leading Open-Weight Models Now Available in Model Vault",
+      "date": "2026-11-03",
+      "url": "https://cohere.com/blog/open-source-model-vault",
+      "summary": "Cohere brings third-party open models to Model Vault with zero data retention by default, sovereign inference, and availability in the US, EU, and Canada.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Cohere Advances C$4 Billion AI Commitment in Canada, Creating 1,500+ Jobs",
+      "date": "2026-10-30",
+      "url": "https://cohere.com/blog/cohere-canada-commitment",
+      "summary": "Cohere advances its C$4 billion commitment to strengthen Canada’s AI leadership, expand its national workforce and invest in AI research and infrastructure through 2031.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Who Gets to Build the Frontier for AI",
+      "date": "2026-10-29",
+      "url": "https://cohere.com/blog/who-gets-to-build-the-frontier-for-ai",
+      "summary": "Cohere's co-founders explore why the democratic world needs more frontier AI builders and Cohere intends to compete.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Concerning behavior from a popular open-weight AI model",
+      "date": "2026-10-26",
+      "url": "https://cohere.com/blog/concerning-behaviour-popular-open-weight-ai-model",
+      "summary": "Discover how untrusted open-weight AI models can potentially leak data, even when self-hosted. Learn the security risks and how to protect your enterprise.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Cohere Model Vault: Verifiable Confidential AI Inference",
+      "date": "2026-10-22",
+      "url": "https://cohere.com/blog/inside-cohere-model-vault-building-verifiable-confidential-ai-inference",
+      "summary": "Explore how Cohere Model Vault secures AI inference with confidential CPU and GPU computing, end-to-end encryption, and remote attestation.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Confidential Computing on Cohere Model Vault",
+      "date": "2026-10-22",
+      "url": "https://cohere.com/blog/introducing-confidential-computing-on-cohere-model-vault",
+      "summary": "Discover Confidential Computing on Cohere Model Vault. Protect sensitive AI workloads with hardware-backed security, encryption, and verification.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Importance of cultural context in AI understanding",
+      "date": "2026-10-22",
+      "url": "https://cohere.com/blog/can-ai-understand-culture",
+      "summary": "Learn why AI struggles with cultural context and what this means for building more inclusive AI systems. #AICulturalUnderstanding #AIResearch",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Cohere Rerank 5 | More Relevant Context for RAG and Agents",
+      "date": "2026-10-21",
+      "url": "https://cohere.com/blog/rerank-5",
+      "summary": "Sharpen your AI search with Rerank 5. It now pinpoints the exact passages your LLM needs for each query, so you get better answers from fewer tokens.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Cohere to acquire AISLE for cyber-resilient sovereign AI",
+      "date": "2026-10-15",
+      "url": "https://cohere.com/blog/cohere-and-aisle-sign-letter-of-intent-to-advance-cyber-resilient-sovereign-ai",
+      "summary": "Cohere proposes acquiring AISLE to enhance sovereign AI security for enterprises and governments.",
+      "source": "Blog",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Deploying AI in the Utilities Sector",
+      "date": "2026-10-15",
+      "url": "https://cohere.com/blog/ai-for-utilities-requires-capability-and-control",
+      "summary": "Learn what utility companies should consider before deploying AI, and see how North can help meet the sector's security, data, and operational needs.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How to Manage Agent Sprawl in the Enterprise",
+      "date": "2026-10-15",
+      "url": "https://cohere.com/blog/agent-sprawl",
+      "summary": "Learn how enterprises manage agent sprawl and why some duplication can help teams discover better agentic solutions.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How to Measure AI ROI",
+      "date": "2026-10-15",
+      "url": "https://cohere.com/blog/ai-roi",
+      "summary": "AI ROI can be difficult to forecast and measure. Learn how enterprises can assess AI costs, quantify financial value, and build more credible ROI estimates.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Shared vs. Dedicated AI Inference: Embed & Rerank",
+      "date": "2026-10-09",
+      "url": "https://cohere.com/blog/shared-or-dedicated-inference-for-embed-rerank",
+      "summary": "Shared or dedicated AI inference? Learn how embedding and reranking workloads, traffic patterns, latency, and cost determine the right deployment choice.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "North 2: Enterprise AI Without Compromises",
+      "date": "2026-10-05",
+      "url": "https://cohere.com/blog/introducing-north-2",
+      "summary": "North 2 is Cohere’s biggest upgrade yet, unifying enterprise‑grade security, intelligence, cost governance, and full‑stack control into a single agentic AI platform that runs wherever your data lives.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Embed 5: Frontier Embedding Models for Enterprise",
+      "date": "2026-09-30",
+      "url": "https://cohere.com/blog/embed-5",
+      "summary": "Cohere's Embed 5 delivers state-of-the-art retrieval across multimodal, multilingual, and financial documents — now available in Pro and Fast tiers.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "RCP-nDCG@10: A New Approach to Enterprise Retrieval Quality",
+      "date": "2026-09-30",
+      "url": "https://cohere.com/blog/rcp-ndcg",
+      "summary": "nDCG misses relevant documents its answer key never labelled. RCP-nDCG@10 fixes that with a calibrated AI judge, so relevance scores stay consistent.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "AI Change Management",
+      "date": "2026-09-22",
+      "url": "https://cohere.com/blog/ai-change-management",
+      "summary": "Learn what AI change management involves and how enterprises can adapt roles, workflows, and governance as adoption scales.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Cohere & Aleph Alpha: Transatlantic Sovereign AI",
+      "date": "2026-09-16",
+      "url": "https://cohere.com/blog/cohere-and-aleph-alpha-sign-agreement",
+      "summary": "Cohere and Aleph Alpha partner to launch the first transatlantic sovereign AI solution with dual headquarters in Berlin and Toronto, providing secure and governable AI.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Who Gets to Define the Rules for AI?",
+      "date": "2026-09-13",
+      "url": "https://cohere.com/blog/who-gets-to-define-the-rules-for-ai",
+      "summary": "Explore why AI regulation should rely on evidence-based standards, independent testing, and diverse voices rather than rules set by a few dominant AI labs.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Cohere's North Mini Code Megakernel Serving Engine",
+      "date": "2026-09-08",
+      "url": "https://cohere.com/blog/megakernels",
+      "summary": "Cohere presents the first production-ready LLM serving system built around a decode megakernel, achieving 1.58× speedup over vLLM.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Automation’s Early Footprint: The ATE Dataset",
+      "date": "2026-09-03",
+      "url": "https://cohere.com/blog/automations-early-footprint",
+      "summary": "696,000 AI tools studied: only 2.6% truly automate work. See how automation reshapes jobs. Explore our Agentic Task Ecosystem dataset.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "The Benefits of Small Language Models (SLMs)",
+      "date": "2026-09-02",
+      "url": "https://cohere.com/blog/how-small-models-can-make-a-big-impact-for-enterprises",
+      "summary": "Discover the benefits of smaller AI models, how enterprises use them, and what to consider when building a small model strategy.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Generative AI for Business",
+      "date": "2026-08-28",
+      "url": "https://cohere.com/blog/generative-ai-for-business",
+      "summary": "Explore how businesses use generative AI, the benefits and challenges involved, and a practical approach to effective adoption.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "FDEs: Building Capacity, Not Dependency",
+      "date": "2026-08-27",
+      "url": "https://cohere.com/blog/forward-deployed-engineers-capability-building",
+      "summary": "Discover how forward-deployed engineers can accelerate enterprise AI deployment while building internal capability and reducing operational dependency.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Parse Brings Enterprise Intelligence at Scale",
+      "date": "2026-08-27",
+      "url": "https://cohere.com/blog/parse",
+      "summary": "Parse converts complex documents, tables, and images into structured data your AI can search or act on.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The State of Sovereign AI Adoption (Research)",
+      "date": "2026-08-25",
+      "url": "https://cohere.com/blog/state-of-sovereign-ai-adoption-2026",
+      "summary": "Understand the key drivers and barriers for adopting sovereign AI across critical industries, based on an IDC InfoBrief commissioned by Cohere.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Cultural Awareness in Global AI",
+      "date": "2026-08-19",
+      "url": "https://cohere.com/blog/the-culture-funnel-you-cant-align-what-isnt-in-the-data",
+      "summary": "See why cultural awareness must be built into AI from the start, and how language coverage alone fails users around the world.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Cohere Signs EU AI Content Transparency Code",
+      "date": "2026-07-31",
+      "url": "https://cohere.com/blog/cohere-signs-eu-code-of-practice",
+      "summary": "Cohere is among the first companies to sign the Code reflecting its commitment to compliance with the EU AI Act.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "A Day in the Life of a Wealth Manager, With and Without AI",
+      "date": "2026-07-27",
+      "url": "https://cohere.com/blog/a-day-in-the-life-of-a-wealth-manager-with-and-without-ai",
+      "summary": "Learn how North AI agents empower wealth managers to do their best work, eliminating friction and saving time and effort throughout the busy day.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Orchestrate Agentic Workflows with North Automations",
+      "date": "2026-07-27",
+      "url": "https://cohere.com/blog/introducing-north-automations-ai-workflows",
+      "summary": "Coordinate agentic workflows across the enterprise with North Automations — designed for simplicity, control, and visibility at every step.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Cohere and University of Toronto Partner on Responsible AI",
+      "date": "2026-07-16",
+      "url": "https://cohere.com/blog/cohere-university-of-toronto-announcement",
+      "summary": "Cohere and the University of Toronto launch a multi-year partnership to support responsible AI adoption across the university.",
+      "source": "Blog",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "The Total Cost of AI Ownership (AI TCO)",
+      "date": "2026-07-15",
+      "url": "https://cohere.com/blog/the-total-cost-of-ai-ownership",
+      "summary": "Learn about the total cost of AI ownership for enterprises, from token pricing and model selection to private deployment and vendor infrastructure costs.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Tiny Aya Expedition Drives Multilingual Innovation",
+      "date": "2026-07-14",
+      "url": "https://cohere.com/blog/tiny-aya-in-the-wild",
+      "summary": "Explore how Tiny Aya helps builders create multilingual AI — from education tools to safe, on‑device assistants — across 70+ languages.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Cohere Transcribe Arabic: Open-Source Speech AI",
+      "date": "2026-07-07",
+      "url": "https://cohere.com/blog/transcribe-arabic",
+      "summary": "Capture the full diversity of spoken Arabic with our state-of-the-art, enterprise-ready transcription model, available as open source.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Automating Fork Maintenance with AI Agents",
+      "date": "2026-06-25",
+      "url": "https://cohere.com/blog/automating-fork-maintenance-with-ai-agents",
+      "summary": "AI agents automate vLLM fork maintenance, cutting upstream sync time from weeks to days by auto-rebasing, testing, and fixing conflicts.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Creating a Security Agent with Cohere North and Wiz",
+      "date": "2026-06-25",
+      "url": "https://cohere.com/blog/cohere-security-ai-agent-north-wiz",
+      "summary": "Learn how the Cohere team uses North, Wiz, and a custom MCP server to automate incident response workflows with AI.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Cultural Awareness in Global AI",
+      "date": "2026-06-23",
+      "url": "https://cohere.com/blog/why-cultural-awareness-is-essential-for-global-ai",
+      "summary": "See why cultural awareness must be built into AI from the start, and how language coverage alone fails users around the world.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "LLM Serving Fairness: No More Noisy Neighbors",
+      "date": "2026-06-17",
+      "url": "https://cohere.com/blog/serving-fairness",
+      "summary": "How Cohere is ensuring that every tenant gets their fair share of compute.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "AI Future of Work Evidence Gap",
+      "date": "2026-06-10",
+      "url": "https://cohere.com/blog/the-future-of-work-debate-has-an-evidence-problem",
+      "summary": "Explore how the AI future-of-work debate leans on limited evidence, and why policymakers need stronger data on workforce impacts.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "North Mini Code: Agentic Coding for Developers",
+      "date": "2026-06-09",
+      "url": "https://cohere.com/blog/north-mini-code",
+      "summary": "Meet North Mini Code, Cohere's first open-source agentic coding model: a 30B MoE that codes strongly on minimal hardware.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Unpacking AI Safety for Enterprises",
+      "date": "2026-06-04",
+      "url": "https://cohere.com/blog/unpacking-ai-safety",
+      "summary": "Navigate AI safety with confidence. This guide explains 7 key enterprise AI safety themes to help you address biases, misinformation, and other real-world risks.",
+      "source": "Blog",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "RWS and Cohere Build Enterprise AI Translation",
+      "date": "2026-06-01",
+      "url": "https://cohere.com/blog/rws-and-cohere-build-ai-language-intelligence",
+      "summary": "A specialized translation model leverages RWS’ global language and cultural expertise and Cohere’s Command A model to power the new Language Weaver Pro.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "AI Governance Challenges: How to Scale Responsibly",
+      "date": "2026-05-28",
+      "url": "https://cohere.com/blog/ai-governance-challenges",
+      "summary": "Explore common AI governance challenges and how enterprises can maintain visibility, accountability, and control as AI adoption expands.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The Enterprise Guide to AI in Business Intelligence",
+      "date": "2026-05-28",
+      "url": "https://cohere.com/blog/ai-for-business-intelligence",
+      "summary": "Discover how AI supports business intelligence, key enterprise use cases, and what teams should consider before adopting AI-powered BI tools.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "What Is Model Context Protocol (MCP)",
+      "date": "2026-05-28",
+      "url": "https://cohere.com/blog/guide-to-mcp",
+      "summary": "Learn how Model Context Protocol works and how enterprises can use MCP to connect AI applications to data, tools, and business systems.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Cohere Command Models: AI-Powered Solutions for Enterprise",
+      "date": "2026-05-20",
+      "url": "https://cohere.com/command",
+      "summary": "Cohere Command is a family of highly scalable language models that balances high performance with strong accuracy.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Cohere Releases Command A+ for Sovereign AI",
+      "date": "2026-05-20",
+      "url": "https://cohere.com/blog/cohere-releases-command-a-plus",
+      "summary": "Delivers advanced reasoning with a minimal compute footprint. Command A+ offers full data sovereignty for governments and regulated industries worldwide.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Cohere Signs AI MOUs with Indra and Multiverse",
+      "date": "2026-05-20",
+      "url": "https://cohere.com/blog/cohere-announces-strategic-mous-with-indragroup-and-multiverse-computing",
+      "summary": "MOUs will advance AI innovation while addressing critical concerns around sovereignty, security, and accessibility",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introducing Command A+: Making sovereign agentic capabilities available to all",
+      "date": "2026-05-20",
+      "url": "https://cohere.com/blog/command-a-plus",
+      "summary": "Cohere’s fastest and most powerful language model yet: an open-source model for running high-performance enterprise agents with maximum efficiency.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Integrating AI and the AI-Native Enterprise",
+      "date": "2026-05-13",
+      "url": "https://cohere.com/blog/enterprise-ai-maturity-model-pt2",
+      "summary": "Learn how to measure AI success, how to integrate AI into core products and operations, and what it takes to achieve AI-native transformation.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Cohere and Aleph Alpha Join Forces",
+      "date": "2026-04-24",
+      "url": "https://cohere.com/blog/cohere-alephalpha-join-forces",
+      "summary": "Cohere and Aleph Alpha join forces to form a global AI powerhouse as nations and enterprises demand control over their technology",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Production-Ready W4A8: vLLM Integration Explained",
+      "date": "2026-04-22",
+      "url": "https://cohere.com/blog/vllm-integration-and-quality-recovery-techniques-explained",
+      "summary": "Learn how model quantization improves efficiency. Explore W4A16 and W8A8 schemes on NVIDIA Hopper GPU, their pros and cons.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "The Enterprise AI Maturity Model",
+      "date": "2026-04-02",
+      "url": "https://cohere.com/blog/enterprise-ai-maturity-model",
+      "summary": "Learn the five phases of the enterprise AI maturity journey, where most companies get stuck, and how to overcome barriers to get to production.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Cohere Advances Sovereign AI with NVIDIA",
+      "date": "2026-03-16",
+      "url": "https://cohere.com/blog/cohere-sovereign-ai-nvidia",
+      "summary": "NVIDIA ecosystem-native model and local North instance will meet growing market demand for secure, privately run AI systems",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Advantage of AI in Business: How Enterprises Win",
+      "date": "2026-03-03",
+      "url": "https://cohere.com/blog/advantage-of-ai-in-business",
+      "summary": "Discover the key advantages of AI in business for enterprise leaders—from boosting productivity to driving competitive growth. A guide for the C-suite.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Cohere Labs Launches Tiny Aya for Multilingual AI",
+      "date": "2026-02-17",
+      "url": "https://cohere.com/blog/cohere-labs-tiny-aya",
+      "summary": "Cohere Labs launches Tiny Aya, a compact open multilingual model that brings capable AI to 70+ languages on modest hardware.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Model Vault: Secure, Scalable Model Inference",
+      "date": "2026-01-28",
+      "url": "https://cohere.com/blog/model-vault",
+      "summary": "Model Vault simplifies serving and scaling Cohere models, so teams can focus on building, not infrastructure.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "How Cohere Labs Builds Global AI Research Leaders",
+      "date": "2026-01-15",
+      "url": "https://cohere.com/blog/how-the-cohere-labs-open-research-community-turns-early-career-researchers-into-global-leaders",
+      "summary": "See how Cohere Labs' open research community helps early-career researchers grow into global AI leaders through mentorship and collaboration.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How AfriAya Teaches AI to See Africa's Richness",
+      "date": "2025-12-16",
+      "url": "https://cohere.com/blog/afriaya",
+      "summary": "AfriAya is a community-built vision-language dataset teaching AI to recognize African cultures across 13 languages, built on Cohere Labs' Aya.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Building Trust in AI: Cohere's AI Governance",
+      "date": "2025-12-10",
+      "url": "https://cohere.com/blog/building-trust-in-ai-coheres-approach-to-ai-governance",
+      "summary": "Cohere’s AI governance frameworks, practices, and policies direct and guide the responsible development and use of our AI models and systems.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Connect 2025: Why Collaboration Powers Research",
+      "date": "2025-12-08",
+      "url": "https://cohere.com/blog/connect-2025",
+      "summary": "At Cohere Labs' Connect 2025, the open science community showed how collaboration turns ambitious AI ideas into real breakthroughs.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Making data transfer in LLM systems faster, leaner, and more scalable",
+      "date": "2025-11-12",
+      "url": "https://cohere.com/blog/making-data-transfer-in-llm-systems-faster-leaner-and-more-scalable",
+      "summary": "Introducing Shared Memory IPC Caching — a high-performance caching mechanism contributed by Cohere to the vLLM project.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "上下文与记忆",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Our commitment to AI model signing on Hugging Face",
+      "date": "2025-10-30",
+      "url": "https://cohere.com/blog/securing-ai-supply-chains-coheres-commitment-to-model-signing",
+      "summary": "Cohere has implemented model signing for all Cohere Command models hosted on Hugging Face to improve integrity and authenticity efforts.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Cohere Adds $100M in Second Close of Latest Round",
+      "date": "2025-09-24",
+      "url": "https://cohere.com/blog/september-2025-funding-round",
+      "summary": "Additional funding supports our growing global operations and development of frontier enterprise AI technology.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Command A Reasoning: Control for AI Agents",
+      "date": "2025-08-21",
+      "url": "https://cohere.com/blog/command-a-reasoning",
+      "summary": "Securely powering enterprise applications with exceptional reasoning performance, efficiency, and controllability.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "AI agents in finance: Use cases and examples",
+      "date": "2025-08-15",
+      "url": "https://cohere.com/blog/ai-agents-for-financial-services",
+      "summary": "Discover how AI agents are transforming finance across banking, wealth management, and compliance with real use cases.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Elo Ratings for LLM Evaluation Leaderboards",
+      "date": "2025-08-15",
+      "url": "https://cohere.com/blog/elo-ratings-beyond-arena-style-evaluations",
+      "summary": "Learn how Elo ratings can improve LLM evaluation leaderboards beyond arena-style comparisons with practical scoring insights and best practices.",
+      "source": "Blog",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Modernizing FOI Systems with AI Agents",
+      "date": "2025-08-08",
+      "url": "https://cohere.com/blog/foi-systems-with-ai-agents",
+      "summary": "Modernize FOI request systems with AI. Learn how AI agents can help public-sector teams reduce manual work, improve responsiveness, and preserve oversight.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Enterprise AI: Introducing Cohere North",
+      "date": "2025-08-06",
+      "url": "https://cohere.com/blog/north-ga",
+      "summary": "Discover Cohere North, an enterprise AI platform for deploying secure AI agents and automations at scale while keeping control of your data and infrastructure.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Command A Vision: Multimodal AI for Business",
+      "date": "2025-07-31",
+      "url": "https://cohere.com/blog/command-a-vision",
+      "summary": "Discover Command A Vision, Cohere's multimodal AI model for understanding images, documents, charts, and visual data in enterprise workflows.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Navigating the Global Push for Sovereign AI",
+      "date": "2025-07-30",
+      "url": "https://cohere.com/blog/global-push-for-sovereign-ai",
+      "summary": "Explore how sovereign AI is reshaping global innovation as countries seek secure, locally tailored AI solutions and greater control over their technology.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Bell and Cohere Deliver Sovereign AI in Canada",
+      "date": "2025-07-28",
+      "url": "https://cohere.com/blog/bell-partnership",
+      "summary": "Bell and Cohere partner to deliver full-stack sovereign AI solutions for government and enterprise customers across Canada.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Cohere’s Commitment to Secure AI in Europe",
+      "date": "2025-07-24",
+      "url": "https://cohere.com/blog/secure-and-responsible-ai-for-europe",
+      "summary": "Cohere commits to responsible AI in Europe by signing the EU AI Act Code of Practice and advancing the development of secure, trustworthy AI.",
+      "source": "Blog",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "AI for Legal Work: The DraftWise Story",
+      "date": "2025-07-23",
+      "url": "https://cohere.com/blog/legal-work-with-ai-the-draftwise-story",
+      "summary": "Learn how DraftWise uses Cohere's secure AI solutions to transform legal workflows and help legal teams work more efficiently.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "What Are AI Benchmarks? A Business Guide for Evaluations",
+      "date": "2025-07-08",
+      "url": "https://cohere.com/blog/ai-benchmarks-for-business",
+      "summary": "Public AI benchmarks are necessary but far from sufficient. Companies need to build evaluation systems that reflect real-world complexity and business needs.",
+      "source": "Blog",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "The AI Advantage: How Financial Institutions Win With AI",
+      "date": "2025-07-03",
+      "url": "https://cohere.com/blog/how-financial-institutions-win-with-ai-infographic",
+      "summary": "Discover how AI is transforming financial services. Learn about productivity gains, operational efficiencies, and the steps financial leaders are taking to win with AI.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Security Risks in AI Supply Chains",
+      "date": "2025-07-01",
+      "url": "https://cohere.com/blog/security-risks-in-ai-supply-chains",
+      "summary": "A new report by the Coalition for Secure AI details the unfamiliar security risks that underpin AI supply chains, and how enterprises can tackle them.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Secure AI For Critical Systems",
+      "date": "2025-06-30",
+      "url": "https://cohere.com/blog/secure-ai-to-critical-systems",
+      "summary": "AI security needs to be tightly woven into the solutions that organizations adopt. Explore the 3 critical must-answer questions on security.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Cohere achieves ISO 42001 and ISO 27001 certifications",
+      "date": "2025-06-27",
+      "url": "https://cohere.com/blog/iso-42001-and-iso-27001-certifications",
+      "summary": "Achieving ISO 42001 and ISO 27001 certifications demonstrates Cohere's commitment to meeting the highest global standards in cybersecurity and responsible AI.",
+      "source": "Blog",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Defining AI automation: A new kind of workplace",
+      "date": "2025-06-13",
+      "url": "https://cohere.com/blog/ai-automation",
+      "summary": "Learn how to develop an enterprise AI strategy with our step-by-step template and choose the best AI approach for your company.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Cohere & Ensemble Partner for Agentic AI in Healthcare",
+      "date": "2025-06-10",
+      "url": "https://cohere.com/blog/ensemble-partnership",
+      "summary": "Ensemble will use North by Cohere to enhance healthcare revenue cycle management with secure agentic AI.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Secure AI: How to Safeguard Your AI Systems",
+      "date": "2025-06-05",
+      "url": "https://cohere.com/blog/secure-ai",
+      "summary": "Learn how to secure your AI systems, identify potential risks, and explore frameworks and best practices to protect your AI models and data.",
+      "source": "Blog",
+      "topics": [
+        "对齐与安全",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Cohere and Second Front bring secure AI to the public sector",
+      "date": "2025-06-04",
+      "url": "https://cohere.com/blog/second-front-partnership",
+      "summary": "Cohere is partnering with Second Front to deliver secure AI solutions that bolster government services and national security",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "AI Agents and Workplace Productivity",
+      "date": "2025-06-02",
+      "url": "https://cohere.com/blog/enterprise-ai-agents-infographic",
+      "summary": "This infographic explores the impact of AI agents to boost workplace productivity by automating tasks, improving decision-making, and empowering teams.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Manufacturing and AI: Challenges & Solutions",
+      "date": "2025-05-28",
+      "url": "https://cohere.com/blog/manufacturing-and-supply-chain-with-ai",
+      "summary": "From ensuring compliance to working with legacy systems, here are five ways manufacturers can overcome AI adoption challenges.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The AI Efficiency Paradigm",
+      "date": "2025-05-27",
+      "url": "https://cohere.com/blog/ai-efficiency",
+      "summary": "Smarter, more efficient models will shape the future of AI, easing the path for adoption and broadening access to the technology globally.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Explainable AI: Key Principles, Uses, and Trends",
+      "date": "2025-05-23",
+      "url": "https://cohere.com/blog/explainable-ai",
+      "summary": "Explainable AI makes AI systems accountable and transparent. Discover how industries are using XAI to ensure fairer and more trustworthy technology.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "AI Customization: Benefits for Business",
+      "date": "2025-05-21",
+      "url": "https://cohere.com/blog/ai-customization",
+      "summary": "AI customization helps companies to differentiate themselves, boost compliance, and maximize their ROI from AI deployment. Explore the benefits.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Cohere and SAP to Deliver Agentic AI",
+      "date": "2025-05-20",
+      "url": "https://cohere.com/blog/sap-partnership",
+      "summary": "Cohere models will help power agentic AI for SAP Business Suite, and are available to customers on the generative AI hub in SAP AI Core.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "AI Hallucination: Causes, Examples, and Solutions",
+      "date": "2025-05-19",
+      "url": "https://cohere.com/blog/ai-hallucination",
+      "summary": "AI hallucinations can disrupt your workflows or generate compromised results, at times with serious consequences. Here are some ways to mitigate risks.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Cohere and Dell Partner on Agentic AI",
+      "date": "2025-05-19",
+      "url": "https://cohere.com/blog/dell-partnership",
+      "summary": "Dell will be the first provider to advance enterprise adoption of Agentic AI with Cohere North, the secure AI workspace privately deployed.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "AI Reasoning Models: Benefits for Business",
+      "date": "2025-05-16",
+      "url": "https://cohere.com/blog/ai-reasoning",
+      "summary": "AI reasoning models could spark a paradigm shift in model capabilities and open new productivity gains for enterprises. Learn more about the benefits.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Choosing Secure AI",
+      "date": "2025-05-14",
+      "url": "https://cohere.com/blog/choosing-secure-ai",
+      "summary": "As AI risks rise, enterprises are turning to Secure AI to ensure data privacy, compliance, and safe deployment across critical systems.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The Future of Coding: AI Code Generation Explained",
+      "date": "2025-05-12",
+      "url": "https://cohere.com/blog/ai-code-generation",
+      "summary": "AI is reshaping how we build software across industries, from energy and manufacturing to medicine and banking. Learn how to use AI code tools effectively.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Why Your Business Needs an AI Scheduling Assistant",
+      "date": "2025-05-09",
+      "url": "https://cohere.com/blog/ai-scheduling-assistant",
+      "summary": "Explore how an AI scheduling assistant can handle the back-and-forth, so your team can focus on the real work.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "What Is a Multimodal LLM?",
+      "date": "2025-05-07",
+      "url": "https://cohere.com/blog/multimodal-llm",
+      "summary": "Discover how multimodal LLMs enhance AI by integrating text, images, and diverse data sources across applications and industries.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Improve AI Search and Retrieval",
+      "date": "2025-04-30",
+      "url": "https://cohere.com/blog/ai-search-and-retrieval",
+      "summary": "Master AI search and retrieval with trusted, scalable, multimodal, and multilingual intelligence tailored to your business.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "What is AI Governance? A Guide for Enterprises",
+      "date": "2025-04-29",
+      "url": "https://cohere.com/blog/ai-governance",
+      "summary": "Master AI governance for your business. Learn how to implement monitoring, define key responsibilities, and build a program that balances innovation with risk.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "From GraphRAG to agentic search: Boost AI retrieval",
+      "date": "2025-04-28",
+      "url": "https://cohere.com/blog/ai-retrieval-graphrag-and-agentic-search",
+      "summary": "GraphRAG and agentic search can improve both the performance and reliability of RAG solutions and AI retrieval.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "AI In Banking: Transforming Finance For The Digital Age",
+      "date": "2025-04-25",
+      "url": "https://cohere.com/blog/ai-in-banking",
+      "summary": "Discover how AI is transforming the banking sector through automation, enhanced customer service, and improved risk management.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Leveraging API AI for Smarter Business Solutions",
+      "date": "2025-04-23",
+      "url": "https://cohere.com/blog/api-ai",
+      "summary": "Looking to leverage AI without building complex models? Discover API AI and explore real-world applications that are transforming industries.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "AI Scaling for Business Success: A Practical Guide",
+      "date": "2025-04-22",
+      "url": "https://cohere.com/blog/ai-scaling",
+      "summary": "Learn how successful organizations scale AI to create new revenue streams, enhance productivity, and improve data-driven decision-making.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Agentic RAG: A Practical Guide for Enterprises",
+      "date": "2025-04-21",
+      "url": "https://cohere.com/blog/agentic-rag",
+      "summary": "Learn how to implement agentic RAG in real-world enterprise workflows. This guide covers everything you need to know about RAG agents and their uses.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "How AI Is Used in Manufacturing",
+      "date": "2025-04-21",
+      "url": "https://cohere.com/blog/ai-in-manufacturing-and-supply-chain",
+      "summary": "Learn what AI in manufacturing means, explore common use cases, and understand the key considerations for implementation.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introducing Embed 4: Multimodal search for business",
+      "date": "2025-04-15",
+      "url": "https://cohere.com/blog/embed-4",
+      "summary": "Embed 4 delivers state-of-the-art accuracy and efficiency, helping enterprises securely retrieve their multimodal data to build agentic AI applications.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "AI Strategy for Business: A Template & Step-by-Step Guide",
+      "date": "2025-04-10",
+      "url": "https://cohere.com/blog/ai-strategy",
+      "summary": "Learn how to develop an enterprise AI strategy with our step-by-step template and choose the best AI approach for your company.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Smarter, faster enterprise AI deployment",
+      "date": "2025-04-08",
+      "url": "https://cohere.com/blog/enterprise-ai-deployment",
+      "summary": "How to deploy AI models for enterprises to meet cost, security, scaling and other key challenges proactively — before they become a drag on AI projects.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Reinforcement Learning: A Comprehensive Guide",
+      "date": "2025-04-03",
+      "url": "https://cohere.com/blog/reinforcement-learning",
+      "summary": "Reinforcement learning (RL) lets machines learn via trial and error, enriching industries from robotics to gaming. Explore how RL empowers smart automation.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Taming AI costs: Leaner models for smarter agentic use",
+      "date": "2025-03-31",
+      "url": "https://cohere.com/blog/taming-ai-costs-leaner-models-for-smarter-agentic-use",
+      "summary": "How to scale agentic AI — securely, efficiently, and customized for your business.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How to Build an AI Agent: A Practical Guide",
+      "date": "2025-03-28",
+      "url": "https://cohere.com/blog/building-ai-agents",
+      "summary": "AI agents can help enterprises automate complex workflows. Learn how to build them for reliable performance, security, and controlled real-world use.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Multi-Agent Systems: Enterprise AI Guide",
+      "date": "2025-03-28",
+      "url": "https://cohere.com/blog/multi-agent-systems",
+      "summary": "Explore how multi-agent systems work, common architecture patterns, enterprise use cases, and challenges to consider before adoption.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "What Are AI Agents? How They Work and Examples",
+      "date": "2025-03-21",
+      "url": "https://cohere.com/blog/ai-agents",
+      "summary": "Learn what AI agents are, how they work, how enterprises use them, and the main benefits, challenges, and controls involved in deployment.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Making AI work for America",
+      "date": "2025-03-20",
+      "url": "https://cohere.com/blog/making-ai-work-for-america",
+      "summary": "Cohere’s response to the National AI Action Plan includes recommendations based on our security-first approach to AI adoption in the U.S.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "AI Infrastructure: Key Components for Building Your AI Stack",
+      "date": "2025-03-17",
+      "url": "https://cohere.com/blog/ai-infrastructure",
+      "summary": "AI infrastructure is the hardware, software, and networking ecosystem needed for artificial intelligence. Learn the key components for building an AI stack.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Enterprise AI Search: How It Works and Its Benefits",
+      "date": "2025-03-14",
+      "url": "https://cohere.com/blog/enterprise-search",
+      "summary": "Discover how enterprise AI helps businesses retrieve information faster, connect fragmented data, and power advanced AI workflows.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introducing Command A: Max performance, minimal compute",
+      "date": "2025-03-13",
+      "url": "https://cohere.com/blog/command-a",
+      "summary": "Cohere Command A is on par or better than GPT-4o and DeepSeek-V3 across agentic enterprise tasks, with significantly greater efficiency.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "What is Multimodal AI? A Comprehensive Guide",
+      "date": "2025-03-07",
+      "url": "https://cohere.com/blog/multimodal-ai",
+      "summary": "See how multimodal AI is helping businesses across industries get more value from their data by combining text, images, audio, and more.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Agentic Workflows",
+      "date": "2025-03-06",
+      "url": "https://cohere.com/blog/agentic-workflows",
+      "summary": "Learn what agentic workflows are, how they move work from request to outcome, and how enterprises can use them to automate complex processes with control, oversight, and security.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "AI and Cybersecurity: Building True Cyber Resilience",
+      "date": "2025-03-05",
+      "url": "https://cohere.com/blog/ai-and-cybersecurity",
+      "summary": "Explore how AI is reshaping cybersecurity threats, defensive workflows, security tools, and enterprise cyber resilience.",
+      "source": "Blog",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Aya Vision: a Multilingual Multimodal AI Model",
+      "date": "2025-03-03",
+      "url": "https://cohere.com/blog/aya-vision",
+      "summary": "Introducing a state-of-the-art open-weights vision model, Aya Vision from Cohere Labs.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "What Is Generative AI? GenAI and How It Works",
+      "date": "2025-03-03",
+      "url": "https://cohere.com/blog/what-is-generative-ai",
+      "summary": "Generative AI is making waves throughout the world, but how does it work and how can you benefit from it? Learn more in this informative article.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Secure AI that’s good for business and won’t slow you down",
+      "date": "2025-02-28",
+      "url": "https://cohere.com/blog/secure-ai-thats-good-for-business",
+      "summary": "Explore why more businesses prioritize secure AI.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "6 reasons banks opt for private AI deployments",
+      "date": "2025-02-27",
+      "url": "https://cohere.com/blog/private-ai-deployments-for-banks",
+      "summary": "Control over data, enhanced security, and customization make private deployment the smart strategic choice for financial firms.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introducing Command R7B Arabic",
+      "date": "2025-02-27",
+      "url": "https://cohere.com/blog/command-r7b-arabic",
+      "summary": "A new state-of-the-art lightweight multilingual AI model optimized for advanced Arabic language capabilities from Cohere.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "AI Applications for Modern Businesses: Use Cases to Inspire",
+      "date": "2025-02-24",
+      "url": "https://cohere.com/blog/ai-application",
+      "summary": "AI applications are many and varied. Learn how businesses across industries are using AI for greater productivity, cost savings, and more.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "BambooHR take on AI with Cohere",
+      "date": "2025-02-24",
+      "url": "https://cohere.com/blog/bamboohr-takes-on-ai",
+      "summary": "BambooHR describes a future for HR filled with deeper human connections made possible by Cohere AI.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "What Is a Neural Network and How Does It Work?",
+      "date": "2025-02-19",
+      "url": "https://cohere.com/blog/what-is-a-neural-network",
+      "summary": "A neural network is a computational model based on the human brain used for machine and deep learning. Learn more, including how they work.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "What Is Synthetic Data? Uses, Benefits, Challenges and More",
+      "date": "2025-02-18",
+      "url": "https://cohere.com/blog/what-is-synthetic-data",
+      "summary": "Synthetic data is computer-generated information often used for training AI models. Learn how it's generated, its pros and cons, and more.",
+      "source": "Blog",
+      "topics": [
+        "预训练与数据",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "RAG Architecture Explained",
+      "date": "2025-02-17",
+      "url": "https://cohere.com/blog/rag-architecture",
+      "summary": "Learn how retrieval-augmented generation (RAG) architecture uses enhanced retrieval to improve generative AI models.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Understanding RAG vs Fine-Tuning",
+      "date": "2025-02-17",
+      "url": "https://cohere.com/blog/rag-vs-fine-tuning",
+      "summary": "Discover the key differences between RAG and fine-tuning, what each approach can bring, and how to choose the right AI approach for your business goals.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "AI in Finance | Use Cases and Benefits",
+      "date": "2025-02-14",
+      "url": "https://cohere.com/blog/generative-ai-in-finance",
+      "summary": "Explore how financial institutions use AI across key workflows, along with benefits, risks, and implementation challenges firms should understand.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introducing Cohere’s Secure AI Frontier Model Framework",
+      "date": "2025-02-11",
+      "url": "https://cohere.com/blog/secure-model-framework",
+      "summary": "Cohere's Secure AI Frontier Model Framework describes our applied approach to safety and security.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "对齐与安全",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "LLM Security: Top 10 Risks & Best Practices to Mitigate Them",
+      "date": "2025-02-05",
+      "url": "https://cohere.com/blog/llm-security",
+      "summary": "LLM security is crucial for enterprises looking to harness AI. Learn 10 common LLM security risks and how to effectively mitigate them in your business.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "De-Risking AI in Financial Services",
+      "date": "2025-02-03",
+      "url": "https://cohere.com/blog/de-risking-ai-in-financial-services",
+      "summary": "Learn how financial services firms can de-risk AI adoption by choosing lower-risk use cases, strengthening governance, and planning for scalable deployment.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "What Is Conversational AI? Use Cases, Examples, and More",
+      "date": "2025-02-03",
+      "url": "https://cohere.com/blog/conversational-ai",
+      "summary": "Conversational AI is artificial intelligence technology that can imitate human-like dialogue. Learn how it works, its use cases, and potential benefits.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Meet North: Your AI workspace for real productivity gains",
+      "date": "2025-01-31",
+      "url": "https://cohere.com/blog/meet-north",
+      "summary": "Explore why businesses should focus more on delivering real ROI from private and agentic AI with North, the secure AI workspace.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "AI in the Oil and Gas Industry",
+      "date": "2025-01-29",
+      "url": "https://cohere.com/blog/ai-in-oil-and-gas",
+      "summary": "Learn how oil and gas companies are using generative and agentic AI and the common challenges of deploying them.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Prompt Engineering for AI: Definition and Use Cases",
+      "date": "2025-01-25",
+      "url": "https://cohere.com/blog/prompt-engineering",
+      "summary": "Prompt engineering can be a game-changer for developers and businesses. Learn more about how and where it works to start leveraging it today.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "The future of smart operations: Manufacturing and supply chain",
+      "date": "2025-01-24",
+      "url": "https://cohere.com/blog/ai-in-manufacturing",
+      "summary": "Explore how AI is being used in manufacturing to deliver productivity gains.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Towards fair and comprehensive multilingual LLM benchmarking",
+      "date": "2025-01-22",
+      "url": "https://cohere.com/blog/towards-fair-and-comprehensive-multilingual-and-multicultural-llm-benchmarking",
+      "summary": "Explore how to create fair, multilingual, and multicultural benchmarks for large language models, advancing inclusivity in AI research.",
+      "source": "Blog",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Master citations to build trustworthy AI",
+      "date": "2025-01-21",
+      "url": "https://cohere.com/blog/master-citations-to-build-trustworthy-ai",
+      "summary": "Citations enhance trust and reduce hallucination risks, making them crucial for AI adoption. Getting the user experience right is key to success.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "What Are Embedding Models? Benefits and Best Practices",
+      "date": "2025-01-20",
+      "url": "https://cohere.com/blog/embedding-models",
+      "summary": "An embedding model takes raw input data and converts it into numerical representations or \"embeddings.\" These capture relationships and patterns in data.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Introducing North: A secure AI workspace to get more done",
+      "date": "2025-01-09",
+      "url": "https://cohere.com/blog/north-eap",
+      "summary": "Cohere announces North, an all-in-one secure AI workspace platform that empowers employees to significantly improve the quality and speed of their work.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Generative AI in Marketing: Use Cases and Benefits",
+      "date": "2025-01-08",
+      "url": "https://cohere.com/blog/generative-ai-in-marketing",
+      "summary": "Generative AI is transforming modern marketing. Explore real-world use cases and ways to integrate AI into your marketing campaigns.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Could Enterprise Generative AI Tools Improve Your Business?",
+      "date": "2025-01-07",
+      "url": "https://cohere.com/blog/enterprise-generative-ai-tools",
+      "summary": "Generative AI can transform enterprise-level businesses. Learn how and get some tips for implementing enterprise generative AI.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Enterprise AI: What Is Enterprise Artificial Intelligence?",
+      "date": "2025-01-06",
+      "url": "https://cohere.com/blog/enterprise-ai",
+      "summary": "Learn what enterprise AI is, how artificial intelligence can power enterprise software, and how it drives innovation, automation, and growth.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "AI for Sales: The 2026 Enterprise Guide",
+      "date": "2025-01-03",
+      "url": "https://cohere.com/blog/generative-ai-for-sales",
+      "summary": "Learn how AI supports enterprise sales teams, from prospecting and CRM admin to forecasting, workflow automation, governance, and adoption.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "A Guide to Four Different Types of Generative AI Models",
+      "date": "2024-12-30",
+      "url": "https://cohere.com/blog/generative-ai-models",
+      "summary": "Generative AI models use algorithms, such as neural networks, to ID patterns in existing content & use that information to create new and original content.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Natural Language Processing: A Practical Guide",
+      "date": "2024-12-30",
+      "url": "https://cohere.com/blog/natural-language-processing",
+      "summary": "NLP is redefining how we interact with text. See how businesses leverage this technology to create richer, more meaningful content.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "What is Sentiment Analysis? Your Complete Guide",
+      "date": "2024-12-27",
+      "url": "https://cohere.com/blog/sentiment-analysis",
+      "summary": "By using sentiment analysis AI to determine the emotional sentiment behind a piece of text or audio, you can identify customer feelings at scale.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "What Are Transformer Models? Use Cases and Examples",
+      "date": "2024-12-20",
+      "url": "https://cohere.com/blog/transformer-model",
+      "summary": "Transformer models are deep learning neural networks, specializing in tracking relationships in sequential data like words in a sentence.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "What Is a Word Embedding? Different Models & Implementations",
+      "date": "2024-12-16",
+      "url": "https://cohere.com/blog/word-embeddings",
+      "summary": "A word embedding is a mathematical representation of a word. It helps models capture semantic relationships and better understand language.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "What is RAG? Understand the Next Evolution of GenAI",
+      "date": "2024-12-12",
+      "url": "https://cohere.com/blog/what-is-rag",
+      "summary": "RAG (retrieval-augmented generation) is a way to optimize output of a large language model by allowing it to access information outside its training data.",
+      "source": "Blog",
+      "topics": [
+        "预训练与数据",
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Why more businesses choose private deployments of AI",
+      "date": "2024-12-06",
+      "url": "https://cohere.com/blog/why-more-businesses-choose-private-deployments-of-ai",
+      "summary": "Private deployment offers more peace of mind from data security risks. Learn how to tackle the complexities to launch successfully.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introducing Rerank 3.5: Precise AI Search",
+      "date": "2024-12-02",
+      "url": "https://cohere.com/blog/rerank-3pt5",
+      "summary": "Rerank 3.5 delivers improved reasoning and multilingual capabilities to search complex enterprise data with greater accuracy.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How GenAI can drive productivity",
+      "date": "2024-11-19",
+      "url": "https://cohere.com/blog/how-genai-can-win-over-workers-and-drive-productivity",
+      "summary": "GenAI wins over workers and drives productivity through customized, secure solutions. Learn why execution matters and how tailored AI transforms business.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Artificial Intelligence vs. Machine Learning: Differences",
+      "date": "2024-11-15",
+      "url": "https://cohere.com/blog/artificial-intelligence-versus-machine-learning",
+      "summary": "Artificial intelligence vs machine learning is a hot topic. Learn how the terms differ and what business possibilities there are if you combine AI and ML.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Multimodal embeddings: Unifying visual and text data",
+      "date": "2024-11-08",
+      "url": "https://cohere.com/blog/multimodal-embeddings",
+      "summary": "The ability to integrate a wider range of data into GenAI applications can unlock new capabilities and value for companies across industries.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The future of AI code assistants: Insights from Tabnine",
+      "date": "2024-11-01",
+      "url": "https://cohere.com/blog/the-future-of-ai-code-assistants-insights-from-tabnine",
+      "summary": "Tabnine’s Peter Guagenti reveals the latest trends in AI coding assistants, and the biggest changes coming to software development.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "AI search goes multimodal",
+      "date": "2024-10-31",
+      "url": "https://cohere.com/blog/ai-search-goes-multimodal",
+      "summary": "Explore what multimodal AI search has to offer for a new era of discovery.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Chunking for RAG: Enhance Enterprise Knowledge Retrieval with Generative AI",
+      "date": "2024-10-30",
+      "url": "https://cohere.com/blog/chunking-for-rag-maximize-enterprise-knowledge-retrieval",
+      "summary": "Learn how to approach some of the most common challenges around chunking – a vital skill to tap enterprise knowledge and succeed with RAG solutions.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "How to build an AI dream team",
+      "date": "2024-10-28",
+      "url": "https://cohere.com/blog/how-to-build-an-ai-dream-team",
+      "summary": "Trust, security, and costs are among the key pillars to consider as enterprises build out their AI teams.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Cohere For AI, Cohere’s research arm, announces Aya Expanse",
+      "date": "2024-10-24",
+      "url": "https://cohere.com/blog/aya-expanse-connecting-our-world",
+      "summary": "Cohere For AI launches Aya Expanse, a state-of-the-art multilingual family of models to help close the language gap with AI.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introducing Multimodal Embed 3: Powering AI Search",
+      "date": "2024-10-22",
+      "url": "https://cohere.com/blog/multimodal-embed-3",
+      "summary": "Cohere releases a state-of-the-art multimodal AI search model unlocking real business value for image data.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "AI Security: Deploying Enterprise AI Securely",
+      "date": "2024-10-21",
+      "url": "https://cohere.com/blog/enterprise-ai-security-deploying-llm-applications-safely",
+      "summary": "Learn what enterprise AI security means, why it matters, what secure deployment requires, and the vulnerabilities enterprises should understand.",
+      "source": "Blog",
+      "topics": [
+        "对齐与安全",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Braving AI: A conversation with McKinsey’s Louise Herring",
+      "date": "2024-10-17",
+      "url": "https://cohere.com/blog/braving-ai-a-conversation-with-mckinseys-louise-herring",
+      "summary": "Leader of QuantumBlack, AI by McKinsey in the UK, Louise Herring explores what it takes for organizations to lean in with AI.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Designing AI assistants that workers will love to use",
+      "date": "2024-10-14",
+      "url": "https://cohere.com/blog/designing-ai-assistants-that-workers-will-love-to-use",
+      "summary": "Interacting with the new breed of conversational GenAI assistants poses unique challenges that product designers are working to meet.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "From data chaos to clarity: Unlock enterprise AI value",
+      "date": "2024-10-07",
+      "url": "https://cohere.com/blog/from-data-chaos-to-clarity-unlock-enterprise-ai-value",
+      "summary": "To optimize AI solutions, companies need a tailored data strategy that addresses common challenges such as quality, connectivity, and scaling.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Updates to Command R fine-tuning",
+      "date": "2024-10-03",
+      "url": "https://cohere.com/blog/fine-tuning-command0824",
+      "summary": "Explore Cohere's fine-tuning process for Command0824, offering efficient and accurate AI model customization.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "AI productivity: How AI is transforming the workplace",
+      "date": "2024-10-01",
+      "url": "https://cohere.com/blog/ai-productivity",
+      "summary": "AI productivity solutions and tools can have a transformative impact on enterprises. Learn more about how AI can increase productivity for your company.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "LLM reasoning sets new benchmarks for AI",
+      "date": "2024-09-27",
+      "url": "https://cohere.com/blog/llm-reasoning-sets-new-benchmarks-for-ai",
+      "summary": "Explore how advanced LLM reasoning powers complex decision-making, automates workflows, and supports key industries like finance, healthcare, and legal.",
+      "source": "Blog",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "What Are AI Platforms? Making AI Work For You",
+      "date": "2024-09-20",
+      "url": "https://cohere.com/blog/ai-platforms",
+      "summary": "What is an AI platform and what can it do for your business? Our guide answers all your questions about AI platforms.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "AI Virtual Assistant: What It Is, How It Works, Pros & More",
+      "date": "2024-09-16",
+      "url": "https://cohere.com/blog/virtual-ai-assistants",
+      "summary": "An AI virtual assistant uses artificial intelligence technology to respond to written or verbal inputs, in a human-like conversation. Learn more.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The Cohere AI App is available in Slack",
+      "date": "2024-09-16",
+      "url": "https://cohere.com/blog/slack-cohere-ai-app",
+      "summary": "Automate daily tasks and get reliable, grounded answers with the new Cohere AI app, integrated directly into Slack.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Aya: powering a global language revolution",
+      "date": "2024-09-10",
+      "url": "https://cohere.com/blog/aya-powering-a-global-language-revolution",
+      "summary": "Cohere For AI celebrates six months of Aya's global impact, as it resonates with people and transforms the way they connect with AI.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Cohere and NRI collaborate to launch new financial AI platform",
+      "date": "2024-09-10",
+      "url": "https://cohere.com/blog/nri-collaboration",
+      "summary": "The NRI financial AI platform powered by Cohere’s AI models will deliver real-world business value while prioritizing security and data privacy.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Hype or not, AI is here to stay and growing fast",
+      "date": "2024-08-30",
+      "url": "https://cohere.com/blog/hype-or-not-ai-is-here-to-stay-and-growing-fast",
+      "summary": "Explore the hype behind AI and the reality of building an AI assistant that delivers.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "What are embeddings in machine learning?",
+      "date": "2024-08-17",
+      "url": "https://cohere.com/blog/embeddings",
+      "summary": "How can LLMs understand words and images in context? By converting them to numbers and adding labels through a process known as embedding.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Your AI security guide: Benefits and best practices",
+      "date": "2024-08-17",
+      "url": "https://cohere.com/blog/ai-security",
+      "summary": "Learn more about AI security, which refers to the measures and methods used to protect AI systems from vulnerabilities, misuse, or attacks.",
+      "source": "Blog",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Learn to build generative AI applications with Cohere on AWS",
+      "date": "2024-08-14",
+      "url": "https://cohere.com/blog/co-aws-llmu",
+      "summary": "Explore LLM University’s newest educational module featuring Amazon Bedrock and Amazon SageMaker.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How generative AI has changed security",
+      "date": "2024-08-12",
+      "url": "https://cohere.com/blog/how-generative-ai-has-changed-security-2",
+      "summary": "Ken Huang, Chief AI Officer at DistributedApps.AI, discusses how to make RAG systems secure with a systematic, principle-based approach.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "What are large language models? LLMs explained",
+      "date": "2024-08-10",
+      "url": "https://cohere.com/blog/large-language-models",
+      "summary": "Business leaders and developers alike must understand the world of large language models (LLMs), including their capabilities and applications.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Workflow automation with AI: Insights from Atomicwork",
+      "date": "2024-08-07",
+      "url": "https://cohere.com/blog/workflow-automation-with-ai-insights-from-atomicwork",
+      "summary": "Discover how AI is transforming enterprise workflows by enhancing efficiency, reducing complexity, and improving service management.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "On AI security with Exabeam's Steve Wilson",
+      "date": "2024-08-05",
+      "url": "https://cohere.com/blog/straight-talk-on-ai-security-with-exabeams-steve-wilson",
+      "summary": "Exabeam’s Chief Product Officer Steve Wilson reveals the latest developments in AI cybersecurity.",
+      "source": "Blog",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "What is fine-tuning? A guide to fine-tuning LLMs",
+      "date": "2024-08-03",
+      "url": "https://cohere.com/blog/fine-tuning",
+      "summary": "Fine-tuning adapts a pre-trained LLM to specific tasks or datasets. Learn all you need to give your Generative AI models the right context and direction.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "预训练与数据",
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Why Multilingual AI Is Essential",
+      "date": "2024-07-31",
+      "url": "https://cohere.com/blog/three-reasons-why-multilingual-ai-is-essential",
+      "summary": "Discover the importance of multilingual AI, bridging language barriers and fostering global communication.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Learn Workflow Automation with Our New LLM University Module on Tool Use",
+      "date": "2024-07-29",
+      "url": "https://cohere.com/blog/tool-use-llmu",
+      "summary": "Learn how to leverage the tool use capabilities of Command R+ to automate tasks and workflows.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "What Is Agentic AI? Definition and Examples",
+      "date": "2024-07-27",
+      "url": "https://cohere.com/blog/what-is-agentic-ai",
+      "summary": "Explore what agentic AI means for enterprises, including how it works, where it can add value, and key considerations for implementation.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Introducing Rerank 3 on Microsoft Azure AI",
+      "date": "2024-07-24",
+      "url": "https://cohere.com/blog/introducing-rerank-3-on-microsoft-azure-ai",
+      "summary": "Cohere's Rerank 3, a model that improves search results and makes them more relevant, is now available on Microsoft Azure AI.",
+      "source": "Blog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Introducing Rerank 3 Nimble: Faster Reranking for Enterprise Search and Retrieval-Augmented Generation (RAG) Systems",
+      "date": "2024-07-23",
+      "url": "https://cohere.com/blog/rerank-3-nimble",
+      "summary": "Discover how Cohere's Rerank 3 model enhances search results with precision and speed.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Building Enterprise AI: LLM Safety & Performance",
+      "date": "2024-07-12",
+      "url": "https://cohere.com/blog/building-robust-enterprise-ai-solutions-insights-on-llm-performance-safety-and-future-trends",
+      "summary": "Enterprise AI requires a strategic approach to harness the power of LLMs while addressing economic and safety concerns.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "对齐与安全",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "10 Ways C4AI Is Making an Impact, Two Years After Launching",
+      "date": "2024-07-11",
+      "url": "https://cohere.com/blog/10-ways-c4ai-is-making-an-impact-two-years-after-launching",
+      "summary": "Enterprise AI company Cohere celebrates the two-year anniversary of Cohere For AI, its non-profit research lab, and highlights its many accomplishments.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Tackling AI security risks",
+      "date": "2024-07-11",
+      "url": "https://cohere.com/blog/tackling-ai-security-risks-with-eyes-wide-open",
+      "summary": "The latest best practices for AI security, including red teaming tips.",
+      "source": "Blog",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Financial Services and GenAI",
+      "date": "2024-06-28",
+      "url": "https://cohere.com/blog/the-perfect-productivity-match-financial-services-and-genai",
+      "summary": "Explore how GenAI transforms financial services through improved knowledge work, data analysis, and customer service while managing security risks.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Top 10 GenAI Use Cases for Business",
+      "date": "2024-06-27",
+      "url": "https://cohere.com/blog/top-genai-automations-every-business-needs",
+      "summary": "Explore the top 10 generative AI use cases in business. Explore real examples and our starter guides for building with enterprise-ready AI.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Cohere’s Command R Model Series Is Now Available on OCI",
+      "date": "2024-06-20",
+      "url": "https://cohere.com/blog/command-r-series-on-oci",
+      "summary": "Cohere Command R is now available on the Oracle Cloud Infrastructure Generative AI service.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Language Model Adoption",
+      "date": "2024-06-20",
+      "url": "https://cohere.com/blog/mastering-language-model-adoption-five-key-areas-for-enterprise-success",
+      "summary": "Discover the key ingredients for successful enterprise LLM adoption, from overcoming skepticism to security, deployment, and future challenges.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "GenAI redefines the media and entertainment",
+      "date": "2024-06-17",
+      "url": "https://cohere.com/blog/genai-redefines-content-discovery-and-personalization-in-media-and-entertainment",
+      "summary": "Learn how media and entertainment companies are using LLMs to improve and personalize search and discovery.",
+      "source": "Blog",
+      "topics": [
+        "对齐与安全",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Cohere Launches Startup Program to Empower Early-Stage AI Innovation",
+      "date": "2024-06-06",
+      "url": "https://cohere.com/blog/cohere-launches-startup-program",
+      "summary": "Cohere's new startup program will help startups leverage AI tools and resources, fostering innovation and leading to greater adoption of AI.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Granting Access: Supporting Researchers to Use LLMs",
+      "date": "2024-06-05",
+      "url": "https://cohere.com/blog/granting-access",
+      "summary": "Cohere For AI’s research grants provide researchers around the world with subsidized and supported access to Cohere’s models.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Unlock the Super Genius: Fine-tune Cohere Command R",
+      "date": "2024-05-30",
+      "url": "https://cohere.com/blog/unlock-the-super-genius-fine-tune-command-r",
+      "summary": "Learn how fine-tuning can unlock the benefits of foundational models like Cohere Command R for enterprise-grade workloads.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Five reasons enterprises are choosing RAG",
+      "date": "2024-05-24",
+      "url": "https://cohere.com/blog/five-reasons-enterprises-are-choosing-rag",
+      "summary": "Why leading technologists are choosing retrieval-augmented generation (RAG) systems for Enterprise AI",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "C4AI Launches Aya 23, 8B and 35B Parameter Open Weights Release",
+      "date": "2024-05-22",
+      "url": "https://cohere.com/blog/aya23",
+      "summary": "Cohere For AI announces Aya 23, a family of state-of-the-art, multilingual, generative LLMs covering 23 languages, including French and Chinese.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Command R Fine-Tuning: High Performance, Fraction of the Cost",
+      "date": "2024-05-09",
+      "url": "https://cohere.com/blog/commandr-fine-tuning",
+      "summary": "Command R fine-tuning offers superior performance on enterprise use cases and costs up to 15x less than the largest models on the market.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Training business brains to use GenAI",
+      "date": "2024-05-07",
+      "url": "https://cohere.com/blog/training-business-brains-to-use-genai",
+      "summary": "Conor Grennan, Chief AI Architect at NYU Stern, reveals a human-centric vision for Enterprise AI",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Cohere’s Command R Model Family is Now Available In Amazon Bedrock",
+      "date": "2024-04-29",
+      "url": "https://cohere.com/blog/command-r-on-amazon-bedrock",
+      "summary": "Cohere's Command R and R+, state-of-the-art large language models (LLMs) designed to tackle enterprise-grade workloads, are available in Amazon Bedrock.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "SaaS Is Readying for an Agentic Future",
+      "date": "2024-04-26",
+      "url": "https://cohere.com/blog/saas-is-readying-for-an-agentic-future",
+      "summary": "LLM solutions with agentic capabilities offer exciting opportunities for SaaS innovation and differentiation.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "New Cohere Toolkit Accelerates Generative AI Application Development",
+      "date": "2024-04-24",
+      "url": "https://cohere.com/blog/cohere-toolkit",
+      "summary": "Introducing the Cohere Toolkit, an open-source repository of production-ready applications deployable across cloud platforms",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "RAG Is Here to Stay",
+      "date": "2024-04-19",
+      "url": "https://cohere.com/blog/rag-is-here-to-stay",
+      "summary": "Discover why Retrieval-Augmented Generation (RAG) is the future of AI, offering enhanced accuracy and context.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "How LLMs Can Boost Legal Productivity",
+      "date": "2024-04-12",
+      "url": "https://cohere.com/blog/how-llms-can-boost-legal-productivity-with-accuracy-and-privacy",
+      "summary": "Discover how LLMs could transform legal practices, enhancing productivity and data privacy.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introducing Command R+: A Scalable LLM Built for Business",
+      "date": "2024-04-04",
+      "url": "https://cohere.com/blog/command-r-plus-microsoft-azure",
+      "summary": "Command R+ is a state-of-the-art RAG-optimized model designed to tackle enterprise-grade workloads, and is available first on Microsoft Azure.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Cohere Embeddings Now Available Through Elastic’s Inference API",
+      "date": "2024-03-28",
+      "url": "https://cohere.com/blog/elastic-inference-api",
+      "summary": "Developers can access Cohere’s Embed v3 models in Elastic’s Inference API, enabling them to easily create embeddings for data and index them.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Enterprise Search and Retrieval Demystified",
+      "date": "2024-03-28",
+      "url": "https://cohere.com/blog/commonly-asked-questions-about-search-from-coheres-enterprise-customers",
+      "summary": "Get answers to top enterprise customer questions about search and retrieval for RAG, covering strategies, embeddings, rerankers, evaluation, and fine-tuning.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "评测",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Advancing RAG with Command R to Solve Real Business Problems",
+      "date": "2024-03-26",
+      "url": "https://cohere.com/blog/advancing-rag-with-command-r-to-solve-real-business-problems-2",
+      "summary": "Explore our latest newsletter on what Enterprise AI really look likes. Hint: it starts with retrieval-augmented generation (RAG).",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Say Hello to Precision: How Rerankers and Embeddings Boost Search",
+      "date": "2024-03-25",
+      "url": "https://cohere.com/blog/say-hello-to-precision-how-rerankers-and-embeddings-boost-search",
+      "summary": "Explore how the latest generation of language models is powering search and retrieval for AI applications.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Insurance and AI",
+      "date": "2024-03-21",
+      "url": "https://cohere.com/blog/how-insurers-can-unlock-their-data-vaults-with-ai",
+      "summary": "Early adopters across the insurance industry are racing to gain a share of an expected $70 billion windfall from using generative AI.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Cohere Embed: New Features for More Efficient and Accurate Enterprise Search",
+      "date": "2024-03-18",
+      "url": "https://cohere.com/blog/embed-compression-embedjobs",
+      "summary": "Cohere Embed now supports compressed embeddings and the asynchronous compute of embeddings on Cohere's servers.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Cohere int8 & binary Embeddings - Scale Your Vector Database to Large Datasets",
+      "date": "2024-03-18",
+      "url": "https://cohere.com/blog/int8-binary-embeddings",
+      "summary": "Cohere Embed now natively supports int8 and binary embeddings to reduce memory cost.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Cohere’s Command R Enterprise Model Coming to ai.nvidia.com",
+      "date": "2024-03-18",
+      "url": "https://cohere.com/blog/cohere-launch-nvidia",
+      "summary": "Cohere’s RAG-optimized Command R model, designed for businesses to get into large-scale production, joins the NVIDIA API catalog.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Introducing Tool Use With Command R: Seamlessly Automate Business Workflows",
+      "date": "2024-03-14",
+      "url": "https://cohere.com/blog/tool-use-with-command-r",
+      "summary": "Tool Use enables language models to interact with user-defined tools to automate highly sophisticated tasks.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Women Powering Machine Learning Operations",
+      "date": "2024-03-08",
+      "url": "https://cohere.com/blog/women-powering-machine-learning-operations",
+      "summary": "Meet some of Cohere's leading women in AI building solutions for enterprise and hear their stories of working in ML Ops.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Harnessing AI to Fight Infectious Diseases",
+      "date": "2024-03-01",
+      "url": "https://cohere.com/blog/fighting-infectious-disease-with-ai-a-chat-with-bluedot-ceo",
+      "summary": "Cohere talks with Bluedot CEO Dr. Kamran Khan about how AI transforms disease surveillance, enabling early detection and response.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Behind the Scenes of Enterprise AI: Powering AI Assistants",
+      "date": "2024-02-28",
+      "url": "https://cohere.com/blog/behind-the-scenes-of-enterprise-ai-powering-ai-assistants",
+      "summary": "Building AI assistants isn't just a technical challenge; it requires dedicated leadership and the collaboration of cross-functional teams.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Struggling to Pick the Right AI Model? Let's Break It Down.",
+      "date": "2024-02-28",
+      "url": "https://cohere.com/blog/struggling-to-pick-the-right-ai-model-lets-break-it-down",
+      "summary": "Picking the right AI model can vary from proof-of-concept to scaling. Customers must navigate the variety of choices and find the best-fit model.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "LLM Agents and Evaluation: An Interview With Graham Neubig",
+      "date": "2024-02-22",
+      "url": "https://cohere.com/blog/llm-agents-and-evaluation-an-interview-with-graham-neubig",
+      "summary": "Graham Neubig, Associate Professor at Carnegie Mellon University, speaks about LLM agents, evaluation, tool use, and the future of AI.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "C4AI Launches Aya, an LLM Covering More Than 100 Languages",
+      "date": "2024-02-13",
+      "url": "https://cohere.com/blog/aya",
+      "summary": "Explore Aya, an open-source multilingual LLM. Discover its impact on cross-cultural understanding and its potential to bridge language barriers.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Cohere Joins New U.S. AI Safety Institute Consortium",
+      "date": "2024-02-08",
+      "url": "https://cohere.com/blog/cohere-joins-us-ai-safety-consortium",
+      "summary": "Explore the commitment Cohere makes to AI safety and responsible innovation by joining the US AI Safety Consortium.",
+      "source": "Blog",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "How to Choose the Right Enterprise AI Model",
+      "date": "2024-02-08",
+      "url": "https://cohere.com/blog/how-to-choose-the-right-ai-model-for-your-enterprise",
+      "summary": "Choosing the right AI model is not always a straightforward process. Here’s a simple framework to identify the best-fit LLM solution for your enterprise.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Programming Foundation Models with DSPy and Multivector Semantic Search with ColBERT: An Interview With Omar Khattab",
+      "date": "2024-02-01",
+      "url": "https://cohere.com/blog/programming-foundation-models-with-dspy-multivector-semantic-search-with-colbert-omar-khattab",
+      "summary": "In this interview with Stanford's Omar Khattab, we discuss how to build large language model pipelines.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Cohere’s Enterprise AI Now Available on Oracle Cloud",
+      "date": "2024-01-23",
+      "url": "https://cohere.com/blog/generative-ai-service-ga",
+      "summary": "Cohere’s state-of-the-art Command and Embed models are now generally available through Oracle Cloud Infrastructure (OCI) Generative AI service.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Scaling Semantic Search Systems with Pinecone and Cohere",
+      "date": "2024-01-16",
+      "url": "https://cohere.com/blog/scaling-search-pinecone-cohere",
+      "summary": "Semantic search is critical for retrieval-augmented generation (RAG). We partner with Pinecone serverless to deliver a powerful solution.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Exploring the Unknown, Together: 2023 at Cohere For AI",
+      "date": "2023-12-20",
+      "url": "https://cohere.com/blog/c4ai-2023",
+      "summary": "Cohere is celebrating the impact and achievements of Cohere For AI in 2023, including fostering AI research and talent development.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Fine-Tuning for Chat: Enhancing AI-Powered Conversations",
+      "date": "2023-12-19",
+      "url": "https://cohere.com/blog/chat-fine-tuning",
+      "summary": "By fine-tuning LLMs, developers can customize a bot's behavior to enhance user satisfaction by making interactions more natural & contextually appropriate.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Emerging Trends in Generative AI Research: A Selection of Recent Papers",
+      "date": "2023-12-14",
+      "url": "https://cohere.com/blog/top-nlp-papers-october-2023",
+      "summary": "Stay at the forefront of NLP advances with Cohere For AI's recent community-curated research 🔍🧠",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Scaling Laws for AI",
+      "date": "2023-12-14",
+      "url": "https://cohere.com/blog/scaling-laws-of-ai",
+      "summary": "Neil Thompson, Director of MIT’s FutureTech Lab, discusses the growing pains of GenAI and how to avoid the innovation trap of specialization.",
+      "source": "Blog",
+      "topics": [
+        "预训练与数据",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Cohere Enables Enterprises to Connect Third-Party Datastores to Command",
+      "date": "2023-12-12",
+      "url": "https://cohere.com/blog/introducing-third-party-connectors-command",
+      "summary": "Cohere's build-your-own connectors allow companies to connect their datastores to an LLM and receive better-sourced and more verifiable answers.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The State of AI Security",
+      "date": "2023-12-11",
+      "url": "https://cohere.com/blog/the-state-of-ai-security",
+      "summary": "Explore the current state of AI security, including top LLM vulnerabilities like prompt injection, mitigation strategies, and real-world breach examples.",
+      "source": "Blog",
+      "topics": [
+        "对齐与安全",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Fine-Tuning for Classification: Unlocking Multilabel and Multilingual Use Cases",
+      "date": "2023-12-07",
+      "url": "https://cohere.com/blog/classification-fine-tuning",
+      "summary": "Cohere has updated its capability for fine-tuning classification models to give customers better performance & new options for multilingual classification.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Fine-tuning for Rerank: Elevating Relevance Across Complex Domains",
+      "date": "2023-12-04",
+      "url": "https://cohere.com/blog/rerank-fine-tuning",
+      "summary": "Cohere has added fine-tuning to its Rerank endpoint to improve search systems for complex domains.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "How to avoid the pitfalls of generative AI projects",
+      "date": "2023-12-01",
+      "url": "https://cohere.com/blog/how-to-avoid-the-pitfalls-of-generative-ai-projects",
+      "summary": "Working with large language models requires a different approach compared with traditional AI strategies of the past.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Cohere’s Embed and Command Light Models with Fine-tuning Now Available on Amazon Bedrock",
+      "date": "2023-11-30",
+      "url": "https://cohere.com/blog/embed-command-light-fine-tuning-on-amazon-bedrock",
+      "summary": "Explore Cohere's fine-tuning process for Amazon Bedrock, offering efficient and scalable AI model customization.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Future-Proof Your AI Strategy",
+      "date": "2023-11-30",
+      "url": "https://cohere.com/blog/future-proof-your-ai-strategy",
+      "summary": "Explore our latest newsletter on how to safely and securely deliver AI solutions for enterprise.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Cohere Launches Comprehensive Fine-Tuning Suite",
+      "date": "2023-11-21",
+      "url": "https://cohere.com/blog/fine-tuning-suite",
+      "summary": "Today, we launch a comprehensive suite of fine-tuning capabilities for enterprise.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Experience GenAI with Cohere Models on Oracle",
+      "date": "2023-10-19",
+      "url": "https://cohere.com/blog/oracle-genaiservice",
+      "summary": "Cohere's partnership enables Oracle customers to easily add generative AI capabilities to their applications and workflows in a secure environment.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "LLM University Launches Three New Modules",
+      "date": "2023-10-05",
+      "url": "https://cohere.com/blog/llm-university-new-modules",
+      "summary": "LLM University Launches Semantic Search, Prompt Engineering, and Deployment",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Cohere's Command Model Now Available on Amazon Bedrock",
+      "date": "2023-09-29",
+      "url": "https://cohere.com/blog/command-on-bedrock",
+      "summary": "Cohere's integration with Amazon Bedrock offers scalable and secure AI solutions to enterprise businesses.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introducing Chat with Retrieval-Augmented Generation (RAG)",
+      "date": "2023-09-28",
+      "url": "https://cohere.com/blog/chat-with-rag",
+      "summary": "Cohere's Chat API with RAG is now available in a public beta. The API is powered by Command, Cohere’s flagship generative large language model.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The Impact of Generative AI on Workforce Productivity",
+      "date": "2023-09-13",
+      "url": "https://cohere.com/blog/the-impact-of-generative-ai-on-workforce-productivity",
+      "summary": "This webinar with Stanford Professor Erik Brynjolfsson and MIT Principal Research Scientist Andrew McAfee discusses the impact of AI on productivity.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Efficient LLM Finetuning with T-Few",
+      "date": "2023-09-07",
+      "url": "https://cohere.com/blog/tfew-finetuning",
+      "summary": "We delve into the concept of T-Few finetuning, explore its benefits, and explain our implementation workflow.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Emerging Trends in Generative AI Research: Top Research Papers August 2023",
+      "date": "2023-09-06",
+      "url": "https://cohere.com/blog/top-nlp-papers-august-2023",
+      "summary": "Stay at the forefront of NLP advances with Cohere For AI's community-curated August 2023 research 🔍🧠",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Cohere at Collision 2023",
+      "date": "2023-08-11",
+      "url": "https://cohere.com/blog/cohere-joins-the-aws-booth-at-collision-2023",
+      "summary": "At Collision 2023 in Toronto, Cohere Cofounder & CEO Aidan Gomez sat down with author Stephen Marche to discuss the next 18 months of AI in the enterprise.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Programmatic Fine-Tuning",
+      "date": "2023-07-27",
+      "url": "https://cohere.com/blog/programmatic-custom-model",
+      "summary": "Cohere has announced programmatic fine-tuning with its Python SDK. Using the SDK, developers can unlock automation, version control, and reproducibility.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Cohere Brings its Enterprise AI Offering to Amazon Bedrock",
+      "date": "2023-07-26",
+      "url": "https://cohere.com/blog/amazon-bedrock",
+      "summary": "The expansion of Cohere's collaboration with AWS extends the availability of its foundational AI models to Amazon Bedrock.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introducing Coral, the Knowledge Assistant for Enterprises",
+      "date": "2023-07-25",
+      "url": "https://cohere.com/blog/introducing-coral",
+      "summary": "Introducing Coral, an enterprise chatbot and virtual assistant that can converse with users to help them complete their business tasks.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How to Create Custom Command Models",
+      "date": "2023-06-29",
+      "url": "https://cohere.com/blog/custom-command-models",
+      "summary": "Cohere's new finetuning feature lets you create the most natural and expressive models possible, tailored to your own datasets and use cases.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "LLM University Teaches You How to Deploy Large Language Models",
+      "date": "2023-06-28",
+      "url": "https://cohere.com/blog/llm-university-deployment",
+      "summary": "Whether you're deploying an LLM as a user interface, an endpoint, or an extension, Cohere can show you how to deploy your LLM to your favorite platforms.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Oracle to Deliver Powerful and Secure Generative AI Services for Business",
+      "date": "2023-06-13",
+      "url": "https://cohere.com/blog/oracle-to-deliver-powerful-and-secure-generative-ai-services-for-business",
+      "summary": "Oracle's partnership with Cohere will enable their customers to easily embed generative AI into their business processes.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Cohere For AI Turns One: A Year of Pioneering Machine Learning Research",
+      "date": "2023-06-12",
+      "url": "https://cohere.com/blog/cohere-for-ai-first-anniversary",
+      "summary": "Cohere's research lab, C4AI, launched 15 open science initiatives and supported the publication of more than 25 papers in its first year.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How Generative AI and LLMs Unlock Greater Workforce Productivity",
+      "date": "2023-06-12",
+      "url": "https://cohere.com/blog/unlocking-productivity-with-generative-ai",
+      "summary": "Discover strategies to boost productivity using generative AI, revolutionizing workflow and efficiency.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introducing Aya: An Open Science Initiative to Accelerate Multilingual AI Progress",
+      "date": "2023-06-05",
+      "url": "https://cohere.com/blog/aya-multilingual",
+      "summary": "Aya is an open science project that aims to build a state of the art multilingual generative language model featuring both common and endangered languages.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introducing LLM University — Your Go-To Learning Resource for NLP🎓",
+      "date": "2023-05-16",
+      "url": "https://cohere.com/blog/llm-university",
+      "summary": "Enroll in Cohere's online course, the LLM University, to learn about the fundamentals of large language models.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Emerging Trends in NLP Research: Top NLP Papers April 2023📚",
+      "date": "2023-05-09",
+      "url": "https://cohere.com/blog/top-nlp-papers-april-2023",
+      "summary": "Discover the top NLP research papers of April 2023, shaping the future of language understanding.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The Embedding Archives: Multilingual Wiki Embeddings",
+      "date": "2023-04-20",
+      "url": "https://cohere.com/blog/embedding-archives-wikipedia",
+      "summary": "Cohere's massive archive of embedding vectors from Wikipedia can be freely downloaded and used to power applications.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Unlocking the Power of Cross-Lingual Classification in NLP",
+      "date": "2023-04-14",
+      "url": "https://cohere.com/blog/cross-lingual-classification",
+      "summary": "Discover how Cohere's model classifies text in multiple languages, enhancing cross-lingual information retrieval.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Unlocking New Possibilities: March 2023's Top NLP Papers",
+      "date": "2023-04-05",
+      "url": "https://cohere.com/blog/unlocking-new-possibilities-march-2023s-top-nlp-papers",
+      "summary": "Explore the latest NLP research, unlocking new possibilities in language understanding and generation.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "ML Explainability and Language Model UI — Talking Language AI #5",
+      "date": "2023-03-31",
+      "url": "https://cohere.com/blog/ml-explainability-and-language-model-ui-talking-language-ai-5",
+      "summary": "Hima Lakkaraju, an Assistant Professor at Harvard University, discusses ML explainability and language model UI.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Fueling Generative Content with Keyword Research",
+      "date": "2023-03-30",
+      "url": "https://cohere.com/blog/generative-content-keyword-research",
+      "summary": "In this Python walkthrough, we’ll build a content idea generator that is backed by keyword research.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Like Language, Cohere’s Brand Has Evolved — Introducing Our New Look",
+      "date": "2023-03-29",
+      "url": "https://cohere.com/blog/reimagined-brand",
+      "summary": "Discover Cohere's new brand identity, which reflects its vision and its commitment to AI innovation.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Turbocharge Semantic Search With AI in 5 Easy Steps",
+      "date": "2023-03-24",
+      "url": "https://cohere.com/blog/turbocharge-semantic-search-with-ai",
+      "summary": "Discover how AI enhances semantic search, improving information retrieval and user experience.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Lights, Camera, Action: Building a Multilingual Movie Recommender! 🪄",
+      "date": "2023-03-16",
+      "url": "https://cohere.com/blog/building-a-multilingual-movie-recommender",
+      "summary": "Cohere's Machine Learning Engineer, Amr Kayid, shows how to build your own movie recommendation app with multilingual searches.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "AI Is Eating the World",
+      "date": "2023-03-09",
+      "url": "https://cohere.com/blog/ai-is-eating-the-world",
+      "summary": "Learn about the AI tech stack, what it means for businesses, and how generative AI might shape our future.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The Best of NLP: February 2023's Top NLP Papers",
+      "date": "2023-03-01",
+      "url": "https://cohere.com/blog/best-of-natural-language-processing-february-2023-top-nlp-papers",
+      "summary": "These 10 research papers from February 2023 were highlighted as must-read by C4AI’s research community.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introducing Cohere Summarize Beta: A New Endpoint for Text Summarization",
+      "date": "2023-02-22",
+      "url": "https://cohere.com/blog/summarize-beta",
+      "summary": "Cohere's text summarization endpoint, Summarize Beta, uses generative AI and offers concise and accurate text summaries.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Sentence Transformers and Embedding Evaluation - Talking Language AI Ep#3",
+      "date": "2023-02-02",
+      "url": "https://cohere.com/blog/sentence-transformers-embedding-evaluation",
+      "summary": "Discover how Cohere's model evaluates sentence embeddings, enhancing text similarity and search capabilities.",
+      "source": "Blog",
+      "topics": [
+        "评测",
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Top Natural Language Processing (NLP) Papers of January 2023",
+      "date": "2023-02-01",
+      "url": "https://cohere.com/blog/top-natural-language-processing-nlp-papers-of-january-2023",
+      "summary": "Cohere highlights the top NLP research papers of January 2023, which will contribute to the future of language understanding.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How Cohere Works with Google’s Vertex Machine Engine to Power Embeddings",
+      "date": "2023-01-26",
+      "url": "https://cohere.com/blog/vertex-ai",
+      "summary": "Discover how Vertex AI streamlines AI model development and deployment, offering a comprehensive platform for machine learning.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Cohere brings language AI to Amazon SageMaker",
+      "date": "2023-01-25",
+      "url": "https://cohere.com/blog/sagemaker",
+      "summary": "Cohere’s state-of-the-art language AI is now available through Amazon SageMaker. All developers using SageMaker will have access to this powerful tool.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "HyperWrite Powers Its Generative AI Service with Cohere",
+      "date": "2023-01-24",
+      "url": "https://cohere.com/blog/hyperwrite-powers-generative-ai-with-cohere",
+      "summary": "Explore Cohere's partnership with Hyperwrite, leveraging Generative AI for content creation and productivity.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Tools to Improve Training Data - Talking Language AI Ep#2",
+      "date": "2023-01-23",
+      "url": "https://cohere.com/blog/tools-to-improve-training-data",
+      "summary": "Vincent Warmerdam, a machine learning engineer at Explosion, the company behind spaCY and Prodigy, discusses NLP tools for the scikit-learn ecosystem,",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "预训练与数据"
+      ]
+    },
+    {
+      "title": "Nils Reimers on the Future of Semantic Search",
+      "date": "2023-01-11",
+      "url": "https://cohere.com/blog/future-of-semantic-search-nils-reimers",
+      "summary": "Learn what is semantic search and its future in the enterprise from NLP expert, Nils Reimers, Director of Machine Learning at Cohere",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Best Natural Language Processing (NLP) Papers of 2022",
+      "date": "2023-01-09",
+      "url": "https://cohere.com/blog/best-nlp-research-papers-2022",
+      "summary": "Discover the top NLP research papers of 2022. Research shapes the field of AI and machine learning.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Exploring the Unknown, Together: 2022 at Cohere For AI",
+      "date": "2022-12-15",
+      "url": "https://cohere.com/blog/c4ai-2022",
+      "summary": "Cohere celebrates the impact and achievements of Cohere For AI in 2022, including growing the community and publishing fundamental ML research.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Topic Modeling with BERTopic - Talking Language AI Ep#1",
+      "date": "2022-11-01",
+      "url": "https://cohere.com/blog/topic-modeling-with-bertopic",
+      "summary": "Discover how BERTopic enhances topic modeling, improving text analysis and insights.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Extract Entities from Invoices Using Large Language Models",
+      "date": "2022-10-27",
+      "url": "https://cohere.com/blog/extract-entities-from-invoices-using-large-language-models",
+      "summary": "Get started extracting entities from invoices using large language models with this hands-on demo using JavaScript and Cohere.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Augmenting Personal Knowledge Management",
+      "date": "2022-09-23",
+      "url": "https://cohere.com/blog/augmenting-pkm",
+      "summary": "We’ll explore how developers can build the next generation of digital note-taking tools, powered by language AI.",
+      "source": "Blog",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "How To Add NLP And Language AI To Your Next.js App",
+      "date": "2022-09-21",
+      "url": "https://cohere.com/blog/add-nlp-language-ai-to-next-js-app",
+      "summary": "By combining Next.js with Cohere, you can rapidly build AI apps that perform a variety of NLP and Language tasks. In this demo, we show you how.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Building a Search-Based Discord Bot with Language Models",
+      "date": "2022-09-15",
+      "url": "https://cohere.com/blog/building-a-search-based-discord-bot-with-language-models",
+      "summary": "Learn how to create an intelligent Discord bot using language models, enhancing server moderation and user experience.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Why You Should Use Pre-Trained Models Versus Building Your Own",
+      "date": "2022-08-30",
+      "url": "https://cohere.com/blog/pre-trained-vs-in-house-nlp-models",
+      "summary": "Adding language AI to your product? Let's explore whether it makes more sense to build it in-house or use a pre-trained LLM.",
+      "source": "Blog",
+      "topics": [
+        "预训练与数据",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Cohere Now Available on Google Cloud Marketplace",
+      "date": "2022-08-29",
+      "url": "https://cohere.com/blog/cohere-is-available-on-the-google-cloud-marketplace",
+      "summary": "Cohere's partnership with Google gives developers and businesses who are building applications on Google Cloud easy access to NLP-driven generative AI.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Cohere Is Now Available on AWS Marketplace",
+      "date": "2022-08-22",
+      "url": "https://cohere.com/blog/cohere-is-now-available-on-aws-marketplace",
+      "summary": "Learn more about Cohere's integration with AWS Marketplace, offering AI solutions for enterprise AWS users.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "What’s Trending in AI — Topic Modeling of AI Papers in 2022",
+      "date": "2022-08-18",
+      "url": "https://cohere.com/blog/topic-modeling-trending-ai-papers",
+      "summary": "Topic modeling is a great way to find clusters and trends in large volumes of text data. In this demo, we apply it to AI Papers and uncover 5 broad trends.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "What Makes a Good Classification Example?",
+      "date": "2022-08-16",
+      "url": "https://cohere.com/blog/good-classification-examples",
+      "summary": "With Large Language Models, we only need a few examples to train a Classifier. What makes a good example? Find out here.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Hello, World! Meet Language AI: Part 2",
+      "date": "2022-08-09",
+      "url": "https://cohere.com/blog/hello-world-p2",
+      "summary": "Learn more about the potential of AI with an explanation of classifying and analyzing text.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Hello, World! Meet Language AI: Part 1",
+      "date": "2022-08-03",
+      "url": "https://cohere.com/blog/hello-world-p1",
+      "summary": "Delve into AI's potential with a hands-on tour of what’s possible. This article is written for developers with little or no background in AI.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "LLM Parameters Demystified: Getting The Best Outputs from Language AI",
+      "date": "2022-07-26",
+      "url": "https://cohere.com/blog/llm-parameters-best-outputs-language-ai",
+      "summary": "When using Language AI to generate content, there are many options to control the outputs. Let's take a look at them in this post.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Running Large Language Models in Production: A look at The Inference Framework (TIF)",
+      "date": "2022-07-22",
+      "url": "https://cohere.com/blog/running-large-language-models-in-production-a-look-at-the-inference-framework-tif",
+      "summary": "Dive into Cohere's Inference Framework TIF, enabling efficient and reliable deployment of LLMs in production.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Large Language Models and Where to Use Them: Part 2",
+      "date": "2022-07-13",
+      "url": "https://cohere.com/blog/llm-use-cases-p2",
+      "summary": "Discover advanced applications of LLMs for enterprises including search, cluster, and classify.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Large Language Models and Where to Use Them: Part 1",
+      "date": "2022-07-07",
+      "url": "https://cohere.com/blog/llm-use-cases",
+      "summary": "Explore some of the most common use cases of LLMs, including enterprise search, data classification, summarization, and data generation.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How To Train Your Pet LLM: Prompt Engineering",
+      "date": "2022-06-30",
+      "url": "https://cohere.com/blog/how-to-train-your-pet-llm-prompt-engineering",
+      "summary": "Prompts are the best way to influence the output of a Language Model. Read how to build the perfect prompt and mistakes to watch out for.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Article Recommender with Text Embedding, Classification, and Extraction",
+      "date": "2022-06-21",
+      "url": "https://cohere.com/blog/article-recommender",
+      "summary": "A simple demonstration of how we can stack multiple NLP models together to get an output as close as possible to our desired outcome.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Introducing: Cohere For AI",
+      "date": "2022-06-14",
+      "url": "https://cohere.com/blog/introducing-cohere-for-ai",
+      "summary": "Meet Cohere For AI, a non-profit research lab and community dedicated to contributing fundamental research in machine learning.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Why You Need a Large Language Model for Intent Recognition",
+      "date": "2022-06-14",
+      "url": "https://cohere.com/blog/llms-for-intent-recognition",
+      "summary": "Identifying customer intent and routing to the right place is key to a positive support experience. In this post, we show how it's done with LLMs",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How We Built an AI-Powered Magic the Gathering Card Generator",
+      "date": "2022-06-13",
+      "url": "https://cohere.com/blog/urzas-ai",
+      "summary": "Cohere's platform was used to create an AI that would generate playable Magic The Gathering cards based only on a given name of each card.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Classification Metrics Explained: Accuracy, Precision, Recall & F1 Score",
+      "date": "2022-06-07",
+      "url": "https://cohere.com/blog/classification-eval-metrics",
+      "summary": "How do you evaluate the performance of a Classifier? These are the four most commonly used classification evaluation metrics.",
+      "source": "Blog",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "Best Practices for Deploying Language Models",
+      "date": "2022-06-02",
+      "url": "https://cohere.com/blog/best-practices-for-deploying-language-models",
+      "summary": "Cohere recommends several key principles to help providers of large language models (LLMs) mitigate the risks of the models and avoid harm.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Content Moderation with the Classify API",
+      "date": "2022-05-31",
+      "url": "https://cohere.com/blog/content-moderation-classify",
+      "summary": "Read how Natural Language Processing (NLP) is now emerging as the solution for challenges like content moderation at scale.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Announcing Cohere London",
+      "date": "2022-05-11",
+      "url": "https://cohere.com/blog/may-hiring-london-office",
+      "summary": "Enterprise AI company Cohere opens an office in London to serve as a hub where the team can connect with its many partners in the UK and Europe.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Use NLP to tackle online toxicity with content moderation",
+      "date": "2022-05-10",
+      "url": "https://cohere.com/blog/cohere-for-content-moderation",
+      "summary": "LLMs help businesses to create safer online communities by building robust content moderation solutions.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Build a smart Slack bot with language models",
+      "date": "2022-04-22",
+      "url": "https://cohere.com/blog/build-a-smart-slack-bot-with-language-models",
+      "summary": "Learn how to create an intelligent Slack bot using language models, enhancing team collaboration and productivity.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Tackling Toxicity: Leveraging NLP for Content Moderation",
+      "date": "2022-01-06",
+      "url": "https://cohere.com/blog/toxic-language-use-case",
+      "summary": "Cohere's NLP-powered content moderation solution helps online platforms identify and tackle toxic language effectively.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Turbocharge Your Chatbot with Intent Recognition",
+      "date": "2022-01-06",
+      "url": "https://cohere.com/blog/intent-recognition-use-case",
+      "summary": "Learn how to boost your chatbot's capabilities with Cohere's intent recognition and text generation.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The Cohere Platform is now publicly available",
+      "date": "2021-11-15",
+      "url": "https://cohere.com/blog/the-cohere-platform-is-now-publicly-available-2",
+      "summary": "Cohere, an enterprise AI company based in Toronto, announces the second phase of its public release, featuring AI tools for developers.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    }
+  ]
+}

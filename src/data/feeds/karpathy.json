@@ -1,0 +1,244 @@
+{
+  "id": "karpathy",
+  "fetchedAt": "2026-12-10",
+  "posts": [
+    {
+      "title": "Sequoia Ascent 2026 summary",
+      "date": "2026-04-30",
+      "url": "https://karpathy.bearblog.dev/sequoia-ascent-2026/",
+      "summary": "As an experiment, I fed an LLM all of my recent blog posts and tweets, then I had it read this video's transcript and produce 1) a summary and 2) a cleaned up transcript (correcting all transcription mistakes, getting rid of fill words, etc). I am posting both of these below. These can be useful for both people who may…",
+      "source": "Bear Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "microgpt",
+      "date": "2026-02-12",
+      "url": "https://karpathy.github.io/2026/02/12/microgpt/",
+      "summary": "This is a brief guide to my new art project microgpt , a single file of 200 lines of pure Python with no dependencies that trains and inferences a GPT. This file contains the full algorithmic content of what is needed: dataset of documents, tokenizer, autograd engine, a GPT-2-like neural network architecture, the Adam…",
+      "source": "karpathy.github.io",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "2025 LLM Year in Review",
+      "date": "2025-12-19",
+      "url": "https://karpathy.bearblog.dev/year-in-review-2025/",
+      "summary": "2025 has been a strong and eventful year of progress in LLMs. The following is a list of personally notable and mildly surprising \"paradigm changes\" - things that altered the landscape and stood out to me conceptually.",
+      "source": "Bear Blog",
+      "topics": [
+        "对齐与安全",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Auto-grading decade-old Hacker News discussions with hindsight",
+      "date": "2025-12-10",
+      "url": "https://karpathy.bearblog.dev/auto-grade-hn/",
+      "summary": "Yesterday I stumbled on this HN thread Show HN: Gemini Pro 3 hallucinates the HN front page 10 years from now , where Gemini 3 was hallucinating the frontpage of 10 years from now. One of the comments struck me a bit more though - Bjartr linked to the HN frontpage from exactly 10 years ago , i.e. December 2015. I was…",
+      "source": "Bear Blog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "The space of minds",
+      "date": "2025-11-29",
+      "url": "https://karpathy.bearblog.dev/the-space-of-minds/",
+      "summary": "The space of intelligences is large and animal intelligence (the only kind we've ever known) is only a single point (or a little cloud), arising from a very specific kind of optimization that is fundamentally distinct from that of our technology.",
+      "source": "Bear Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Verifiability",
+      "date": "2025-11-17",
+      "url": "https://karpathy.bearblog.dev/verifiability/",
+      "summary": "AI has been compared to various historical precedents: electricity, industrial revolution, etc., I think the strongest analogy is that of AI as a new computing paradigm because both are fundamentally about the automation of digital information processing.",
+      "source": "Bear Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Animals vs Ghosts",
+      "date": "2025-10-01",
+      "url": "https://karpathy.bearblog.dev/animals-vs-ghosts/",
+      "summary": "Finally had a chance to listen through this Dwarkesh pod with Sutton , which was interesting and amusing.",
+      "source": "Bear Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Vibe coding MenuGen",
+      "date": "2025-04-27",
+      "url": "https://karpathy.bearblog.dev/vibe-coding-menugen/",
+      "summary": "Very often, I sit down at a restaurant, look through their menu, and feel... kind of stuck. What is Pâté again? What is a Tagine? Cavatappi... that's a pasta right? Sweetbread sounds delicious (I have a huge sweet tooth). It can get really out of hand sometimes. \"Confit tubers folded with matured curd and finished with…",
+      "source": "Bear Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Power to the people: How LLMs flip the script on technology diffusion",
+      "date": "2025-04-07",
+      "url": "https://karpathy.bearblog.dev/power-to-the-people/",
+      "summary": "Transformative technologies usually follow a top-down diffusion path: originating in government or military contexts, passing through corporations, and eventually reaching individuals - think electricity, cryptography, computers, flight, the internet, or GPS. This progression feels intuitive, new and powerful…",
+      "source": "Bear Blog",
+      "topics": [
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Deep Neural Nets: 33 years ago and 33 years from now",
+      "date": "2022-03-14",
+      "url": "https://karpathy.github.io/2022/03/14/lecun1989/",
+      "summary": "The Yann LeCun et al. (1989) paper Backpropagation Applied to Handwritten Zip Code Recognition is I believe of some historical significance because it is, to my knowledge, the earliest real-world application of a neural net trained end-to-end with backpropagation. Except for the tiny dataset (7291 16x16 grayscale…",
+      "source": "karpathy.github.io",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Short Story on AI: Forward Pass",
+      "date": "2021-03-27",
+      "url": "https://karpathy.github.io/2021/03/27/forward-pass/",
+      "summary": "The inspiration for this short story came to me while reading Kevin Lacker’s Giving GPT-3 a Turing Test . It is probably worth it (though not required) to skim this post to get a bit of a background on some of this story.",
+      "source": "karpathy.github.io",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "A Recipe for Training Neural Networks",
+      "date": "2019-04-25",
+      "url": "https://karpathy.github.io/2019/04/25/recipe/",
+      "summary": "Some few weeks ago I posted a tweet on “the most common neural net mistakes”, listing a few common gotchas related to training neural nets. The tweet got quite a bit more engagement than I anticipated (including a webinar :)). Clearly, a lot of people have personally encountered the large gap between “here is how a…",
+      "source": "karpathy.github.io",
+      "topics": [
+        "对齐与安全",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Deep Reinforcement Learning: Pong from Pixels",
+      "date": "2016-05-31",
+      "url": "https://karpathy.github.io/2016/05/31/rl/",
+      "summary": "This is a long overdue blog post on Reinforcement Learning (RL). RL is hot! You may have noticed that computers can now automatically learn to play ATARI games (from raw game pixels!), they are beating world champions at Go , simulated quadrupeds are learning to run and leap , and robots are learning how to perform…",
+      "source": "karpathy.github.io",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Short Story on AI: A Cognitive Discontinuity.",
+      "date": "2015-11-14",
+      "url": "https://karpathy.github.io/2015/11/14/ai/",
+      "summary": "The idea of writing a collection of short stories has been on my mind for a while. This post is my first ever half-serious attempt at a story, and what better way to kick things off than with a story on AI and what that might look like if you extrapolate our current technology and make the (sensible) assumption that we…",
+      "source": "karpathy.github.io",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "What a Deep Neural Network thinks about your #selfie",
+      "date": "2015-10-25",
+      "url": "https://karpathy.github.io/2015/10/25/selfie/",
+      "summary": "Convolutional Neural Networks are great: they recognize things, places and people in your personal photos, signs, people and lights in self-driving cars, crops, forests and traffic in aerial imagery, various anomalies in medical images and all kinds of other useful things. But once in a while these powerful visual…",
+      "source": "karpathy.github.io",
+      "topics": [
+        "对齐与安全",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The Unreasonable Effectiveness of Recurrent Neural Networks",
+      "date": "2015-05-21",
+      "url": "https://karpathy.github.io/2015/05/21/rnn-effectiveness/",
+      "summary": "There’s something magical about Recurrent Neural Networks (RNNs). I still remember when I trained my first recurrent network for Image Captioning . Within a few dozen minutes of training my first baby model (with rather arbitrarily-chosen hyperparameters) started to generate very nice looking descriptions of images…",
+      "source": "karpathy.github.io",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Breaking Linear Classifiers on ImageNet",
+      "date": "2015-03-30",
+      "url": "https://karpathy.github.io/2015/03/30/breaking-convnets/",
+      "summary": "You’ve probably heard that Convolutional Networks work very well in practice and across a wide range of visual recognition problems. You may have also read articles and papers that claim to reach a near “human-level performance” . There are all kinds of caveats to that (e.g. see my G+ post on Human Accuracy is not a…",
+      "source": "karpathy.github.io",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "What I learned from competing against a ConvNet on ImageNet",
+      "date": "2014-09-02",
+      "url": "https://karpathy.github.io/2014/09/02/what-i-learned-from-competing-against-a-convnet-on-imagenet/",
+      "summary": "The results of the 2014 ImageNet Large Scale Visual Recognition Challenge (ILSVRC) were published a few days ago. The New York Times wrote about it too. ILSVRC is one of the largest challenges in Computer Vision and every year teams compete to claim the state-of-the-art performance on the dataset. The challenge is…",
+      "source": "karpathy.github.io",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Feature Learning Escapades",
+      "date": "2014-07-03",
+      "url": "https://karpathy.github.io/2014/07/03/feature-learning-escapades/",
+      "summary": "My summer internship work at Google has turned into a CVPR 2014 Oral titled “Large-scale Video Classification with Convolutional Neural Networks” (project page) . Politically correct, professional, and carefully crafted scientific exposition in the paper and during my oral presentation at CVPR last week is one thing,…",
+      "source": "karpathy.github.io",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Visualizing Top Tweeps with t-SNE, in Javascript",
+      "date": "2014-07-02",
+      "url": "https://karpathy.github.io/2014/07/02/visualizing-top-tweeps-with-t-sne-in-Javascript/",
+      "summary": "I was recently looking into various ways of embedding unlabeled, high-dimensional data in 2 dimensions for visualization. A wide variety of methods have been proposed for this task. This Review paper from 2009 contains nice references to many of them (PCA, Kernel PCA, Isomap, LLE, Autoencoders, etc.). If you have…",
+      "source": "karpathy.github.io",
+      "topics": [
+        "可解释性",
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Interview with Data Science Weekly on Neural Nets and ConvNetJS",
+      "date": "2014-04-26",
+      "url": "https://karpathy.github.io/2014/04/26/datascience-weekly-interview/",
+      "summary": "I thought I should link this: I’ve given an interview ~two months ago about ConvNetJS, some of my background and a few perspectives on neural net trends and where the field seems to be going, at least in academia. Find it here:",
+      "source": "karpathy.github.io",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The state of Computer Vision and AI: we are really, really far away.",
+      "date": "2012-10-22",
+      "url": "https://karpathy.github.io/2012/10/22/state-of-computer-vision/",
+      "summary": "But for me it is also one of those examples that make me sad about the outlook for AI and for Computer Vision. What would it take for a computer to understand this image as you or I do? I challenge you to think explicitly of all the pieces of knowledge that have to fall in place for it to make sense. Here is my short…",
+      "source": "karpathy.github.io",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Lessons learned from manually classifying CIFAR-10",
+      "date": "2011-04-27",
+      "url": "https://karpathy.github.io/2011/04/27/manually-classifying-cifar10/",
+      "summary": "Statistics . CIFAR-10 consists of 50,000 training images, all of them in 1 of 10 categories (displayed left). The test set consists of 10,000 novel images from the same categories, and the task is to classify each to its category. The state of the art is currently at about 80% classification accuracy (4000 centroids),…",
+      "source": "karpathy.github.io",
+      "topics": [
+        "大模型研究"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1233 @@
+{
+  "id": "ai2",
+  "fetchedAt": "2026-12-10",
+  "posts": [
+    {
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "date": "2026-12-02",
+      "url": "https://allenai.org/blog/molmoweb2",
+      "summary": "MolmoWeb 2 is a family of open visual web agents trained with reinforcement learning to handle complex browsing tasks, with model weights, training data, and code for developers to build on.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "预训练与数据",
+        "模型发布",
+        "AI Infra",
+        "Agentic RL"
+      ]
+    },
+    {
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "date": "2026-12-01",
+      "url": "https://allenai.org/blog/dr-tulu2",
+      "summary": "DR Tulu 2 is a fully open 4B-parameter deep research agent trained entirely in simulated search environments built with DR-Anything, a new framework for automatically generating search tasks and environments that researchers fully own.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "date": "2026-11-30",
+      "url": "https://allenai.org/blog/olmicro",
+      "summary": "Olmicro is a suite of five fully open base language models, from 275 million to 2.7 billion parameters, released with intermediate checkpoints, training code, and evaluations so researchers can study how language models learn on modest compute.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "评测",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "One week, four new tools to help researchers study and build AI",
+      "date": "2026-11-30",
+      "url": "https://allenai.org/blog/beyond-the-model",
+      "summary": "Beyond the Model is a series of releases spanning model training, scientific and web research agents, and multimodal AI, making the entire stack behind AI available to the research community.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Where scientists draw the line on AI agents",
+      "date": "2026-11-25",
+      "url": "https://allenai.org/blog/where-scientists-draw-the-line-on-ai-agents",
+      "summary": "Interviews with 17 scientists reveal what they want to verify, safeguard, and keep under human control when using AI agents in research.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "RoboTrack: Point tracking for real-world robotic manipulation",
+      "date": "2026-11-23",
+      "url": "https://allenai.org/blog/robotrack",
+      "summary": "RoboTrack introduces a new benchmark, synthetic training dataset, and two models that improve how robots track objects during real-world manipulation tasks.",
+      "source": "Blog",
+      "topics": [
+        "预训练与数据",
+        "评测"
+      ]
+    },
+    {
+      "title": "XYBench: Helping with the problem behind the question",
+      "date": "2026-11-13",
+      "url": "https://allenai.org/blog/xybench",
+      "summary": "XYBench is an 8,115-question benchmark testing whether LLMs spot misconceptions in user requests and redirect toward the user’s underlying goal.",
+      "source": "Blog",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "ToyBlocks: A controlled world for robot learning and evaluation",
+      "date": "2026-11-06",
+      "url": "https://allenai.org/blog/toyblocks",
+      "summary": "ToyBlocks is an open simulation framework for studying robot learning through automated task generation, training demonstrations, and evaluation in a controlled tabletop world.",
+      "source": "Blog",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "StateBench: Testing how language models track state changes over long documents",
+      "date": "2026-11-03",
+      "url": "https://allenai.org/blog/statebench",
+      "summary": "StateBench tests how language models track changing information across long documents at four difficulty levels, revealing where models struggle and how targeted training helps recurrent and hybrid architectures handle longer sequences.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How Olmo 3 earned the highest ethical rating from Nextcloud",
+      "date": "2026-11-02",
+      "url": "https://allenai.org/blog/nextcloud",
+      "summary": "Nextcloud chose Olmo 3 for fully open, self-hosted AI, earning its highest Ethical AI rating while making local AI practical on consumer hardware.",
+      "source": "Blog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Can we trust LLMs to judge whether a research idea is novel?",
+      "date": "2026-10-27",
+      "url": "https://allenai.org/blog/novelty-bench",
+      "summary": "Old Ideas, Novel Problems tests how reliably LLMs judge the novelty of research ideas, finding that small changes to the evaluation setup can produce very different verdicts.",
+      "source": "Blog",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "A crop-mapping benchmark for the tropics",
+      "date": "2026-10-22",
+      "url": "https://allenai.org/blog/planteur",
+      "summary": "PLANTEUR extends the PASTIS crop-mapping benchmark to six tropical regions to help evaluate geospatial models across more diverse agricultural systems.",
+      "source": "Blog",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "OlmoEarth v1.3: State-of-the-art embeddings for the whole planet",
+      "date": "2026-10-22",
+      "url": "https://allenai.org/blog/olmoearth-v1-3",
+      "summary": "OlmoEarth v1.3 brings state-of-the-art satellite embeddings, precomputed global data, and a browser-based Embeddings Explorer for mapping and analyzing the planet.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "FairStress: A deeper evaluation of fairness in LLM decision-making",
+      "date": "2026-10-20",
+      "url": "https://allenai.org/blog/fairstress",
+      "summary": "FairStress is a new benchmark that reveals demographic differences in how LLMs defend and explain their decisions, even when their final choices appear fair.",
+      "source": "Blog",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How Molmo 2’s open release helped an MIT researcher rethink fish tracking",
+      "date": "2026-10-13",
+      "url": "https://allenai.org/blog/molmo2fish",
+      "summary": "Molmo 2’s open release helped MIT researcher Kai Van Brunt develop Molmo2Fish, an experimental model that tracks salmon in sonar footage and corrects some tracking errors using everyday language.",
+      "source": "Blog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Ai2 at COLM 2026: Open research, from models to agents for science",
+      "date": "2026-10-09",
+      "url": "https://allenai.org/blog/colm-2026-recap",
+      "summary": "Ai2 joined COLM 2026 to share advances in open language models, training infrastructure, and AI for science, including Olmo Hybrid, Asta, and Bolmo, while connecting with the broader research community.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Impactful scheduling for GPU clusters",
+      "date": "2026-10-09",
+      "url": "https://allenai.org/blog/impactful-scheduling",
+      "summary": "We explain how Ai2’s new GPU scheduler uses time budgets, fair-share allocation, and time-slicing to prioritize high-impact research, shorten queue waits, and keep GPUs busy.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Now in Nature: Retrofitting language models to operate over bytes",
+      "date": "2026-10-07",
+      "url": "https://allenai.org/blog/bolmo-nature",
+      "summary": "The technique behind Bolmo, Ai2’s fully open byte-level language models, is now published in Nature, with new checkpoints showing the approach generalizes beyond Olmo to other model families.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Open-sourcing AstaBrief, the fast report-generation model in Asta",
+      "date": "2026-10-02",
+      "url": "https://allenai.org/blog/astabrief",
+      "summary": "We’re releasing AstaBrief, an 8B open-weights model for generating cited scientific reports, available in Asta’s Fast mode or to download and run on your own infrastructure.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introducing Olmo-core 3: Open, scalable training infrastructure for large MoEs",
+      "date": "2026-10-01",
+      "url": "https://allenai.org/blog/olmocore3",
+      "summary": "Olmo-core 3 introduces a redesigned, fully open training stack for efficiently scaling mixture-of-experts models into the trillion-parameter range.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "What a crowdsourced game revealed about steering Olmo 3",
+      "date": "2026-09-17",
+      "url": "https://allenai.org/blog/olmo-arena",
+      "summary": "A crowdsourced game built on Olmo 3 showed how people can exploit unexpected model behaviors to stress-test prosocial AI evaluations—and how open access to a model’s internals can help researchers understand why those tests break.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "对齐与安全",
+        "可解释性",
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Teaching future scientists to interrogate AI tools for scientific discovery",
+      "date": "2026-09-14",
+      "url": "https://allenai.org/blog/autodiscovery-student-challenge",
+      "summary": "University of Washington students put Ai2’s AutoDiscovery to the test, showing how AI can surface promising scientific leads while making human judgment, domain expertise, and rigorous validation more important than ever.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "BenchMIRT: What are LLM benchmarks actually measuring?",
+      "date": "2026-09-01",
+      "url": "https://allenai.org/blog/benchmirt",
+      "summary": "BenchMIRT is a new method for auditing LLM benchmarks question by question, revealing which capabilities they actually measure and helping researchers build smaller, more focused, and easier-to-interpret evaluations.",
+      "source": "Blog",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How researchers adapted Dolma for better Thai language models",
+      "date": "2026-08-26",
+      "url": "https://allenai.org/blog/thai-llm-dolma",
+      "summary": "Thai researchers adapted Ai2’s open Dolma toolkit to build Mangosteen, a 47-billion-token Thai corpus that filters low-quality web data while maintaining or improving model performance and strengthening Thai cultural knowledge.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "When a model reads a drug's class from its name—not its knowledge",
+      "date": "2026-08-18",
+      "url": "https://allenai.org/blog/olmo-drug-morphology",
+      "summary": "Researchers used Olmo 3 and its open training data to show that models can infer a drug’s class from its name instead of knowing the specific medication, and traced that shortcut to how often drugs appeared in training.",
+      "source": "Blog",
+      "topics": [
+        "预训练与数据",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "TutorMoments: Do AI tutors know when to help and when to hold back?",
+      "date": "2026-08-07",
+      "url": "https://allenai.org/blog/tutormoments",
+      "summary": "TutorMoments is an open, replay-based evaluation framework that tests whether AI tutors can recognize when to support a student and when to hold back and encourage deeper reasoning.",
+      "source": "Blog",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "The OlmoEarth Platform: Geospatial inference at planetary scale",
+      "date": "2026-07-28",
+      "url": "https://allenai.org/blog/olmoearth-infrastructure",
+      "summary": "How we built the OlmoEarth Platform to fine-tune geospatial models and run continent-scale satellite inference while managing massive data pipelines, distributed compute, and automatically recovering from failures at scale.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "What building Shippy taught us about building agents",
+      "date": "2026-07-13",
+      "url": "https://allenai.org/blog/shippy-deep-dive",
+      "summary": "Building Shippy taught us that reliable agents depend less on the model itself than on deterministic tools, explicit guardrails, isolated infrastructure, and evaluations grounded in real-world workflows and live data.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "评测",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Modular LLMs at scale: how FlexOlmo is helping to pool national expertise without pooling sensitive data",
+      "date": "2026-07-02",
+      "url": "https://allenai.org/blog/flexmore",
+      "summary": "Danish Foundation Models is using FlexOlmo as the basis for FlexMoRE, a more efficient modular LLM architecture that lets institutions contribute specialized experts trained on sensitive or proprietary data without sharing that data—and run the resulting models on highly accessible hardware.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "DiScoFormer: One transformer for density and score, across distributions",
+      "date": "2026-06-29",
+      "url": "https://allenai.org/blog/discoformer",
+      "summary": "DiScoFormer is a transformer-based density and score estimator that can infer both quantities from a finite sample in one forward pass, generalizing classical KDE while staying accurate in high-dimensional and out-of-distribution settings without retraining for each new distribution.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Which tokens does a hybrid model predict better?",
+      "date": "2026-06-25",
+      "url": "https://allenai.org/blog/hybrid-token-prediction",
+      "summary": "New token-level analyses of Olmo 3 and Olmo Hybrid show that hybrid models predict meaning-bearing, context-dependent tokens better than transformers, while transformers retain an edge on verbatim copying.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "olmo-eval: An evaluation workbench for the model development loop",
+      "date": "2026-06-12",
+      "url": "https://allenai.org/blog/olmo-eval",
+      "summary": "olmo-eval is an open evaluation workbench that helps model developers add, run, and analyze benchmarks across changing LLM checkpoints, extending OLMES from final-score reproducibility into the day-to-day model development loop.",
+      "source": "Blog",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Building accessibility tools on a truly open foundation",
+      "date": "2026-05-21",
+      "url": "https://allenai.org/blog/global-accessibility-awareness-day-2026",
+      "summary": "PointCheck, an independent project, uses Molmo, MolmoWeb, and Olmo 3 to test web accessibility the way a keyboard user would—by navigating real pages and inspecting what's actually on screen.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "OlmoEarth v1.1: A more efficient family of models",
+      "date": "2026-05-19",
+      "url": "https://allenai.org/blog/olmoearth-v1-1",
+      "summary": "OlmoEarth v1.1 is a more efficient family of remote-sensing models that cuts compute costs by up to 3x while maintaining similar performance, making large-scale satellite mapping faster and cheaper to run.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Introducing AIMIP: The AI weather and climate model intercomparison project",
+      "date": "2026-05-13",
+      "url": "https://allenai.org/blog/aimip",
+      "summary": "AIMIP is a new open benchmark and dataset for evaluating AI climate models, showing they can match or beat conventional models on some historical climate metrics while still struggling to generalize reliably to long-term warming trends and unseen climate scenarios.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "评测"
+      ]
+    },
+    {
+      "title": "Why Artificial Analysis uses Ai2's IFBench instruction-following eval",
+      "date": "2026-05-11",
+      "url": "https://allenai.org/blog/ifbench-artificial-analysis",
+      "summary": "Artificial Analysis uses Ai2’s open IFBench eval because it captures a stubborn, real-world capability many benchmarks miss: whether models can reliably follow complex, multi-part user instructions.",
+      "source": "Blog",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "EMO: Pretraining mixture of experts for emergent modularity",
+      "date": "2026-05-08",
+      "url": "https://allenai.org/blog/emo",
+      "summary": "EMO is a new mixture-of-experts model trained so modular expert groups emerge from data, enabling users to select small task-specific expert subsets while preserving near full-model performance.",
+      "source": "Blog",
+      "topics": [
+        "预训练与数据",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Open by design: Ai2 brings fully open AI infrastructure online with NSF OMAI",
+      "date": "2026-05-07",
+      "url": "https://allenai.org/blog/omai-compute-now-live",
+      "summary": "Ai2 is bringing NSF OMAI compute online to power a fully open AI research ecosystem, turning national infrastructure investment into reusable models, data, methods, and tools that can accelerate scientific discovery.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "MolmoAct 2: An open foundation for robots that work in the real world",
+      "date": "2026-05-05",
+      "url": "https://allenai.org/blog/molmoact2",
+      "summary": "MolmoAct 2 is a fully open robotics foundation model that brings faster, stronger 3D action reasoning to real-world robot tasks, alongside a major new bimanual manipulation dataset for researchers to study, reproduce, and build on.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "AstaBench update: New results, plus adoption from industry",
+      "date": "2026-04-30",
+      "url": "https://allenai.org/blog/astabench-update-spring-2026",
+      "summary": "AstaBench’s latest update adds new frontier-model results, including GPT-5.5, and highlights growing adoption from groups including the UK AISI, General Reasoning, Elicit, SciSpace, Distyl AI, and EvoScientist.",
+      "source": "Blog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Introducing OlmoEarth embeddings: Custom embedding exports from OlmoEarth Studio for downstream analysis",
+      "date": "2026-04-23",
+      "url": "https://allenai.org/blog/olmoearth-embeddings",
+      "summary": "OlmoEarth Studio now lets users export custom Earth-observation embeddings from our OlmoEarth foundation models and use them for tasks like similarity search, few-shot mapping, change detection, and unsupervised exploration.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "OlmPool: How small architectural choices compound to undermine long context extension",
+      "date": "2026-04-23",
+      "url": "https://allenai.org/blog/olmpool",
+      "summary": "OlmPool is a controlled suite of 26 models showing how small architecture choices can compound to make long-context extension much harder, even when training data and extension recipes are held constant.",
+      "source": "Blog",
+      "topics": [
+        "预训练与数据",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Train separately, merge together: Modular post-training with mixture-of-experts",
+      "date": "2026-04-20",
+      "url": "https://allenai.org/blog/bar",
+      "summary": "BAR is a recipe for post-training language models one capability at a time—train domain experts independently, merge them into a single mixture-of-experts model, and upgrade any expert without impacting the others.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Evaluating agents for scientific discovery",
+      "date": "2026-04-13",
+      "url": "https://allenai.org/blog/evaluating-scientific-discovery-agents",
+      "summary": "Two benchmarks developed at Ai2 – ScienceWorld and DiscoveryWorld – reveal that even incredibly strong AI science agents struggle with problems human scientists solve routinely.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "评测"
+      ]
+    },
+    {
+      "title": "Introducing WildDet3D: Open-world 3D detection from a single image",
+      "date": "2026-04-07",
+      "url": "https://allenai.org/blog/wilddet3d",
+      "summary": "WildDet3D is an open model that predicts 3D bounding boxes from a single image. It generalizes across cameras and object categories, and folds in depth signals when available—alongside a new dataset of verified 3D annotations.",
+      "source": "Blog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "MolmoWeb: An open agent for automating web tasks",
+      "date": "2026-03-24",
+      "url": "https://allenai.org/blog/molmoweb",
+      "summary": "Introducing MolmoWeb, an open visual web agent that navigates and completes tasks in a browser using screenshots alone, along with MolmoWebMix, the largest public dataset for training web agents.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "MolmoPoint: Better pointing architecture for vision-language models",
+      "date": "2026-03-18",
+      "url": "https://allenai.org/blog/molmopoint",
+      "summary": "MolmoPoint is a new vision-language model architecture that replaces text-based coordinate outputs with a more natural, token-based pointing mechanism that directly selects regions from visual features.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "MolmoBot: Training robot manipulation entirely in simulation",
+      "date": "2026-03-11",
+      "url": "https://allenai.org/blog/molmobot-robot-manipulation",
+      "summary": "MolmoBot is an open robotic manipulation model suite trained entirely in simulation—demonstrating zero-shot transfer to real-world robots without any real-world data collection or fine-tuning.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Introducing Olmo Hybrid: Combining transformers and linear RNNs for superior scaling",
+      "date": "2026-03-05",
+      "url": "https://allenai.org/blog/olmohybrid",
+      "summary": "Ai2, a non-profit research institute founded by Paul Allen, is committed to breakthrough AI to solve the world’s biggest problems.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "PreScience: Forecasting the future of science end-to-end",
+      "date": "2026-02-25",
+      "url": "https://allenai.org/blog/prescience",
+      "summary": "PreScience is a new benchmark that evaluates whether AI can forecast how science unfolds end-to-end, from team formation through eventual impact.",
+      "source": "Blog",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "Olmix: A framework for data mixing throughout LM development",
+      "date": "2026-02-13",
+      "url": "https://allenai.org/blog/olmix",
+      "summary": "Olmix is a framework for language model data mixing that provides empirically grounded defaults and efficient reuse techniques.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How2Everything: Mining the web to evaluate and improve LLMs on real-world procedures",
+      "date": "2026-02-10",
+      "url": "https://allenai.org/blog/how2everything",
+      "summary": "How2Everything is an open framework for evaluating and improving how well LLMs generate step-by-step procedures.",
+      "source": "Blog",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Now in Nature: Synthesizing scientific literature with retrieval-augmented LMs",
+      "date": "2026-02-04",
+      "url": "https://allenai.org/blog/nature-openscilm",
+      "summary": "We're excited to share that our paper “Synthesizing scientific literature with retrieval-augmented language models” has been accepted to Nature.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Open Coding Agents: Fast, accessible coding agents that adapt to any repo",
+      "date": "2026-01-27",
+      "url": "https://allenai.org/blog/open-coding-agents",
+      "summary": "SERA is the first in our family of Open Coding Agents, achieving state-of-the-art performance at low cost.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Introducing Bolmo: Byteifying the next generation of language models",
+      "date": "2025-12-15",
+      "url": "https://allenai.org/blog/bolmo",
+      "summary": "Bolmo is new a byte-level family built by adapting Olmo 3 into a fast, flexible byte-based model with a short extra training run.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "NeuroDiscoveryBench: Benchmarking AI for neuroscience data analysis",
+      "date": "2025-12-12",
+      "url": "https://allenai.org/blog/neurodiscoverybench",
+      "summary": "NeuroDiscoveryBench is a benchmark to test how well AI systems can answer questions grounded in real-world neuroscience data.",
+      "source": "Blog",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "Molmo 2: State-of-the-art video understanding, pointing, and tracking",
+      "date": "2025-12-11",
+      "url": "https://allenai.org/blog/molmo2",
+      "summary": "Molmo 2, a new suite of state-of-the-art vision-language models with open weights, training data, and training code, can analyze videos and multiple images at once.",
+      "source": "Blog",
+      "topics": [
+        "预训练与数据",
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Olmo 3: Charting a path through the model flow to lead open-source AI",
+      "date": "2025-11-20",
+      "url": "https://allenai.org/blog/olmo3",
+      "summary": "Our new flagship Olmo 3 model family empowers the open source community with not only state-of-the-art open models, but the entire model flow and full traceability back to training data.",
+      "source": "Blog",
+      "topics": [
+        "预训练与数据",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "DR Tulu: An open, end-to-end training recipe for long-form deep research",
+      "date": "2025-11-18",
+      "url": "https://allenai.org/blog/dr-tulu",
+      "summary": "We introduce Deep Research Tulu (DR Tulu), an open post-training recipe and framework for long-form deep research agents.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "预训练与数据"
+      ]
+    },
+    {
+      "title": "Introducing OlmoEarth Platform: Powerful open infrastructure for planetary insights",
+      "date": "2025-11-04",
+      "url": "https://allenai.org/blog/olmoearth",
+      "summary": "Introducing OlmoEarth Platform, an open, scalable, end-to-end system that turns multi-sensor Earth data into constantly-updating, decision-ready insights.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "OlmoEarth: A new state-of-the-art Earth observation foundation model family",
+      "date": "2025-11-04",
+      "url": "https://allenai.org/blog/olmoearth-models",
+      "summary": "OlmoEarth is a new family of industry-leading open foundation models built to make Earth AI practical, scalable, and performant for real-world applications.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Clinical NLP using Olmo",
+      "date": "2025-10-24",
+      "url": "https://allenai.org/blog/clinical-nlp",
+      "summary": "A Northeastern University study uses Olmo’s open weights and accessible activations to identify where demographic bias appears inside a clinical language model, showing how openness can help researchers explain and improve model behavior in high-stakes healthcare settings.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Machine unlearning with Olmo",
+      "date": "2025-10-24",
+      "url": "https://allenai.org/blog/machine-unlearning",
+      "summary": "A Saarland University and Mila/McGill study uses Olmo’s open weights and Dolma training data to show why machine unlearning is hard to measure and even harder to guarantee, especially when the targeted knowledge appears frequently in pre-training.",
+      "source": "Blog",
+      "topics": [
+        "预训练与数据",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Olmo and equivalent facts",
+      "date": "2025-10-24",
+      "url": "https://allenai.org/blog/equivalent-facts",
+      "summary": "An Oxford-led study uses Olmo’s open training data and checkpoints to show that language models can treat logically equivalent facts differently depending on how those facts appeared in pre-training, revealing how data exposure can shape model reasoning and reliability.",
+      "source": "Blog",
+      "topics": [
+        "预训练与数据",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Studying how models learn",
+      "date": "2025-10-24",
+      "url": "https://allenai.org/blog/studying-how-models-learn",
+      "summary": "A KAIST AI study shows how Olmo’s open checkpoints and training data let researchers observe, step by step, how language models learn, retain, and forget facts during training.",
+      "source": "Blog",
+      "topics": [
+        "预训练与数据",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Tracing knowledge cutoffs",
+      "date": "2025-10-24",
+      "url": "https://allenai.org/blog/knowledge-cutoffs",
+      "summary": "A Johns Hopkins–led study uses Olmo’s open training data, code, and model history to show that an LLM’s real knowledge cutoff can vary by topic and may be older than advertised, making openness essential for auditing whether model knowledge is actually up to date.",
+      "source": "Blog",
+      "topics": [
+        "预训练与数据",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Watching an LLM learn math skills",
+      "date": "2025-10-24",
+      "url": "https://allenai.org/blog/llm-math-skills",
+      "summary": "A Stanford-led MathCAMPS study uses Olmo’s open intermediate checkpoints to trace when specific math skills emerge during training, showing how openness lets researchers study not just what models can solve, but how those abilities develop over time.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Making AI citations count with Asta",
+      "date": "2025-10-08",
+      "url": "https://allenai.org/blog/asta-citations",
+      "summary": "We're releasing data that shows which scientific papers our agentic platform for research and discovery, Asta, relies on most when answering questions.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Fluid language model benchmarking",
+      "date": "2025-09-16",
+      "url": "https://allenai.org/blog/fluid-benchmarking",
+      "summary": "We explore how Fluid Benchmarking can adapt evaluation items to a language model’s capability level.",
+      "source": "Blog",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Asta: Accelerating science through trustworthy agentic AI",
+      "date": "2025-08-26",
+      "url": "https://allenai.org/blog/asta",
+      "summary": "We announce Asta, our bold initiative to accelerate science through trustworthy, truly open agentic AI.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "AstaBench: Rigorous benchmarking of AI agents with a holistic scientific research suite",
+      "date": "2025-08-26",
+      "url": "https://allenai.org/blog/astabench",
+      "summary": "Introducing AstaBench, a novel AI agents evaluation framework and scientific research benchmark suite.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "评测"
+      ]
+    },
+    {
+      "title": "Signal and Noise: Reducing uncertainty in language model evaluation",
+      "date": "2025-08-19",
+      "url": "https://allenai.org/blog/signal-noise",
+      "summary": "We find that two simple metrics, signal and noise, reveal key differences in the utility of current LLM benchmarks.",
+      "source": "Blog",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "MoNaCo: More natural questions for reasoning across dozens of documents",
+      "date": "2025-08-18",
+      "url": "https://allenai.org/blog/monaco",
+      "summary": "Introducing MoNaCo, a benchmark of highly challenging questions spanning dozens of documents for evaluating large language models.",
+      "source": "Blog",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "MolmoAct: An Action Reasoning Model that reasons in 3D space",
+      "date": "2025-08-12",
+      "url": "https://allenai.org/blog/molmoact",
+      "summary": "MolmoAct is the first model able to “think” in three dimensions, trained efficiently and delivering benchmark-topping performance.",
+      "source": "Blog",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Contextualized Evaluations: Judging language model responses to underspecified queries",
+      "date": "2025-07-22",
+      "url": "https://allenai.org/blog/contextualized-evaluations",
+      "summary": "How do we evaluate LLMs on underspecified queries? We show that adding clarifying context flips model rankings and uncovers model biases.",
+      "source": "Blog",
+      "topics": [
+        "评测",
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introducing FlexOlmo: a new paradigm for language model training and data collaboration",
+      "date": "2025-07-09",
+      "url": "https://allenai.org/blog/flexolmo",
+      "summary": "Explore how FlexOlmo enables collaborative language model training without sacrificing data privacy or control, introducing a new, flexible approach to building shared AI models.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "SciArena: A new platform for evaluating foundation models in scientific literature tasks",
+      "date": "2025-07-01",
+      "url": "https://allenai.org/blog/sciarena",
+      "summary": "Discover how SciArena is being used to evaluate foundation models’ capabilities in scientific literature tasks through community-driven, literature-grounded, and multi-disciplinary reasoning.",
+      "source": "Blog",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "OMEGA: Can LLMs reason outside the box in math?",
+      "date": "2025-06-24",
+      "url": "https://allenai.org/blog/omega",
+      "summary": "Discover how OMEGA is being used to evaluate large language models' ability to generalize in math through exploratory, compositional, and transformative reasoning",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Revisiting critical batch size for large-batch OLMo pretraining",
+      "date": "2025-06-03",
+      "url": "https://allenai.org/blog/critical-batch-size",
+      "summary": "We introduce a more reliable method to measure the critical batch size (CBS), analyze how CBS changes over training, and use this to train OLMo with fewer grad steps.",
+      "source": "Blog",
+      "topics": [
+        "预训练与数据",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introducing Atlantes: the first AI-powered GPS model for real-time global scale maritime intelligence",
+      "date": "2025-04-28",
+      "url": "https://allenai.org/blog/atlantes",
+      "summary": "Atlantes: a system of transformers for real-time GPS modeling.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "DataDecide: How to predict best pretraining data with small experiments",
+      "date": "2025-04-15",
+      "url": "https://allenai.org/blog/datadecide",
+      "summary": "Explore the secrets of how language model developers make decisions with DataDecide.",
+      "source": "Blog",
+      "topics": [
+        "预训练与数据",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Going beyond open data – increasing transparency and trust in language models with OLMoTrace",
+      "date": "2025-04-09",
+      "url": "https://allenai.org/blog/olmotrace",
+      "summary": "Ai2, a non-profit research institute founded by Paul Allen, is committed to breakthrough AI to solve the world’s biggest problems.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introducing Ai2 Paper Finder",
+      "date": "2025-03-26",
+      "url": "https://allenai.org/blog/paper-finder",
+      "summary": "Ai2 Paper Finder is an LLM-powered literature search system that mimics the iterative paper-finding process.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "OLMo 2 32B: First fully open model to outperform GPT 3.5 and GPT 4o mini",
+      "date": "2025-03-13",
+      "url": "https://allenai.org/blog/olmo2-32b",
+      "summary": "Introducing OLMo 2 32B, the most capable and largest model in the OLMo 2 family.",
+      "source": "Blog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "olmOCR: Efficient PDF text extraction with vision language models",
+      "date": "2025-02-25",
+      "url": "https://allenai.org/blog/olmocr",
+      "summary": "We introduce olmOCR, a high-performance toolkit designed to convert PDFs and document images into clean, structured plain text.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "OLMoE, meet iOS",
+      "date": "2025-02-11",
+      "url": "https://allenai.org/blog/olmoe-app",
+      "summary": "Our mixture-of-experts model is available on the Apple app store! The OLMoE app allows anyone to test the model privately and securely.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Scaling the Tülu 3 post-training recipes to surpass the performance of DeepSeek V3",
+      "date": "2025-01-30",
+      "url": "https://allenai.org/blog/tulu-3-405b",
+      "summary": "Meet Tülu 3 405B, the first application of fully open post-training recipes to the largest open-weight models.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "预训练与数据",
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "OLMo 2: The best fully open language model to date",
+      "date": "2024-11-26",
+      "url": "https://allenai.org/blog/olmo2",
+      "summary": "Our next generation of fully-open base and instruct models sit at the Pareto frontier of performance and training efficiency. Check out our [paper](https://arxiv.org/abs/2501.00656) to learn more, or keep reading for a summary.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Tülu 3 opens language model post-training up to more tasks and more people",
+      "date": "2024-11-21",
+      "url": "https://allenai.org/blog/tulu-3",
+      "summary": "Tülu 3 is a leading instruction following model family, offering fully open-source data, code, and recipes.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Tülu 3: The next era in open post-training",
+      "date": "2024-11-21",
+      "url": "https://allenai.org/blog/tulu-3-technical",
+      "summary": "A technical deep-dive into Tülu 3, with the model \"recipe\", data, and more.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Scientific literature synthesis with retrieval-augmented language models",
+      "date": "2024-11-19",
+      "url": "https://allenai.org/blog/openscilm",
+      "summary": "Ai2’s & UW’s new retrieval-augmented LM helps scientists navigate and synthesize scientific literature.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Ai2 at COP 16: Harnessing AI and conservation tech to protect our planet",
+      "date": "2024-10-17",
+      "url": "https://allenai.org/blog/ai2-at-cop-16-harnessing-ai-and-conservation-tech-to-protect-our-planet-3daee46e25f9",
+      "summary": "We're heading to UN Biodiversity COP to showcase how open, collaborative AI can galvanize communities.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Investigating pretraining dynamics and stability with OLMo checkpoints",
+      "date": "2024-10-02",
+      "url": "https://allenai.org/blog/investigating-pretraining-dynamics-and-stability-with-olmo-checkpoints-ece6f0c4947a",
+      "summary": "We use data from our open pretraining runs to test hypotheses about training dynamics in OLMo checkpoints.",
+      "source": "Blog",
+      "topics": [
+        "预训练与数据",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Molmo",
+      "date": "2024-09-25",
+      "url": "https://allenai.org/blog/molmo",
+      "summary": "A family of open state-of-the-art multimodal AI models",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "OLMoE: An open, small, and state-of-the-art mixture-of-experts model",
+      "date": "2024-09-04",
+      "url": "https://allenai.org/blog/olmoe-an-open-small-and-state-of-the-art-mixture-of-experts-model-c258432d0514",
+      "summary": "Introducing OLMoE, the first model to be on the Pareto frontier of performance and size, released with open data.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Digital Socrates: Evaluating LLMs through explanation critiques",
+      "date": "2024-08-12",
+      "url": "https://allenai.org/blog/digital-socrates-evaluating-llms-through-explanation-critiques-12f0bed7fb7a",
+      "summary": "Digital Socrates is an evaluation tool that can characterize LLMs' explanation capabilities.",
+      "source": "Blog",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Open research is the key to unlocking safer AI",
+      "date": "2024-08-08",
+      "url": "https://allenai.org/blog/open-research-is-the-key-to-unlocking-safer-ai-15d1bac9085d",
+      "summary": "Ai2 presents our stance on openness and safety in AI.",
+      "source": "Blog",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Broadening the scope of noncompliance: When and how AI models should not comply with user requests",
+      "date": "2024-07-03",
+      "url": "https://allenai.org/blog/broadening-the-scope-of-noncompliance-when-and-how-ai-models-should-not-comply-with-user-requests-18b028c5b538",
+      "summary": "We outline the taxonomy of model noncompliance and then delve deeper into implementing model noncompliance.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The Ai2 Safety Toolkit: Datasets and models for safe and responsible LLMs development",
+      "date": "2024-06-28",
+      "url": "https://allenai.org/blog/the-ai2-safety-toolkit-datasets-and-models-for-safe-and-responsible-llms-development-10abc05f6c80",
+      "summary": "Introducing the Ai2 Safety Toolkit, featuring an automatic red-teaming framework and a lightweight moderation tool.",
+      "source": "Blog",
+      "topics": [
+        "对齐与安全",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "PolygloToxicityPrompts: Multilingual evaluation of neural toxic degeneration in large language models",
+      "date": "2024-06-24",
+      "url": "https://allenai.org/blog/polyglotoxicityprompts-multilingual-evaluation-of-neural-toxic-degeneration-in-large-language-6d19c07eea35",
+      "summary": "New research on AI prompt toxicity, revealing insights into neural toxic degeneration across diverse languages.",
+      "source": "Blog",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "SatlasPretrain Models: Foundation models for satellite and aerial imagery",
+      "date": "2024-04-23",
+      "url": "https://allenai.org/blog/satlaspretrain-models-foundation-models-for-satellite-and-aerial-imagery-1679ebe4bbfb",
+      "summary": "We’re excited to announce SatlasPretrain Models, a suite of open geospatial foundation models.",
+      "source": "Blog",
+      "topics": [
+        "预训练与数据",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "OLMo 1.7–7B: A 24 point improvement on MMLU",
+      "date": "2024-04-17",
+      "url": "https://allenai.org/blog/olmo-1-7-7b-a-24-point-improvement-on-mmlu-92b43f7d269d",
+      "summary": "Introducing an updated version of our 7 billion parameter Open Language Model, OLMo 1.7–7B.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Ai2 receives $1.4M grant to help in safeguarding North Atlantic Right Whales with EarthRanger",
+      "date": "2024-03-27",
+      "url": "https://allenai.org/blog/the-allen-institute-for-ai-receives-1-48-951f4b66fea7",
+      "summary": "EarthRanger has been selected to help safeguard and conserve the critically endangered North Atlantic right whales.",
+      "source": "Blog",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "RewardBench: The first benchmark & leaderboard for reward models used in RLHF",
+      "date": "2024-03-20",
+      "url": "https://allenai.org/blog/rewardbench-the-first-benchmark-leaderboard-for-reward-models-used-in-rlhf-1d4d7d04a90b",
+      "summary": "Introducing RewardBench, a benchmark for evaluating preference reward models.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "评测"
+      ]
+    },
+    {
+      "title": "Hello OLMo: A truly open LLM",
+      "date": "2024-02-01",
+      "url": "https://allenai.org/blog/hello-olmo-a-truly-open-llm-43f7e7359222",
+      "summary": "Introducing OLMo 7B, a truly open, state-of-the-art large language model.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "OLMo: Open Language Model",
+      "date": "2024-02-01",
+      "url": "https://allenai.org/blog/olmo-open-language-model-87ccfc95f580",
+      "summary": "Ai2 launches our first Open Language Model (OLMo), introducing our open framework for LLM experimentation.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The unreasonable effectiveness of easy training data",
+      "date": "2024-01-16",
+      "url": "https://allenai.org/blog/the-unreasonable-effectiveness-of-easy-training-data-0a66e2ea6fa7",
+      "summary": "Language models can perform well on hard, domain-specific questions when trained only on easy questions.",
+      "source": "Blog",
+      "topics": [
+        "预训练与数据",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Camels in a changing climate: Enhancing LM adaptation with Tulu 2",
+      "date": "2023-12-08",
+      "url": "https://allenai.org/blog/camels-in-a-changing-climate-enhancing-lm-adaptation-with-tulu-2-0eb692698a78",
+      "summary": "How far we can further push the limits of open-source models? This is the question researchers tackle with Tulu 2.",
+      "source": "Blog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Does GPT-4 have theory of mind capabilities?",
+      "date": "2023-11-30",
+      "url": "https://allenai.org/blog/does-gpt-4-have-theory-of-mind-capabilities-cd2d766e51a7",
+      "summary": "The FANToM benchmark analyzes theory of mind capabilities of 13 state-of-the-art LLMs based on essential criteria.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "SPECTER2: Adapting scientific document embeddings to multiple fields and task formats",
+      "date": "2023-11-27",
+      "url": "https://allenai.org/blog/specter2-adapting-scientific-document-embeddings-to-multiple-fields-and-task-formats-c95686c06567",
+      "summary": "We create SPECTER2, a new scientific document embedding model via a 2-step training process on large datasets.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Faith and fate: Limits of Transformers on compositionality",
+      "date": "2023-11-17",
+      "url": "https://allenai.org/blog/faith-and-fate-limits-of-transformers-on-compositionality-d90726d635ef",
+      "summary": "Why and when do Transformers succeed or struggle in compositional problems? Find out in our Neurips 2023 paper.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Ai2’s AI for the Environment teams innovate toward a sustainable future",
+      "date": "2023-09-21",
+      "url": "https://allenai.org/blog/ai2s-innovations-for-a-sustainable-and-healthy-future-86c20ef87990",
+      "summary": "How EarthRanger, Skylight, Climate Modeling, and Wildlands teams are harnessing AI and data to protect our planet.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Ai2 and IUCN to provide AI technology and expertise at no cost to accelerate and strengthen marine conservation in developing countries",
+      "date": "2023-09-20",
+      "url": "https://allenai.org/blog/ai2-and-iucn-to-provide-ai-technology-and-expertise-at-no-cost-to-accelerate-and-strengthen-marine-f80ca7244a5f",
+      "summary": "The partnership will assist the Global South with safeguarding marine protected areas (MPAs) in the high seas.",
+      "source": "Blog",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Ai2 Dolma: 3 trillion token open corpus for language model pretraining",
+      "date": "2023-08-18",
+      "url": "https://allenai.org/blog/dolma-3-trillion-tokens-open-llm-corpus-9a0ff4b8da64",
+      "summary": "We introduce Dolma, an open dataset from web content, academic publications, code, books, and encyclopedic materials.",
+      "source": "Blog",
+      "topics": [
+        "预训练与数据",
+        "大模型研究"
+      ]
+    }
+  ]
+}

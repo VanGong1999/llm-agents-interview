@@ -1,0 +1,886 @@
+{
+  "id": "raschka",
+  "fetchedAt": "2026-12-10",
+  "posts": [
+    {
+      "title": "Understanding Positional Embeddings in Modern LLMs",
+      "date": "2026-11-15",
+      "url": "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
+      "summary": "The Methods Behind How LLMs Represent Token Positions",
+      "source": "Ahead of AI",
+      "topics": [
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Building Reasoning Models from the Ground Up: A Full Video Course",
+      "date": "2026-10-24",
+      "url": "https://magazine.sebastianraschka.com/p/building-reasoning-models",
+      "summary": "Over 11 hours of coding videos on evaluation, inference-time scaling, reinforcement learning, and distillation, with Python and PyTorch.",
+      "source": "Ahead of AI",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "推理工程",
+        "评测",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Language Models for Text Classification: From Bag-of-Words to Jev",
+      "date": "2026-09-29",
+      "url": "https://magazine.sebastianraschka.com/p/classifier-history-and-jev",
+      "summary": "A Visual Guide to RNNs, CNNs, Transformers, and Calibration, with Hands-On Experiments on Accuracy and Efficiency",
+      "source": "Ahead of AI",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "GPT-6 Astra, Looped Transformers, and Hidden Reasoning",
+      "date": "2026-09-09",
+      "url": "https://magazine.sebastianraschka.com/p/gpt-6-astra-looped-transformers-and",
+      "summary": "A Look at Recurrent Depth, Hidden Chains of Thought, and Recent Research on Looping Transformer Blocks",
+      "source": "Ahead of AI",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How Claude Watermarks AI-Generated Text",
+      "date": "2026-08-22",
+      "url": "https://magazine.sebastianraschka.com/p/claude-watermarking",
+      "summary": "A 48-minute video walkthrough of token sampling, watermark detection, and removal",
+      "source": "Ahead of AI",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Building an AI Text Detector From Scratch",
+      "date": "2026-08-15",
+      "url": "https://magazine.sebastianraschka.com/p/ai-detector-from-scratch",
+      "summary": "An End-to-End Project With Dataset Construction, Model Training, Local Deployment, and RLVR",
+      "source": "Ahead of AI",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Controlling Reasoning Effort in LLMs",
+      "date": "2026-07-18",
+      "url": "https://magazine.sebastianraschka.com/p/controlling-reasoning-effort-in-llms",
+      "summary": "How LLMs Learn Low-, Medium-, and High-Effort Reasoning Modes",
+      "source": "Ahead of AI",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Using Local Coding Agents",
+      "date": "2026-06-27",
+      "url": "https://magazine.sebastianraschka.com/p/using-local-coding-agents",
+      "summary": "Using Open-Weight Models in Local Coding Harnesses as an Alternative to Claude Code and Codex Subscriptions",
+      "source": "Ahead of AI",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "LLM Research Papers: The 2026 List (January to May)",
+      "date": "2026-06-06",
+      "url": "https://magazine.sebastianraschka.com/p/llm-research-papers-2026-part1",
+      "summary": "A curated roundup of notable LLM research papers that came out this year",
+      "source": "Ahead of AI",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Recent Developments in LLM Architectures: KV Sharing, mHC, and Compressed Attention",
+      "date": "2026-05-16",
+      "url": "https://magazine.sebastianraschka.com/p/recent-developments-in-llm-architectures",
+      "summary": "From Gemma 4 to DeepSeek V4, How New Open-Weight LLMs Are Reducing Long-Context Costs",
+      "source": "Ahead of AI",
+      "topics": [
+        "模型发布",
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "My Workflow for Understanding LLM Architectures",
+      "date": "2026-04-18",
+      "url": "https://magazine.sebastianraschka.com/p/workflow-for-understanding-llms",
+      "summary": "A learning-oriented workflow for understanding new open-weight model releases",
+      "source": "Ahead of AI",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Components of A Coding Agent",
+      "date": "2026-04-04",
+      "url": "https://magazine.sebastianraschka.com/p/components-of-a-coding-agent",
+      "summary": "How coding agents use tools, memory, and repo context to make LLMs work better in practice",
+      "source": "Ahead of AI",
+      "topics": [
+        "Agent",
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "A Visual Guide to Attention Variants in Modern LLMs",
+      "date": "2026-03-22",
+      "url": "https://magazine.sebastianraschka.com/p/visual-attention-variants",
+      "summary": "From MHA and GQA to MLA, sparse attention, and hybrid architectures",
+      "source": "Ahead of AI",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "A Dream of Spring for Open-Weight LLMs: 10 Architectures from Jan-Feb 2026",
+      "date": "2026-02-25",
+      "url": "https://magazine.sebastianraschka.com/p/a-dream-of-spring-for-open-weight",
+      "summary": "A Round Up And Comparison of 10 Open-Weight LLM Releases in Spring 2026",
+      "source": "Ahead of AI",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Categories of Inference-Time Scaling for Improved LLM Reasoning",
+      "date": "2026-01-24",
+      "url": "https://magazine.sebastianraschka.com/p/categories-of-inference-time-scaling",
+      "summary": "And an Overview of Recent Inference-Scaling Papers",
+      "source": "Ahead of AI",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "LLM Research Papers: The 2025 List (July to December)",
+      "date": "2025-12-30",
+      "url": "https://magazine.sebastianraschka.com/p/llm-research-papers-2025-part2",
+      "summary": "In June, I shared a bonus article with my curated and bookmarked research paper lists to the paid subscribers who make this Substack possible.",
+      "source": "Ahead of AI",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The State Of LLMs 2025: Progress, Problems, and Predictions",
+      "date": "2025-12-30",
+      "url": "https://magazine.sebastianraschka.com/p/state-of-llms-2025",
+      "summary": "A 2025 review of large language models, from DeepSeek R1 and RLVR to inference-time scaling, benchmarks, architectures, and predictions for 2026.",
+      "source": "Ahead of AI",
+      "topics": [
+        "后训练与 RL",
+        "推理工程",
+        "评测",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "From DeepSeek V3 to V3.2: Architecture, Sparse Attention, and RL Updates",
+      "date": "2025-12-03",
+      "url": "https://magazine.sebastianraschka.com/p/technical-deepseek",
+      "summary": "Understanding How DeepSeek's Flagship Open-Weight Models Evolved",
+      "source": "Ahead of AI",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Beyond Standard LLMs",
+      "date": "2025-11-04",
+      "url": "https://magazine.sebastianraschka.com/p/beyond-standard-llms",
+      "summary": "Linear Attention Hybrids, Text Diffusion, Code World Models, and Small Recursive Transformers",
+      "source": "Ahead of AI",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Understanding the 4 Main Approaches to LLM Evaluation (From Scratch)",
+      "date": "2025-10-05",
+      "url": "https://magazine.sebastianraschka.com/p/llm-evaluation-4-approaches",
+      "summary": "Multiple-Choice Benchmarks, Verifiers, Leaderboards, and LLM Judges with Code Examples",
+      "source": "Ahead of AI",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Understanding and Implementing Qwen3 From Scratch",
+      "date": "2025-09-06",
+      "url": "https://magazine.sebastianraschka.com/p/qwen3-from-scratch",
+      "summary": "A Detailed Look at One of the Leading Open-Source LLMs",
+      "source": "Ahead of AI",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "From GPT-2 to gpt-oss: Analyzing the Architectural Advances",
+      "date": "2025-08-09",
+      "url": "https://magazine.sebastianraschka.com/p/from-gpt-2-to-gpt-oss-analyzing-the",
+      "summary": "And How They Stack Up Against Qwen3",
+      "source": "Ahead of AI",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "The Big LLM Architecture Comparison",
+      "date": "2025-07-19",
+      "url": "https://magazine.sebastianraschka.com/p/the-big-llm-architecture-comparison",
+      "summary": "From DeepSeek-V3 to Kimi K2: A Look At Modern LLM Architecture Design",
+      "source": "Ahead of AI",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "LLM Research Papers: The 2025 List (January to June)",
+      "date": "2025-07-01",
+      "url": "https://magazine.sebastianraschka.com/p/llm-research-papers-2025-list-one",
+      "summary": "The latest in LLM research with a hand-curated, topic-organized list of over 200 research papers from 2025.",
+      "source": "Ahead of AI",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Understanding and Coding the KV Cache in LLMs from Scratch",
+      "date": "2025-06-17",
+      "url": "https://magazine.sebastianraschka.com/p/coding-the-kv-cache-in-llms",
+      "summary": "KV caches are one of the most critical techniques for efficient inference in LLMs in production.",
+      "source": "Ahead of AI",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Coding LLMs from the Ground Up: A Complete Course",
+      "date": "2025-05-10",
+      "url": "https://magazine.sebastianraschka.com/p/coding-llms-from-the-ground-up",
+      "summary": "Why build an LLM from scratch? It's probably the best and most efficient way to learn how LLMs really work. Plus, many readers have told me they had a lot of fun doing it.",
+      "source": "Ahead of AI",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The State of Reinforcement Learning for LLM Reasoning",
+      "date": "2025-04-19",
+      "url": "https://magazine.sebastianraschka.com/p/the-state-of-llm-reasoning-model-training",
+      "summary": "Understanding GRPO and New Insights from Reasoning Model Papers",
+      "source": "Ahead of AI",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "First Look at Reasoning From Scratch: Chapter 1",
+      "date": "2025-03-29",
+      "url": "https://magazine.sebastianraschka.com/p/first-look-at-reasoning-from-scratch",
+      "summary": "Welcome to the next stage of large language models (LLMs): reasoning. LLMs have transformed how we process and generate text, but their success has been largely driven by statistical pattern recognition. However, new advances in reasoning methodologies now enable LLMs to tackle more complex tasks, such as solving…",
+      "source": "Ahead of AI",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The State of LLM Reasoning Model Inference",
+      "date": "2025-03-08",
+      "url": "https://magazine.sebastianraschka.com/p/state-of-llm-reasoning-and-inference-scaling",
+      "summary": "Inference-Time Compute Scaling Methods to Improve Reasoning Models",
+      "source": "Ahead of AI",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Understanding Reasoning LLMs",
+      "date": "2025-02-05",
+      "url": "https://magazine.sebastianraschka.com/p/understanding-reasoning-llms",
+      "summary": "Methods and Strategies for Building and Refining Reasoning Models",
+      "source": "Ahead of AI",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Noteworthy AI Research Papers of 2024 (Part Two)",
+      "date": "2025-01-15",
+      "url": "https://magazine.sebastianraschka.com/p/ai-research-papers-2024-part-2",
+      "summary": "Six influential AI papers from July to December, from improving LLMs by scaling inference-time compute to gains from synthetic training data.",
+      "source": "Ahead of AI",
+      "topics": [
+        "推理工程",
+        "预训练与数据",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Noteworthy AI Research Papers of 2024 (Part One)",
+      "date": "2024-12-31",
+      "url": "https://magazine.sebastianraschka.com/p/ai-research-papers-2024-part-1",
+      "summary": "Six influential AI papers from January to June, from mixture-of-experts LLMs to new LoRA variants.",
+      "source": "Ahead of AI",
+      "topics": [
+        "后训练与 RL",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "LLM Research Papers: The 2024 List",
+      "date": "2024-12-08",
+      "url": "https://magazine.sebastianraschka.com/p/llm-research-papers-the-2024-list",
+      "summary": "A curated list of interesting LLM-related research papers from 2024, shared for those looking for something to read over the holidays.",
+      "source": "Ahead of AI",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Understanding Multimodal LLMs",
+      "date": "2024-11-03",
+      "url": "https://magazine.sebastianraschka.com/p/understanding-multimodal-llms",
+      "summary": "An introduction to the main multimodal LLM techniques and latest models",
+      "source": "Ahead of AI",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Building A GPT-Style LLM Classifier From Scratch",
+      "date": "2024-09-21",
+      "url": "https://magazine.sebastianraschka.com/p/building-a-gpt-style-llm-classifier",
+      "summary": "Finetuning a GPT Model for Spam Classification",
+      "source": "Ahead of AI",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Building LLMs from the Ground Up: A 3-hour Coding Workshop",
+      "date": "2024-08-31",
+      "url": "https://magazine.sebastianraschka.com/p/building-llms-from-the-ground-up",
+      "summary": "A 3-hour coding workshop presentation on implementing, training, and using LLMs.",
+      "source": "Ahead of AI",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "New LLM Pre-training and Post-training Paradigms",
+      "date": "2024-08-17",
+      "url": "https://magazine.sebastianraschka.com/p/new-llm-pre-training-and-post-training",
+      "summary": "New LLM Pre-training and Post-training Paradigms: A Look at How Moderns LLMs Are Trained",
+      "source": "Ahead of AI",
+      "topics": [
+        "后训练与 RL",
+        "预训练与数据",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Instruction Pretraining LLMs",
+      "date": "2024-07-20",
+      "url": "https://magazine.sebastianraschka.com/p/instruction-pretraining-llms",
+      "summary": "The Latest Research in LLM Instruction Finetuning",
+      "source": "Ahead of AI",
+      "topics": [
+        "后训练与 RL",
+        "预训练与数据",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Developing an LLM: Building, Training, Finetuning",
+      "date": "2024-06-08",
+      "url": "https://magazine.sebastianraschka.com/p/llms-building-training-finetuning",
+      "summary": "A Deep Dive into the Lifecycle of LLM Development",
+      "source": "Ahead of AI",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "LLM Research Insights: Instruction Masking and New LoRA Finetuning Experiments",
+      "date": "2024-06-02",
+      "url": "https://magazine.sebastianraschka.com/p/llm-research-insights-instruction",
+      "summary": "This article covers three new papers related to instruction finetuning and parameter-efficient finetuning with LoRA in large language models (LLMs). I work with these methods on a daily basis, so it's always exciting to see new research that provides practical insights.",
+      "source": "Ahead of AI",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How Good Are the Latest Open LLMs? And Is DPO Better Than PPO?",
+      "date": "2024-05-12",
+      "url": "https://magazine.sebastianraschka.com/p/how-good-are-the-latest-open-llms",
+      "summary": "Discussing the Latest Model Releases and AI Research in April 2024",
+      "source": "Ahead of AI",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Using and Finetuning Pretrained Transformers",
+      "date": "2024-04-20",
+      "url": "https://magazine.sebastianraschka.com/p/using-and-finetuning-pretrained-transformers",
+      "summary": "What are the different ways to use and finetune pretrained large language models (LLMs)? The most common ways to use and finetune pretrained LLMs include a feature-based approach, in-context prompting, and updating a subset of the model parameters.",
+      "source": "Ahead of AI",
+      "topics": [
+        "后训练与 RL",
+        "预训练与数据",
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Tips for LLM Pretraining and Evaluating Reward Models",
+      "date": "2024-03-31",
+      "url": "https://magazine.sebastianraschka.com/p/tips-for-llm-pretraining-and-evaluating-rms",
+      "summary": "Discussing Simple and Scalable Strategies to Continually Pre-train Large Language Models and Evaluating Reward Modeling for Language Modeling.",
+      "source": "Ahead of AI",
+      "topics": [
+        "后训练与 RL",
+        "预训练与数据",
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Research Papers in February 2024: A LoRA Successor, Small Finetuned LLMs Vs Generalist LLMs, and Transparent LLM research",
+      "date": "2024-03-03",
+      "url": "https://magazine.sebastianraschka.com/p/research-papers-in-february-2024",
+      "summary": "Once again, this has been an exciting month in AI research. This month, I'm covering two new openly available LLMs, insights into small finetuned LLMs, and a new parameter-efficient LLM finetuning technique. The two LLMs mentioned above stand out for several reasons. One LLM (OLMo) is completely open source, meaning…",
+      "source": "Ahead of AI",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Improving LoRA: Implementing Weight-Decomposed Low-Rank Adaptation (DoRA) from Scratch",
+      "date": "2024-02-18",
+      "url": "https://magazine.sebastianraschka.com/p/lora-and-dora-from-scratch",
+      "summary": "This article implements LoRA (low-rank adaptation), an parameter-efficient finetuning technique for LLMs from scratch and discussed the newest and most promising variant: DoRA (Weight-Decomposed Low-Rank Adaptation).",
+      "source": "Ahead of AI",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Support Independent AI Research",
+      "date": "2024-02-07",
+      "url": "https://magazine.sebastianraschka.com/p/supporting-ahead-of-ai",
+      "summary": "Ahead of AI is a reader-supported, independent project dedicated to providing clear, insightful updates on AI and machine learning.",
+      "source": "Ahead of AI",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Research Papers in January 2024",
+      "date": "2024-02-03",
+      "url": "https://magazine.sebastianraschka.com/p/research-papers-in-january-2024",
+      "summary": "Model Merging, Mixtures of Experts, and Towards Smaller LLMs",
+      "source": "Ahead of AI",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Understanding and Coding Self-Attention, Multi-Head Attention, Causal-Attention, and Cross-Attention in LLMs",
+      "date": "2024-01-14",
+      "url": "https://magazine.sebastianraschka.com/p/understanding-and-coding-self-attention",
+      "summary": "This article codes the self-attention mechanisms used in transformer architectures and large language models (LLMs) such as GPT-4 and Llama from scratch in PyTorch.",
+      "source": "Ahead of AI",
+      "topics": [
+        "Agent",
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Ten Noteworthy AI Research Papers of 2023",
+      "date": "2023-12-30",
+      "url": "https://magazine.sebastianraschka.com/p/10-ai-research-papers-2023",
+      "summary": "This article is a compilation of 10 noteworthy AI research papers of 2023.",
+      "source": "Ahead of AI",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Tackling Hallucinations, Boosting Reasoning Abilities, and New Insights into the Transformer Architecture",
+      "date": "2023-12-09",
+      "url": "https://magazine.sebastianraschka.com/p/research-papers-in-november-2023",
+      "summary": "This month, I want to focus on three papers that address three distinct problem categories of Large Language Models (LLMs):",
+      "source": "Ahead of AI",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Practical Tips for Finetuning LLMs Using LoRA (Low-Rank Adaptation)",
+      "date": "2023-11-19",
+      "url": "https://magazine.sebastianraschka.com/p/practical-tips-for-finetuning-llms",
+      "summary": "Things I Learned From Hundreds of Experiments",
+      "source": "Ahead of AI",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "A Potential Successor to RLHF for Efficient LLM Alignment and the Resurgence of CNNs",
+      "date": "2023-11-04",
+      "url": "https://magazine.sebastianraschka.com/p/research-papers-october-2023",
+      "summary": "From Vision Transformers to innovative large language model finetuning techniques, the AI community has been very active with lots of interesting research this past month.",
+      "source": "Ahead of AI",
+      "topics": [
+        "后训练与 RL",
+        "对齐与安全",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "AI and Open Source in 2023",
+      "date": "2023-10-23",
+      "url": "https://magazine.sebastianraschka.com/p/ai-and-open-source-in-2023",
+      "summary": "The Highs and Lows: A Year in Review",
+      "source": "Ahead of AI",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Ahead of AI #12: LLM Businesses and Busyness",
+      "date": "2023-10-08",
+      "url": "https://magazine.sebastianraschka.com/p/ahead-of-ai-12-llm-businesses",
+      "summary": "Discussing Recent Company Investments and AI Adoption, New Small Openly Available LLMs, and LoRA Research",
+      "source": "Ahead of AI",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Research Highlights in Three Sentences or Less (August-September 2023)",
+      "date": "2023-09-23",
+      "url": "https://magazine.sebastianraschka.com/p/research-highlights-in-three-sentences-3d5",
+      "summary": "Another month, another round of interesting research papers ranging from large language modeling to computer vision. One recent focus is on refining Large Language Models (LLMs). For instance, introducing models like Platypus and the Reinforced Self-Training (ReST) method are the latest attempts to improve alignment…",
+      "source": "Ahead of AI",
+      "topics": [
+        "对齐与安全",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "LLM Training: RLHF and Its Alternatives",
+      "date": "2023-09-10",
+      "url": "https://magazine.sebastianraschka.com/p/llm-training-rlhf-and-its-alternatives",
+      "summary": "I frequently reference a process called Reinforcement Learning with Human Feedback (RLHF) when discussing LLMs, whether in the research news or tutorials.",
+      "source": "Ahead of AI",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The Missing Bits: Llama 2 Weights Have Changed",
+      "date": "2023-08-27",
+      "url": "https://magazine.sebastianraschka.com/p/the-missing-bits-llama-2-weights",
+      "summary": "Due to the extensive length of the regular Ahead of AI #11: New Foundation Models article, I removed some interesting tidbits around the Llama 2 weights from the main newsletter.",
+      "source": "Ahead of AI",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Ahead of AI #11: New Foundation Models",
+      "date": "2023-08-26",
+      "url": "https://magazine.sebastianraschka.com/p/ahead-of-ai-11-new-foundation-models",
+      "summary": "Read about the latest Llama 2 base, chat , and Code Llama models! Dive into GPT-4 model leaks, analysis, and novel transformer alternatives. OpenAI unveils its GPT-3.5-turbo finetuning API – a game-changer for custom dataset training.",
+      "source": "Ahead of AI",
+      "topics": [
+        "后训练与 RL",
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Llama 2, Flash-Attention 2, and More",
+      "date": "2023-08-12",
+      "url": "https://magazine.sebastianraschka.com/p/research-highlights-in-three-sentences",
+      "summary": "Llama 2 succeeds Meta's LLaMA with a commercial-friendly license & diverse parameter range. FlashAttention-2 offers 2-4x speed-up with no model performance change. Retentive Network's linear complexity challenges large transformers. AlpaGasus fine-tunes LLMs using fewer data for improved results. ReLoRA's…",
+      "source": "Ahead of AI",
+      "topics": [
+        "后训练与 RL",
+        "模型发布",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Large Language Models and Nearest Neighbors",
+      "date": "2023-07-30",
+      "url": "https://magazine.sebastianraschka.com/p/large-language-models-and-nearest",
+      "summary": "\"Exploring the power of foundational methods in AI, we delve into the recent buzz around nearest-neighbor techniques applied to LLMs. Unlike the trend of super-scaling LLMs, the beauty of classic methods like nearest-neighbor remains undiminished. Highlighting this, a 'Low-Resource' Text Classification paper at ACL…",
+      "source": "Ahead of AI",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Long Contexts and Scaling Transformers to 1,000,000,000 Tokens",
+      "date": "2023-07-15",
+      "url": "https://magazine.sebastianraschka.com/p/ai-research-highlights-in-3-sentences-738",
+      "summary": "Covering key LLM research: ChatGPT struggles with mid-doc info; LongNet scales to 1B tokens, surpassing BigBird's approach; 4-bit INT4 accelerates transformer training by 35.1%; Positional Interpolation boosts RoPE's context to 32,768 tokens; LLMs shine in relevancy ranking with new pairwise methods; Self-supervised…",
+      "source": "Ahead of AI",
+      "topics": [
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "State of Computer Vision 2023: From Vision Transformers to Neural Radiance Fields",
+      "date": "2023-07-06",
+      "url": "https://magazine.sebastianraschka.com/p/ahead-of-ai-10-state-of-computer",
+      "summary": "CVPR 2023 Vancouver highlights: Vision Transformers (ViTs) evolution, EfficientViT for real-time apps, and U-ViT's promising fusion with Diffusion Models.",
+      "source": "Ahead of AI",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Accelerating PyTorch Model Training",
+      "date": "2023-06-26",
+      "url": "https://magazine.sebastianraschka.com/p/accelerating-pytorch-model-training",
+      "summary": "Maximize your PyTorch model's efficiency! Dive into mixed-precision & multi-GPU training techniques, with practical steps using the Fabric library. Learn how to achieve a 10x speed boost without losing prediction accuracy",
+      "source": "Ahead of AI",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Understanding Encoder And Decoder LLMs",
+      "date": "2023-06-17",
+      "url": "https://magazine.sebastianraschka.com/p/understanding-encoder-and-decoder",
+      "summary": "Delve into Transformer architectures: from the original encoder-decoder structure, to BERT & RoBERTa encoder-only models, to the GPT series focused on decoding. Explore their evolution, strengths, & applications in NLP tasks.",
+      "source": "Ahead of AI",
+      "topics": [
+        "推理工程",
+        "大模型研究",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Direct-Preference Optimization for Human Feedback and More",
+      "date": "2023-06-10",
+      "url": "https://magazine.sebastianraschka.com/p/ai-research-highlights-in-3-sentences-2a1",
+      "summary": "Read about recent AI research highlights like DPO: a breakthrough in finetuning ChatGPT-like LLMs, outperforming RLHF/PPO in efficiency & response. LIMA finetunes LLaMA efficiently with fewer instructions, besting RLHF models.",
+      "source": "Ahead of AI",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "LLM Tuning & Dataset Perspectives",
+      "date": "2023-06-03",
+      "url": "https://magazine.sebastianraschka.com/p/ahead-of-ai-9-llm-tuning-and-dataset",
+      "summary": "Recent LLM open-source surge met with vital research! Dive into studies on LLM training in our newsletter. Discover answers and explore open questions for budding researchers!",
+      "source": "Ahead of AI",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "About LayerNorm Variants in the Original Transformer Paper, and Some Other Interesting Historical Tidbits About LLMs",
+      "date": "2023-05-24",
+      "url": "https://magazine.sebastianraschka.com/p/why-the-original-transformer-figure",
+      "summary": "Dive into 4 key papers for a historical view on transformers. Essential additions to 'Understanding Large Language Models'.",
+      "source": "Ahead of AI",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Finetuning LLMs Efficiently with Adapters",
+      "date": "2023-05-20",
+      "url": "https://magazine.sebastianraschka.com/p/finetuning-llms-with-adapters",
+      "summary": "Boost LLMs like GPT-4 & BERT with efficient finetuning adapters. Enhance specific tasks like legal doc analysis without extensive resources. Dive into adapter layers for top performance with fewer parameters.",
+      "source": "Ahead of AI",
+      "topics": [
+        "后训练与 RL",
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Transformers for Long Inputs and Less Training Data",
+      "date": "2023-05-13",
+      "url": "https://magazine.sebastianraschka.com/p/ai-research-highlights-in-3-sentences",
+      "summary": "Read about the recent LLM research highlights: Transformers scale to 2M tokens via recurrent memory! Bypassing ChatGPT's 8,192 tokens. Less training data yet outperform larger LLMs. The new age of efficient models! Boost LLMs with k-NN look-up, no extra weight tuning.",
+      "source": "Ahead of AI",
+      "topics": [
+        "预训练与数据",
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Insights from Large-Scale LLM Training Runs",
+      "date": "2023-05-06",
+      "url": "https://magazine.sebastianraschka.com/p/ahead-of-ai-8-the-latest-open-source",
+      "summary": "Discover insights from the latest papers on large-scale LLM training and the relevance of data order in training. Dive into the latest open-source datasets like RedPajama, Databricks-Dolly-15k, and OpenAssistant Conversations.",
+      "source": "Ahead of AI",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Understanding Parameter-Efficient LLM Finetuning: Prompt Tuning And Prefix Tuning",
+      "date": "2023-04-30",
+      "url": "https://magazine.sebastianraschka.com/p/understanding-parameter-efficient",
+      "summary": "Explore prompt & prefix tuning: efficient methods for model finetuning! While soft prompt tuning adjusts input embeddings, prefix tuning modifies transformer blocks. Both techniques offer parameter savings over full finetuning.",
+      "source": "Ahead of AI",
+      "topics": [
+        "后训练与 RL",
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Finetuning Large Language Models",
+      "date": "2023-04-22",
+      "url": "https://magazine.sebastianraschka.com/p/finetuning-large-language-models",
+      "summary": "Dive into the realm of artificial intelligence with this comprehensive guide on effectively using Large Language Models (LLMs). From in-context learning and indexing to the nitty-gritty of finetuning, we break down the complexities for beginners.",
+      "source": "Ahead of AI",
+      "topics": [
+        "后训练与 RL",
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Understanding Large Language Models",
+      "date": "2023-04-16",
+      "url": "https://magazine.sebastianraschka.com/p/understanding-large-language-models",
+      "summary": "Explore the transformative power of large language models in AI. Dive into a curated reading list for ML enthusiasts. Discover the impact of transformers on NLP, vision, and biology.",
+      "source": "Ahead of AI",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Large Language Models 3.0",
+      "date": "2023-04-04",
+      "url": "https://magazine.sebastianraschka.com/p/ahead-of-ai-7-large-language-models",
+      "summary": "Large Language Models 1.0. It's been about half a decade since we saw the emergence of the original transformer model, BERT, BLOOM, GPT 1 to 3, and many more.",
+      "source": "Ahead of AI",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "TrAIn Differently: Do We Need Reinforcement Learning with Human Feedback (RLHF)?",
+      "date": "2023-03-07",
+      "url": "https://magazine.sebastianraschka.com/p/ahead-of-ai-6-train-differently",
+      "summary": "This month, deep learning and AI research efforts have been very focused on new or different training paradigms for transformers.",
+      "source": "Ahead of AI",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "RevAIval of Ideas: From Next-Generation Convolutional Neural Networks to LLMs",
+      "date": "2023-02-06",
+      "url": "https://magazine.sebastianraschka.com/p/ahead-of-ai-5-revaival-of-ideas",
+      "summary": "I hope you had a successful start to the new year, as did AI and deep learning research.",
+      "source": "Ahead of AI",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Looking Back at 2022: A Big Year For AI",
+      "date": "2023-01-02",
+      "url": "https://magazine.sebastianraschka.com/p/ahead-of-ai-4-a-big-year-for-ai",
+      "summary": "Happy New Year!",
+      "source": "Ahead of AI",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Launching Large Language Models and Open Source Software",
+      "date": "2022-12-07",
+      "url": "https://magazine.sebastianraschka.com/p/ahead-of-ai-3-ainnouncements",
+      "summary": "Delve into the big reveal about the Galactica LLM by Meta & its repercussions. Discover the new GPT-4 teasers, ChatGPT's explosive debut, and Deep Learning Fundamentals. Plus, fresh updates on PyTorch 2.0 & self-supervised learning for tabular datasets.",
+      "source": "Ahead of AI",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Transformers, Fast and Slow: New Developments in Language Processing",
+      "date": "2022-11-10",
+      "url": "https://magazine.sebastianraschka.com/p/ahead-of-ai-2-transformers-fast-and",
+      "summary": "Dive deep into the transformative power of language models based on transformer architecture. Explore the evolution from RNNs to self-attention mechanisms that revolutionized NLP. Discover the nuances of prompt engineering, the mitigation of toxicity in AI outputs, and the vast real-world applications of transformers,…",
+      "source": "Ahead of AI",
+      "topics": [
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "A Diffusion of Innovations: Recent Developments in Generative Learning",
+      "date": "2022-11-04",
+      "url": "https://magazine.sebastianraschka.com/p/ahead-of-ai-1-a-diffusion-of-innovations",
+      "summary": "Explore the evolution of generative learning as diffusion models emerge as game-changers in AI. From generating images to videos, these models are pushing boundaries. However, they aren't without controversy, especially in terms of data usage. Dive into the world of diffusion, from OpenAI's DALL•E 2 to Google's Imagen,…",
+      "source": "Ahead of AI",
+      "topics": [
+        "大模型研究"
+      ]
+    }
+  ]
+}

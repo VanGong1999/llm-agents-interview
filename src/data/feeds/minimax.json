@@ -1,0 +1,234 @@
+{
+  "id": "minimax",
+  "fetchedAt": "2026-12-10",
+  "posts": [
+    {
+      "title": "MiniMax Open-Sources MFlashKV: Chinese-Made SSDs Cut KV Cache Costs by About 99%",
+      "date": "2026-12-07",
+      "url": "https://www.minimax.io/blog/mflashkv-open",
+      "summary": "Today we’re open-sourcing MFlashKV, a high-performance infrastructure module that powers MiniMax M4, enabling accelerators to directly issue asynchronous reads and writes of KV cache blocks on remote",
+      "source": "技术博客",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "MiniMax Research: Finance Last Exam — Can Frontier AI Survive an MD’s Final Sign-Off?",
+      "date": "2026-12-05",
+      "url": "https://www.minimax.io/blog/finance-last-exam",
+      "summary": "Co-created with ~40 senior financial practitioners, Finance Last Exam (FLE) v1.0 evaluates 8 frontier models across 5 institutional verticals, 28 long-horizon workflows, 1,346 atomic checks (including 89 Managing Director [MD]-level hard red-line gates).",
+      "source": "技术博客",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4",
+      "date": "2026-12-04",
+      "url": "https://www.minimax.io/blog/forge-v2",
+      "summary": "We recently released MiniMax M4, setting a new state of the art among open-weight models across coding, long-horizon agentic tasks, and multimodal reasoning.",
+      "source": "技术博客",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "Agentic RL",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "MiniMax M4: The Intelligence Frontier Under Compute Constraints",
+      "date": "2026-12-04",
+      "url": "https://www.minimax.io/blog/m4",
+      "summary": "Allow us to introduce MiniMax M4. Natively multimodal with 2.74 trillion total parameters, 66 billion active parameters per token, and a 1-million-token context window, it is the most intelligent model we have ever trained.",
+      "source": "技术博客",
+      "topics": [
+        "上下文与记忆",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The H3 Family: Models, Community, and What's Next",
+      "date": "2026-11-26",
+      "url": "https://www.minimax.io/blog/minimax-h3-family",
+      "summary": "Openness is what turns a technology into an ecosystem. A handful of gifted people can invent a technology or build a tool. Only when people share what they've built and work together as a network can creativity flourish and change the way we live.",
+      "source": "技术博客",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Practical cryptanalysis with MiniMax's latest Internal Model",
+      "date": "2026-11-20",
+      "url": "https://www.minimax.io/blog/practical-cryptanalysis-with-minimaxs-latest-internal-model",
+      "summary": "Our research team used an internal-only research model that we will call MiniMax's Internal Model (MIM) to conduct automated cryptanalysis across modern cryptographic schemes. The model identified several previously unknown structural flaws and turned multiple theoretical attacks into practical breaks.",
+      "source": "技术博客",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "MiniMax H3-Image: Bringing 4K Image Generation into the 10-Second Era",
+      "date": "2026-11-10",
+      "url": "https://www.minimax.io/blog/minimax-h3-image",
+      "summary": "Today, we're releasing MiniMax H3-Image, an open-weight image generation model built on H3. It supports text-to-image generation, reference-based generation, and image editing.",
+      "source": "技术博客",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introducing MiniMax Code Mini App",
+      "date": "2026-10-22",
+      "url": "https://www.minimax.io/blog/minimax-code-mini-app-1792650729",
+      "summary": "A Mini App is a long-running application with a frontend and a backend. It installs as a plugin, calls and is called by the Agent, and keeps the Agent’s work on a page that stays live.",
+      "source": "技术博客",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "MiniMax M3.1 Flash: Redefining Agent Performance and Cost",
+      "date": "2026-10-19",
+      "url": "https://www.minimax.io/blog/minimax-m31f",
+      "summary": "Today, we officially roll out MiniMax M3.1 Flash. As a next-generation Flash model, M3.1 Flash delivers a generational leap in agentic tasks, coding, Computer Use and cybersecurity, while making online inference nearly three times faster and reducing usage costs by 70%.",
+      "source": "技术博客",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "对齐与安全",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "MiniMax Music 3.0: Next-Generation Open-Weights, Production-Ready & Versatile Music Model",
+      "date": "2026-08-13",
+      "url": "https://www.minimax.io/blog/minimax-music-3-0-next-generation-open-weights-production-ready-versatile-music-model",
+      "summary": "Today, we are introducing MiniMax Music 3.0, our next-generation music generation model. Given a creative concept and optional lyrics, the model composes, arranges, performs, and produces a complete s",
+      "source": "技术博客",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "MiniMax H3: An Open Model Breaking the Boundaries Between Tasks and Modalities",
+      "date": "2026-07-31",
+      "url": "https://www.minimax.io/blog/minimax-h3",
+      "summary": "Today, we're officially launching MiniMax H3, a general-purpose omni-modal generation model. H3 can jointly understand multimodal contexts spanning text, images, video, and audio. It generates video with native stereo audio at up to 2K resolution and 15 seconds in length.",
+      "source": "技术博客",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "MaxProof: Scaling Mathematical Proof with Generative-Verifier RL and Evolutionary Search",
+      "date": "2026-06-09",
+      "url": "https://www.minimax.io/blog/minimax-maxproof-math-proof-evolution",
+      "summary": "In the M3 release post, we reported the performance of the M3 model on two international mathematical olympiad benchmarks: IMO 2025 and USAMO 2026. With the MaxProof framework, M3 exceeded the human gold-medal threshold on both. This article further elaborates on our technical path toward advancing mathematical proof…",
+      "source": "技术博客",
+      "topics": [
+        "后训练与 RL",
+        "评测"
+      ]
+    },
+    {
+      "title": "MiniMax M3: Frontier Coding, 1M Context, Native Multimodality — All in One Model",
+      "date": "2026-05-31",
+      "url": "https://www.minimax.io/blog/minimax-m3",
+      "summary": "M3 reaches frontier capability on coding and agentic tasks, introduces the brand-new MSA (MiniMax Sparse Attention) supporting up to 1M context, and is a natively multimodal model. It is the only domestic model combining all three Frontier essentials and will be the only open-source one in this class.",
+      "source": "技术博客",
+      "topics": [
+        "Agent",
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "MiniMax Agent Team: Built for Long-Running Tasks and Continuous Evolution",
+      "date": "2026-05-27",
+      "url": "https://www.minimax.io/blog/minimax-agent-team-long-running-1779893953",
+      "summary": "Today we are introducing the overall upgrade of MiniMax Agent. We have given the upgraded Agent a new name: Mavis — MiniMax as a Jarvis, your AI butler.",
+      "source": "技术博客",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Why Can't the MiniMax LLM Say \"Ma Jiaqi\"? Internal Investigation of Sparse Token Forgetting",
+      "date": "2026-05-25",
+      "url": "https://www.minimax.io/blog/sparse-token-forgetting",
+      "summary": "The MiniMax M2 series has attracted widespread attention from the developer community. This article presents our internal investigation into the sparse token forgetting phenomenon.",
+      "source": "技术博客",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "MiniMax M2.7: Early Echoes of Self-Evolution",
+      "date": "2026-03-18",
+      "url": "https://www.minimax.io/blog/minimax-m27",
+      "summary": "M2.7 is MiniMax's first model deeply participating in its own evolution, excelling at software engineering, professional work, and entertainment with native Agent Teams and self-evolving capabilities.",
+      "source": "技术博客",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Forge: Scalable Agent RL Framework and Algorithm",
+      "date": "2026-02-14",
+      "url": "https://www.minimax.io/blog/forge-scalable-agent-rl-en-1779896141",
+      "summary": "Scaling reinforcement learning for real-world agents runs into a three-way conflict: system throughput, training stability, and agent flexibility all pull in different directions, and that tension has",
+      "source": "技术博客",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "Agentic RL",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "MiniMax M2.5: Built for Real-World Productivity.",
+      "date": "2026-02-12",
+      "url": "https://www.minimax.io/blog/minimax-m25",
+      "summary": "MiniMax M2.5: Built for Real-World Productivity.",
+      "source": "技术博客",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "A Deep Dive into the MiniMax-M2-her",
+      "date": "2026-01-27",
+      "url": "https://www.minimax.io/blog/minimax-m2-her",
+      "summary": "Worlds to Dream, Stories to Live. How we built a Role-Play Agent for the production usage. This year marks our third year optimizing Role-Play in Talkie / Xingye. Three years is long enough for a pro",
+      "source": "技术博客",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "MiniMax M2.1: Significantly Enhanced Multi-Language Programming, Built for Real-World Complex Tasks",
+      "date": "2025-12-23",
+      "url": "https://www.minimax.io/blog/minimax-m21",
+      "summary": "MiniMax M2.1 delivers industry-leading multi-language programming capabilities across Rust, Java, Go, C++, TypeScript and more, with enhanced mobile development, aesthetic web design, concise responses, and robust Agent framework generalization.",
+      "source": "技术博客",
+      "topics": [
+        "Agent",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "MiniMax M2 & Agent: Ingenious in Simplicity",
+      "date": "2025-10-27",
+      "url": "https://www.minimax.io/blog/minimax-m2-en-1748600000",
+      "summary": "MiniMax launches and open-sources M2, an agent-first model delivering top-tier coding, tool use, and deep search at 8% of Claude Sonnet's price with 2x speed. Free API and Agent product available.",
+      "source": "技术博客",
+      "topics": [
+        "Agent",
+        "模型发布"
+      ]
+    }
+  ]
+}

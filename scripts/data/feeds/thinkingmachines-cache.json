@@ -1,0 +1,20 @@
+{
+  "excluded": [
+    {
+      "title": "Announcing Interactivity Research Grants",
+      "date": "2026-05-19",
+      "url": "https://thinkingmachines.ai/news/interactivity-research-grants/",
+      "summary": "We are awarding multiple grants for research that advances interactivity in AI systems.",
+      "source": "News"
+    },
+    {
+      "title": "Tinker: Announcing Research and Teaching Grants",
+      "date": "2025-10-29",
+      "url": "https://thinkingmachines.ai/news/tinker-research-and-teaching-grants/",
+      "summary": "Tinker Research and Teaching Grants",
+      "source": "News"
+    }
+  ],
+  "ignored": [],
+  "aliases": {}
+}

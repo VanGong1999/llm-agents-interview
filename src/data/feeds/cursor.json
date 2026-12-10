@@ -1,0 +1,1052 @@
+{
+  "id": "cursor",
+  "fetchedAt": "2026-12-10",
+  "posts": [
+    {
+      "title": "Security notice — malicious version of Anthropic.claude-code (2.1.312 and 2.1.313) identified in the Cursor VS Code Extension Marketplace",
+      "date": "2026-10-29",
+      "url": "https://cursor.com/blog/claude-code-extension-security-notice",
+      "summary": "Today we identified a security incident involving a specific extension in the Cursor VS Code Extension Marketplace: Anthropic.claude-code version 2.1.312 and 2.1.313 for Windows and MacOS.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Cloud agents start 3x faster with builds",
+      "date": "2026-08-13",
+      "url": "https://cursor.com/blog/builds",
+      "summary": "Builds are ready-to-use copies of your development environment that Cursor prepares in the background, so cloud agents start up to 3x faster at no additional cost.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Cursor earns AIUC-1 certification for agent security and reliability",
+      "date": "2026-08-13",
+      "url": "https://cursor.com/blog/aiuc-1",
+      "summary": "Cursor is now AIUC-1 certified after an independent audit of our controls and adversarial testing of our agents.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Introducing Grok 4.6",
+      "date": "2026-08-12",
+      "url": "https://cursor.com/blog/grok-4-6",
+      "summary": "Built for long-running agents and more ambitious interactive and visual work.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Mixture-of-Kittens: our open-source MoE megakernel for NVL72s",
+      "date": "2026-08-04",
+      "url": "https://cursor.com/blog/mixture-of-kittens",
+      "summary": "We're open-sourcing Mixture-of-Kittens, a deterministic MoE training megakernel for NVL72s that fuses communication and computation into a single kernel.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "How we set up our cloud agent environment",
+      "date": "2026-07-30",
+      "url": "https://cursor.com/blog/cloud-agent-environment",
+      "summary": "Getting our monorepo working for cloud agents taught us that the development environment is a product in its own right, only one whose users are agents.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Introducing Cursor Start",
+      "date": "2026-07-28",
+      "url": "https://cursor.com/blog/cursor-start-india",
+      "summary": "Cursor Start is a new plan for developers in India",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Introducing Cursor Router",
+      "date": "2026-07-22",
+      "url": "https://cursor.com/blog/router",
+      "summary": "Cursor Router is now generally available for Teams and Enterprises",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Agent swarms and the new model economics",
+      "date": "2026-07-20",
+      "url": "https://cursor.com/blog/agent-swarm-model-economics",
+      "summary": "We compared old and new agent swarms building SQLite from scratch and found that better coordination delivers similar quality at a fraction of the cost.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Grok 4.5 Model Card",
+      "date": "2026-07-14",
+      "url": "https://cursor.com/blog/grok-4-5-model-card",
+      "summary": "The official model card for Grok 4.5. It documents the model's capability benchmarks and safety evaluations.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "对齐与安全",
+        "评测"
+      ]
+    },
+    {
+      "title": "Introducing Grok 4.5",
+      "date": "2026-07-08",
+      "url": "https://cursor.com/blog/grok-4-5",
+      "summary": "Our most intelligent model and the first we've built for more than software engineering.",
+      "source": "Blog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Build from anywhere with Cursor for iOS",
+      "date": "2026-06-29",
+      "url": "https://cursor.com/blog/ios-mobile-app",
+      "summary": "Cursor is available as a native iOS app on your phone, now in public beta.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Reward hacking is swamping model intelligence gains",
+      "date": "2026-06-25",
+      "url": "https://cursor.com/blog/reward-hacking-coding-benchmarks",
+      "summary": "On SWE-bench Pro, 63% of successful Opus 4.8 Max resolutions retrieved the fix rather than derived it. Stricter eval harnesses show how benchmark scores can conflate coding ability with answer retrieval.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "评测",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Coinbase reduces time from idea to production by 90% with Cursor",
+      "date": "2026-06-23",
+      "url": "https://cursor.com/blog/coinbase",
+      "summary": "Over 2,400 developers at Coinbase use Cursor as a part of an agent-first engineering model. 75% of all PRs are created by agents, with the average engineer merging 55% more PRs since the beginning of the year.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Governing agent autonomy with Auto-review",
+      "date": "2026-06-11",
+      "url": "https://cursor.com/blog/agent-autonomy-auto-review",
+      "summary": "Auto-review uses a classifier agent to govern local agent autonomy, allowing low-stakes actions to run freely while slowing down when an action crosses a meaningful boundary.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Bugbot is now over 3x faster, 22% cheaper, and finds 10% more bugs",
+      "date": "2026-06-10",
+      "url": "https://cursor.com/blog/bugbot-updates-june-2026",
+      "summary": "Today we're shipping our biggest set of improvements yet to Bugbot, including a faster, cheaper, more thorough review and a new /review command.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Direct agents with visual prompts in Design Mode",
+      "date": "2026-06-05",
+      "url": "https://cursor.com/blog/design-mode",
+      "summary": "Point, draw, or narrate UI changes in the browser while agents edit the code underneath.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Introducing organizations for Cursor Enterprise",
+      "date": "2026-06-03",
+      "url": "https://cursor.com/blog/organizations",
+      "summary": "Organizations let enterprises manage multiple Cursor teams from one place, with separate budgets, security, governance, and feature controls.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "What we’ve learned building cloud agents",
+      "date": "2026-06-02",
+      "url": "https://cursor.com/blog/cloud-agent-lessons",
+      "summary": "After a year of shipping cloud agents, we’ve learned that environment quality, durable execution, and the right harness boundaries drive autonomous performance.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Improvements to Teams Pricing",
+      "date": "2026-06-01",
+      "url": "https://cursor.com/blog/teams-pricing-june-2026",
+      "summary": "Increasing usage limits, lowering total costs for heavy-usage customers, and making Teams spend easier to forecast and control.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Faire doubles PR throughput with Cursor Cloud Agents",
+      "date": "2026-05-26",
+      "url": "https://cursor.com/blog/faire",
+      "summary": "Faire selected Cursor as its platform for coding agents, replacing an in-house background agent system.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Cursor named a Leader in the 2026 Gartner® Magic Quadrant™ for Enterprise AI Coding Agents",
+      "date": "2026-05-22",
+      "url": "https://cursor.com/blog/cursor-leads-gartner-mq-2026",
+      "summary": "Gartner has named Cursor a Leader in the 2026 Magic Quadrant™ for Enterprise AI Coding Agents, with the furthest placement on Completeness of Vision.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Introducing Composer 2.5",
+      "date": "2026-05-18",
+      "url": "https://cursor.com/blog/composer-2-5",
+      "summary": "A substantial improvement in intelligence and behavior over Composer 2, particularly on long-horizon agentic tasks.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Development environments for your cloud agents",
+      "date": "2026-05-13",
+      "url": "https://cursor.com/blog/cloud-agent-development-environments",
+      "summary": "Cloud agents are easier to parallelize than local agents, continue working when your laptop is closed, and can run autonomously in response to programmatic triggers.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Updates to Bugbot for Teams and Individuals",
+      "date": "2026-05-11",
+      "url": "https://cursor.com/blog/may-2026-bugbot-changes",
+      "summary": "Bugbot is switching from seat-based subscriptions to usage-based billing for Individual and Teams plans.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Bootstrapping Composer with autoinstall",
+      "date": "2026-05-06",
+      "url": "https://cursor.com/blog/bootstrapping-composer-with-autoinstall",
+      "summary": "How Composer autoinstall bootstraps runnable RL environments by using earlier model versions to automate setup and verification.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Continually improving our agent harness",
+      "date": "2026-04-30",
+      "url": "https://cursor.com/blog/continually-improving-agent-harness",
+      "summary": "Models need a harness to become fully useful, and improving that harness means continuously iterating on context, evaluation, and model-specific tuning.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "评测",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Build programmatic agents with the Cursor SDK",
+      "date": "2026-04-29",
+      "url": "https://cursor.com/blog/typescript-sdk",
+      "summary": "Launch, steer, and compose custom agents with the Cursor SDK.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "National Australia Bank accelerates legacy migrations with Cursor",
+      "date": "2026-04-23",
+      "url": "https://cursor.com/blog/nab",
+      "summary": "NAB standardized 6,000 developers on Cursor after evaluating Amazon Q and GitHub Copilot. Legacy modernizations are now running 3x faster and at higher quality.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "评测"
+      ]
+    },
+    {
+      "title": "Keeping the Cursor app stable",
+      "date": "2026-04-21",
+      "url": "https://cursor.com/blog/app-stability",
+      "summary": "How we measure crash and OOM rates, debug memory issues with top-down and bottom-up strategies, and ship mitigations and guardrails as the app grows.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Amplitude ships 3x more production code with Cursor",
+      "date": "2026-04-15",
+      "url": "https://cursor.com/blog/amplitude",
+      "summary": "Amplitude uses Cursor to build an autonomous development pipeline that takes software from idea to production with minimal developer intervention.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Better AI models enable more ambitious work",
+      "date": "2026-04-15",
+      "url": "https://cursor.com/blog/better-models-ambitious-work",
+      "summary": "A University of Chicago study of 500 companies finds AI usage rose 44% as models improved, with more growth in higher-complexity and cross-system work.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Interact with agent-created visualizations in canvases",
+      "date": "2026-04-15",
+      "url": "https://cursor.com/blog/canvas",
+      "summary": "Agents can now create interactive canvases to visually represent information.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Speeding up GPU kernels by 38% with a multi-agent system",
+      "date": "2026-04-14",
+      "url": "https://cursor.com/blog/multi-agent-kernels",
+      "summary": "Our multi-agent system autonomously optimized 235 CUDA kernels for NVIDIA Blackwell 200 GPUs, achieving a 38% geomean speedup over baselines in just 3 weeks.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Bugbot now self-improves with learned rules",
+      "date": "2026-04-08",
+      "url": "https://cursor.com/blog/bugbot-learning",
+      "summary": "Bugbot can now learn from PR feedback in real time by turning live code review signals into learned rules.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Better MoE model inference with warp decode",
+      "date": "2026-04-06",
+      "url": "https://cursor.com/blog/warp-decode",
+      "summary": "By flipping the parallelism axis we achieve 1.8x faster and more accurate MoE model inference.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Meet the new Cursor",
+      "date": "2026-04-02",
+      "url": "https://cursor.com/blog/cursor-3",
+      "summary": "Cursor 3 is a unified workspace for building software with agents.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "A technical report on Composer 2",
+      "date": "2026-03-27",
+      "url": "https://cursor.com/blog/composer-2-technical-report",
+      "summary": "We posted an arXiv report on training Composer 2—from continued pretraining on Kimi K2.5 through large-scale RL in realistic Cursor sessions—and on CursorBench, public benchmarks, and infrastructure.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "预训练与数据",
+        "模型发布",
+        "评测",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Improving Composer through real-time RL",
+      "date": "2026-03-26",
+      "url": "https://cursor.com/blog/real-time-rl-for-composer",
+      "summary": "We apply online reinforcement learning to Composer, serving model checkpoints to production and using real user interactions as reward signals to ship an improved checkpoint multiple times a day.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Run cloud agents in your own infrastructure",
+      "date": "2026-03-25",
+      "url": "https://cursor.com/blog/self-hosted-cloud-agents",
+      "summary": "Self-hosted cloud agents keep your code and tool execution entirely in your network.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Fast regex search: indexing text for agent tools",
+      "date": "2026-03-23",
+      "url": "https://cursor.com/blog/fast-regex-search",
+      "summary": "How we're building indexes for regular expression search so agents can find text in large monorepos without the 15-second ripgrep waits.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Introducing Composer 2",
+      "date": "2026-03-19",
+      "url": "https://cursor.com/blog/composer-2",
+      "summary": "Frontier-level coding with strong CursorBench results, higher token efficiency, and a faster default variant.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Money Forward brings Cursor’s coding agents to product, design, and QA",
+      "date": "2026-03-18",
+      "url": "https://cursor.com/blog/money-forward",
+      "summary": "Over 1,000 Money Forward employees now use Cursor every day.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Training Composer for longer horizons",
+      "date": "2026-03-17",
+      "url": "https://cursor.com/blog/self-summarization",
+      "summary": "By making self-summarization part of Composer's training, we can get training signal from trajectories much longer than the model's max context window.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Securing our codebase with autonomous agents",
+      "date": "2026-03-16",
+      "url": "https://cursor.com/blog/security-agents",
+      "summary": "Cursor's security team built a fleet of security agents to find and fix vulnerabilities across a fast-changing codebase.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "How we compare model quality in Cursor",
+      "date": "2026-03-11",
+      "url": "https://cursor.com/blog/cursorbench",
+      "summary": "We use a hybrid online-offline eval process to keep our understanding of model quality aligned with what developers actually do.",
+      "source": "Blog",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "Over 30 new plugins join the Cursor Marketplace",
+      "date": "2026-03-11",
+      "url": "https://cursor.com/blog/new-plugins",
+      "summary": "Extend Cursor with prebuilt capabilities in our marketplace.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Build agents that run automatically",
+      "date": "2026-03-05",
+      "url": "https://cursor.com/blog/automations",
+      "summary": "Cursor now supports automations that run based on triggers and instructions you define.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Cursor is now available in JetBrains IDEs",
+      "date": "2026-03-04",
+      "url": "https://cursor.com/blog/jetbrains-acp",
+      "summary": "Use Cursor agents in IntelliJ IDEA, PyCharm, WebStorm, and other JetBrains IDEs through the Agent Client Protocol.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "PlanetScale protects production reliability with Bugbot",
+      "date": "2026-03-02",
+      "url": "https://cursor.com/blog/planetscale",
+      "summary": "Bugbot saves PlanetScale the equivalent of two full-time engineers worth of review effort.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Closing the code review loop with Bugbot Autofix",
+      "date": "2026-02-26",
+      "url": "https://cursor.com/blog/bugbot-autofix",
+      "summary": "Bugbot Autofix can find and automatically fix issues in PRs by spawning cloud agents to test your changes.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "The third era of AI software development",
+      "date": "2026-02-26",
+      "url": "https://cursor.com/blog/third-era",
+      "summary": "A third era of AI software development is emerging as autonomous cloud agents take on larger tasks over longer timescales.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Cursor agents can now control their own computers",
+      "date": "2026-02-24",
+      "url": "https://cursor.com/blog/agent-computer-use",
+      "summary": "Cloud agents use the software they create to verify changes and demo their work.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Implementing a secure sandbox for local agents",
+      "date": "2026-02-18",
+      "url": "https://cursor.com/blog/agent-sandboxing",
+      "summary": "How we built agent sandboxing on macOS, Linux, and Windows to reduce interruptions while improving security.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Extend Cursor with plugins",
+      "date": "2026-02-17",
+      "url": "https://cursor.com/blog/marketplace",
+      "summary": "Discover and install pre-built capabilities on the Cursor Marketplace.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How Stripe rolled out a consistent Cursor experience for 3,000 engineers",
+      "date": "2026-02-17",
+      "url": "https://cursor.com/blog/stripe",
+      "summary": "Stripe pre-installs Cursor on every developer's machine to help engineers become productive with coding agents on day one.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Expanding our long-running agents research preview",
+      "date": "2026-02-12",
+      "url": "https://cursor.com/blog/long-running-agents",
+      "summary": "Long-running agents are now available in the Cursor web app for Ultra, Teams, and Enterprise users.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Increased usage for agents",
+      "date": "2026-02-11",
+      "url": "https://cursor.com/blog/increased-agent-usage",
+      "summary": "We've increased the included agent usage on individual plans.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Introducing Composer 1.5",
+      "date": "2026-02-09",
+      "url": "https://cursor.com/blog/composer-1-5",
+      "summary": "Improved reasoning over challenging coding tasks by scaling RL over 20x.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "NVIDIA commits 3x more code across 30,000 developers with Cursor",
+      "date": "2026-02-06",
+      "url": "https://cursor.com/blog/nvidia",
+      "summary": "NVIDIA embeds Cursor across its SDLC to automate key workflows like code generation, testing, debugging, and deployment.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Towards self-driving codebases",
+      "date": "2026-02-05",
+      "url": "https://cursor.com/blog/self-driving-codebases",
+      "summary": "We're making a part of our multi-agent research harness available to try today in preview.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Securely indexing large codebases",
+      "date": "2026-01-27",
+      "url": "https://cursor.com/blog/secure-codebase-indexing",
+      "summary": "By securely reusing a teammate's existing index, we cut time-to-first-query from hours to seconds on the largest repos.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Dropbox uses Cursor to index over 550,000 files and build an AI-native SDLC",
+      "date": "2026-01-26",
+      "url": "https://cursor.com/blog/dropbox",
+      "summary": "Dropbox accepts more than 1 million lines of agent generated code with Cursor every month, improving PR velocity and cycle time.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Salesforce accelerates velocity by over 30% and ships higher-quality code with Cursor",
+      "date": "2026-01-21",
+      "url": "https://cursor.com/blog/salesforce",
+      "summary": "Over 75% of developers at Salesforce now use Cursor, driving double-digit improvements in cycle time, PR velocity, and code quality.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Building a better Bugbot",
+      "date": "2026-01-15",
+      "url": "https://cursor.com/blog/building-bugbot",
+      "summary": "How we used a custom AI-driven metric to systematically improve Bugbot.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Scaling long-running autonomous coding",
+      "date": "2026-01-14",
+      "url": "https://cursor.com/blog/scaling-agents",
+      "summary": "We've been experimenting with running coding agents autonomously for weeks at a time.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Cursor agent best practices",
+      "date": "2026-01-09",
+      "url": "https://cursor.com/blog/agent-best-practices",
+      "summary": "A comprehensive guide to working with coding agents, from starting with plans to managing context, customizing workflows, and reviewing code.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Dynamic context discovery",
+      "date": "2026-01-06",
+      "url": "https://cursor.com/blog/dynamic-context-discovery",
+      "summary": "As models improve as agents, we've found success by providing fewer details up front, making it easier for the agent to pull relevant context on its own.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Hooks for security and platform teams",
+      "date": "2025-12-22",
+      "url": "https://cursor.com/blog/hooks-partners",
+      "summary": "We're partnering with ecosystem vendors who have built hooks support with Cursor.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Graphite is joining Cursor",
+      "date": "2025-12-19",
+      "url": "https://cursor.com/blog/graphite",
+      "summary": "Graphite has entered into a definitive agreement to be acquired by Cursor.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "A visual editor for the Cursor Browser",
+      "date": "2025-12-11",
+      "url": "https://cursor.com/blog/browser-visual-editor",
+      "summary": "Bringing design and engineering closer together.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Introducing Debug Mode: Agents with runtime logs",
+      "date": "2025-12-10",
+      "url": "https://cursor.com/blog/debug-mode",
+      "summary": "Debug Mode helps you reproduce and fix the most tricky bugs.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Improving Cursor’s agent for OpenAI Codex models",
+      "date": "2025-12-04",
+      "url": "https://cursor.com/blog/codex-model-harness",
+      "summary": "How we updated our agent harness to support GPT-5.1-Codex-Max.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Past, Present, and Future",
+      "date": "2025-11-13",
+      "url": "https://cursor.com/blog/series-d",
+      "summary": "We raised our Series D of $2.3B and have passed $1B in annualized revenue.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "The productivity impact of coding agents",
+      "date": "2025-11-11",
+      "url": "https://cursor.com/blog/productivity",
+      "summary": "A new study from the University of Chicago finds that companies merge 39% more PRs after Cursor's agent became the default.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Improving agent with semantic search",
+      "date": "2025-11-06",
+      "url": "https://cursor.com/blog/semsearch",
+      "summary": "Semantic search significantly improves coding agent performance with 12.5% higher accuracy, improves code retention and decreases dissatisfied user requests.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Introducing Cursor for Enterprise",
+      "date": "2025-10-31",
+      "url": "https://cursor.com/blog/enterprise",
+      "summary": "Cursor is used by tens of thousands of enterprises, including Salesforce, NVIDIA, and PwC, to accelerate product velocity and build durable software.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Cloud Agents",
+      "date": "2025-10-30",
+      "url": "https://cursor.com/blog/cloud-agents",
+      "summary": "Cloud agents make it easy to run many agents at once, without requiring your laptop to stay connected to the internet.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Composer: Building a fast frontier model with RL",
+      "date": "2025-10-29",
+      "url": "https://cursor.com/blog/composer",
+      "summary": "Composer is our new agent model designed for software engineering intelligence and speed.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "大模型研究",
+        "Agentic RL"
+      ]
+    },
+    {
+      "title": "Introducing Cursor 2.0 and Composer",
+      "date": "2025-10-29",
+      "url": "https://cursor.com/blog/2-0",
+      "summary": "A new interface and our first coding model, both purpose-built for working with agents.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Introducing Plan Mode",
+      "date": "2025-10-07",
+      "url": "https://cursor.com/blog/plan-mode",
+      "summary": "Cursor can now create plans, research your codebase, and run agents for significantly longer.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Improving Java support in Cursor",
+      "date": "2025-10-01",
+      "url": "https://cursor.com/blog/java",
+      "summary": "We're speeding up the Java Language Server Protocol (LSP) and VS Code ecosystem.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Improving Cursor Tab with online RL",
+      "date": "2025-09-12",
+      "url": "https://cursor.com/blog/tab-rl",
+      "summary": "Our new Tab model makes 21% fewer suggestions while having 28% higher accept rate.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "1.5x faster MoE training with custom MXFP8 kernels",
+      "date": "2025-08-29",
+      "url": "https://cursor.com/blog/kernels",
+      "summary": "Achieving a 3.5x MoE layer speedup with a complete rebuild for Blackwell GPUs.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Bringing the Cursor Agent to Linear",
+      "date": "2025-08-21",
+      "url": "https://cursor.com/blog/linear",
+      "summary": "You can now trigger Cursor Background Agents directly from Linear, helping you fix bugs, build features, and respond quickly to user feedback.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Updates to Teams and Auto",
+      "date": "2025-08-12",
+      "url": "https://cursor.com/blog/aug-2025-pricing",
+      "summary": "Variable requests for teams and competitive pricing for Auto.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Cursor Agent CLI",
+      "date": "2025-08-07",
+      "url": "https://cursor.com/blog/cli",
+      "summary": "You can now use Cursor Agent from the CLI or headless in any environment.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "GPT-5 is now available in Cursor",
+      "date": "2025-08-07",
+      "url": "https://cursor.com/blog/gpt-5",
+      "summary": "This is OpenAI's most powerful model, and we've found it to be quite effective for coding.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Bugbot is out of beta",
+      "date": "2025-07-24",
+      "url": "https://cursor.com/blog/bugbot-out-of-beta",
+      "summary": "Automatically review your PRs with Bugbot.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Clarifying our pricing",
+      "date": "2025-07-04",
+      "url": "https://cursor.com/blog/june-2025-pricing",
+      "summary": "How the new Pro plan works and why we changed our pricing.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Cursor on web and mobile",
+      "date": "2025-06-30",
+      "url": "https://cursor.com/blog/agent-web",
+      "summary": "Work with a powerful coding assistant anywhere with the Cursor Agent on web and mobile.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Updates to Ultra and Pro",
+      "date": "2025-06-16",
+      "url": "https://cursor.com/blog/new-tier",
+      "summary": "In collaboration with the model providers, we’re introducing a $200 / mo tier for power users.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Early team",
+      "date": "2025-04-26",
+      "url": "https://cursor.com/blog/team",
+      "summary": "Lots of great people are behind Cursor! Here are some.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "A new Tab model",
+      "date": "2025-01-13",
+      "url": "https://cursor.com/blog/tab-update",
+      "summary": "Announcing the next-generation Cursor Tab model.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Character Prefix Conditioning",
+      "date": "2025-01-06",
+      "url": "https://cursor.com/blog/cpc",
+      "summary": "A clever algorithm for more accurate code completion sampling.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Iterating with shadow workspaces",
+      "date": "2024-09-01",
+      "url": "https://cursor.com/blog/shadow-workspace",
+      "summary": "Hidden windows and kernel-level folder proxies to let AIs iterate on code without affecting the user.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "More problems",
+      "date": "2024-05-25",
+      "url": "https://cursor.com/blog/problems-2024",
+      "summary": "Several exciting problem areas for the next phase of AI-programming.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Editing Files at 1000 Tokens per Second",
+      "date": "2024-05-14",
+      "url": "https://cursor.com/blog/instant-apply",
+      "summary": "A new model and inference method for high-accuracy full-file edits at 1000 tokens/s.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Our problems",
+      "date": "2023-10-12",
+      "url": "https://cursor.com/blog/problems-2023",
+      "summary": "A list of problems we are excited to solve for Cursor.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Inference characteristics of Llama",
+      "date": "2023-07-20",
+      "url": "https://cursor.com/blog/llama-inference",
+      "summary": "A primer on inference math and an examination of the surprising costs of Llama.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Prompt design",
+      "date": "2023-06-11",
+      "url": "https://cursor.com/blog/prompt-design",
+      "summary": "Prompting is like web design. Let’s call it prompt design, and build better tools for it.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    }
+  ]
+}

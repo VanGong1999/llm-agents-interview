@@ -1,0 +1,107 @@
+{
+  "id": "sujianlin",
+  "fetchedAt": "2026-12-10",
+  "posts": [
+    {
+      "title": "最优截断阈值的Scaling Law",
+      "date": "2026-12-07",
+      "url": "https://kexue.fm/archives/12042",
+      "summary": "这篇文章很短，信息量不多，但笔者觉得挺好玩的，所以还是跟大家分享一下。在BytePiece的训练中，有一个比较关键的超参数min_count，它是$n$-gram语言模型在计数时的截断阈值，低于...",
+      "source": "科学空间",
+      "topics": [
+        "预训练与数据",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "从子串到词：无监督分词的边界校准",
+      "date": "2026-12-04",
+      "url": "https://kexue.fm/archives/12036",
+      "summary": "大家知道，BytePiece是笔者自行捣鼓的一个Tokenizer，其创新点之一是用上了笔者所提的训练算法。然而，这个“新”主要是指其他Tokenizer没用过，真要算日子的话，这个算法的提出时...",
+      "source": "科学空间",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "如何让GDN2更稳定一些？（二）",
+      "date": "2026-12-02",
+      "url": "https://kexue.fm/archives/12029",
+      "summary": "上文《如何让GDN2更稳定一些？（一）》中，我们明确指出了GDN2潜在的不稳定风险，并讨论了两种修正方案。这两种修正的共同特点，是先将我们期望的条件简化成一个充分条件，在充分条件下提出相应的修正...",
+      "source": "科学空间",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Bytepiece 0.8.0：更高效的Unigram Tokenizer",
+      "date": "2026-11-28",
+      "url": "https://kexue.fm/archives/12024",
+      "summary": "从算法上来看，常用的Tokenizer可以分为BPE和Unigram两种。当前的主流无疑是BPE，大体上是因为在主流实现上（比如SentencePiece），BPE的压缩率通常更高。然而，我们三...",
+      "source": "科学空间",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Muon背后的优化理论：1. 全量、随机与动量",
+      "date": "2026-11-23",
+      "url": "https://kexue.fm/archives/12014",
+      "summary": "关于优化器，我们可以找到很多经典的收敛结论，比如“炼丹”系列文章介绍的基于凸假设和遗憾界的一系列结果。除此之外，还有很多从不同角度切入、基于不同假设的分析，这些假设有强有弱，所得结论适用范围也有...",
+      "source": "科学空间",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "最佳学习率调度的变分估计",
+      "date": "2026-11-17",
+      "url": "https://kexue.fm/archives/12010",
+      "summary": "近日，笔者刷到一篇论文《Your LR Schedule May Not Be Principled: Effective Learning Rate Scheduling in Weight-...",
+      "source": "科学空间",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "让炼丹更科学一些（十一）：无调度学习率新思路",
+      "date": "2026-11-09",
+      "url": "https://kexue.fm/archives/12003",
+      "summary": "前面的多篇文章中，我们已经表明了学习率调度对终点收敛的重要性。与此同时，“无调度（Schedule-Free）学习率”一直也是训练人的理想追求：不预设学习率曲线，也不预设训练步数，训练过程随时终...",
+      "source": "科学空间",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "平均之路：从Attention到TTT",
+      "date": "2026-11-01",
+      "url": "https://kexue.fm/archives/11993",
+      "summary": "在文章《将Softmax Attention线性化为Gated DeltaNet》中，我们提供了一个将Softmax Attention线性化为Gated DeltaNet的参考过程，它演示了我...",
+      "source": "科学空间",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "从参数对称性到有效学习率",
+      "date": "2026-10-27",
+      "url": "https://kexue.fm/archives/11985",
+      "summary": "近来，越来越多的论文或者博客，开始基于参数的对称性来分析和指导模型的优化，比如Hyperball、HyperTransfer、ELR等，它们总体都是围绕着$\\ell(\\boldsymbol{w}...",
+      "source": "科学空间",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "连续化 Softmax Attention",
+      "date": "2026-10-19",
+      "url": "https://kexue.fm/archives/11980",
+      "summary": "Softmax Attention想必大家已经不陌生，它是定义在有限向量集合下的一个加权混合算子。近日，论文《Continuum Attention》提出了一个很有意思的想法——将注意力连续化。...",
+      "source": "科学空间",
+      "topics": [
+        "大模型研究"
+      ]
+    }
+  ]
+}

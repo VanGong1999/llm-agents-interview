@@ -1,42 +1,97 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import DashboardPanels from '../components/DashboardPanels.astro';
-import { articles, topics } from '../data/content';
-import { buildGraph } from '../lib/graph-data';
+import RepositoryActivity from '../components/RepositoryActivity.astro';
+import { articles } from '../data/content';
+import { documents } from '../data/documents';
+import grokbot from '../data/grokbot.json';
+import { archivePosts } from '../lib/feeds';
+import { GROKBOT_CATEGORIES } from '../lib/grokbot.mjs';
+import { topicIndex } from '../lib/taxonomy';
 import { url } from '../lib/urls';
+import '../styles/home.css';
 
-const graph = buildGraph(articles, topics);
-const docTotal = graph.stats.documents;
+const number = new Intl.NumberFormat('zh-CN');
+const topicShortlist = [...topicIndex].filter(topic => topic.count).sort((a, b) => b.count - a.count).slice(0, 6);
+const maxCount = topicShortlist[0]?.count || 1;
+const grokbotLinks = grokbot.reduce((total, day) => total + Object.keys(GROKBOT_CATEGORIES).reduce((sum, key) => sum + day[key].length, 0), 0);
+const entries = [
+  { label: '工程资料库', href: 'library/', title: number.format(documents.length), unit: '份原始文档', detail: `${articles.length} 个课程与实践资料集` },
+  { label: '主题索引', href: 'topics/', title: number.format(topicIndex.length), unit: '个主题', detail: '按领域定位相关资料' },
+  { label: '官方博客与研究员', href: 'feeds/', title: number.format(archivePosts.length), unit: '篇一手文章', detail: '按来源、专题和年份筛选' },
+  { label: 'grokbot 操作台', href: 'grokbot/', title: number.format(grokbotLinks), unit: '条链接', detail: grokbot.length ? `${grokbot[0].date} 最近收录` : '等待首批链接' }
+];
+const latestArticles = archivePosts.slice(0, 5);
 ---
-<Layout
-  active="home"
-  title="工程地图 · LIVE"
-  description="高密度 AI 工程知识地图：主题关系、资料集与实时指标。"
-  wide
-  dashboard
->
-  <section class="dash-hero">
-    <div class="dash-hero-copy">
-      <div class="eyebrow"><span class="dash-led pulse"></span> ENGINEERING NOTES · OPS VIEW</div>
-      <h1>知识库是一张<span class="hand-underline">可探索的工程地图</span></h1>
-      <p>主题、资料集与文档关系实时展开。点击节点下钻，录屏与日常浏览共用同一套系统界面。</p>
-      <div class="hero-bottom">
-        <a class="primary-button" href={url('library/')}>进入资料库 <span>↗</span></a>
-        <a class="text-button" href={url('topics/')}>主题索引</a>
-        <span class="hero-note">{docTotal} 份 Markdown · {articles.length} 个资料集 · {topics.length} 个领域</span>
-      </div>
-    </div>
-    <div class="dash-hero-kpis" aria-label="全局 KPI">
-      <div class="dash-hero-kpi"><span>COLLECTIONS</span><strong>{String(articles.length).padStart(2, '0')}</strong></div>
-      <div class="dash-hero-kpi"><span>TOPICS</span><strong>{topics.length}</strong></div>
-      <div class="dash-hero-kpi"><span>DOCUMENTS</span><strong>{docTotal}</strong></div>
-      <div class="dash-hero-kpi"><span>GRAPH EDGES</span><strong>{graph.stats.links}</strong></div>
-    </div>
-  </section>
 
-  <DashboardPanels articles={articles} topics={topics} stats={graph.stats} />
+<Layout active="home" title="首页" description="可追溯原文的 AI 工程知识库，汇集课程、工程文章、官方博客与研究员资料，并展示真实仓库提交。">
+  <div class="home">
+    <div class="home-hero">
+      <section class="home-intro" aria-labelledby="home-title">
+        <h1 id="home-title">AI 工程<span>知识库</span></h1>
+        <p>从 Agent 架构与评测，到 AI Infra、推理和后训练。查阅课程、工程实战与一手技术文章，按主题深入阅读。</p>
+        <div class="home-actions">
+          <a class="home-primary" href={url('library/')}>浏览资料库 <span aria-hidden="true">↗</span></a>
+          <a class="home-secondary" href="#recent-articles">查看近期文章 <span aria-hidden="true">↓</span></a>
+        </div>
+      </section>
+
+      <RepositoryActivity />
+    </div>
+
+    <nav class="home-entries" aria-label="知识库入口">
+      {entries.map(entry => (
+        <a class="home-entry" href={url(entry.href)}>
+          <span class="home-entry-label">{entry.label} <span aria-hidden="true">↗</span></span>
+          <div><strong>{entry.title}</strong> <span>{entry.unit}</span></div>
+          <small>{entry.detail}</small>
+        </a>
+      ))}
+    </nav>
+
+    <div class="home-reading">
+      <section class="home-panel" id="recent-articles" aria-labelledby="recent-heading">
+        <header class="home-panel-head">
+          <div>
+            <h2 id="recent-heading">近期一手文章</h2>
+            <p>按原文发布日期排序</p>
+          </div>
+          <a href={url('feeds/?mode=all')}>全部文章 <span aria-hidden="true">→</span></a>
+        </header>
+        {latestArticles.length ? (
+          <ul class="home-stories">
+            {latestArticles.map(post => (
+              <li>
+                <time datetime={post.date}>{post.date}</time>
+                <div>
+                  <a class="home-story-title" href={post.url} target="_blank" rel="noreferrer">{post.title}</a>
+                  <a class="home-story-source" href={url(`feeds/${post.publisher}/`)}>{post.publisherName}</a>
+                </div>
+              </li>
+            ))}
+          </ul>
+        ) : <p class="home-empty">暂无已收录文章。</p>}
+      </section>
+
+      <section class="home-panel" aria-labelledby="topic-heading">
+        <header class="home-panel-head">
+          <div>
+            <h2 id="topic-heading">按主题探索</h2>
+            <p>按关联资料集数量排序</p>
+          </div>
+          <a href={url('topics/')}>全部主题 <span aria-hidden="true">→</span></a>
+        </header>
+        <ul class="home-topics">
+          {topicShortlist.map(topic => (
+            <li>
+              <a href={url(`library/?topic=${topic.id}`)}>
+                <span class="home-topic-name">{topic.name}</span>
+                <span class="home-topic-count">{topic.count} 个</span>
+                <span class="home-topic-track" aria-hidden="true"><span style={`--topic-share: ${100 * topic.count / maxCount}%`}></span></span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    </div>
+  </div>
 </Layout>
-
-<script>
-  import '../scripts/dashboard.js';
-</script>

@@ -1,0 +1,221 @@
+{
+  "id": "bytedanceseed",
+  "fetchedAt": "2026-12-10",
+  "posts": [
+    {
+      "title": "Seed News",
+      "date": "2026-07-07",
+      "url": "https://seed.bytedance.com/en/blog/edgebench-measuring-real-world-environment-learning-and-discovering-a-new-scaling-law",
+      "summary": "EdgeBench: Measuring Real-World Environment Learning and Discovering a New Scaling Law",
+      "source": "Frontier Research",
+      "topics": [
+        "预训练与数据",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Seed News",
+      "date": "2026-06-23",
+      "url": "https://seed.bytedance.com/en/blog/seed2-1-officially-released-advancing-ai-productivity",
+      "summary": "Seed2.1 Officially Released: Advancing AI Productivity",
+      "source": "Foundation Models",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Seed News",
+      "date": "2026-06-19",
+      "url": "https://seed.bytedance.com/en/blog/seed-2-1-preview-model-release-on-arena",
+      "summary": "Seed-2.1-Preview Model Release on Arena",
+      "source": "Foundation Models",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "Seed News",
+      "date": "2026-02-16",
+      "url": "https://seed.bytedance.com/en/blog/dola-seed-2-0-preview-model-release-on-arena",
+      "summary": "Dola-Seed-2.0-Preview Model Release on Arena",
+      "source": "Foundation Models",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "Seed News",
+      "date": "2026-02-14",
+      "url": "https://seed.bytedance.com/en/blog/seed-2-0-official-launch",
+      "summary": "Seed 2.0 Official Launch",
+      "source": "Foundation Models",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Seed News",
+      "date": "2025-12-24",
+      "url": "https://seed.bytedance.com/en/blog/seed-prover-1-5-advanced-mathematical-reasoning-through-a-novel-agentic-architecture",
+      "summary": "Seed Prover 1.5: Advanced Mathematical Reasoning through a Novel Agentic Architecture",
+      "source": "Foundation Models",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Seed News",
+      "date": "2025-12-18",
+      "url": "https://seed.bytedance.com/en/blog/official-release-of-seed1-8-a-generalized-agentic-model",
+      "summary": "Official Release of Seed1.8: A Generalized Agentic Model",
+      "source": "Foundation Models",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Seed News",
+      "date": "2025-12-02",
+      "url": "https://seed.bytedance.com/en/blog/gr-rl-a-breakthrough-in-dexterous-manipulation-achieving-the-first-real-robot-shoe-lacing-with-reinforcement-learning",
+      "summary": "GR-RL: A Breakthrough in Dexterous Manipulation, Achieving the First Real-Robot Shoe Lacing with Reinforcement Learning",
+      "source": "Frontier Research",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Seed News",
+      "date": "2025-08-21",
+      "url": "https://seed.bytedance.com/en/blog/seed-oss-open-source-models-release",
+      "summary": "Seed-OSS Open-Source Models Release",
+      "source": "Foundation Models",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Seed News",
+      "date": "2025-07-31",
+      "url": "https://seed.bytedance.com/en/blog/seed-research-seed-diffusion-preview-released-a-diffusion-language-model-delivering-breakthrough-2-146-tokens-s-inference-speed",
+      "summary": "Seed Research￨Seed Diffusion Preview Released: A Diffusion Language Model Delivering Breakthrough 2,146 Tokens/s Inference Speed",
+      "source": "Foundation Models",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Seed News",
+      "date": "2025-07-22",
+      "url": "https://seed.bytedance.com/en/blog/seed-research-gr-3-released-a-generalist-robot-model-for-generalization-long-horizon-tasks-and-bi-manual-deformable-object-manipulation",
+      "summary": "Seed Research ￨ GR-3 Released: A Generalist Robot Model for Generalization, Long-Horizon Tasks, and Bi-Manual Deformable Object Manipulation",
+      "source": "Frontier Research",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Seed News",
+      "date": "2025-07-15",
+      "url": "https://seed.bytedance.com/en/blog/seed-s-open-source-rl-recipe-makes-4b-model-rival-235b-on-math-reasoning",
+      "summary": "Seed's Open-Source RL Recipe Makes 4B Model Rival 235B on Math Reasoning",
+      "source": "Frontier Research",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Seed News",
+      "date": "2025-06-28",
+      "url": "https://seed.bytedance.com/en/blog/built-on-seed1-6-flash-seed-1-6-embedding-launched",
+      "summary": "Built on Seed1.6-Flash, Seed-1.6-Embedding Launched",
+      "source": "Foundation Models",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Seed News",
+      "date": "2025-06-25",
+      "url": "https://seed.bytedance.com/en/blog/introduction-to-techniques-used-in-seed1-6",
+      "summary": "Introduction to Techniques Used in Seed1.6",
+      "source": "Foundation Models",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Seed News",
+      "date": "2025-05-28",
+      "url": "https://seed.bytedance.com/en/blog/seed-research-bagel-the-open-source-unified-multimodal-model-an-all-in-one-model",
+      "summary": "Seed Research｜BAGEL: The Open-Source Unified Multimodal Model - An All-in-One Model!",
+      "source": "Frontier Research",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Seed News",
+      "date": "2025-05-19",
+      "url": "https://seed.bytedance.com/en/blog/seed-coder-open-sourced-llm-based-code-data-building-method-validated",
+      "summary": "Seed-Coder Open-Sourced: LLM-Based Code Data Building Method Validated",
+      "source": "Foundation Models",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Seed News",
+      "date": "2025-05-13",
+      "url": "https://seed.bytedance.com/en/blog/first-release-of-seed-vlm-tech-report-comprehensive-solutions-for-image-video-gui-and-game",
+      "summary": "First Release of Seed VLM Tech Report: Comprehensive Solutions for Image, Video, GUI, and Game",
+      "source": "Foundation Models",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Seed News",
+      "date": "2025-04-17",
+      "url": "https://seed.bytedance.com/en/blog/bytedance-seed-agent-model-ui-tars-1-5-open-source-achieving-sota-performance-in-various-benchmarks",
+      "summary": "ByteDance Seed Agent Model UI-TARS-1.5 Open Source: Achieving SOTA Performance in Various Benchmarks",
+      "source": "Frontier Research",
+      "topics": [
+        "Agent",
+        "评测"
+      ]
+    },
+    {
+      "title": "Seed News",
+      "date": "2025-04-14",
+      "url": "https://seed.bytedance.com/en/blog/multi-swe-bench-first-multilingual-code-fix-benchmark-open-source",
+      "summary": "Multi-SWE-bench: First Multilingual Code Fix Benchmark Open Source",
+      "source": "Frontier Research",
+      "topics": [
+        "Agent",
+        "评测"
+      ]
+    },
+    {
+      "title": "Seed News",
+      "date": "2025-03-04",
+      "url": "https://seed.bytedance.com/en/blog/doubao-seed-team-launched-supergpqa-an-open-source-benchmark-test-set-covering-285-disciplines",
+      "summary": "Doubao (Seed) Team Launched SuperGPQA— an Open-source Benchmark Test Set Covering 285 Disciplines",
+      "source": "Frontier Research",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "Seed News",
+      "date": "2025-02-25",
+      "url": "https://seed.bytedance.com/en/blog/seed-research-new-sota-in-formal-mathematical-reasoning-bfs-prover-model-now-open-sourced",
+      "summary": "Seed Research | New SOTA in Formal Mathematical Reasoning! BFS-Prover Model Now Open Sourced",
+      "source": "Frontier Research",
+      "topics": [
+        "大模型研究"
+      ]
+    }
+  ]
+}

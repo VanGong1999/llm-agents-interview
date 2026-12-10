@@ -1,0 +1,490 @@
+{
+  "id": "matthewmcateer",
+  "fetchedAt": "2026-12-10",
+  "posts": [
+    {
+      "title": "Handy ChatGPT Prompts - matthewmcateer.me",
+      "date": "2022-12-25",
+      "url": "https://matthewmcateer.me/blog/handy-chatgpt-prompts/",
+      "summary": "Or, best tips for offloading your creative work and social media presence to your AI replacement.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Mimicking DeepMind's Chinchilla with GPT-3 - matthewmcateer.me",
+      "date": "2022-05-11",
+      "url": "https://matthewmcateer.me/blog/chinchilla-gpt3/",
+      "summary": "Short piece on using GPT-3 to reconstruct behaviors of one of DeepMind's new models",
+      "source": "Blog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Handy GPT-3 Prompts - matthewmcateer.me",
+      "date": "2022-01-15",
+      "url": "https://matthewmcateer.me/blog/handy-gpt-3-prompts/",
+      "summary": "Or, best tips for offloading your creative work and social media presence to your AI replacement.",
+      "source": "Blog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "CLIP Prompt Engineering for Generative Art - matthewmcateer.me",
+      "date": "2021-09-08",
+      "url": "https://matthewmcateer.me/blog/clip-prompt-engineering/",
+      "summary": "A CLIP primer with 3500+ prompt output examples.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Exploring DeepMind's PonderNet - matthewmcateer.me",
+      "date": "2021-07-18",
+      "url": "https://matthewmcateer.me/blog/deepmind-pondernet/",
+      "summary": "How to get a neural network to pause and think more about an answer",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Alias Free GAN - matthewmcateer.me",
+      "date": "2021-07-01",
+      "url": "https://matthewmcateer.me/blog/alias-free-gan/",
+      "summary": "One of the most-requested upgrades to StyleGAN2, ready to take the AI art world by storm",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Neural Radiance fields for Cryo-EM - matthewmcateer.me",
+      "date": "2021-05-16",
+      "url": "https://matthewmcateer.me/blog/cryo-em-nerfs/",
+      "summary": "Bridging classical and deep learning for solving protein 3D structure",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Transfer Learning with Fractals - matthewmcateer.me",
+      "date": "2021-04-21",
+      "url": "https://matthewmcateer.me/blog/transfer-learning-with-fractals/",
+      "summary": "For when your classifier training data looks nothing like ImageNet",
+      "source": "Blog",
+      "topics": [
+        "预训练与数据"
+      ]
+    },
+    {
+      "title": "Messing with GPT-Neo - matthewmcateer.me",
+      "date": "2021-04-05",
+      "url": "https://matthewmcateer.me/blog/messing-with-gpt-neo/",
+      "summary": "How a reproduction of GPT-3 compares to the original, and how to use it.",
+      "source": "Blog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Quantum Neural Blockchain AI for NFTs - matthewmcateer.me",
+      "date": "2021-04-01",
+      "url": "https://matthewmcateer.me/blog/quantum-neural-blockchain-ai-for-nfts/",
+      "summary": "Just in time for April Fools Day: How to make NFT artwork for definitely-not-money-laundering (no artistic talent required).",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Checking if there are any GPUs - matthewmcateer.me",
+      "date": "2021-03-08",
+      "url": "https://matthewmcateer.me/blog/checking-if-gpus/",
+      "summary": "Coping with the GPU shortage, by showing how you can make it worse",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Practical Consequences of Underspecification in ML - matthewmcateer.me",
+      "date": "2020-12-15",
+      "url": "https://matthewmcateer.me/blog/ml-underspecification/",
+      "summary": "What to make of a recent popular-yet-vague paper on ML pipelines",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Cheating at Quantum Mechanics with Deep Learning - matthewmcateer.me",
+      "date": "2020-10-18",
+      "url": "https://matthewmcateer.me/blog/cheating-at-quantum-mechanics-with-deep-dearning/",
+      "summary": "How much of a shorcut does DeepMind's research provide without resorting to Quantum Computing?",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Thoughts on the GPT3 Decision - matthewmcateer.me",
+      "date": "2020-09-27",
+      "url": "https://matthewmcateer.me/blog/thoughts-on-gpt-3-decision/",
+      "summary": "OpenAI's exclusive licensing of GPT-3 to Microsoft, and what this means for ML engineering",
+      "source": "Blog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "I'm on Datacast Episode 40 - matthewmcateer.me",
+      "date": "2020-08-23",
+      "url": "https://matthewmcateer.me/blog/podcast-announcement/",
+      "summary": "Hear me talk about machine learning, aging, drug discovery, and a bunch of other topics",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Generative Probabilistic Sequencing - matthewmcateer.me",
+      "date": "2020-08-10",
+      "url": "https://matthewmcateer.me/blog/generative-probabilistic-sequencing/",
+      "summary": "How to encode for frequently-mutating DNA strands",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Presenting at the ACAI 2020 Workshop - matthewmcateer.me",
+      "date": "2020-07-21",
+      "url": "https://matthewmcateer.me/blog/acai-2020-workshop/",
+      "summary": "How to hold an AI conference in the COVID-19 era",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Messing with GPT-3 - matthewmcateer.me",
+      "date": "2020-07-16",
+      "url": "https://matthewmcateer.me/blog/messing-with-gpt-3/",
+      "summary": "Why OpenAI's GPT-3 doesn't do what you think it does, and what this all means",
+      "source": "Blog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Stealing ML Models in Tensorflow - matthewmcateer.me",
+      "date": "2020-07-04",
+      "url": "https://matthewmcateer.me/blog/stealing-ml-models-in-tf/",
+      "summary": "Extensions of the techniques described last year at ICML",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Landing rockets with RL (method comparison) - matthewmcateer.me",
+      "date": "2020-06-03",
+      "url": "https://matthewmcateer.me/blog/landing-rockets-with-rl/",
+      "summary": "Simplified demo of how reinforcement learning can be used for tasks too dangerous for humans",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Drug Discovery ML Pipelines Explained (explained with Coronavirus example) - matthewmcateer.me",
+      "date": "2020-05-17",
+      "url": "https://matthewmcateer.me/blog/drug-discovery-ml-covid/",
+      "summary": "Common Pitfalls of ML people going into Bio (and how to avoid them)",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Nitpicking Machine Learning Technical Debt - matthewmcateer.me",
+      "date": "2020-05-10",
+      "url": "https://matthewmcateer.me/blog/machine-learning-technical-debt/",
+      "summary": "Revisiting a resurging NeurIPS 2015 paper (and 25 best practices more relevant than that for 2020)",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Quantum Machine Learning Interviews - matthewmcateer.me",
+      "date": "2020-01-10",
+      "url": "https://matthewmcateer.me/blog/ml-research-interview-quantum-ml/",
+      "summary": "A glimpse into the knowledge prerequisites for quantum computing internships, lab positions, or careers",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Algorithmic Complexity in Machine Learning - matthewmcateer.me",
+      "date": "2019-12-05",
+      "url": "https://matthewmcateer.me/blog/algorithmic-complexity-in-machine-learning/",
+      "summary": "Giving sadistic technical interviewers even more ideas",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Deploying and Scaling ML - matthewmcateer.me",
+      "date": "2019-11-04",
+      "url": "https://matthewmcateer.me/blog/ml-research-interview-deployment-scaling/",
+      "summary": "Practical considerations of scaling and implementing ML in the real world",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Deep Learning Concepts every practitioner should know - matthewmcateer.me",
+      "date": "2019-10-24",
+      "url": "https://matthewmcateer.me/blog/ml-research-interview-dl-concepts/",
+      "summary": "A deep dive into the important 'deep' learning concepts",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Machine Learning Fundamentals - matthewmcateer.me",
+      "date": "2019-10-22",
+      "url": "https://matthewmcateer.me/blog/ml-research-interview-ml-basics/",
+      "summary": "Fundamentals of all types of machine learning, deep learning or otherwise",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The Math Behind ML (the important stuff) - matthewmcateer.me",
+      "date": "2019-10-20",
+      "url": "https://matthewmcateer.me/blog/ml-research-interview-math-guide/",
+      "summary": "Important mathematical prerequisites for getting into Machine Learning, Deep Learning, or any of the other space",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Avoiding Disaster in ML Projects - matthewmcateer.me",
+      "date": "2019-09-06",
+      "url": "https://matthewmcateer.me/blog/avoiding-disaster-in-ml-projects/",
+      "summary": "A few high-level patterns to look out for in any projects you start or join",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Interpretable ML in Aging - matthewmcateer.me",
+      "date": "2019-08-02",
+      "url": "https://matthewmcateer.me/blog/interpretable-ml-in-aging/",
+      "summary": "Practicalities beyond the buzzwords",
+      "source": "Blog",
+      "topics": [
+        "可解释性"
+      ]
+    },
+    {
+      "title": "Optimal Brain Damage - matthewmcateer.me",
+      "date": "2019-07-26",
+      "url": "https://matthewmcateer.me/blog/optimal-brain-damage/",
+      "summary": "Cutting away 80% of neurons in a neural network with no impact on accuracy",
+      "source": "Blog",
+      "topics": [
+        "可解释性",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Private ML Marketplaces - matthewmcateer.me",
+      "date": "2019-07-13",
+      "url": "https://matthewmcateer.me/blog/private-ml-marketplaces/",
+      "summary": "Fixing tradeoffs between various private ML strategies",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Lessons from becoming a Machine Learning Engineer in 12 months, without a CS or Math degree - matthewmcateer.me",
+      "date": "2019-07-01",
+      "url": "https://matthewmcateer.me/blog/lessons-from-becoming-a-machine-learning-engineer-in-12-months-without-a-cs-math-degree/",
+      "summary": "A Guide to starting from scratch, based on my own experiences (WARNING: LONG READ)",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Quantifying Uncertainty in Drug Discovery ML - matthewmcateer.me",
+      "date": "2019-06-23",
+      "url": "https://matthewmcateer.me/blog/quantifying-uncertainty-drug-discovery-ml/",
+      "summary": "Practicalities beyond the buzzwords",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Causal Inference for Aging - matthewmcateer.me",
+      "date": "2019-05-08",
+      "url": "https://matthewmcateer.me/blog/causal-inference-for-aging/",
+      "summary": "Understanding Calico's recent paper",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Machine Learning Meme Collection - matthewmcateer.me",
+      "date": "2019-04-01",
+      "url": "https://matthewmcateer.me/blog/machine-learning-meme-collection/",
+      "summary": "An increasingly necessary component of being engaged on ML Twitter",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Three Body Problem and Neural ODEs - matthewmcateer.me",
+      "date": "2019-01-14",
+      "url": "https://matthewmcateer.me/blog/three-body-problem-and-neural-odes/",
+      "summary": "Applying Neural ODEs to a scenario from Liu Cixin's cosmic horror story",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "A quick intro to Bayesian neural networks - matthewmcateer.me",
+      "date": "2019-01-13",
+      "url": "https://matthewmcateer.me/blog/a-quick-intro-to-bayesian-neural-networks/",
+      "summary": "Making neural networks shrug their shoulders",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Private Machine Learning (Explained in 5 levels of complexity) - matthewmcateer.me",
+      "date": "2018-12-17",
+      "url": "https://matthewmcateer.me/blog/private-machine-learning-explained/",
+      "summary": "An intuitive explanation of some key parts of private machine learning",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Gauge Equivariant CNNs - matthewmcateer.me",
+      "date": "2018-11-25",
+      "url": "https://matthewmcateer.me/blog/gauge-equivariant-cnns/",
+      "summary": "Extensing Convolutional Neural Networks to Higher and Curved Dimensions",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Getting started with Attention for Classification - matthewmcateer.me",
+      "date": "2018-11-25",
+      "url": "https://matthewmcateer.me/blog/getting-started-with-attention-for-classification/",
+      "summary": "A quick guide on how to start using Attention in your NLP models",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Practical Causal Inference - matthewmcateer.me",
+      "date": "2018-11-17",
+      "url": "https://matthewmcateer.me/blog/practical-causal-inference/",
+      "summary": "Putting Judea Pearl's ideas into actual code",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Getting Returns from RL Algorithms - matthewmcateer.me",
+      "date": "2018-11-02",
+      "url": "https://matthewmcateer.me/blog/getting-returns-from-rl/",
+      "summary": "Using algos from robotics and videogames to tackle the stock market",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Influence Functions for Image Segmentation - matthewmcateer.me",
+      "date": "2018-10-31",
+      "url": "https://matthewmcateer.me/blog/influence-functions-for-image-segmentation/",
+      "summary": "Finding Helpful/Harmful training data for PSPNet",
+      "source": "Blog",
+      "topics": [
+        "预训练与数据"
+      ]
+    },
+    {
+      "title": "Comparing Multiple RL Algorithms in Unity - matthewmcateer.me",
+      "date": "2018-09-12",
+      "url": "https://matthewmcateer.me/blog/comparing-multiple-rl-algorithms/",
+      "summary": "Saving time by getting your videogames to play themselves",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Journey to ML Part 2 Skills of a (Marketable) Machine Learning Engineer - matthewmcateer.me",
+      "date": "2018-01-16",
+      "url": "https://matthewmcateer.me/blog/journey-to-ml-part-2-skills-of-a-marketable-machine-learning-engineer/",
+      "summary": "Skills for making yourself actually stand out",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Journey to Machine Learning Part 1 Introductions Motivations and Roadmap - matthewmcateer.me",
+      "date": "2018-01-03",
+      "url": "https://matthewmcateer.me/blog/journey-to-machine-learning-part-1-introductions-motivations-and-roadmap/",
+      "summary": "Beginnings of how to start a career in Machine Learning",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Heirarchal Temporal Memory (with Keras example) - matthewmcateer.me",
+      "date": "2017-09-29",
+      "url": "https://matthewmcateer.me/blog/heirarchal-temporal-memory-in-keras/",
+      "summary": "Making ANNs that resemble actual neural networks in the brain",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+---
+import { GROKBOT_CATEGORIES } from '../lib/grokbot.mjs';
+const { card, featured = false } = Astro.props;
+---
+<li class:list={['grok-card', { 'grok-card-featured': featured }]} data-grok-card data-url={card.url} data-topics={card.tags.join('|')} data-category={card.category} data-practice={String(card.practice)}>
+  <div class="grok-card-meta">
+    <span class="grok-source">{card.source}</span>
+    {card.date && <time datetime={card.date}>{card.date}</time>}
+  </div>
+  <h3><a href={card.url} target="_blank" rel="noopener noreferrer" aria-label={card.hasTitle ? undefined : `${card.title} · ${card.url}`}>{card.title} <span aria-hidden="true">↗</span></a></h3>
+  {card.reason && <p class="grok-card-reason">{card.reason}</p>}
+  <div class="grok-card-foot">
+    <div class="grok-card-tags">
+      {featured && <span class="grok-type">{card.practice ? '工程实践' : GROKBOT_CATEGORIES[card.category]}</span>}
+      {card.tags.map(tag => <span>{tag}</span>)}
+    </div>
+    <button type="button" class="grok-save" data-grok-save aria-pressed="false" hidden>值得精读</button>
+  </div>
+</li>

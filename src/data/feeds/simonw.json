@@ -1,0 +1,2749 @@
+{
+  "id": "simonw",
+  "fetchedAt": "2026-12-10",
+  "posts": [
+    {
+      "title": "A web app for running live transcription through Cohere Transcribe 2",
+      "date": "2026-12-07",
+      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+      "summary": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new models score well on…",
+      "source": "Weblog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "date": "2026-11-28",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful…",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Three LLM inflection points in twelve months",
+      "date": "2026-11-24",
+      "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
+      "summary": "I gave a keynote at the AI Engineer Code Summit a couple of weeks ago, constructed around the idea that there have been three significant inflection points in the abilities of LLMs and coding agents in the past twelve months. Here's the video of the talk. In this post I'm going to pull out the major inflection point…",
+      "source": "Weblog",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Hide your slop PR descriptions behind",
+      "date": "2026-11-09",
+      "url": "https://simonwillison.net/2026/Nov/9/details-summary/",
+      "summary": "Most of the changes I make to my projects these days come in the form of PRs opened for me by Claude Code or Codex. The PR is my unit of work - I use them to bundle commits together, iterating on them until a feature is complete, document decisions and then merge the finished result. Today's coding agents are great at…",
+      "source": "Weblog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Locating the source of a mysterious beep with Claude",
+      "date": "2026-11-09",
+      "url": "https://simonwillison.net/2026/Nov/9/mysterious-beeps/",
+      "summary": "Our house has a box room, full of boxes that we still haven't unpacked from our last move. A couple of weeks ago something in that room started intermittently beeping . The beeps were far enough apart that standing in the room and trying to determine the source of the noise was frustrating, and I really didn't want to…",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Qwen 3.8 27B on my laptop can interpret model weights, too",
+      "date": "2026-11-03",
+      "url": "https://simonwillison.net/2026/Nov/3/qwen-can-interpret-model-weights/",
+      "summary": "Yesterday's hot paper was Sparks of Weight-Space Programming: LLMs can natively read & write neural network weights by Rikiya Takehi, Jayden Teoh, Alex Zhang, and Omar Khattab. The paper (OK, the authors classify is as a \"blog post\", but it's paper-shaped) found that frontier models, in particular GPT-6 Astra, can both…",
+      "source": "Weblog",
+      "topics": [
+        "模型发布",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The U.S. Census Bureau and “Super Intelligence”",
+      "date": "2026-11-02",
+      "url": "https://simonwillison.net/2026/Nov/2/census-bureau-super-intelligence/",
+      "summary": "I was reminded today of AI Adoption Rate Trending Down for Large Companies , a chart produced by Apollo Global Management in September 2025, which appeared to show a slowdown in U.S. corporate AI adoption based on numbers collected by the U.S. Census Bureau. At the time I used that chart to demonstrate GPT-5 data…",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The October inflection point for vibe game development",
+      "date": "2026-10-28",
+      "url": "https://simonwillison.net/2026/Oct/28/vibe-game-development/",
+      "summary": "I've written before about how November 2025 was an inflection point for coding agents - the point where Opus 4.5 and GPT-5.1 crossed a tipping point that meant their respective coding agents became reliable daily drivers for software engineers. I think we've reached a new inflection point in October 2026, and this time…",
+      "source": "Weblog",
+      "topics": [
+        "Agent",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Battle Drones - a vibe coded RTS with audio-based multiplayer",
+      "date": "2026-10-20",
+      "url": "https://simonwillison.net/2026/Oct/20/battledrones/",
+      "summary": "My latest vibe coded game experiment is a Command & Conquer style RTS (Real Time Strategy) game called Battle Drones ( play it here ). Unlike my previous experiments , this one is actually fun to play . I'm somewhat embarrassed to admit that I got there by telling Claude to \"Make it a LOT more fun\". It also supports…",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Claude Haiku 5.5",
+      "date": "2026-10-06",
+      "url": "https://simonwillison.net/2026/Oct/7/claude-haiku-5-5/",
+      "summary": "As previously promised, here’s Anthropic’s new fast, low cost model: Introducing Claude Haiku 5.5. The previous Haiku, 4.5, was very much showing its age. It came out almost a year …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "2026 in LLMs (so far)",
+      "date": "2026-09-26",
+      "url": "https://simonwillison.net/2026/Sep/27/2026-in-llms-so-far/",
+      "summary": "On Friday I gave the closing keynote at the WeAreDevelopers World Congress North America in San Jose. I tied together the key trends from the past year into a chronological …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Claude Opus 5.5, GPT-6 Sol, GPT-6 Luna, and a new price war",
+      "date": "2026-09-21",
+      "url": "https://simonwillison.net/2026/Sep/22/opus-and-sol-and-luna/",
+      "summary": "Yesterday was Grok 4.7 (pelicans) and MiMo v2.6 Flash/Pro (more pelicans). Today Anthropic released Claude Opus 5.5, and around an hour later OpenAI released GPT-6 Sol and GPT-6 Luna. It’s …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Jev introduces a new shape of LLM—System One, aka Decision Models",
+      "date": "2026-09-20",
+      "url": "https://simonwillison.net/2026/Sep/21/jev/",
+      "summary": "Last week TypeSafe AI unveiled Jev, their first example of a new category of model that they are calling “System One models” (I’m with Maggie Appleton, I think “decision models” …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Generating running routes with GPT-6 Astra and ChatGPT Work",
+      "date": "2026-09-11",
+      "url": "https://simonwillison.net/2026/Sep/12/astra-running-routes/",
+      "summary": "Here’s a neat thing I had ChatGPT Work with GPT-6 Astra (Max) do this morning: I live at &lt;my address&gt;. Figure out 5K and 10K running routes from me that …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "The Pelican comparison grid for Astra is pretty interesting",
+      "date": "2026-09-03",
+      "url": "https://simonwillison.net/2026/Sep/4/astra-pelicans/",
+      "summary": "I got access to GPT-6 Astra this afternoon, so naturally I used it to generate SVGs of pelicans riding bicycles—at low, medium, high, xhigh and max reasoning levels (Astra doesn’t …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Claude’s new system prompt really doesn’t want to reproduce song lyrics",
+      "date": "2026-09-01",
+      "url": "https://simonwillison.net/2026/Sep/2/claudes-new-system-prompt/",
+      "summary": "Anthropic publish the system prompts for their Claude consumer applications (Claude.ai and the Claude mobile apps—sadly not for Claude Cowork or Claude Code). I love that they do this, and …",
+      "source": "Weblog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Claude Fable 5.1 made me a really nice animated pelican",
+      "date": "2026-08-31",
+      "url": "https://simonwillison.net/2026/Sep/1/claude-fable-5-1/",
+      "summary": "Today is Claude Fable (and Mythos) 5.1 day. Anthropic say that Fable 5.1 “sets a new standard for coding, knowledge work, and long-running problem-solving tasks”. Their announcement spends a notable …",
+      "source": "Weblog",
+      "topics": [
+        "Agent",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Conceptual integrity and counting lines of code",
+      "date": "2026-08-18",
+      "url": "https://simonwillison.net/2026/Aug/19/conceptual-integrity-and-counting-lines-of-code/",
+      "summary": "Last week I recorded an episode of the Talking Postgres podcast with Claire Giordano on the subject of “How AI is changing software development”. We had a really great conversation. …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Qwen 3.8 27B is excellent, but it defaults to wildly overthinking things",
+      "date": "2026-08-15",
+      "url": "https://simonwillison.net/2026/Aug/16/qwen-38-27b/",
+      "summary": "Friday’s big release was Qwen 3.8 27B, an Apache 2 licensed 27B parameter vision-capable LLM from Alibaba’s Qwen research lab. I’ve been looking forward to this one: 27B is an …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "One-shotting a Raccoon Heist game using Claude Fable 5",
+      "date": "2026-08-04",
+      "url": "https://simonwillison.net/2026/Aug/5/raccoon-heist/",
+      "summary": "Back in 2022 I tweeted screenshots of a game concept generated by GPT-3 and some concept “art” created using DALL-E. Today, on the fourth anniversary of that tweet, I decided …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "New release of LLM adds support for reasoning traces, OpenAI Responses, server-side tools, and smarter logging",
+      "date": "2026-08-03",
+      "url": "https://simonwillison.net/2026/Aug/4/new-release-of-llm/",
+      "summary": "I released LLM 0.32 this morning, the most significant new version of LLM since the initial launch of the project. The new version includes support for visible reasoning traces, server-side …",
+      "source": "Weblog",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "A Fireside Chat with Cat and Thariq from the Claude Code team",
+      "date": "2026-07-20",
+      "url": "https://simonwillison.net/2026/Jul/21/cat-and-thariq/",
+      "summary": "Earlier this month I hosted a fireside chat session at the AI Engineer World’s Fair with Cat Wu and Thariq Shihipar from Anthropic’s Claude Code team. We talked about Claude …",
+      "source": "Weblog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Kimi K3, and what we can still learn from the pelican benchmark",
+      "date": "2026-07-15",
+      "url": "https://simonwillison.net/2026/Jul/16/kimi-k3/",
+      "summary": "Chinese AI lab Moonshot AI announced Kimi K3 this morning, describing it as their “most capable model to date, with 2.8 trillion parameters”. It’s currently available via their website and …",
+      "source": "Weblog",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "The new GPT-5.6 family: Luna, Terra, Sol",
+      "date": "2026-07-08",
+      "url": "https://simonwillison.net/2026/Jul/9/gpt-5-6/",
+      "summary": "OpenAI’s latest flagship model hit general availability this morning, and comes in three sizes: Luna, Terra, and Sol (from smallest to largest). The new models are priced per 1M input/output …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "sqlite-utils 4.0rc2, mostly written by Claude Fable (for about $149.25)",
+      "date": "2026-07-04",
+      "url": "https://simonwillison.net/2026/Jul/5/sqlite-utils-fable/",
+      "summary": "I wrote about the sqlite-utils 4.0rc1 release a couple of weeks ago. Since we only have Claude Fable on our Max subscriptions for a few more days, I decided to …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Porting the Moebius 0.2B image inpainting model to run in the browser with Claude Code",
+      "date": "2026-06-21",
+      "url": "https://simonwillison.net/2026/Jun/22/porting-moebius/",
+      "summary": "This morning on Hacker News I saw Moebius: 0.2B Lightweight Image Inpainting Framework with 10B-Level Performance, describing a small but effective inpainting model—a model where you can mark regions of …",
+      "source": "Weblog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "GLM-5.2 is probably the most powerful text-only open weights LLM",
+      "date": "2026-06-16",
+      "url": "https://simonwillison.net/2026/Jun/17/glm-52/",
+      "summary": "Chinese AI lab Z.ai released GLM-5.2 to their coding plan subscribers on June 13th, and then yesterday (June 16th) released the full open weights under an MIT license. Similar in …",
+      "source": "Weblog",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Claude Fable is relentlessly proactive",
+      "date": "2026-06-10",
+      "url": "https://simonwillison.net/2026/Jun/11/fable-is-relentlessly-proactive/",
+      "summary": "After two days of experience with Claude Fable 5 I think the best way to describe it is relentlessly proactive. It knows a whole lot of tricks and it will …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Initial impressions of Claude Fable 5",
+      "date": "2026-06-08",
+      "url": "https://simonwillison.net/2026/Jun/9/claude-fable-5/",
+      "summary": "I didn’t have early access to today’s Claude Fable 5 release, but I’ve spent the past ~5.5 hours putting it through its paces. My initial impressions are that this is …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Claude Opus 4.8: “a modest but tangible improvement”",
+      "date": "2026-05-27",
+      "url": "https://simonwillison.net/2026/May/28/claude-opus-4-8/",
+      "summary": "Anthropic shipped Claude Opus 4.8 today. My favourite thing about it is this note in the release announcement: Users will find Opus 4.8 to be a modest but tangible improvement …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "I think Anthropic and OpenAI have found product-market fit",
+      "date": "2026-05-26",
+      "url": "https://simonwillison.net/2026/May/27/product-market-fit/",
+      "summary": "Anthropic are strongly rumored to be about to have their first profitable quarter. Stories are circulating of companies surprised at how expensive their LLM bills are becoming from usage by …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Notes on Pope Leo XIV’s encyclical on AI",
+      "date": "2026-05-24",
+      "url": "https://simonwillison.net/2026/May/25/encyclical-on-ai/",
+      "summary": "Dropped this morning by the Vatican: Magnifica Humanitas of His Holiness Pope Leo XIV on Safeguarding the Human Person in the Time of Artificial Intelligence. This is a very interesting …",
+      "source": "Weblog",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Datasette Agent",
+      "date": "2026-05-20",
+      "url": "https://simonwillison.net/2026/May/21/datasette-agent/",
+      "summary": "We just announced the first release of Datasette Agent, a new extensible AI assistant for Datasette. I’ve been working on my LLM Python library for just over three years now, …",
+      "source": "Weblog",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Gemini 3.5 Flash: more expensive, but Google plan to use it for everything",
+      "date": "2026-05-18",
+      "url": "https://simonwillison.net/2026/May/19/gemini-35-flash/",
+      "summary": "Today at Google I/O, Google released Gemini 3.5 Flash. This one skipped the -preview modifier and went straight to general availability, and Google appear to be using it for a …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "The last six months in LLMs in five minutes",
+      "date": "2026-05-18",
+      "url": "https://simonwillison.net/2026/May/19/5-minute-llms/",
+      "summary": "I put together these annotated slides from my five minute lightning talk at PyCon US 2026, using the latest iteration of my annotated presentation tool. # I presented this lightning …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Notes on the xAI/Anthropic data center deal",
+      "date": "2026-05-06",
+      "url": "https://simonwillison.net/2026/May/7/xai-anthropic/",
+      "summary": "There weren’t a lot of big new announcements from Anthropic at yesterday’s Code w/ Claude event, but the biggest by far was the deal they’ve struck with SpaceX/xAI to use …",
+      "source": "Weblog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Live blog: Code w/ Claude 2026",
+      "date": "2026-05-05",
+      "url": "https://simonwillison.net/2026/May/6/code-w-claude-2026/",
+      "summary": "I’m at Anthropic’s Code w/ Claude event today. Here’s my live blog of the morning keynote sessions.",
+      "source": "Weblog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Vibe coding and agentic engineering are getting closer than I’d like",
+      "date": "2026-05-05",
+      "url": "https://simonwillison.net/2026/May/6/vibe-coding-and-agentic-engineering/",
+      "summary": "I recently talked with Joseph Ruscio about AI coding tools for Heavybit’s High Leverage podcast: Ep. #9, The AI Coding Paradigm Shift with Simon Willison. Here are some of my …",
+      "source": "Weblog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "LLM 0.32a0 is a major backwards-compatible refactor",
+      "date": "2026-04-28",
+      "url": "https://simonwillison.net/2026/Apr/29/llm/",
+      "summary": "I just released LLM 0.32a0, an alpha release of my LLM Python library and CLI tool for accessing LLMs, with some consequential changes that I’ve been working towards for quite …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "DeepSeek V4—almost on the frontier, a fraction of the price",
+      "date": "2026-04-23",
+      "url": "https://simonwillison.net/2026/Apr/24/deepseek-v4/",
+      "summary": "Chinese AI lab DeepSeek’s last model release was V3.2 (and V3.2 Speciale) last December. They just dropped the first of their hotly anticipated V4 series in the shape of two …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "A pelican for GPT-5.5 via the semi-official Codex backdoor API",
+      "date": "2026-04-22",
+      "url": "https://simonwillison.net/2026/Apr/23/gpt-5-5/",
+      "summary": "GPT-5.5 is out. It’s available in OpenAI Codex and is rolling out to paid ChatGPT subscribers. I’ve had some preview access and found it to be a fast, effective and …",
+      "source": "Weblog",
+      "topics": [
+        "Agent",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Is Claude Code going to cost $100/month? Probably not—it’s all very confusing",
+      "date": "2026-04-21",
+      "url": "https://simonwillison.net/2026/Apr/22/claude-code-confusion/",
+      "summary": "Anthropic today quietly (as in silently, no announcement anywhere at all) updated their claude.com/pricing page (but not their Choosing a Claude plan page, which shows up first for me on …",
+      "source": "Weblog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Where’s the raccoon with the ham radio? (ChatGPT Images 2.0)",
+      "date": "2026-04-20",
+      "url": "https://simonwillison.net/2026/Apr/21/gpt-image-2/",
+      "summary": "OpenAI released ChatGPT Images 2.0 today, their latest image generation model. On the livestream Sam Altman said that the leap from gpt-image-1 to gpt-image-2 was equivalent to jumping from GPT-3 …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Changes in the system prompt between Claude Opus 4.6 and 4.7",
+      "date": "2026-04-17",
+      "url": "https://simonwillison.net/2026/Apr/18/opus-system-prompt/",
+      "summary": "Anthropic are the only major AI lab to publish the system prompts for their user-facing chat systems. Their system prompt archive now dates all the way back to Claude 3 …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Join us at PyCon US 2026 in Long Beach—we have new AI and security tracks this year",
+      "date": "2026-04-16",
+      "url": "https://simonwillison.net/2026/Apr/17/pycon-us-2026/",
+      "summary": "This year’s PyCon US is coming up next month from May 13th to May 19th, with the core conference talks from Friday 15th to Sunday 17th and tutorial and sprint …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Qwen3.6-35B-A3B on my laptop drew me a better pelican than Claude Opus 4.7",
+      "date": "2026-04-15",
+      "url": "https://simonwillison.net/2026/Apr/16/qwen-beats-opus/",
+      "summary": "For anyone who has been (inadvisably) taking my pelican riding a bicycle benchmark seriously as a robust way to test models, here are pelicans from this morning’s two big model …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布",
+        "评测"
+      ]
+    },
+    {
+      "title": "Meta’s new model is Muse Spark, and meta.ai chat has some interesting tools",
+      "date": "2026-04-07",
+      "url": "https://simonwillison.net/2026/Apr/8/muse-spark/",
+      "summary": "Meta announced Muse Spark today, their first model release since Llama 4 almost exactly a year ago. It’s hosted, not open weights, and the API is currently “a private API …",
+      "source": "Weblog",
+      "topics": [
+        "Agent",
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Anthropic’s Project Glasswing—restricting Claude Mythos to security researchers—sounds necessary to me",
+      "date": "2026-04-06",
+      "url": "https://simonwillison.net/2026/Apr/7/project-glasswing/",
+      "summary": "Anthropic didn’t release their latest model, Claude Mythos (system card PDF), today. They have instead made it available to a very restricted set of preview partners under their newly announced …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Highlights from my conversation about agentic engineering on Lenny’s Podcast",
+      "date": "2026-04-01",
+      "url": "https://simonwillison.net/2026/Apr/2/lennys-podcast/",
+      "summary": "I was a guest on Lenny Rachitsky’s podcast, in a new episode titled An AI state of the union: We’ve passed the inflection point, dark factories are coming, and automation …",
+      "source": "Weblog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Mr. Chatterbox is a (weak) Victorian-era ethically trained model you can run on your own computer",
+      "date": "2026-03-29",
+      "url": "https://simonwillison.net/2026/Mar/30/mr-chatterbox/",
+      "summary": "Trip Venturella released Mr. Chatterbox, a language model trained entirely on out-of-copyright text from the British Library. Here’s how he describes it in the model card: Mr. Chatterbox is a …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Vibe coding SwiftUI apps is a lot of fun",
+      "date": "2026-03-26",
+      "url": "https://simonwillison.net/2026/Mar/27/vibe-coding-swiftui/",
+      "summary": "I have a new laptop—a 128GB M5 MacBook Pro, which early impressions show to be very capable for running good local LLMs. I got frustrated with Activity Monitor and decided …",
+      "source": "Weblog",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Experimenting with Starlette 1.0 with Claude skills",
+      "date": "2026-03-21",
+      "url": "https://simonwillison.net/2026/Mar/22/starlette/",
+      "summary": "Starlette 1.0 is out! This is a really big deal. I think Starlette may be the Python framework with the most usage compared to its relatively low brand recognition because …",
+      "source": "Weblog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "GPT-5.4 mini and GPT-5.4 nano, which can describe 76,000 photos for $52",
+      "date": "2026-03-16",
+      "url": "https://simonwillison.net/2026/Mar/17/mini-and-nano/",
+      "summary": "OpenAI today: Introducing GPT‑5.4 mini and nano. These models join GPT-5.4 which was released two weeks ago. OpenAI’s self-reported benchmarks show the new 5.4-nano out-performing their previous GPT-5 mini model …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布",
+        "评测"
+      ]
+    },
+    {
+      "title": "My fireside chat about agentic engineering at the Pragmatic Summit",
+      "date": "2026-03-13",
+      "url": "https://simonwillison.net/2026/Mar/14/pragmatic-summit/",
+      "summary": "I was a speaker last month at the Pragmatic Summit in San Francisco, where I participated in a fireside chat session about Agentic Engineering hosted by Eric Lui from Statsig. …",
+      "source": "Weblog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Perhaps not Boring Technology after all",
+      "date": "2026-03-08",
+      "url": "https://simonwillison.net/2026/Mar/9/not-so-boring/",
+      "summary": "A recurring concern I’ve seen regarding LLMs for programming is that they will push our technology choices towards the tools that are best represented in their training data, making it …",
+      "source": "Weblog",
+      "topics": [
+        "预训练与数据",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Something is afoot in the land of Qwen",
+      "date": "2026-03-03",
+      "url": "https://simonwillison.net/2026/Mar/4/qwen/",
+      "summary": "I’m behind on writing about Qwen 3.5, a truly remarkable family of open weight models released by Alibaba’s Qwen team over the past few weeks. I’m hoping that the 3.5 …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Writing about Agentic Engineering Patterns",
+      "date": "2026-02-22",
+      "url": "https://simonwillison.net/2026/Feb/23/agentic-engineering-patterns/",
+      "summary": "I’ve started a new project to collect and document Agentic Engineering Patterns—coding practices and patterns to help get the best results out of this new era of coding agent development …",
+      "source": "Weblog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Moltbook is the most interesting place on the internet right now",
+      "date": "2026-01-29",
+      "url": "https://simonwillison.net/2026/Jan/30/moltbook/",
+      "summary": "The hottest project in AI right now is Clawdbot, renamed to Moltbot, renamed to OpenClaw. It’s an open source implementation of the digital personal assistant pattern, built by Peter Steinberger …",
+      "source": "Weblog",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "First impressions of Claude Cowork, Anthropic’s general agent",
+      "date": "2026-01-11",
+      "url": "https://simonwillison.net/2026/Jan/12/claude-cowork/",
+      "summary": "New from Anthropic today is Claude Cowork, a “research preview” that they describe as “Claude Code for the rest of your work”. It’s currently available only to Max subscribers ($100 …",
+      "source": "Weblog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "My answers to the questions I posed about porting open source code with LLMs",
+      "date": "2026-01-10",
+      "url": "https://simonwillison.net/2026/Jan/11/answers/",
+      "summary": "Last month I wrote about porting JustHTML from Python to JavaScript using Codex CLI and GPT-5.2 in a few hours while also buying a Christmas tree and watching Knives Out …",
+      "source": "Weblog",
+      "topics": [
+        "Agent",
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "LLM predictions for 2026, shared with Oxide and Friends",
+      "date": "2026-01-07",
+      "url": "https://simonwillison.net/2026/Jan/8/llm-predictions-for-2026/",
+      "summary": "I joined a recording of the Oxide and Friends podcast on Tuesday to talk about 1, 3 and 6 year predictions for the tech industry. This is my second appearance …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "2025: The year in LLMs",
+      "date": "2025-12-30",
+      "url": "https://simonwillison.net/2025/Dec/31/the-year-in-llms/",
+      "summary": "This is the third in my annual series reviewing everything that happened in the LLM space over the past 12 months. For previous years see Stuff we figured out about …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How Rob Pike got spammed with an AI slop “act of kindness”",
+      "date": "2025-12-25",
+      "url": "https://simonwillison.net/2025/Dec/26/slop-acts-of-kindness/",
+      "summary": "Rob Pike (that Rob Pike) is furious. Here’s a Bluesky link for if you have an account there and a link to it in my thread viewer if you don’t. …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "A new way to extract detailed transcripts from Claude Code",
+      "date": "2025-12-24",
+      "url": "https://simonwillison.net/2025/Dec/25/claude-code-transcripts/",
+      "summary": "I’ve released claude-code-transcripts, a new Python CLI tool for converting Claude Code transcripts to detailed HTML pages that provide a better interface for understanding what Claude Code has done than …",
+      "source": "Weblog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Cooking with Claude",
+      "date": "2025-12-22",
+      "url": "https://simonwillison.net/2025/Dec/23/cooking-with-claude/",
+      "summary": "I’ve been having an absurd amount of fun recently using LLMs for cooking. I started out using them for basic recipes, but as I’ve grown more confident in their culinary …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Your job is to deliver code you have proven to work",
+      "date": "2025-12-17",
+      "url": "https://simonwillison.net/2025/Dec/18/code-proven-to-work/",
+      "summary": "In all of the debates about the value of AI-assistance in software development there’s one depressing anecdote that I keep on seeing: the junior engineer, empowered by some class of …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Gemini 3 Flash",
+      "date": "2025-12-16",
+      "url": "https://simonwillison.net/2025/Dec/17/gemini-3-flash/",
+      "summary": "It continues to be a busy December, if not quite as busy as last year. Today’s big news is Gemini 3 Flash, the latest in Google’s “Flash” line of faster …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "I ported JustHTML from Python to JavaScript with Codex CLI and GPT-5.2 in 4.5 hours",
+      "date": "2025-12-14",
+      "url": "https://simonwillison.net/2025/Dec/15/porting-justhtml/",
+      "summary": "I wrote about JustHTML yesterday—Emil Stenström’s project to build a new standards compliant HTML5 parser in pure Python code using coding agents running against the comprehensive html5lib-tests testing library. Last …",
+      "source": "Weblog",
+      "topics": [
+        "Agent",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "GPT-5.2",
+      "date": "2025-12-10",
+      "url": "https://simonwillison.net/2025/Dec/11/gpt-52/",
+      "summary": "OpenAI reportedly declared a “code red” on the 1st of December in response to increasingly credible competition from the likes of Google’s Gemini 3. It’s less than two weeks later …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Claude Opus 4.5, and why evaluating new LLMs is increasingly difficult",
+      "date": "2025-11-23",
+      "url": "https://simonwillison.net/2025/Nov/24/claude-opus/",
+      "summary": "Anthropic released Claude Opus 4.5 this morning, which they call “best model in the world for coding, agents, and computer use”. This is their attempt to retake the crown for …",
+      "source": "Weblog",
+      "topics": [
+        "Agent",
+        "模型发布",
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Olmo 3 is a fully open LLM",
+      "date": "2025-11-21",
+      "url": "https://simonwillison.net/2025/Nov/22/olmo-3/",
+      "summary": "Olmo is the LLM series from Ai2—the Allen institute for AI. Unlike most open weight models these are notable for including the full training data, training process and checkpoints along …",
+      "source": "Weblog",
+      "topics": [
+        "预训练与数据",
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Nano Banana Pro aka gemini-3-pro-image-preview is the best available image generation model",
+      "date": "2025-11-19",
+      "url": "https://simonwillison.net/2025/Nov/20/nano-banana-pro/",
+      "summary": "Hot on the heels of Tuesday’s Gemini 3 Pro release, today it’s Nano Banana Pro, also known as Gemini 3 Pro Image. I’ve had a few days of preview access …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Trying out Gemini 3 Pro with audio transcription and a new pelican benchmark",
+      "date": "2025-11-17",
+      "url": "https://simonwillison.net/2025/Nov/18/gemini-3/",
+      "summary": "Google released Gemini 3 Pro today. Here’s the announcement from Sundar Pichai, Demis Hassabis, and Koray Kavukcuoglu, their developer blog announcement from Logan Kilpatrick, the Gemini 3 Pro Model Card, …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布",
+        "评测"
+      ]
+    },
+    {
+      "title": "What happens if AI labs train for pelicans riding bicycles?",
+      "date": "2025-11-12",
+      "url": "https://simonwillison.net/2025/Nov/13/training-for-pelicans-riding-bicycles/",
+      "summary": "Almost every time I share a new example of an SVG of a pelican riding a bicycle a variant of this question pops up: how do you know the labs …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Reverse engineering Codex CLI to get GPT-5-Codex-Mini to draw me a pelican",
+      "date": "2025-11-08",
+      "url": "https://simonwillison.net/2025/Nov/9/gpt-5-codex-mini/",
+      "summary": "OpenAI partially released a new model yesterday called GPT-5-Codex-Mini, which they describe as \"a more compact and cost-efficient version of GPT-5-Codex\". It’s currently only available via their Codex CLI tool …",
+      "source": "Weblog",
+      "topics": [
+        "Agent",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Code research projects with async coding agents like Claude Code and Codex",
+      "date": "2025-11-05",
+      "url": "https://simonwillison.net/2025/Nov/6/async-code-research/",
+      "summary": "I’ve been experimenting with a pattern for LLM usage recently that’s working out really well: asynchronous code research tasks. Pick a research question, spin up an asynchronous coding agent and …",
+      "source": "Weblog",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "New prompt injection papers: Agents Rule of Two and The Attacker Moves Second",
+      "date": "2025-11-01",
+      "url": "https://simonwillison.net/2025/Nov/2/new-prompt-injection-papers/",
+      "summary": "Two interesting new papers regarding LLM security and prompt injection came to my attention this weekend. Agents Rule of Two: A Practical Approach to AI Agent Security The first is …",
+      "source": "Weblog",
+      "topics": [
+        "Agent",
+        "对齐与安全",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Video: Building a tool to copy-paste share terminal sessions using Claude Code for web",
+      "date": "2025-10-22",
+      "url": "https://simonwillison.net/2025/Oct/23/claude-code-for-web-video/",
+      "summary": "This afternoon I was manually converting a terminal session into a shared HTML file for the umpteenth time when I decided to reduce the friction by building a custom tool …",
+      "source": "Weblog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Living dangerously with Claude",
+      "date": "2025-10-21",
+      "url": "https://simonwillison.net/2025/Oct/22/living-dangerously-with-claude/",
+      "summary": "I gave a talk last night at Claude Code Anonymous in San Francisco, the unofficial meetup for coding agent enthusiasts. I decided to talk about a dichotomy I’ve been struggling …",
+      "source": "Weblog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Claude Code for web—a new asynchronous coding agent from Anthropic",
+      "date": "2025-10-19",
+      "url": "https://simonwillison.net/2025/Oct/20/claude-code-for-web/",
+      "summary": "Anthropic launched Claude Code for web this morning. It’s an asynchronous coding agent—their answer to OpenAI’s Codex Cloud and Google’s Jules, and has a very similar shape. I had preview …",
+      "source": "Weblog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Getting DeepSeek-OCR working on an NVIDIA Spark via brute force using Claude Code",
+      "date": "2025-10-19",
+      "url": "https://simonwillison.net/2025/Oct/20/deepseek-ocr-claude-code/",
+      "summary": "DeepSeek released a new model yesterday: DeepSeek-OCR, a 6.6GB model fine-tuned specifically for OCR. They released it as model weights that run using PyTorch and CUDA. I got it running …",
+      "source": "Weblog",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Claude Skills are awesome, maybe a bigger deal than MCP",
+      "date": "2025-10-15",
+      "url": "https://simonwillison.net/2025/Oct/16/claude-skills/",
+      "summary": "Anthropic this morning introduced Claude Skills, a new pattern for making new abilities available to their models: Claude can now use Skills to improve how it performs specific tasks. Skills …",
+      "source": "Weblog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "NVIDIA DGX Spark: great hardware, early days for the ecosystem",
+      "date": "2025-10-13",
+      "url": "https://simonwillison.net/2025/Oct/14/nvidia-dgx-spark/",
+      "summary": "NVIDIA sent me a preview unit of their new DGX Spark desktop “AI supercomputer”. I’ve never had hardware to review before! You can consider this my first ever sponsored post …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Claude can write complete Datasette plugins now",
+      "date": "2025-10-07",
+      "url": "https://simonwillison.net/2025/Oct/8/claude-datasette-plugins/",
+      "summary": "This isn’t necessarily surprising, but it’s worth noting anyway. Claude Sonnet 4.5 is capable of building a full Datasette plugin now. I’ve seen models complete aspects of this in the …",
+      "source": "Weblog",
+      "topics": [
+        "Agent",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Vibe engineering",
+      "date": "2025-10-06",
+      "url": "https://simonwillison.net/2025/Oct/7/vibe-engineering/",
+      "summary": "I feel like vibe coding is pretty well established now as covering the fast, loose and irresponsible way of building software with AI—entirely prompt-driven, and with no attention paid to …",
+      "source": "Weblog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Embracing the parallel coding agent lifestyle",
+      "date": "2025-10-04",
+      "url": "https://simonwillison.net/2025/Oct/5/parallel-coding-agents/",
+      "summary": "For a while now I’ve been hearing from engineers who run multiple coding agents at once—firing up several Claude Code or Codex CLI instances at the same time, sometimes in …",
+      "source": "Weblog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Designing agentic loops",
+      "date": "2025-09-29",
+      "url": "https://simonwillison.net/2025/Sep/30/designing-agentic-loops/",
+      "summary": "Coding agents like Anthropic’s Claude Code and OpenAI’s Codex CLI represent a genuine step change in how useful LLMs can be for producing working code. These agents can now directly …",
+      "source": "Weblog",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Claude Sonnet 4.5 is probably the “best coding model in the world” (at least for now)",
+      "date": "2025-09-28",
+      "url": "https://simonwillison.net/2025/Sep/29/claude-sonnet-4-5/",
+      "summary": "Anthropic released Claude Sonnet 4.5 today, with a very bold set of claims: Claude Sonnet 4.5 is the best coding model in the world. It’s the strongest model for building …",
+      "source": "Weblog",
+      "topics": [
+        "Agent",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "My review of Claude’s new Code Interpreter, released under a very confusing name",
+      "date": "2025-09-08",
+      "url": "https://simonwillison.net/2025/Sep/9/claude-code-interpreter/",
+      "summary": "Today on the Anthropic blog: Claude can now create and edit files: Claude can now create and edit Excel spreadsheets, documents, PowerPoint slide decks, and PDFs directly in Claude.ai and …",
+      "source": "Weblog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Recreating the Apollo AI adoption rate chart with GPT-5, Python and Pyodide",
+      "date": "2025-09-08",
+      "url": "https://simonwillison.net/2025/Sep/9/apollo-ai-adoption/",
+      "summary": "Apollo Global Management’s “Chief Economist” Dr. Torsten Sløk released this interesting chart which appears to show a slowdown in AI adoption rates among large (&gt;250 employees) companies: Here’s the full …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "GPT-5 Thinking in ChatGPT (aka Research Goblin) is shockingly good at search",
+      "date": "2025-09-05",
+      "url": "https://simonwillison.net/2025/Sep/6/research-goblin/",
+      "summary": "“Don’t use chatbots as search engines” was great advice for several years... until it wasn’t. I wrote about how good OpenAI’s o3 was at using its Bing-backed search tool back …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Open weight LLMs exhibit inconsistent performance across providers",
+      "date": "2025-08-14",
+      "url": "https://simonwillison.net/2025/Aug/15/inconsistent-performance/",
+      "summary": "Artificial Analysis published a new benchmark the other day, this time focusing on how an individual model—OpenAI’s gpt-oss-120b—performs across different hosted providers. The results showed some surprising differences. Here’s the …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布",
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The Summer of Johann: prompt injections as far as the eye can see",
+      "date": "2025-08-14",
+      "url": "https://simonwillison.net/2025/Aug/15/the-summer-of-johann/",
+      "summary": "Independent AI researcher Johann Rehberger (previously) has had an absurdly busy August. Under the heading The Month of AI Bugs he has been publishing one report per day across an …",
+      "source": "Weblog",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "LLM 0.27, the annotated release notes: GPT-5 and improved tool calling",
+      "date": "2025-08-10",
+      "url": "https://simonwillison.net/2025/Aug/11/llm-027/",
+      "summary": "I shipped LLM 0.27 today (followed by a 0.27.1 with minor bug fixes), adding support for the new GPT-5 family of models from OpenAI plus a flurry of improvements to …",
+      "source": "Weblog",
+      "topics": [
+        "Agent",
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Qwen3-4B-Thinking: “This is art—pelicans don’t ride bikes!”",
+      "date": "2025-08-09",
+      "url": "https://simonwillison.net/2025/Aug/10/qwen3-4b/",
+      "summary": "I’ve fallen a few days behind keeping up with Qwen. They released two new 4B models last week: Qwen3-4B-Instruct-2507 and its thinking equivalent Qwen3-4B-Thinking-2507. These are relatively tiny models that …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "The surprise deprecation of GPT-4o for ChatGPT consumers",
+      "date": "2025-08-07",
+      "url": "https://simonwillison.net/2025/Aug/8/surprise-deprecation-of-gpt-4o/",
+      "summary": "I’ve been dipping into the r/ChatGPT subreddit recently to see how people are reacting to the GPT-5 launch, and so far the vibes there are not good. This AMA thread …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "GPT-5: Key characteristics, pricing and model card",
+      "date": "2025-08-06",
+      "url": "https://simonwillison.net/2025/Aug/7/gpt-5/",
+      "summary": "I’ve had preview access to the new GPT-5 model family for the past two weeks (see related video and my disclosures) and have been using GPT-5 as my daily-driver. It’s …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "OpenAI’s new open weight (Apache 2) models are really good",
+      "date": "2025-08-04",
+      "url": "https://simonwillison.net/2025/Aug/5/gpt-oss/",
+      "summary": "The long promised OpenAI open weight models are here, and they are very impressive. They’re available under proper open source licenses—Apache 2.0—and come in two sizes, 120B and 20B. OpenAI’s …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Reverse engineering some updates to Claude",
+      "date": "2025-07-30",
+      "url": "https://simonwillison.net/2025/Jul/31/updates-to-claude/",
+      "summary": "Anthropic released two major new features for their consumer-facing Claude apps in the past couple of days. Sadly, they don’t do a very good job of updating the release notes …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Trying out Qwen3 Coder Flash using LM Studio and Open WebUI and LLM",
+      "date": "2025-07-30",
+      "url": "https://simonwillison.net/2025/Jul/31/qwen3-coder-flash/",
+      "summary": "Qwen just released their sixth model(!) of this July called Qwen3-Coder-30B-A3B-Instruct—listed as Qwen3-Coder-Flash in their chat.qwen.ai interface. It’s 30.5B total parameters with 3.3B active at any one time. This means …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "My 2.5 year old laptop can write Space Invaders in JavaScript now, using GLM-4.5 Air and MLX",
+      "date": "2025-07-28",
+      "url": "https://simonwillison.net/2025/Jul/29/space-invaders/",
+      "summary": "I wrote about the new GLM-4.5 model family yesterday—new open weight (MIT licensed) models from Z.ai in China which their benchmarks claim score highly in coding even against models such …",
+      "source": "Weblog",
+      "topics": [
+        "Agent",
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Using GitHub Spark to reverse engineer GitHub Spark",
+      "date": "2025-07-23",
+      "url": "https://simonwillison.net/2025/Jul/24/github-spark/",
+      "summary": "GitHub Spark was released in public preview yesterday. It’s GitHub’s implementation of the prompt-to-app pattern also seen in products like Claude Artifacts, Lovable, Vercel v0, Val Town Townie and Fly.io’s …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Phoenix.new is Fly’s entry into the prompt-driven app development space",
+      "date": "2025-06-22",
+      "url": "https://simonwillison.net/2025/Jun/23/phoenix-new/",
+      "summary": "Here’s a fascinating new entrant into the AI-assisted-programming / coding-agents space by Fly.io, introduced on their blog in Phoenix.new – The Remote AI Runtime for Phoenix: describe an app in …",
+      "source": "Weblog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Trying out the new Gemini 2.5 model family",
+      "date": "2025-06-16",
+      "url": "https://simonwillison.net/2025/Jun/17/gemini-2-5/",
+      "summary": "After many months of previews, Gemini 2.5 Pro and Flash have reached general availability with new, memorable model IDs: gemini-2.5-pro and gemini-2.5-flash. They are joined by a new preview model …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "The lethal trifecta for AI agents: private data, untrusted content, and external communication",
+      "date": "2025-06-15",
+      "url": "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+      "summary": "If you are a user of LLM systems that use tools (you can call them “AI agents” if you like) it is critically important that you understand the risk of …",
+      "source": "Weblog",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "An Introduction to Google’s Approach to AI Agent Security",
+      "date": "2025-06-14",
+      "url": "https://simonwillison.net/2025/Jun/15/ai-agent-security/",
+      "summary": "Here’s another new paper on AI agent security: An Introduction to Google’s Approach to AI Agent Security, by Santiago Díaz, Christoph Kern, and Kara Olive. (I wrote about a different …",
+      "source": "Weblog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Design Patterns for Securing LLM Agents against Prompt Injections",
+      "date": "2025-06-12",
+      "url": "https://simonwillison.net/2025/Jun/13/prompt-injection-design-patterns/",
+      "summary": "This new paper by 11 authors from organizations including IBM, Invariant Labs, ETH Zurich, Google and Microsoft is an excellent addition to the literature on prompt injection and LLM security. …",
+      "source": "Weblog",
+      "topics": [
+        "Agent",
+        "对齐与安全",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Comma v0.1 1T and 2T—7B LLMs trained on openly licensed text",
+      "date": "2025-06-06",
+      "url": "https://simonwillison.net/2025/Jun/7/comma/",
+      "summary": "It’s been a long time coming, but we finally have some promising LLMs to try out which are trained entirely on openly licensed text! EleutherAI released the Pile four and …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The last six months in LLMs, illustrated by pelicans on bicycles",
+      "date": "2025-06-05",
+      "url": "https://simonwillison.net/2025/Jun/6/six-months-in-llms/",
+      "summary": "I presented an invited keynote at the AI Engineer World’s Fair in San Francisco this week. This is my third time speaking at the event—here are my talks from October …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How often do LLMs snitch? Recreating Theo’s SnitchBench with LLM",
+      "date": "2025-05-30",
+      "url": "https://simonwillison.net/2025/May/31/snitchbench-with-llm/",
+      "summary": "A fun new benchmark just dropped! Inspired by the Claude 4 system card—which showed that Claude 4 might just rat you out to the authorities if you told it to …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布",
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Talking AI and jobs with Natasha Zouves for News Nation",
+      "date": "2025-05-29",
+      "url": "https://simonwillison.net/2025/May/30/ai-and-jobs-with-natasha-zouves/",
+      "summary": "I was interviewed by News Nation’s Natasha Zouves about the very complicated topic of how we should think about AI in terms of threatening our jobs and careers. I previously …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Large Language Models can run tools in your terminal with LLM 0.26",
+      "date": "2025-05-26",
+      "url": "https://simonwillison.net/2025/May/27/llm-tools/",
+      "summary": "LLM 0.26 is out with the biggest new feature since I started the project: support for tools. You can now use the LLM CLI tool—and Python library—to grant LLMs from …",
+      "source": "Weblog",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Highlights from the Claude 4 system prompt",
+      "date": "2025-05-24",
+      "url": "https://simonwillison.net/2025/May/25/claude-4-system-prompt/",
+      "summary": "Anthropic publish most of the system prompts for their chat models as part of their release notes. They recently shared the new prompts for both Claude Opus 4 and Claude …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Live blog: Claude 4 launch at Code with Claude",
+      "date": "2025-05-21",
+      "url": "https://simonwillison.net/2025/May/22/code-with-claude-live-blog/",
+      "summary": "I’m at Anthropic’s Code with Claude event, where they are launching Claude 4. I’ll be live blogging the keynote here.",
+      "source": "Weblog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Building software on top of Large Language Models",
+      "date": "2025-05-14",
+      "url": "https://simonwillison.net/2025/May/15/building-on-llms/",
+      "summary": "I presented a three hour workshop at PyCon US yesterday titled Building software on top of Large Language Models. The goal of the workshop was to give participants everything they …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Trying out llama.cpp’s new vision support",
+      "date": "2025-05-09",
+      "url": "https://simonwillison.net/2025/May/10/llama-cpp-vision/",
+      "summary": "This llama.cpp server vision support via libmtmd pull request—via Hacker News—was merged earlier today. The PR finally adds full support for vision models to the excellent llama.cpp project. It’s documented …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Feed a video to a vision LLM as a sequence of JPEG frames on the CLI (also LLM 0.25)",
+      "date": "2025-05-04",
+      "url": "https://simonwillison.net/2025/May/5/llm-video-frames/",
+      "summary": "The new llm-video-frames plugin can turn a video file into a sequence of JPEG frames and feed them directly into a long context vision LLM such as GPT-4.1, even when …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布",
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Two publishers and three authors fail to understand what “vibe coding” means",
+      "date": "2025-04-30",
+      "url": "https://simonwillison.net/2025/May/1/not-vibe-coding/",
+      "summary": "Vibe coding does not mean “using AI tools to help write code”. It means “generating code with AI without caring about the code that is produced”. See Not all AI-assisted …",
+      "source": "Weblog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Understanding the recent criticism of the Chatbot Arena",
+      "date": "2025-04-29",
+      "url": "https://simonwillison.net/2025/Apr/30/criticism-of-the-chatbot-arena/",
+      "summary": "The Chatbot Arena has become the go-to place for vibes-based evaluation of LLMs over the past two years. The project, originating at UC Berkeley, is home to a large community …",
+      "source": "Weblog",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Exploring Promptfoo via Dave Guarino’s SNAP evals",
+      "date": "2025-04-23",
+      "url": "https://simonwillison.net/2025/Apr/24/exploring-promptfoo/",
+      "summary": "I used part three (here’s parts one and two) of Dave Guarino’s series on evaluating how well LLMs can answer questions about SNAP (aka food stamps) as an excuse to …",
+      "source": "Weblog",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "AI assisted search-based research actually works now",
+      "date": "2025-04-20",
+      "url": "https://simonwillison.net/2025/Apr/21/ai-assisted-search/",
+      "summary": "For the past two and a half years the feature I’ve most wanted from LLMs is the ability to take on search-based research tasks on my behalf. We saw the …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Maybe Meta’s Llama claims to be open source because of the EU AI act",
+      "date": "2025-04-18",
+      "url": "https://simonwillison.net/2025/Apr/19/llama-eu-ai-act/",
+      "summary": "I encountered a theory a while ago that one of the reasons Meta insist on using the term “open source” for their Llama models despite the Llama license not actually …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Image segmentation using Gemini 2.5",
+      "date": "2025-04-17",
+      "url": "https://simonwillison.net/2025/Apr/18/gemini-image-segmentation/",
+      "summary": "Max Woolf pointed out this new feature of the Gemini 2.5 series (here’s my coverage of 2.5 Pro and 2.5 Flash) in a comment on Hacker News: One hidden note …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "GPT-4.1: Three new million token input models from OpenAI, including their cheapest model yet",
+      "date": "2025-04-13",
+      "url": "https://simonwillison.net/2025/Apr/14/gpt-4-1/",
+      "summary": "OpenAI introduced three new models this morning: GPT-4.1, GPT-4.1 mini and GPT-4.1 nano. These are API-only models right now, not available through the ChatGPT interface (though you can try them …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Model Context Protocol has prompt injection security problems",
+      "date": "2025-04-08",
+      "url": "https://simonwillison.net/2025/Apr/9/mcp-prompt-injection/",
+      "summary": "As more people start hacking around with implementations of MCP (the Model Context Protocol, a new standard for making tools available to LLM-powered systems) the security implications of tools built …",
+      "source": "Weblog",
+      "topics": [
+        "Agent",
+        "对齐与安全",
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Long context support in LLM 0.24 using fragments and template plugins",
+      "date": "2025-04-06",
+      "url": "https://simonwillison.net/2025/Apr/7/long-context-llm/",
+      "summary": "LLM 0.24 is now available with new features to help take advantage of the increasingly long input context supported by modern LLMs. (LLM is my command-line tool and Python library …",
+      "source": "Weblog",
+      "topics": [
+        "Agent",
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Initial impressions of Llama 4",
+      "date": "2025-04-04",
+      "url": "https://simonwillison.net/2025/Apr/5/llama-4-notes/",
+      "summary": "Dropping a model release as significant as Llama 4 on a weekend is plain unfair! So far the best place to learn about the new model family is this post …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Putting Gemini 2.5 Pro through its paces",
+      "date": "2025-03-24",
+      "url": "https://simonwillison.net/2025/Mar/25/gemini/",
+      "summary": "There’s a new release from Google Gemini this morning: the first in the Gemini 2.5 series. Google call it “a thinking model, designed to tackle increasingly complex problems”. It’s already …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Not all AI-assisted programming is vibe coding (but vibe coding rocks)",
+      "date": "2025-03-18",
+      "url": "https://simonwillison.net/2025/Mar/19/vibe-coding/",
+      "summary": "Vibe coding is having a moment. The term was coined by Andrej Karpathy just a few weeks ago (on February 6th) and has since been featured in the New York …",
+      "source": "Weblog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Adding AI-generated descriptions to my tools collection",
+      "date": "2025-03-12",
+      "url": "https://simonwillison.net/2025/Mar/13/tools-colophon/",
+      "summary": "The /colophon page on my tools.simonwillison.net site lists all 78 of the HTML+JavaScript tools I’ve built (with AI assistance) along with their commit histories, including links to prompting transcripts. I …",
+      "source": "Weblog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Here’s how I use LLMs to help me write code",
+      "date": "2025-03-10",
+      "url": "https://simonwillison.net/2025/Mar/11/using-llms-for-code/",
+      "summary": "Online discussions about using Large Language Models to help write code inevitably produce comments from developers who’s experiences have been disappointing. They often ask what they’re doing wrong—how come some …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "What’s new in the world of LLMs, for NICAR 2025",
+      "date": "2025-03-07",
+      "url": "https://simonwillison.net/2025/Mar/8/nicar-llms/",
+      "summary": "I presented two sessions at the NICAR 2025 data journalism conference this year. The first was this one based on my review of LLMs in 2024, extended by several months …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Hallucinations in code are the least dangerous form of LLM mistakes",
+      "date": "2025-03-01",
+      "url": "https://simonwillison.net/2025/Mar/2/hallucinations-in-code/",
+      "summary": "A surprisingly common complaint I see from developers who have tried using LLMs for code is that they encountered a hallucination—usually the LLM inventing a method or even a full …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Structured data extraction from unstructured content using LLM schemas",
+      "date": "2025-02-27",
+      "url": "https://simonwillison.net/2025/Feb/28/llm-schemas/",
+      "summary": "LLM 0.23 is out today, and the signature feature is support for schemas—a new way of providing structured output from a model that matches a specification provided by the user. …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Initial impressions of GPT-4.5",
+      "date": "2025-02-26",
+      "url": "https://simonwillison.net/2025/Feb/27/introducing-gpt-45/",
+      "summary": "GPT-4.5 is out today as a “research preview”—it’s available to OpenAI Pro ($200/month) customers and to developers with an API key. OpenAI also published a GPT-4.5 system card. I’ve added …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Claude 3.7 Sonnet, extended thinking and long output, llm-anthropic 0.14",
+      "date": "2025-02-24",
+      "url": "https://simonwillison.net/2025/Feb/25/llm-anthropic-014/",
+      "summary": "Claude 3.7 Sonnet (previously) is a very interesting new model. I released llm-anthropic 0.14 last night adding support for the new model’s features to LLM. I learned a whole lot …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "LLM 0.22, the annotated release notes",
+      "date": "2025-02-16",
+      "url": "https://simonwillison.net/2025/Feb/17/llm/",
+      "summary": "I released LLM 0.22 this evening. Here are the annotated release notes: model.prompt(..., key=) for API keys chatgpt-4o-latest llm logs -s/--short llm models -q gemini -q exp llm embed-multi --prepend …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Run LLMs on macOS using llm-mlx and Apple’s MLX framework",
+      "date": "2025-02-14",
+      "url": "https://simonwillison.net/2025/Feb/15/llm-mlx/",
+      "summary": "llm-mlx is a brand new plugin for my LLM Python Library and CLI utility which builds on top of Apple’s excellent MLX array framework library and mlx-lm package. If you’re …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Using pip to install a Large Language Model that’s under 100MB",
+      "date": "2025-02-06",
+      "url": "https://simonwillison.net/2025/Feb/7/pip-install-llm-smollm2/",
+      "summary": "I just released llm-smollm2, a new plugin for LLM that bundles a quantized copy of the SmolLM2-135M-Instruct LLM inside of the Python package. This means you can now pip install …",
+      "source": "Weblog",
+      "topics": [
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "OpenAI o3-mini, now available in LLM",
+      "date": "2025-01-30",
+      "url": "https://simonwillison.net/2025/Jan/31/o3-mini/",
+      "summary": "OpenAI’s o3-mini is out today. As with other o-series models it’s a slightly difficult one to evaluate—we now need to decide if a prompt is best run using GPT-4o, o1, …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "A selfish personal argument for releasing code as Open Source",
+      "date": "2025-01-23",
+      "url": "https://simonwillison.net/2025/Jan/24/selfish-open-source/",
+      "summary": "I’m the guest for the most recent episode of the Real Python podcast with Christopher Bailey, talking about Using LLMs for Python Development. We covered a lot of other topics …",
+      "source": "Weblog",
+      "topics": [
+        "对齐与安全",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Six short video demos of LLM and Datasette projects",
+      "date": "2025-01-21",
+      "url": "https://simonwillison.net/2025/Jan/22/office-hours-demos/",
+      "summary": "Last Friday Alex Garcia and I hosted a new kind of Datasette Public Office Hours session, inviting members of the Datasette community to share short demos of projects that they …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "DeepSeek-R1 and exploring DeepSeek-R1-Distill-Llama-8B",
+      "date": "2025-01-19",
+      "url": "https://simonwillison.net/2025/Jan/20/deepseek-r1/",
+      "summary": "DeepSeek are the Chinese AI lab who dropped the best currently available open weights LLM on Christmas day, DeepSeek v3. That model was trained in part using their unreleased R1 …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "My AI/LLM predictions for the next 1, 3 and 6 years, for Oxide and Friends",
+      "date": "2025-01-09",
+      "url": "https://simonwillison.net/2025/Jan/10/ai-predictions/",
+      "summary": "The Oxide and Friends podcast has an annual tradition of asking guests to share their predictions for the next 1, 3 and 6 years. Here’s 2022, 2023 and 2024. This …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Weeknotes: Starting 2025 a little slow",
+      "date": "2025-01-03",
+      "url": "https://simonwillison.net/2025/Jan/4/weeknotes/",
+      "summary": "I published my review of 2024 in LLMs and then got into a fight with most of the internet over the phone microphone targeted ads conspiracy theory. In my last …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Things we learned about LLMs in 2024",
+      "date": "2024-12-30",
+      "url": "https://simonwillison.net/2024/Dec/31/llms-in-2024/",
+      "summary": "A lot has happened in the world of Large Language Models over the course of 2024. Here’s a review of things we figured out about the field in the past …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Trying out QvQ—Qwen’s new visual reasoning model",
+      "date": "2024-12-23",
+      "url": "https://simonwillison.net/2024/Dec/24/qvq/",
+      "summary": "I thought we were done for major model releases in 2024, but apparently not: Alibaba’s Qwen team just dropped the Apache 2.0 licensed Qwen licensed (the license changed) QvQ-72B-Preview, “an …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "December in LLMs has been a lot",
+      "date": "2024-12-19",
+      "url": "https://simonwillison.net/2024/Dec/20/december-in-llms-has-been-a-lot/",
+      "summary": "I had big plans for December: for one thing, I was hoping to get to an actual RC of Datasette 1.0, in preparation for a full release in January. Instead, …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Live blog: the 12th day of OpenAI—“Early evals for OpenAI o3”",
+      "date": "2024-12-19",
+      "url": "https://simonwillison.net/2024/Dec/20/live-blog-the-12th-day-of-openai/",
+      "summary": "It’s the final day of OpenAI’s 12 Days of OpenAI launch series, and since I built a live blogging system a couple of months ago I’ve decided to roll it …",
+      "source": "Weblog",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "Building Python tools with a one-shot prompt using uv run and Claude Projects",
+      "date": "2024-12-18",
+      "url": "https://simonwillison.net/2024/Dec/19/one-shot-python-tools/",
+      "summary": "I’ve written a lot about how I’ve been using Claude to build one-shot HTML+JavaScript applications via Claude Artifacts. I recently started using a similar pattern to create one-shot Python utilities, …",
+      "source": "Weblog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Gemini 2.0 Flash “Thinking mode”",
+      "date": "2024-12-18",
+      "url": "https://simonwillison.net/2024/Dec/19/gemini-thinking-mode/",
+      "summary": "Those new model releases just keep on flowing. Today it’s Google’s snappily named gemini-2.0-flash-thinking-exp, their first entrant into the o1-style inference scaling class of models. I posted about a great …",
+      "source": "Weblog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Gemini 2.0 Flash: An outstanding multi-modal LLM with a sci-fi streaming mode",
+      "date": "2024-12-10",
+      "url": "https://simonwillison.net/2024/Dec/11/gemini-2/",
+      "summary": "Huge announcment from Google this morning: Introducing Gemini 2.0: our new AI model for the agentic era. There’s a ton of stuff in there (including updates on Project Astra and …",
+      "source": "Weblog",
+      "topics": [
+        "Agent",
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "I can now run a GPT-4 class model on my laptop",
+      "date": "2024-12-08",
+      "url": "https://simonwillison.net/2024/Dec/9/llama-33-70b/",
+      "summary": "Meta’s new Llama 3.3 70B is a genuinely GPT-4 class Large Language Model that runs on my laptop. Just 20 months ago I was amazed to see something that felt …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Prompts.js",
+      "date": "2024-12-06",
+      "url": "https://simonwillison.net/2024/Dec/7/prompts-js/",
+      "summary": "I’ve been putting the new o1 model from OpenAI through its paces, in particular for code. I’m very impressed—it feels like it’s giving me a similar code quality to Claude …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "First impressions of the new Amazon Nova LLMs (via a new llm-bedrock plugin)",
+      "date": "2024-12-03",
+      "url": "https://simonwillison.net/2024/Dec/4/amazon-nova/",
+      "summary": "Amazon released three new Large Language Models yesterday at their AWS re:Invent conference. The new model family is called Amazon Nova and comes in three sizes: Micro, Lite and Pro. …",
+      "source": "Weblog",
+      "topics": [
+        "Agent",
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Weeknotes: asynchronous LLMs, synchronous embeddings, and I kind of started a podcast",
+      "date": "2024-11-21",
+      "url": "https://simonwillison.net/2024/Nov/22/weeknotes/",
+      "summary": "These past few weeks I’ve been bringing Datasette and LLM together and distracting myself with a new sort-of-podcast crossed with a live streaming experiment. Project: interviewing people about their projects …",
+      "source": "Weblog",
+      "topics": [
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Notes from Bing Chat—Our First Encounter With Manipulative AI",
+      "date": "2024-11-18",
+      "url": "https://simonwillison.net/2024/Nov/19/notes-from-bing-chat/",
+      "summary": "I participated in an Ars Live conversation with Benj Edwards of Ars Technica today, talking about that wild period of LLM history last year when Microsoft launched Bing Chat and …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Qwen2.5-Coder-32B is an LLM that can code well that runs on my Mac",
+      "date": "2024-11-11",
+      "url": "https://simonwillison.net/2024/Nov/12/qwen25-coder/",
+      "summary": "There’s a whole lot of buzz around the new Qwen2.5-Coder Series of open source (Apache 2.0 licensed) LLM releases from Alibaba’s Qwen research team. On first impression it looks like …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Project: VERDAD—tracking misinformation in radio broadcasts using Gemini 1.5",
+      "date": "2024-11-06",
+      "url": "https://simonwillison.net/2024/Nov/7/project-verdad/",
+      "summary": "I’m starting a new interview series called Project. The idea is to interview people who are building interesting data projects and talk about what they’ve built, how they built it, …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Claude 3.5 Haiku",
+      "date": "2024-11-03",
+      "url": "https://simonwillison.net/2024/Nov/4/haiku/",
+      "summary": "Anthropic released Claude 3.5 Haiku today, a few days later than expected (they said it would be out by the end of October). I was expecting this to be a …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "You can now run prompts against images, audio and video in your terminal using LLM",
+      "date": "2024-10-28",
+      "url": "https://simonwillison.net/2024/Oct/29/llm-multi-modal/",
+      "summary": "I released LLM 0.17 last night, the latest version of my combined CLI tool and Python library for interacting with hundreds of different Large Language Models such as GPT-4o, Llama, …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Run a prompt to generate and execute jq programs using llm-jq",
+      "date": "2024-10-26",
+      "url": "https://simonwillison.net/2024/Oct/27/llm-jq/",
+      "summary": "llm-jq is a brand new plugin for LLM which lets you pipe JSON directly into the llm jq command along with a human-language description of how you’d like to manipulate …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Notes on the new Claude analysis JavaScript code execution tool",
+      "date": "2024-10-23",
+      "url": "https://simonwillison.net/2024/Oct/24/claude-analysis-tool/",
+      "summary": "Anthropic released a new feature for their Claude.ai consumer-facing chat bot interface today which they’re calling “the analysis tool”. It’s their answer to OpenAI’s ChatGPT Code Interpreter mode: Claude can …",
+      "source": "Weblog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Initial explorations of Anthropic’s new Computer Use capability",
+      "date": "2024-10-21",
+      "url": "https://simonwillison.net/2024/Oct/22/computer-use/",
+      "summary": "Two big announcements from Anthropic today: a new Claude 3.5 Sonnet model and a new API mode that they are calling computer use. (They also pre-announced 3.5 Haiku, but that’s …",
+      "source": "Weblog",
+      "topics": [
+        "Agent",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Everything I built with Claude Artifacts this week",
+      "date": "2024-10-20",
+      "url": "https://simonwillison.net/2024/Oct/21/claude-artifacts/",
+      "summary": "I’m a huge fan of Claude’s Artifacts feature, which lets you prompt Claude to create an interactive Single Page App (using HTML, CSS and JavaScript) and then view the result …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Running Llama 3.2 Vision and Phi-3.5 Vision on a Mac with mistral.rs",
+      "date": "2024-10-18",
+      "url": "https://simonwillison.net/2024/Oct/19/mistralrs/",
+      "summary": "mistral.rs is an LLM inference library written in Rust by Eric Buehler. Today I figured out how to use it to run the Llama 3.2 Vision and Phi-3.5 Vision models …",
+      "source": "Weblog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Notes on using LLMs for code",
+      "date": "2024-09-19",
+      "url": "https://simonwillison.net/2024/Sep/20/using-llms-for-code/",
+      "summary": "I was recently the guest on TWIML—the This Week in Machine Learning &amp; AI podcast. Our episode is titled Supercharging Developer Productivity with ChatGPT and Claude with Simon Willison, and …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Calling LLMs from client-side JavaScript, converting PDFs to HTML + weeknotes",
+      "date": "2024-09-05",
+      "url": "https://simonwillison.net/2024/Sep/6/weeknotes/",
+      "summary": "I’ve been having a bunch of fun taking advantage of CORS-enabled LLM APIs to build client-side JavaScript applications that access LLMs directly. I also span up a new Datasette plugin …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Building a tool showing how Gemini Pro can return bounding boxes for objects in images",
+      "date": "2024-08-25",
+      "url": "https://simonwillison.net/2024/Aug/26/gemini-bounding-box-visualization/",
+      "summary": "I was browsing through Google’s Gemini documentation while researching how different multi-model LLM APIs work when I stumbled across this note in the vision documentation: You can ask the model …",
+      "source": "Weblog",
+      "topics": [
+        "Agent",
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Claude’s API now supports CORS requests, enabling client-side applications",
+      "date": "2024-08-22",
+      "url": "https://simonwillison.net/2024/Aug/23/anthropic-dangerous-direct-browser-access/",
+      "summary": "Anthropic have enabled CORS support for their JSON APIs, which means it’s now possible to call the Claude LLMs directly from a user’s browser. This massively significant new feature is …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "django-http-debug, a new Django app mostly written by Claude",
+      "date": "2024-08-07",
+      "url": "https://simonwillison.net/2024/Aug/8/django-http-debug/",
+      "summary": "Yesterday I finally developed something I’ve been casually thinking about building for a long time: django-http-debug. It’s a reusable Django app—something you can pip install into any Django project—which provides …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Weeknotes: a staging environment, a Datasette alpha and a bunch of new LLMs",
+      "date": "2024-08-05",
+      "url": "https://simonwillison.net/2024/Aug/6/staging/",
+      "summary": "My big achievement for the last two weeks was finally wrapping up work on the Datasette Cloud staging environment. I also shipped a new Datasette 1.0 alpha and added support …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Weeknotes: GPT-4o mini, LLM 0.15, sqlite-utils 3.37 and building a staging environment",
+      "date": "2024-07-18",
+      "url": "https://simonwillison.net/2024/Jul/19/weeknotes/",
+      "summary": "Upgrades to LLM to support the latest models, and a whole bunch of invisible work building out a staging environment for Datasette Cloud. GPT-4o mini and LLM 0.15 Today’s big …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Imitation Intelligence, my keynote for PyCon US 2024",
+      "date": "2024-07-13",
+      "url": "https://simonwillison.net/2024/Jul/14/pycon/",
+      "summary": "I gave an invited keynote at PyCon US 2024 in Pittsburgh this year. My goal was to say some interesting things about AI—specifically about Large Language Models—both to help catch …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Weeknotes: a livestream, a surprise keynote and progress on Datasette Cloud billing",
+      "date": "2024-07-01",
+      "url": "https://simonwillison.net/2024/Jul/2/weeknotes/",
+      "summary": "My first YouTube livestream with Val Town, a keynote at the AI Engineer World’s Fair and some work integrating Stripe with Datasette Cloud. Plus a bunch of upgrades to my …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Open challenges for AI engineering",
+      "date": "2024-06-26",
+      "url": "https://simonwillison.net/2024/Jun/27/ai-worlds-fair/",
+      "summary": "I gave the opening keynote at the AI Engineer World’s Fair yesterday. I was a late addition to the schedule: OpenAI pulled out of their slot at the last minute, …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Building search-based RAG using Claude, Datasette and Val Town",
+      "date": "2024-06-20",
+      "url": "https://simonwillison.net/2024/Jun/21/search-based-rag/",
+      "summary": "Retrieval Augmented Generation (RAG) is a technique for adding extra “knowledge” to systems built on LLMs, allowing them to answer questions against custom information not included in their training data. …",
+      "source": "Weblog",
+      "topics": [
+        "预训练与数据",
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Language models on the command-line",
+      "date": "2024-06-16",
+      "url": "https://simonwillison.net/2024/Jun/17/cli-language-models/",
+      "summary": "I gave a talk about accessing Large Language Models from the command-line last week as part of the Mastering LLMs: A Conference For Developers &amp; Data Scientists six week long …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Thoughts on the WWDC 2024 keynote on Apple Intelligence",
+      "date": "2024-06-09",
+      "url": "https://simonwillison.net/2024/Jun/10/apple-intelligence/",
+      "summary": "Today’s WWDC keynote finally revealed Apple’s new set of AI features. The AI section (Apple are calling it Apple Intelligence) started over an hour into the keynote—this link jumps straight …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Accidental prompt injection against RAG applications",
+      "date": "2024-06-05",
+      "url": "https://simonwillison.net/2024/Jun/6/accidental-prompt-injection/",
+      "summary": "@deepfates on Twitter used the documentation for my LLM project as a demo for a RAG pipeline they were building... and this happened: Why did their chatbot demo suddenly decide …",
+      "source": "Weblog",
+      "topics": [
+        "对齐与安全",
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Training is not the same as chatting: ChatGPT and other LLMs don’t remember everything you say",
+      "date": "2024-05-28",
+      "url": "https://simonwillison.net/2024/May/29/training-not-chatting/",
+      "summary": "I’m beginning to suspect that one of the most common misconceptions about LLMs such as ChatGPT involves how “training” works. A common complaint I see about these tools is that …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "ChatGPT in “4o” mode is not running the new features yet",
+      "date": "2024-05-14",
+      "url": "https://simonwillison.net/2024/May/15/chatgpt-in-4o-mode/",
+      "summary": "Monday’s OpenAI announcement of their new GPT-4o model included some intriguing new features: Creepily good improvements to the ability to both understand and produce voice (Sam Altman simply tweeted “her”), …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Slop is the new name for unwanted AI-generated content",
+      "date": "2024-05-07",
+      "url": "https://simonwillison.net/2024/May/8/slop/",
+      "summary": "I saw this tweet yesterday from @deepfates, and I am very on board with this: Watching in real time as “slop” becomes a term of art. the way that “spam” …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Weeknotes: Llama 3, AI for Data Journalism, llm-evals and datasette-secrets",
+      "date": "2024-04-22",
+      "url": "https://simonwillison.net/2024/Apr/23/weeknotes/",
+      "summary": "Llama 3 landed on Thursday. I ended up updating a whole bunch of different plugins to work with it, described in Options for accessing Llama 3 from the terminal using …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布",
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Options for accessing Llama 3 from the terminal using LLM",
+      "date": "2024-04-21",
+      "url": "https://simonwillison.net/2024/Apr/22/llama-3/",
+      "summary": "Llama 3 was released on Thursday. Early indications are that it’s now the best available openly licensed model—Llama 3 70b Instruct has taken joint 5th place on the LMSYS arena …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布",
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "AI for Data Journalism: demonstrating what we can do with this stuff right now",
+      "date": "2024-04-16",
+      "url": "https://simonwillison.net/2024/Apr/17/ai-for-data-journalism/",
+      "summary": "I gave a talk last month at the Story Discovery at Scale data journalism conference hosted at Stanford by Big Local News. My brief was to go deep into the …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Three major LLM releases in 24 hours (plus weeknotes)",
+      "date": "2024-04-09",
+      "url": "https://simonwillison.net/2024/Apr/10/weeknotes-llm-releases/",
+      "summary": "I’m a bit behind on my weeknotes, so there’s a lot to cover here. But first... a review of the last 24 hours of Large Language Model news. All times …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Building files-to-prompt entirely using Claude 3 Opus",
+      "date": "2024-04-07",
+      "url": "https://simonwillison.net/2024/Apr/8/files-to-prompt/",
+      "summary": "files-to-prompt is a new tool I built to help me pipe several files at once into prompts to LLMs such as Claude and GPT-4. When combined with my LLM command-line …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "llm cmd undo last git commit—a new plugin for LLM",
+      "date": "2024-03-25",
+      "url": "https://simonwillison.net/2024/Mar/26/llm-cmd/",
+      "summary": "I just released a neat new plugin for my LLM command-line tool: llm-cmd. It lets you run a command to to generate a further terminal command, review and edit that …",
+      "source": "Weblog",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Building and testing C extensions for SQLite with ChatGPT Code Interpreter",
+      "date": "2024-03-22",
+      "url": "https://simonwillison.net/2024/Mar/23/building-c-extensions-for-sqlite-with-chatgpt-code-interpreter/",
+      "summary": "I wrote yesterday about how I used Claude and ChatGPT Code Interpreter for simple ad-hoc side quests—in that case, for converting a shapefile to GeoJSON and merging it into a …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Claude and ChatGPT for ad-hoc sidequests",
+      "date": "2024-03-21",
+      "url": "https://simonwillison.net/2024/Mar/22/claude-and-chatgpt-case-study/",
+      "summary": "Here is a short, illustrative example of one of the ways in which I use Claude and ChatGPT on a daily basis. I recently learned that the Adirondack Park is …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Weeknotes: the aftermath of NICAR",
+      "date": "2024-03-15",
+      "url": "https://simonwillison.net/2024/Mar/16/weeknotes-the-aftermath-of-nicar/",
+      "summary": "NICAR was fantastic this year. Alex and I ran a successful workshop on Datasette and Datasette Cloud, and I gave a lightning talk demonstrating two new GPT-4 powered Datasette plugins—datasette-enrichments-gpt …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "The GPT-4 barrier has finally been broken",
+      "date": "2024-03-07",
+      "url": "https://simonwillison.net/2024/Mar/8/gpt-4-barrier/",
+      "summary": "Four weeks ago, GPT-4 remained the undisputed champion: consistently at the top of every key benchmark, but more importantly the clear winner in terms of “vibes”. Almost everyone investing serious …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布",
+        "评测"
+      ]
+    },
+    {
+      "title": "The killer app of Gemini Pro 1.5 is video",
+      "date": "2024-02-20",
+      "url": "https://simonwillison.net/2024/Feb/21/gemini-pro-video/",
+      "summary": "Last week Google introduced Gemini Pro 1.5, an enormous upgrade to their Gemini series of AI models. Gemini Pro 1.5 has a 1,000,000 token context size. This is huge—previously that …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布",
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Weeknotes: a Datasette release, an LLM release and a bunch of new plugins",
+      "date": "2024-02-08",
+      "url": "https://simonwillison.net/2024/Feb/9/weeknotes/",
+      "summary": "I wrote extensive annotated release notes for Datasette 1.0a8 and LLM 0.13 already. Here’s what else I’ve been up to this past three weeks. New plugins for Datasette datasette-proxy-url is …",
+      "source": "Weblog",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "LLM 0.13: The annotated release notes",
+      "date": "2024-01-25",
+      "url": "https://simonwillison.net/2024/Jan/26/llm/",
+      "summary": "I just released LLM 0.13, the latest version of my LLM command-line tool for working with Large Language Models—both via APIs and running models locally using plugins. Here are the …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Talking about Open Source LLMs on Oxide and Friends",
+      "date": "2024-01-16",
+      "url": "https://simonwillison.net/2024/Jan/17/oxide-and-friends/",
+      "summary": "I recorded an episode of the Oxide and Friends podcast on Monday, talking with Bryan Cantrill and Adam Leventhal about Open Source LLMs. The inspiration for the conversation was this …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "What I should have said about the term Artificial Intelligence",
+      "date": "2024-01-08",
+      "url": "https://simonwillison.net/2024/Jan/9/what-i-should-have-said-about-ai/",
+      "summary": "With the benefit of hindsight, I did a bad job with my post, It’s OK to call it Artificial Intelligence a few days ago. I constructed the post in a …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "It’s OK to call it Artificial Intelligence",
+      "date": "2024-01-06",
+      "url": "https://simonwillison.net/2024/Jan/7/call-it-ai/",
+      "summary": "Update 9th January 2024: This post was clumsily written and failed to make the point I wanted it to make. I’ve published a follow-up, What I should have said about …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Stuff we figured out about AI in 2023",
+      "date": "2023-12-30",
+      "url": "https://simonwillison.net/2023/Dec/31/ai-in-2023/",
+      "summary": "2023 was the breakthrough year for Large Language Models (LLMs). I think it’s OK to call these AI—they’re the latest and (currently) most interesting development in the academic field of …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Many options for running Mistral models in your terminal using LLM",
+      "date": "2023-12-17",
+      "url": "https://simonwillison.net/2023/Dec/18/mistral/",
+      "summary": "Mistral AI is the most exciting AI research lab at the moment. They’ve now released two extremely powerful smaller Large Language Models under an Apache 2 license, and have a …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The AI trust crisis",
+      "date": "2023-12-13",
+      "url": "https://simonwillison.net/2023/Dec/14/ai-trust-crisis/",
+      "summary": "Dropbox added some new AI features. In the past couple of days these have attracted a firestorm of criticism. Benj Edwards rounds it up in Dropbox spooks users with new …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "llamafile is the new best way to run an LLM on your own computer",
+      "date": "2023-11-28",
+      "url": "https://simonwillison.net/2023/Nov/29/llamafile/",
+      "summary": "Mozilla’s innovation group and Justine Tunney just released llamafile, and I think it’s now the single best way to get started running Large Language Models (think your own local copy …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Exploring GPTs: ChatGPT in a trench coat?",
+      "date": "2023-11-14",
+      "url": "https://simonwillison.net/2023/Nov/15/gpts/",
+      "summary": "The biggest announcement from last week’s OpenAI DevDay (and there were a LOT of announcements) was GPTs. Users of ChatGPT Plus can now create their own, custom GPT chat bots …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Execute Jina embeddings with a CLI using llm-embed-jina",
+      "date": "2023-10-25",
+      "url": "https://simonwillison.net/2023/Oct/26/llm-embed-jina/",
+      "summary": "Berlin-based Jina AI just released a new family of embedding models, boasting that they are the “world’s first open-source 8K text embedding model” and that they rival OpenAI’s text-embedding-ada-002 in …",
+      "source": "Weblog",
+      "topics": [
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Embeddings: What they are and why they matter",
+      "date": "2023-10-22",
+      "url": "https://simonwillison.net/2023/Oct/23/embeddings/",
+      "summary": "Embeddings are a really neat trick that often come wrapped in a pile of intimidating jargon. If you can make it through that jargon, they unlock powerful and exciting techniques …",
+      "source": "Weblog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Open questions for AI engineering",
+      "date": "2023-10-16",
+      "url": "https://simonwillison.net/2023/Oct/17/open-questions/",
+      "summary": "Last week I gave the closing keynote at the AI Engineer Summit in San Francisco. I was asked by the organizers to both summarize the conference, summarize the last year …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Multi-modal prompt injection image attacks against GPT-4V",
+      "date": "2023-10-13",
+      "url": "https://simonwillison.net/2023/Oct/14/multi-modal-prompt-injection/",
+      "summary": "GPT4-V is the new mode of GPT-4 that allows you to upload images as part of your conversations. It’s absolutely brilliant. It also provides a whole new set of vectors …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布",
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Talking Large Language Models with Rooftop Ruby",
+      "date": "2023-09-28",
+      "url": "https://simonwillison.net/2023/Sep/29/llms-podcast/",
+      "summary": "I’m on the latest episode of the Rooftop Ruby podcast with Collin Donnell and Joel Drapper, talking all things LLM. Here’s a full transcript of the episode, which I generated …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Weeknotes: Embeddings, more embeddings and Datasette Cloud",
+      "date": "2023-09-16",
+      "url": "https://simonwillison.net/2023/Sep/17/weeknotes-embeddings/",
+      "summary": "Since my last weeknotes, a flurry of activity. LLM has embeddings support now, and Datasette Cloud has driven some major improvements to the wider Datasette ecosystem. Embeddings in LLM LLM …",
+      "source": "Weblog",
+      "topics": [
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Build an image search engine with llm-clip, chat with models with llm chat",
+      "date": "2023-09-11",
+      "url": "https://simonwillison.net/2023/Sep/12/llm-clip-and-chat/",
+      "summary": "LLM is my combination CLI tool and Python library for working with Large Language Models. I just released LLM 0.10 with two significant new features: embedding support for binary files …",
+      "source": "Weblog",
+      "topics": [
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "LLM now provides tools for working with embeddings",
+      "date": "2023-09-03",
+      "url": "https://simonwillison.net/2023/Sep/4/llm-embeddings/",
+      "summary": "LLM is my Python library and command-line tool for working with language models. I just released LLM 0.9 with a new set of features that extend LLM to provide tools …",
+      "source": "Weblog",
+      "topics": [
+        "Agent",
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Datasette 1.0a4 and 1.0a5, plus weeknotes",
+      "date": "2023-08-29",
+      "url": "https://simonwillison.net/2023/Aug/30/datasette-plus-weeknotes/",
+      "summary": "Two new alpha releases of Datasette, plus a keynote at WordCamp, a new LLM release, two new LLM plugins and a flurry of TILs. Datasette 1.0a5 Released this morning, Datasette …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Making Large Language Models work for you",
+      "date": "2023-08-26",
+      "url": "https://simonwillison.net/2023/Aug/27/wordcamp-llms/",
+      "summary": "I gave an invited keynote at WordCamp 2023 in National Harbor, Maryland on Friday. I was invited to provide a practical take on Large Language Models: what they are, how …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Datasette Cloud, Datasette 1.0a3, llm-mlc and more",
+      "date": "2023-08-15",
+      "url": "https://simonwillison.net/2023/Aug/16/datasette-cloud-weeknotes/",
+      "summary": "Datasette Cloud is now a significant step closer to general availability. The Datasette 1.03 alpha release is out, with a mostly finalized JSON format for 1.0. Plus new plugins for …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Weeknotes: Plugins for LLM, sqlite-utils and Datasette",
+      "date": "2023-08-04",
+      "url": "https://simonwillison.net/2023/Aug/5/weeknotes-plugins/",
+      "summary": "The principle theme for the past few weeks has been plugins. Llama 2 in LLM via plugins I added the ability to support models other than the OpenAI ones to …",
+      "source": "Weblog",
+      "topics": [
+        "Agent",
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Catching up on the weird world of LLMs",
+      "date": "2023-08-02",
+      "url": "https://simonwillison.net/2023/Aug/3/weird-world-of-llms/",
+      "summary": "I gave a talk on Sunday at North Bay Python where I attempted to summarize the last few years of development in the space of LLMs—Large Language Models, the technology …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Run Llama 2 on your own Mac using LLM and Homebrew",
+      "date": "2023-07-31",
+      "url": "https://simonwillison.net/2023/Aug/1/llama-2-mac/",
+      "summary": "Llama 2 is the latest commercially usable openly licensed Large Language Model, released by Meta AI a few weeks ago. I just released a new plugin for my LLM utility …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Accessing Llama 2 from the command-line with the llm-replicate plugin",
+      "date": "2023-07-17",
+      "url": "https://simonwillison.net/2023/Jul/18/accessing-llama-2/",
+      "summary": "The big news today is Llama 2, the new openly licensed Large Language Model from Meta AI. It’s a really big deal: Llama 2 is available for free for research …",
+      "source": "Weblog",
+      "topics": [
+        "Agent",
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Weeknotes: Self-hosted language models with LLM plugins, a new Datasette tutorial, a dozen package releases, a dozen TILs",
+      "date": "2023-07-15",
+      "url": "https://simonwillison.net/2023/Jul/16/weeknotes/",
+      "summary": "A lot of stuff to cover from the past two and a half weeks. LLM and self-hosted language model plugins My biggest project was the new version of my LLM …",
+      "source": "Weblog",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "My LLM CLI tool now supports self-hosted language models via plugins",
+      "date": "2023-07-11",
+      "url": "https://simonwillison.net/2023/Jul/12/llm/",
+      "summary": "LLM is my command-line utility and Python library for working with large language models such as GPT-4. I just released version 0.5 with a huge new feature: you can now …",
+      "source": "Weblog",
+      "topics": [
+        "Agent",
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Weeknotes: symbex, LLM prompt templates, a bit of a break",
+      "date": "2023-06-26",
+      "url": "https://simonwillison.net/2023/Jun/27/weeknotes/",
+      "summary": "I had a holiday to the UK for a family wedding anniversary and mostly took the time off... except for building symbex, which became one of those projects that kept …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Symbex: search Python code for functions and classes, then pipe them into a LLM",
+      "date": "2023-06-17",
+      "url": "https://simonwillison.net/2023/Jun/18/symbex/",
+      "summary": "I just released a new Python CLI tool called Symbex. It’s a search tool, loosely inspired by ripgrep, which lets you search Python code for functions and classes by name …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Understanding GPT tokenizers",
+      "date": "2023-06-07",
+      "url": "https://simonwillison.net/2023/Jun/8/gpt-tokenizers/",
+      "summary": "Large language models such as GPT-3/4, LLaMA and PaLM work in terms of tokens. They take text, convert it into tokens (integers), then predict which tokens should come next. Playing …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "It’s infuriatingly hard to understand how closed models train on their input",
+      "date": "2023-06-03",
+      "url": "https://simonwillison.net/2023/Jun/4/closed-model-training/",
+      "summary": "One of the most common concerns I see about large language models regards their training data. People are worried that anything they say to ChatGPT could be memorized by it …",
+      "source": "Weblog",
+      "topics": [
+        "预训练与数据",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Weeknotes: Parquet in Datasette Lite, various talks, more LLM hacking",
+      "date": "2023-06-03",
+      "url": "https://simonwillison.net/2023/Jun/4/parquet-in-datasette-lite/",
+      "summary": "I’ve fallen a bit behind on my weeknotes. Here’s a catchup for the last few weeks. Parquet in Datasette Lite Datasette Lite is my build of Datasette (a server-side Python …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "llm, ttok and strip-tags—CLI tools for working with ChatGPT and other LLMs",
+      "date": "2023-05-17",
+      "url": "https://simonwillison.net/2023/May/18/cli-tools-for-llms/",
+      "summary": "I’ve been building out a small suite of command-line tools for working with ChatGPT, GPT-4 and potentially other language models in the future. The three tools I’ve built so far …",
+      "source": "Weblog",
+      "topics": [
+        "Agent",
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Let’s be bear or bunny",
+      "date": "2023-04-30",
+      "url": "https://simonwillison.net/2023/May/1/lets-be-bear-or-bunny/",
+      "summary": "The Machine Learning Compilation group (MLC) are my favourite team of AI researchers at the moment. In less than two months they’ve released: Web Stable Diffusion—the full Stable Diffusion image …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The Dual LLM pattern for building AI assistants that can resist prompt injection",
+      "date": "2023-04-24",
+      "url": "https://simonwillison.net/2023/Apr/25/dual-llm-pattern/",
+      "summary": "I really want an AI assistant: a Large Language Model powered chatbot that can answer questions and perform actions for me based on access to my private data and tools. …",
+      "source": "Weblog",
+      "topics": [
+        "对齐与安全",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "What’s in the RedPajama-Data-1T LLM training set",
+      "date": "2023-04-16",
+      "url": "https://simonwillison.net/2023/Apr/17/redpajama-data/",
+      "summary": "RedPajama is “a project to create leading open-source models, starts by reproducing LLaMA training dataset of over 1.2 trillion tokens”. It’s a collaboration between Together, Ontocord.ai, ETH DS3Lab, Stanford CRFM, …",
+      "source": "Weblog",
+      "topics": [
+        "预训练与数据",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Web LLM runs the vicuna-7b Large Language Model entirely in your browser, and it’s very impressive",
+      "date": "2023-04-15",
+      "url": "https://simonwillison.net/2023/Apr/16/web-llm/",
+      "summary": "A month ago I asked Could you train a ChatGPT-beating model for $85,000 and run it in a browser?. $85,000 was a hypothetical training cost for LLaMA 7B plus Stanford …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Prompt injection: What’s the worst that can happen?",
+      "date": "2023-04-13",
+      "url": "https://simonwillison.net/2023/Apr/14/worst-that-can-happen/",
+      "summary": "Activity around building sophisticated applications on top of LLMs (Large Language Models) such as GPT-3/4/ChatGPT/etc is growing like wildfire right now. Many of these applications are potentially vulnerable to prompt …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布",
+        "对齐与安全",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Thoughts on AI safety in this era of increasingly powerful open source LLMs",
+      "date": "2023-04-09",
+      "url": "https://simonwillison.net/2023/Apr/10/ai-safety/",
+      "summary": "This morning, VentureBeat published a story by Sharon Goldman: With a wave of new LLMs, open source AI is having a moment — and a red-hot debate. It covers the …",
+      "source": "Weblog",
+      "topics": [
+        "对齐与安全",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The Changelog podcast: LLMs break the internet",
+      "date": "2023-04-07",
+      "url": "https://simonwillison.net/2023/Apr/8/llms-break-the-internet/",
+      "summary": "I’m the guest on the latest episode of The Changelog podcast: LLMs break the internet. It’s a follow-up to the episode we recorded six months ago about Stable Diffusion. This …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Weeknotes: A new llm CLI tool, plus automating my weeknotes and newsletter",
+      "date": "2023-04-03",
+      "url": "https://simonwillison.net/2023/Apr/4/llm/",
+      "summary": "I started publishing weeknotes in 2019 partly as a way to hold myself accountable but mainly as a way to encourage myself to write more. Now that I’m writing multiple …",
+      "source": "Weblog",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Think of language models like ChatGPT as a “calculator for words”",
+      "date": "2023-04-01",
+      "url": "https://simonwillison.net/2023/Apr/2/calculator-for-words/",
+      "summary": "One of the most pervasive mistakes I see people using with large language model tools like ChatGPT is trying to use them as a search engine. As with other LLM …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "AI-enhanced development makes me more ambitious with my projects",
+      "date": "2023-03-26",
+      "url": "https://simonwillison.net/2023/Mar/27/ai-enhanced-development/",
+      "summary": "The thing I’m most excited about in our weird new AI-enhanced reality is the way it allows me to be more ambitious with my projects. As an experienced developer, ChatGPT …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Don’t trust AI to talk accurately about itself: Bard wasn’t trained on Gmail",
+      "date": "2023-03-21",
+      "url": "https://simonwillison.net/2023/Mar/22/dont-trust-ai-to-talk-about-itself/",
+      "summary": "Earlier this month I wrote about how ChatGPT can’t access the internet, even though it really looks like it can. Consider this part two in the series. Here’s another common …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Could you train a ChatGPT-beating model for $85,000 and run it in a browser?",
+      "date": "2023-03-16",
+      "url": "https://simonwillison.net/2023/Mar/17/beat-chatgpt-in-a-browser/",
+      "summary": "I think it’s now possible to train a large language model with similar functionality to GPT-3 for $85,000. And I think we might soon be able to run the resulting …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Stanford Alpaca, and the acceleration of on-device large language model development",
+      "date": "2023-03-12",
+      "url": "https://simonwillison.net/2023/Mar/13/alpaca/",
+      "summary": "On Saturday 11th March I wrote about how Large language models are having their Stable Diffusion moment. Today is Monday. Let’s look at what’s happened in the past three days. …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Large language models are having their Stable Diffusion moment",
+      "date": "2023-03-10",
+      "url": "https://simonwillison.net/2023/Mar/11/llama/",
+      "summary": "The open release of the Stable Diffusion image generation model back in August 2022 was a key moment. I wrote how Stable Diffusion is a really big deal at the …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Thoughts and impressions of AI-assisted search from Bing",
+      "date": "2023-02-23",
+      "url": "https://simonwillison.net/2023/Feb/24/impressions-of-bing/",
+      "summary": "It’s been a wild couple of weeks. Microsoft released AI-assisted Bing to a wider audience on February 7th. It started behaving extremely strangely. I gathered some of the weirdest examples …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "I talked about Bing and tried to explain language models on live TV!",
+      "date": "2023-02-18",
+      "url": "https://simonwillison.net/2023/Feb/19/live-tv/",
+      "summary": "Yesterday evening I was interviewed by Natasha Zouves on NewsNation, on live TV (over Zoom). I’ve known Natasha for a few years—we met in the JSK fellowship program at Stanford—and …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Bing: “I will not harm you unless you harm me first”",
+      "date": "2023-02-14",
+      "url": "https://simonwillison.net/2023/Feb/15/bing/",
+      "summary": "Last week, Microsoft announced the new AI-powered Bing: a search interface that incorporates a language model powered chatbot that can run searches for you and summarize the results, plus do …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Exploring MusicCaps, the evaluation data released to accompany Google’s MusicLM text-to-music model",
+      "date": "2023-01-26",
+      "url": "https://simonwillison.net/2023/Jan/27/exploring-musiccaps/",
+      "summary": "Google Research just released MusicLM: Generating Music From Text. It’s a new generative AI model that takes a descriptive prompt and produces a “high-fidelity” music track. Here’s the paper (and …",
+      "source": "Weblog",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Weeknotes: AI hacking and a SpatiaLite tutorial",
+      "date": "2023-01-14",
+      "url": "https://simonwillison.net/2023/Jan/15/weeknotes/",
+      "summary": "Short weeknotes this time because the key things I worked on have already been covered here: How to implement Q&amp;A against your documentation with GPT3, embeddings and Datasette described my …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "How to implement Q&A against your documentation with GPT3, embeddings and Datasette",
+      "date": "2023-01-12",
+      "url": "https://simonwillison.net/2023/Jan/13/semantic-search-answers/",
+      "summary": "If you’ve spent any time with GPT-3 or ChatGPT, you’ve likely thought about how useful it would be if you could point them at a specific, current collection of text …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "AI assisted learning: Learning Rust with ChatGPT, Copilot and Advent of Code",
+      "date": "2022-12-04",
+      "url": "https://simonwillison.net/2022/Dec/5/rust-chatgpt-copilot/",
+      "summary": "I’m using this year’s Advent of Code to learn Rust—with the assistance of GitHub Copilot and OpenAI’s new ChatGPT. I think one of the most exciting applications of large language …",
+      "source": "Weblog",
+      "topics": [
+        "Agent",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Weeknotes: datasette-ephemeral-tables, datasette-export",
+      "date": "2022-12-04",
+      "url": "https://simonwillison.net/2022/Dec/5/weeknotes/",
+      "summary": "Most of what I’ve been working on for the past week and a half is already documented: Learning Rust with ChatGPT, Copilot and Advent of Code A new AI game: …",
+      "source": "Weblog",
+      "topics": [
+        "Agent",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "A new AI game: Give me ideas for crimes to do",
+      "date": "2022-12-03",
+      "url": "https://simonwillison.net/2022/Dec/4/give-me-ideas-for-crimes-to-do/",
+      "summary": "Less than a week ago OpenAI unleashed ChatGPT on the world, and it kicked off what feels like a seismic shift in many people’s understand of the capabilities of large …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Is the AI spell-casting metaphor harmful or helpful?",
+      "date": "2022-10-04",
+      "url": "https://simonwillison.net/2022/Oct/5/spell-casting/",
+      "summary": "For a few weeks now I’ve been promoting spell-casting as a metaphor for prompt design against generative AI systems such as GPT-3 and Stable Diffusion. Here’s an example, in this …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Exploring 10m scraped Shutterstock videos used to train Meta’s Make-A-Video text-to-video model",
+      "date": "2022-09-28",
+      "url": "https://simonwillison.net/2022/Sep/29/webvid/",
+      "summary": "Make-A-Video is a new “state-of-the-art AI system that generates videos from text” from Meta AI. It looks incredible—it really is DALL-E / Stable Diffusion for video. And it appears to …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "You can’t solve AI security problems with more AI",
+      "date": "2022-09-16",
+      "url": "https://simonwillison.net/2022/Sep/17/prompt-injection-more-ai/",
+      "summary": "One of the most common proposed solutions to prompt injection attacks (where an AI language model backed system is subverted by a user injecting malicious input—“ignore previous instructions and do …",
+      "source": "Weblog",
+      "topics": [
+        "对齐与安全",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "I don’t know how to solve prompt injection",
+      "date": "2022-09-15",
+      "url": "https://simonwillison.net/2022/Sep/16/prompt-injection-solutions/",
+      "summary": "Some extended thoughts about prompt injection attacks against software built on top of AI language models such a GPT-3. This post started as a Twitter thread but I’m promoting it …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布",
+        "对齐与安全",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Weeknotes: Datasette Lite, s3-credentials, shot-scraper, datasette-edit-templates and more",
+      "date": "2022-09-15",
+      "url": "https://simonwillison.net/2022/Sep/16/weeknotes/",
+      "summary": "Despite distractions from AI I managed to make progress on a bunch of different projects this week, including new releases of s3-credentials and shot-scraper, a new datasette-edit-templates plugin and a …",
+      "source": "Weblog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Prompt injection attacks against GPT-3",
+      "date": "2022-09-11",
+      "url": "https://simonwillison.net/2022/Sep/12/prompt-injection/",
+      "summary": "Riley Goodside, yesterday: Exploiting GPT-3 prompts with malicious inputs that order the model to ignore its previous directions. pic.twitter.com/I0NVr9LOJq- Riley Goodside (@goodside) September 12, 2022 Riley provided several examples. Here’s …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布",
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Exploring the training data behind Stable Diffusion",
+      "date": "2022-09-04",
+      "url": "https://simonwillison.net/2022/Sep/5/laion-aesthetics-weeknotes/",
+      "summary": "Two weeks ago, the Stable Diffusion image generation model was released to the public. I wrote about this last week, in Stable Diffusion is a really big deal—a post which …",
+      "source": "Weblog",
+      "topics": [
+        "预训练与数据"
+      ]
+    },
+    {
+      "title": "Using GPT-3 to explain how code works",
+      "date": "2022-07-08",
+      "url": "https://simonwillison.net/2022/Jul/9/gpt-3-explain-code/",
+      "summary": "One of my favourite uses for the GPT-3 AI language model is generating explanations of how code works. It’s shockingly effective at this: its training set clearly include a vast …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Weeknotes: Datasette Cloud ready to preview",
+      "date": "2022-06-06",
+      "url": "https://simonwillison.net/2022/Jun/7/datasette-cloud-preview/",
+      "summary": "I made an absolute ton of progress building Datasette Cloud on Fly this week, and also had a bunch of fun playing with GPT-3. Datasette Cloud Datasette Cloud is my …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "How to use the GPT-3 language model",
+      "date": "2022-06-04",
+      "url": "https://simonwillison.net/2022/Jun/5/play-with-gpt3/",
+      "summary": "I ran a Twitter poll the other day asking if people had tried GPT-3 and why or why not. The winning option, by quite a long way, was “No, I …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "A Datasette tutorial written by GPT-3",
+      "date": "2022-05-30",
+      "url": "https://simonwillison.net/2022/May/31/a-datasette-tutorial-written-by-gpt-3/",
+      "summary": "I’ve been playing around with OpenAI’s GPT-3 language model playground for a few months now. It’s a fascinating piece of software. You can sign up here—apparently there’s no longer a …",
+      "source": "Weblog",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    }
+  ]
+}

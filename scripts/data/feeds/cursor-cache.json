@@ -1,0 +1,111 @@
+{
+  "excluded": [
+    {
+      "title": "Cursor is now a part of SpaceX",
+      "date": "2026-08-14",
+      "url": "https://cursor.com/blog/joining-spacex",
+      "summary": "Cursor has officially been acquired by SpaceX.",
+      "source": "Blog"
+    },
+    {
+      "title": "Firetiger joins Cursor",
+      "date": "2026-08-13",
+      "url": "https://cursor.com/blog/firetiger",
+      "summary": "Firetiger builds agents that work on software once it reaches production. They're joining Cursor to close the loop from writing code to running it.",
+      "source": "Blog"
+    },
+    {
+      "title": "How Cursor Router chooses the right model for the task",
+      "date": "2026-08-06",
+      "url": "https://cursor.com/blog/how-cursor-router-works",
+      "summary": "Auto Intelligence now delivers above Fable-level satisfaction at 68% lower cost. Here's how Compass and the task router choose models from real developer traffic.",
+      "source": "Blog"
+    },
+    {
+      "title": "How Vercel used Cursor to build Queues",
+      "date": "2026-07-28",
+      "url": "https://cursor.com/blog/vercel",
+      "summary": "Vercel Queues was built entirely with Cursor. Power users saw a 54% increase in PR throughput, an 89% decrease in PR cycle time, and 104 hours saved per developer annually.",
+      "source": "Blog"
+    },
+    {
+      "title": "CFOs and the new economics of AI",
+      "date": "2026-07-06",
+      "url": "https://cursor.com/blog/cfo-council",
+      "summary": "AI spend is becoming a major operating expense. Cursor is launching the CFO Council to help finance leaders tie AI investment to measurable value.",
+      "source": "Blog"
+    },
+    {
+      "title": "How Notion used the Cursor SDK to embed coding agents",
+      "date": "2026-06-25",
+      "url": "https://cursor.com/blog/notion",
+      "summary": "You can now delegate tasks to Cursor directly from Notion. Notion built the integration in weeks using the Cursor SDK.",
+      "source": "Blog"
+    },
+    {
+      "title": "How Wayfair cut ML model costs by 90% (twice!) with Cursor",
+      "date": "2026-06-15",
+      "url": "https://cursor.com/blog/wayfair",
+      "summary": "With Cursor handling experiment execution, Wayfair compressed months of ML research into days. Five researchers tested over 110 model variants and cut tag-validation model costs by 94%.",
+      "source": "Blog"
+    },
+    {
+      "title": "Beyond efficiency: PayPal expands what's possible to build with AI",
+      "date": "2026-05-11",
+      "url": "https://cursor.com/blog/paypal",
+      "summary": "PayPal could deliver 40% more capabilities in 2026. High-adoption teams are now deploying daily and completed a 3,000-app Java upgrade 6x faster.",
+      "source": "Blog"
+    },
+    {
+      "title": "Cursor partners with SpaceX on model training",
+      "date": "2026-04-21",
+      "url": "https://cursor.com/blog/spacex-model-training",
+      "summary": "Cursor is partnering with SpaceX to accelerate our model training efforts.",
+      "source": "Blog"
+    },
+    {
+      "title": "How technical support at Cursor uses Cursor",
+      "date": "2026-03-03",
+      "url": "https://cursor.com/blog/cursor-support",
+      "summary": "By collapsing code, logs, team knowledge, and past conversations into a single Cursor session, we've removed the context-gathering bottleneck for most of our support work.",
+      "source": "Blog"
+    },
+    {
+      "title": "Box chooses Cursor for enterprise-grade quality, security, and control",
+      "date": "2026-02-13",
+      "url": "https://cursor.com/blog/box",
+      "summary": "Over 85% of engineers at Box now use Cursor daily, driving a 30-50% increase in roadmap throughput and a 80-90% reduction in migration effort.",
+      "source": "Blog"
+    },
+    {
+      "title": "Series C and Scale",
+      "date": "2025-06-06",
+      "url": "https://cursor.com/blog/series-c",
+      "summary": "We’ve raised $900m to push the frontier of AI coding research.",
+      "source": "Blog"
+    },
+    {
+      "title": "Series B and Automating Code",
+      "date": "2025-01-16",
+      "url": "https://cursor.com/blog/series-b",
+      "summary": "We’ve raised $105M to further our mission of automating code.",
+      "source": "Blog"
+    },
+    {
+      "title": "Supermaven joins Cursor",
+      "date": "2024-11-12",
+      "url": "https://cursor.com/blog/supermaven",
+      "summary": "We’re teaming up to build the next phase of AI coding.",
+      "source": "Blog"
+    },
+    {
+      "title": "Series A and Magic",
+      "date": "2024-08-22",
+      "url": "https://cursor.com/blog/series-a",
+      "summary": "We’ve raised $60M to create a magical tool with the aim of writing the world’s software.",
+      "source": "Blog"
+    }
+  ],
+  "ignored": [],
+  "aliases": {}
+}

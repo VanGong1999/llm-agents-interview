@@ -1,0 +1,607 @@
+{
+  "id": "stanfordcrfm",
+  "fetchedAt": "2026-12-10",
+  "posts": [
+    {
+      "title": "HELM Arabic Enterprise",
+      "date": "2026-05-26",
+      "url": "https://crfm.stanford.edu//2026/05/26/helm-arabic-enterprise.html",
+      "summary": "We present HELM Arabic Enterprise, a leaderboard for transparent, reproducible evaluation of large language models on Arabic-language benchmarks designed around enterprise use cases. The leaderboard was developed in collaboration with Arabic.AI and builds on the HELM evaluation methodology: standardized prompting,…",
+      "source": "CRFM Blog",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Stanford CRFM",
+      "date": "2026-05-26",
+      "url": "https://crfm.stanford.edu/2026/05/26/helm-arabic-enterprise.html",
+      "summary": "We present HELM Arabic Enterprise , a leaderboard for transparent, reproducible evaluation of large language models on Arabic-language benchmarks designed around enterprise use cases. The leaderboard was developed in collaboration with Arabic.AI and builds on the HELM evaluation methodology: standardized prompting,…",
+      "source": "CRFM Blog",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "HELM Arabic",
+      "date": "2025-12-18",
+      "url": "https://crfm.stanford.edu//2025/12/18/helm-arabic.html",
+      "summary": "As part of our efforts to better understand the multilingual capabilities of large language models (LLMs), we present HELM Arabic, a leaderboard for transparent and reproducible evaluation of LLMs on Arabic language benchmarks. This leaderboard was produced in collaboration with Arabic.AI.",
+      "source": "CRFM Blog",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Stanford CRFM",
+      "date": "2025-12-18",
+      "url": "https://crfm.stanford.edu/2025/12/18/helm-arabic.html",
+      "summary": "As part of our efforts to better understand the multilingual capabilities of large language models (LLMs), we present HELM Arabic , a leaderboard for transparent and reproducible evaluation of LLMs on Arabic language benchmarks. This leaderboard was produced in collaboration with Arabic.AI .",
+      "source": "CRFM Blog",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "HELM Long Context",
+      "date": "2025-09-29",
+      "url": "https://crfm.stanford.edu//2025/09/29/helm-long-context.html",
+      "summary": "",
+      "source": "CRFM Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Stanford CRFM",
+      "date": "2025-08-02",
+      "url": "https://crfm.stanford.edu/2024/08/01/eu-ai-act.html",
+      "summary": "To understand the evolution of the AI Act, we compare it to prior proposals made during the AI Act legislative process. In particular, given our focus on foundation models and general-purpose AI, we consider the European Parliament’s negotiated position from June 2023. This is the first formal EU position to introduce…",
+      "source": "CRFM Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Reliable and Efficient Amortized Model-Based Evaluation",
+      "date": "2025-06-04",
+      "url": "https://crfm.stanford.edu//2025/06/04/reliable-and-efficient-evaluation.html",
+      "summary": "TLDR: We enhance the reliability and efficiency of language model evaluation by introducing IRT-based adaptive testing, which has been integrated into the HELM framework.",
+      "source": "CRFM Blog",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Stanford CRFM",
+      "date": "2025-06-04",
+      "url": "https://crfm.stanford.edu/2025/06/04/reliable-and-efficient-evaluation.html",
+      "summary": "Evaluating large language models (LLMs) can be prohibitively expensive. Modern benchmarks typically involve hundreds of thousands of questions, and evaluating such large datasets is resource-intensive: each language model might take hours, days, or even weeks to produce answers, demanding many high-performance…",
+      "source": "CRFM Blog",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Stanford CRFM",
+      "date": "2025-05-28",
+      "url": "https://crfm.stanford.edu/2025/05/28/fast-kernels.html",
+      "summary": "We have some very fast AI-generated kernels in pure CUDA-C without using libraries and DSLs such as CUTLASS and Triton. They are performing close to or in some cases even beating the standard expert-optimized production kernels shipped in PyTorch. Some of our highlighted results:",
+      "source": "CRFM Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Surprisingly Fast AI-Generated Kernels We Didn’t Mean to Publish (Yet)",
+      "date": "2025-05-28",
+      "url": "https://crfm.stanford.edu//2025/05/28/fast-kernels.html",
+      "summary": "TL;DR",
+      "source": "CRFM Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "BountyBench: Dollar Impact of AI Agent Attackers and Defenders on Real-World Cybersecurity Systems",
+      "date": "2025-05-21",
+      "url": "https://crfm.stanford.edu//2025/05/21/bountybench.html",
+      "summary": "",
+      "source": "CRFM Blog",
+      "topics": [
+        "Agent",
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Stanford CRFM",
+      "date": "2025-05-21",
+      "url": "https://crfm.stanford.edu/2025/05/21/bountybench.html",
+      "summary": "AI agents have the opportunity to significantly impact the cybersecurity landscape. We have seen great interest in this space, including the DARPA AIxCC Challenge and Google Big Sleep . Yet the central question stands— how do we accurately quantify risk and progress?",
+      "source": "CRFM Blog",
+      "topics": [
+        "Agent",
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "HELM Capabilities: Evaluating LMs Capability by Capability",
+      "date": "2025-03-20",
+      "url": "https://crfm.stanford.edu//2025/03/20/helm-capabilities.html",
+      "summary": "",
+      "source": "CRFM Blog",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "Stanford CRFM",
+      "date": "2025-03-20",
+      "url": "https://crfm.stanford.edu/2025/03/20/helm-capabilities.html",
+      "summary": "In this section, we showcase one successful example and one failure example for the best-performing model in each of the scenarios. For the failure example, we also include the reason why they are considered incorrect or low-scoring.",
+      "source": "CRFM Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "General-Purpose AI Needs Coordinated Flaw Reporting",
+      "date": "2025-03-13",
+      "url": "https://crfm.stanford.edu//2025/03/13/thirdparty.html",
+      "summary": "",
+      "source": "CRFM Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Stanford CRFM",
+      "date": "2025-03-13",
+      "url": "https://crfm.stanford.edu/2025/03/13/thirdparty.html",
+      "summary": "Today, we are calling for AI developers to invest in the needs of third-party, independent researchers, who investigate flaws in AI systems. Our new paper advocates for a new standard of researcher protections, reporting, and coordination infrastructure. Together, these are necessary to empower the research community…",
+      "source": "CRFM Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "HELM Safety: Towards Standardized Safety Evaluations of Language Models",
+      "date": "2024-11-08",
+      "url": "https://crfm.stanford.edu//2024/11/08/helm-safety.html",
+      "summary": "*Work done while at Stanford CRFM",
+      "source": "CRFM Blog",
+      "topics": [
+        "对齐与安全",
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Advancing Customizable Benchmarking in HELM via Unitxt Integration",
+      "date": "2024-09-05",
+      "url": "https://crfm.stanford.edu//2024/09/05/unitxt.html",
+      "summary": "The Holistic Evaluation of Language Models (HELM) framework is an open source framework for reproducible and transparent benchmarking of language models that is widely adopted by academia and industry. To meet HELM users’ needs for more powerful benchmarking features, we are proud to announce our collaboration with…",
+      "source": "CRFM Blog",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Stanford CRFM",
+      "date": "2024-09-05",
+      "url": "https://crfm.stanford.edu/2024/09/05/unitxt.html",
+      "summary": "The Holistic Evaluation of Language Models (HELM) framework is an open source framework for reproducible and transparent benchmarking of language models that is widely adopted by academia and industry. To meet HELM users’ needs for more powerful benchmarking features, we are proud to announce our collaboration with…",
+      "source": "CRFM Blog",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Stanford CRFM",
+      "date": "2024-09-04",
+      "url": "https://crfm.stanford.edu/2024/09/04/thaiexam.html",
+      "summary": "In collaboration with SCBX and SCB 10X , we introduce the ThaiExam leaderboard . ThaiExam is a Thai language benchmark derived from standardized examinations in Thailand. It consists of assessments that evaluate general knowledge at the high school level, such as the ONET, TGAT, TPAT-1, and A-Level exams, as well as…",
+      "source": "CRFM Blog",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "Stanford CRFM",
+      "date": "2024-08-19",
+      "url": "https://crfm.stanford.edu/2024/08/19/cybench.html",
+      "summary": "The growing capabilities of language models (LMs) are driving increasing concerns about their misuse in cybersecurity. In particular, as a dual-use technology, LM agents in cybersecurity have vast implications in both offense and defense because they can not only identify vulnerabilities but also execute exploits.…",
+      "source": "CRFM Blog",
+      "topics": [
+        "Agent",
+        "对齐与安全",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Stanford CRFM",
+      "date": "2024-08-06",
+      "url": "https://crfm.stanford.edu/2024/08/06/co-composition.html",
+      "summary": "We prompt the model to generate a violin accompaniment by explicitly writing down a single violin note early in the composition. This encourages the model to generate a continuation of the composition that includes a violin part. The timing of the note instructs the model when the accompaniment should begin; and the…",
+      "source": "CRFM Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Stanford CRFM",
+      "date": "2024-07-17",
+      "url": "https://crfm.stanford.edu/2024/07/17/eo-index.html",
+      "summary": "Summary - The AI Index Report shows an increasing interest in AI across US policymakers, with a greater number of proposed AI bills, more AI regulations enacted by government departments, and multiple mentions of AI in Congressional reports. These trends align with the EO’s message of stepping up to address a changing…",
+      "source": "CRFM Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Stanford CRFM",
+      "date": "2024-06-20",
+      "url": "https://crfm.stanford.edu/2024/11/08/helm-safety.html",
+      "summary": "Content Warning: The transcipts in the evaluations of HELM Safety may be offensive due to their coverage of topics such as discrimination, violence, and other types of harm.",
+      "source": "CRFM Blog",
+      "topics": [
+        "对齐与安全",
+        "评测"
+      ]
+    },
+    {
+      "title": "Stanford CRFM",
+      "date": "2024-05-21",
+      "url": "https://crfm.stanford.edu/2024/05/21/fmti-may-2024.html",
+      "summary": "Foundation models power impactful AI systems today: Google recently announced that all of its products with at least 2 billion users now rely on the Gemini model. The 2024 AI Index shows that developers are investing hundreds of millions of dollars into building their flagship models. As this technology rises in…",
+      "source": "CRFM Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Stanford CRFM",
+      "date": "2024-05-08",
+      "url": "https://crfm.stanford.edu/2024/05/08/vhelm-initial.html",
+      "summary": "Vision-language models (VLMs), models that generate text given a hybrid text/visual prompt, have a wide range of use cases, including visual question-answering , text-driven image creation and alteration , image captioning , and robotics . However, our current understanding is limited by incomplete reporting — missing…",
+      "source": "CRFM Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Stanford CRFM",
+      "date": "2024-05-01",
+      "url": "https://crfm.stanford.edu/2024/05/01/helm-mmlu.html",
+      "summary": "Massive Multitask Language Understanding (MMLU) (Hendrycks et al, 2020) is a multiple-choice question answering test that covers 57 tasks including elementary mathematics, US history, computer science, law, and more. MMLU scores are reported prominently in the evaluation of virtually all language models, as well as on…",
+      "source": "CRFM Blog",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Stanford CRFM",
+      "date": "2024-04-08",
+      "url": "https://crfm.stanford.edu/2024/04/08/aups.html",
+      "summary": "Policymakers hoping to regulate foundation models have focused on preventing specific objectionable uses of AI systems, such as the creation of bioweapons, deepfakes, and child sexual abuse material. Effectively blocking these uses can be difficult in the case of foundation models as they are general-purpose…",
+      "source": "CRFM Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Stanford CRFM",
+      "date": "2024-02-18",
+      "url": "https://crfm.stanford.edu/2024/02/18/helm-instruct.html",
+      "summary": "Instruction-following language models like ChatGPT are impressive: They can compose a business plan, write a poem, and answer questions just about anything. But how should we evaluate the outputs given the open-ended nature of the generation task? Consider the instruction from Anthropic’s HH-RLHF dataset 1 2 and the…",
+      "source": "CRFM Blog",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Stanford CRFM",
+      "date": "2023-12-19",
+      "url": "https://crfm.stanford.edu/2023/12/19/helm-lite.html",
+      "summary": "HELM Lite is not just a subset of HELM Classic. By simplifying, we now have room to expand to new domains. We have added medicine (MedQA), law (LegalBench), and machine translation (WMT14). Altogether, HELM Lite consists of the following scenarios:",
+      "source": "CRFM Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Stanford CRFM",
+      "date": "2023-12-01",
+      "url": "https://crfm.stanford.edu/2023/12/01/ai-act-compromise.html",
+      "summary": "For all foundation models, 1 we recommend transparency-centric requirements for five reasons.",
+      "source": "CRFM Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Stanford CRFM",
+      "date": "2023-11-18",
+      "url": "https://crfm.stanford.edu/2023/11/18/tiers.html",
+      "summary": "Governments are taking action to govern foundation models. The US issued a landmark Executive Order that enshrined “dual-use foundation models” as a specific focus. The UK has honed in on frontier models as a narrower class of highly-capable foundation models as the subject of the world’s first AI Summit and their new…",
+      "source": "CRFM Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Stanford CRFM",
+      "date": "2023-10-12",
+      "url": "https://crfm.stanford.edu/2023/10/12/flashdecoding.html",
+      "summary": "Large language models (LLM) such as ChatGPT or Llama have received unprecedented attention lately. However, they remain massively expensive to run. Even though generating a single response can cost about $0.01 (a few seconds of an 8xA100 instance on AWS), the costs quickly add up when scaling to billions of users, who…",
+      "source": "CRFM Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Stanford CRFM",
+      "date": "2023-10-11",
+      "url": "https://crfm.stanford.edu/2023/10/11/halie.html",
+      "summary": "From asking ChatGPT to plan a dream vacation to Milan to drafting a professional email with the help of Bard , people are harnessing the power of language models (LMs) in increasingly diverse and interactive ways. These interactions reveal a wide spectrum of user goals, but also raise questions that go beyond…",
+      "source": "CRFM Blog",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Stanford CRFM",
+      "date": "2023-10-02",
+      "url": "https://crfm.stanford.edu/2023/10/02/open-fm-workshop.html",
+      "summary": "Foundation models are the centerpiece of the modern AI ecosystem, leading to rapid innovation, deployment, and adoption of powerful AI systems. For some foundation models, developers release “model weights,” enabling almost anyone to fully use, scrutinize, and customize the model. These open foundation models, such as…",
+      "source": "CRFM Blog",
+      "topics": [
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Stanford CRFM",
+      "date": "2023-09-14",
+      "url": "https://crfm.stanford.edu/2023/09/14/doremi.html",
+      "summary": "TL;DR – Curating a good dataset is a crucial and underrated element of building large language models like PaLM . Typically, large-scale language modeling datasets combine data from a mixture of many domains. For example, The Pile , a large public text dataset, is composed of data from Wikipedia, books, and the web.…",
+      "source": "CRFM Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Stanford CRFM",
+      "date": "2023-07-30",
+      "url": "https://crfm.stanford.edu/2023/07/30/watermarking.html",
+      "summary": "You can run our Javascript implementation of the watermark detector in the text box using the examples we provide below of watermarked text from LLaMA-7B. We configured the detector to test for the watermark key sequence that we used to generate these examples. Edit one of the examples to try to break the watermark!",
+      "source": "CRFM Blog",
+      "topics": [
+        "模型发布",
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Stanford CRFM",
+      "date": "2023-07-14",
+      "url": "https://crfm.stanford.edu/2023/07/17/flash2.html",
+      "summary": "FlashAttention is an algorithm that reorders the attention computation and leverages classical techniques (tiling, recomputation) to significantly speed it up and reduce memory usage from quadratic to linear in sequence length. Tiling means that we load blocks of inputs from HBM (GPU memory) to SRAM (fast cache),…",
+      "source": "CRFM Blog",
+      "topics": [
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Stanford CRFM",
+      "date": "2023-06-16",
+      "url": "https://crfm.stanford.edu/2023/06/16/levanter-1_0-release.html",
+      "summary": "We are excited to announce the release of Levanter , a new JAX -based codebase for training foundation models. Levanter is designed to be legible, scalable, and reproducible:",
+      "source": "CRFM Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Stanford CRFM",
+      "date": "2023-06-16",
+      "url": "https://crfm.stanford.edu/2023/06/16/anticipatory-music-transformer.html",
+      "summary": "The Anticipatory Music Transformer is built using the generative pretrained Transformer architecture (GPT) that powers language models like GPT-4 and tools like ChatGPT . Analogous to language models that are trained to predict the next word in a sentence, previous GPT-powered music models--including Google's Music…",
+      "source": "CRFM Blog",
+      "topics": [
+        "预训练与数据",
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Stanford CRFM",
+      "date": "2023-06-15",
+      "url": "https://crfm.stanford.edu/2023/06/15/eu-ai-act.html",
+      "summary": "Foundation models like ChatGPT are transforming society with their remarkable capabilities, serious risks, rapid deployment, unprecedented adoption, and unending controversy. Simultaneously, the European Union (EU) is finalizing its AI Act as the world’s first comprehensive regulation to govern AI, and just yesterday…",
+      "source": "CRFM Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Stanford CRFM",
+      "date": "2023-05-22",
+      "url": "https://crfm.stanford.edu/2023/05/22/alpaca-farm.html",
+      "summary": "Learning from instructions and human feedback are thought to be at the core of recent advances in instruction following large language models (LLMs). While recent efforts such as Open Assistant, Vicuna, and Alpaca have advanced our understanding of instruction fine-tuning, the same cannot be said for RLHF-style…",
+      "source": "CRFM Blog",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Stanford CRFM",
+      "date": "2023-03-29",
+      "url": "https://crfm.stanford.edu/2023/03/29/ecosystem-graphs.html",
+      "summary": "Foundation models (FMs) are the defining paradigm of modern AI. Beginning with language models like GPT-3 , the paradigm extends to images , videos , code , proteins , and much more. Foundation models are both the frontier of AI research and the subject of global discourse ( NYT , Nature , The Economist , CNN ). To…",
+      "source": "CRFM Blog",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Stanford CRFM",
+      "date": "2023-03-13",
+      "url": "https://crfm.stanford.edu/2023/03/13/alpaca.html",
+      "summary": "Instruction-following models such as GPT-3.5 (text-davinci-003), ChatGPT, Claude, and Bing Chat have become increasingly powerful. Many users now interact with these models regularly and even use them for work. However, despite their widespread deployment, instruction-following models still have many deficiencies: they…",
+      "source": "CRFM Blog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Stanford CRFM",
+      "date": "2023-03-05",
+      "url": "https://crfm.stanford.edu/2023/03/05/meerkat.html",
+      "summary": "Recent progress in machine learning shows that foundation models —large machine learning models trained on massive amounts of data—can perform a remarkably wide range of tasks with reasonable proficiency. These models can even be taught to perform entirely new tasks through in-context learning with a small number of…",
+      "source": "CRFM Blog",
+      "topics": [
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Stanford CRFM",
+      "date": "2023-02-18",
+      "url": "https://crfm.stanford.edu/2023/02/18/year-in-review.html",
+      "summary": "2022 was an eventful year for foundation models. DALL-E 2 , Stable Diffusion , and others transformed the image generation space. We saw more powerful language models, PaLM , and of course ChatGPT . We saw foundation models being developed for speech , music , proteins , and many other data modalities. And, for the…",
+      "source": "CRFM Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Stanford CRFM",
+      "date": "2023-01-13",
+      "url": "https://crfm.stanford.edu/2023/01/13/flashattention.html",
+      "summary": "Transformers have grown deeper and wider, but training them on long sequences remains difficult. The attention layer at their heart is the compute and memory bottleneck: doubling the sequence length would quadruple the runtime and memory requirements. FlashAttention is a new algorithm to speed up attention and reduce…",
+      "source": "CRFM Blog",
+      "topics": [
+        "上下文与记忆",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Stanford CRFM",
+      "date": "2022-12-15",
+      "url": "https://crfm.stanford.edu/2022/12/15/biomedlm.html",
+      "summary": "Stanford CRFM has recently been studying domain-specific foundation models, i.e. models that are trained exclusively, or nearly exclusively, on data from a particular subdomain such as medicine or law. We believe this investigation will allow us to better understand how data composition impacts foundation models and…",
+      "source": "CRFM Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Stanford CRFM",
+      "date": "2022-11-17",
+      "url": "https://crfm.stanford.edu/2022/11/17/helm.html",
+      "summary": "Language plays a central role in how we communicate, how we learn and teach, how we organize and take political action, and how we convey the emotions and complexities of our lives. Language models derive their power from colossal amounts of language data. They epitomize the broader paradigm shift toward foundation…",
+      "source": "CRFM Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Stanford CRFM",
+      "date": "2022-06-24",
+      "url": "https://crfm.stanford.edu/2022/06/24/30-years.html",
+      "summary": "Follow this link to listen to the episode, read the transcript, and check out the extensive show notes.",
+      "source": "CRFM Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Stanford CRFM",
+      "date": "2022-05-17",
+      "url": "https://crfm.stanford.edu/2022/05/17/community-norms.html",
+      "summary": "As foundation models (e.g., GPT-3 , PaLM , DALL-E 2 ) become more powerful and ubiquitous, the issue of responsible release becomes critically important. In this blog post, we use the term release to mean research access : foundation model developers making assets such as data, code, and models accessible to external…",
+      "source": "CRFM Blog",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Stanford CRFM",
+      "date": "2022-04-14",
+      "url": "https://crfm.stanford.edu/2022/04/14/contrastive-learning.html",
+      "summary": "Labels for large-scale datasets are expensive to curate, so leveraging abundant unlabeled data before fine-tuning them on the smaller, labeled, data sets is an important and promising direction for pre-training machine learning models. One popular and successful approach for developing pre-trained models is contrastive…",
+      "source": "CRFM Blog",
+      "topics": [
+        "后训练与 RL",
+        "预训练与数据"
+      ]
+    },
+    {
+      "title": "Stanford CRFM",
+      "date": "2022-02-16",
+      "url": "https://crfm.stanford.edu/2022/02/16/dabs.html",
+      "summary": "Machine learning has transformed artificial intelligence. Algorithms can analyze and make sense of spoken words, written text, still and moving images, and much more. Such algorithms are already improving diagnostic medicine, helping people navigate the world by voice, and making autonomous vehicles safer. Remarkable…",
+      "source": "CRFM Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Stanford CRFM",
+      "date": "2021-10-18",
+      "url": "https://crfm.stanford.edu/2021/10/18/commentaries.html",
+      "summary": "Following the release of On the Opportunities and Risks of Foundation Models by Bommasani et al. (2021), there was significant response across the broader AI community. The following scholars have graciously agreed to share their commentaries below.",
+      "source": "CRFM Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Stanford CRFM",
+      "date": "2021-10-18",
+      "url": "https://crfm.stanford.edu/2021/10/18/reflections.html",
+      "summary": "Recently, we released our report on foundation models , launched the Stanford Center for Research on Foundation Models (CRFM) as part of the Stanford Institute for Human-Centered AI (HAI), and hosted a workshop to foster community-wide dialogue. Our work received an array of responses from a broad range of…",
+      "source": "CRFM Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Stanford CRFM",
+      "date": "2021-08-26",
+      "url": "https://crfm.stanford.edu/2021/08/26/mistral.html",
+      "summary": "tl;dr :: We are the development team (colloquially referred to as the “Propulsion” team) for the Center for Research on Foundation Models (CRFM). We are incredibly excited to introduce Mistral — a simple, accessible codebase for large-scale language model training, based on the Hugging Face Ecosystem . This post…",
+      "source": "CRFM Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Stanford CRFM",
+      "date": "2013-09-10",
+      "url": "https://crfm.stanford.edu/2025/09/29/helm-long-context.html",
+      "summary": "We introduce the HELM Long Context leaderboard for transparent, comparable and reproducible evaluations of long context capabilities of recent models.",
+      "source": "CRFM Blog",
+      "topics": [
+        "评测",
+        "上下文与记忆"
+      ]
+    }
+  ]
+}

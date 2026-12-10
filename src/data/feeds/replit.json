@@ -1,0 +1,382 @@
+{
+  "id": "replit",
+  "fetchedAt": "2026-12-10",
+  "posts": [
+    {
+      "title": "The Rise of the Self-Driving Company",
+      "date": "2026-10-26",
+      "url": "https://replit.com/blog/rise-of-self-driving-company",
+      "summary": "Replit shares its vision for the self-driving company, where people set direction and AI agents execute work, changing how companies operate.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Intelligent Model Routing on Replit",
+      "date": "2026-08-26",
+      "url": "https://replit.com/blog/intelligent-model-routing",
+      "summary": "Replit’s Intelligent Model Routing automatically selects the best AI model for each task, balancing quality, speed, and cost as you build.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Defense in Depth: How Replit Secures Every Layer of the Vibe Coding Stack",
+      "date": "2026-04-21",
+      "url": "https://replit.com/blog/defense-in-depth-how-replit-secures-every-layer-of-the-vibe-coding-stack",
+      "summary": "Defense in Depth: How Replit Secures Every Layer of the Vibe Coding Stack Vibe coding is changing how software gets built. But as AI agents write more of...",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Meet Replit Security Agent",
+      "date": "2026-04-21",
+      "url": "https://replit.com/blog/meet-replit-security-agent",
+      "summary": "Replit gives professionals a secure place to build with AI. Replit Agent already protects your apps as you build by automatically scanning for...",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "The Best AI Tools for Product Managers in 2026",
+      "date": "2026-03-27",
+      "url": "https://replit.com/blog/best-ai-tools-for-product-managers",
+      "summary": "Explore the best AI tools for product managers in 2026—covering writing assistants, research tools, roadmapping platforms, and vibe coding with Replit.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Vibe Coding Enterprise Data Apps with Replit and Databricks",
+      "date": "2026-03-13",
+      "url": "https://replit.com/blog/vibe-coding-data-apps-replit-databricks",
+      "summary": "See how Replit and Databricks let teams vibe code governed enterprise data apps, from sample dashboards to production-ready AI assistants.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Replit Learn Launches",
+      "date": "2025-12-16",
+      "url": "https://replit.com/blog/replit-learn",
+      "summary": "Learn to build apps with AI through Replit Learn—a free platform teaching vibe coding with practical video lessons and hands-on exercises. No coding...",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Design Mode",
+      "date": "2025-11-18",
+      "url": "https://replit.com/blog/design-mode",
+      "summary": "Introducing Design Mode Today, we’re launching a new Design Mode—the fastest way to go from idea → live website. Built with the new Gemini 3 model, Design...",
+      "source": "Blog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Introducing Image Generation for Replit Agent: Bring Your Ideas to Life in Pixels",
+      "date": "2025-08-15",
+      "url": "https://replit.com/blog/image-generation",
+      "summary": "Introducing Image Generation for Replit Agent We’re excited to announce a brand new capability for Replit Agent: AI-powered Image Generation. Replit Agent...",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Secure Vibe Coding: Key Fundamentals & Best",
+      "date": "2025-04-22",
+      "url": "https://replit.com/blog/16-ways-to-vibe-code-securely",
+      "summary": "Secure your vibe coding with Replit’s built-in protections and AI-powered security tips. Learn 16 best practices, get a practical checklist, and build...",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "What Is Vibe Coding? Meaning & How to Vibe Code",
+      "date": "2025-03-26",
+      "url": "https://replit.com/blog/what-is-vibe-coding",
+      "summary": "Vibe coding means building software by describing what you want to AI in plain language. Learn the vibe code meaning, its origin, and how to start.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Model Context Protocol (MCP): A Comprehensive",
+      "date": "2025-03-09",
+      "url": "https://replit.com/blog/everything-you-need-to-know-about-mcp",
+      "summary": "Learn how Replit's Model Context Protocol (MCP) lets AI models access tools and data seamlessly using a simple, universal interface.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introducing Replit Agent v2 in Early Access",
+      "date": "2025-02-25",
+      "url": "https://replit.com/blog/agent-v2",
+      "summary": "Smarter with realtime app design preview In partnership with Anthropic’s Claude 3.7 Sonnet launch, we're excited to announce the release of Replit Agent...",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "AI Coding is Better with Python",
+      "date": "2025-01-16",
+      "url": "https://replit.com/blog/ai-coding-is-better-with-python",
+      "summary": "\"Can everyone really code with AI?\" I hear this question all the time. Usually after someone sees a viral post about an AI-built app and thinks \"I could...",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Announcing the New Replit Assistant",
+      "date": "2024-12-11",
+      "url": "https://replit.com/blog/new-ai-assistant-announcement",
+      "summary": "Today on Replit, anyone can take their ideas and turn them into software — no coding required. For nearly a decade, Replit’s mission has been to bring...",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Introducing Replit Agent",
+      "date": "2024-09-16",
+      "url": "https://replit.com/blog/introducing-replit-agent",
+      "summary": "Last week, we launched Replit Agent, our AI system that can create and deploy applications. Now, with only a few sentences and a few minutes, you can take...",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Building LLMs for Code Repair",
+      "date": "2024-04-02",
+      "url": "https://replit.com/blog/code-repair",
+      "summary": "Introduction At Replit, we are rethinking the developer experience with AI as a first-class citizen of the development environment. Towards this vision...",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "More Reliable Connections to Your Repls",
+      "date": "2024-03-18",
+      "url": "https://replit.com/blog/eval",
+      "summary": "At Replit, session success rate is one of our service level objectives (SLOs). This means that any legitimate incoming request from a client should always...",
+      "source": "Blog",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "Company Spotlight: Qdrant Vector Database",
+      "date": "2024-01-11",
+      "url": "https://replit.com/blog/qdrant-vectordb",
+      "summary": "With the rise of new generative AI development methods like retrieval-augmented generation (RAG), it can be difficult to demonstrate technical setup to...",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "8 Templates for Businesses on Replit",
+      "date": "2023-12-11",
+      "url": "https://replit.com/blog/business-tool-templates",
+      "summary": "Whether you’re building an AI support agent for your customers or a web scraper to collect marketing data, chances are somebody has already developed the...",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Replit + Weights & Biases: Building a RAG Bot",
+      "date": "2023-11-29",
+      "url": "https://replit.com/blog/wandbot",
+      "summary": "Guest post by Weights & Biases Weights & Biases (W&B) provides AI developers with powerful tools to build better models faster and is used by almost every...",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Replit’s new AI Model now available on Hugging Face",
+      "date": "2023-10-10",
+      "url": "https://replit.com/blog/replit-code-v1_5",
+      "summary": "At Replit, our mission is to empower the next billion software creators. Yesterday, we strengthened our commitment by announcing that Replit AI is now...",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "I’m not a programmer, and I used AI to build my first bot",
+      "date": "2023-10-05",
+      "url": "https://replit.com/blog/building-my-first-slack-bot",
+      "summary": "Before I joined Replit, I had never written a line of code. A few weeks ago, I built a Slack Bot that uses Google LLMs to provide daily channel summaries...",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "AI Agent Code Execution API",
+      "date": "2023-09-19",
+      "url": "https://replit.com/blog/ai-agents-code-execution",
+      "summary": "Lately, there has been a proliferation of new ways to leverage Large Language Models (LLMs) to do all sorts of things that were previously thought...",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "HeyDATA.org Profile: Personalized AI Built with Replit Deployments",
+      "date": "2023-09-08",
+      "url": "https://replit.com/blog/hey-data-profile",
+      "summary": "Steve Moraco leveraged Replit to build DATA, an AI service that replaces Siri with ChatGPT. In just a few months, Steve has scaled his AI business on...",
+      "source": "Blog",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "State of AI Development: 34x growth in AI projects, OpenAI's dominance, the rise of open-source, and more",
+      "date": "2023-07-14",
+      "url": "https://replit.com/blog/ai-on-replit",
+      "summary": "With the introduction of Large Language Models (LLMs), for the first time, Machine Learning (ML) and Artificial Intelligence (AI) became accessible to...",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Replit Bounties: AI-Powered Real Estate Recommendation Webapp",
+      "date": "2023-05-05",
+      "url": "https://replit.com/blog/bounties-symplete-case-study",
+      "summary": "Problem Statement Christo Hefer is Founder and COO at Symplete, a real estate technology platform for agents to handle marketing and sales and help agents...",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Building the #1 LLM Comparison Tool with Bounties - nat.dev",
+      "date": "2023-04-11",
+      "url": "https://replit.com/blog/bounties-nat-dev",
+      "summary": "\"Replit bounties are a great way to find talented developers for adventures!\" Nat Friedman / former CEO of GitHub About the Bounty Posters Nat Friedman is...",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Get Started with LLMs: AI Camp x Replit Course Now Available",
+      "date": "2023-03-09",
+      "url": "https://replit.com/blog/aicampxreplit",
+      "summary": "Replit and AI Camp are launching a brand new, 4-hour course, right here on Replit! Unlock the Power of LLMs like GPT with Python, is a four-lesson course...",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "BerriAI—The Y Combinator company that brings LLM products to market quickly with Replit",
+      "date": "2023-03-06",
+      "url": "https://replit.com/blog/berriai",
+      "summary": "BerriAI is a Y Combinator-backed company that lets users build production-ready ChatGPT apps in under 2 minutes by easily connecting your data to an LLM...",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Announcing Ghostwriter Chat: The first conversational AI programmer",
+      "date": "2023-02-15",
+      "url": "https://replit.com/blog/gw-chat-launch",
+      "summary": "Today, we are announcing the beta release of Ghostwriter Chat. Now with chat, a proactive debugger, and awareness of your project’s context, Ghostwriter...",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Productizing Large Language Models",
+      "date": "2022-09-21",
+      "url": "https://replit.com/blog/llms",
+      "summary": "Large Language Models (LLMs) are known for their near-magical ability to learn from very few examples -- as little as zero -- to create language wonders...",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Embedding an Editable Repl is Going Away",
+      "date": "2022-06-21",
+      "url": "https://replit.com/blog/embeds-are-going-away",
+      "summary": "We've started the process of deprecating editable embedded Repls, these will become read-only from August 1st. You might be wondering why? Abuse of Repls...",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Replit + Codex - Beta Release",
+      "date": "2021-09-28",
+      "url": "https://replit.com/blog/codex",
+      "summary": "Update: To stay up to date on Replit and AI, check out our Ghostwriter Beta & AI mode announcement. In it we discuss how we infused state-of-the-art...",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "[RV0] How a team of high schoolers built a tool to make machine learning easy",
+      "date": "2021-06-24",
+      "url": "https://replit.com/blog/kobra",
+      "summary": "Hello! Today, we're announcing the beta launch of Kobra, a visual programming language for machine learning. A Kobra program using a machine learning...",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "The role of AI in coding",
+      "date": "2020-08-08",
+      "url": "https://replit.com/blog/codingai",
+      "summary": "Update: To stay up to date on Replit and AI, check out our Ghostwriter Beta & AI mode announcement. In it we discuss how we infused state-of-the-art...",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Shareable Computing",
+      "date": "2020-07-29",
+      "url": "https://replit.com/blog/shareable",
+      "summary": "This is a guest blogpost by GPT-3, the new AI software from OpenAI. We only gave it the title and \"Repl.it\" and it generated the following post for us For...",
+      "source": "Blog",
+      "topics": [
+        "模型发布"
+      ]
+    }
+  ]
+}

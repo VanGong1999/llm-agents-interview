@@ -1,0 +1,177 @@
+{
+  "excluded": [
+    {
+      "title": "Approximate Sparse Search in Qdrant: Speed Up Retrieval by Cutting Dimensions",
+      "date": "2026-12-02",
+      "url": "https://qdrant.tech/articles/sparse-query-cutting/",
+      "summary": "We introduce a new search parameter for querying sparse vectors that enables approximate sparse search, and we talk about the theory and benchmarks behind it",
+      "source": "技术文章"
+    },
+    {
+      "title": "Indexing & Storage",
+      "date": "2026-12-02",
+      "url": "https://qdrant.tech/articles/qdrant-internals/",
+      "summary": "Explore filterable HNSW, quantization, memory use, and Qdrant storage mechanisms.",
+      "source": "技术文章"
+    },
+    {
+      "title": "Faster Indexing at Scale with PiPNN",
+      "date": "2026-11-25",
+      "url": "https://qdrant.tech/articles/faster-indexing-at-scale-with-pipnn/",
+      "summary": "Qdrant 1.20.1 introduced PiPNN, a new indexing algorithm that speeds up HNSW builds at scale: in this article we explore how it works and what improvements it brings.",
+      "source": "技术文章"
+    },
+    {
+      "title": "Vector Quantization in Qdrant: Which Method to Use and What You Trade",
+      "date": "2026-11-04",
+      "url": "https://qdrant.tech/articles/vector-quantization-guide/",
+      "summary": "Scalar, binary, product, and TurboQuant quantization in Qdrant, measured: how each works, what rescoring recovers, and how to choose.",
+      "source": "技术文章"
+    },
+    {
+      "title": "Universal I/O in Qdrant",
+      "date": "2026-10-12",
+      "url": "https://qdrant.tech/articles/universal-io/",
+      "summary": "A deep dive into Qdrant's Universal I/O, which allows consumer code to interact with different storage backends (mmap, io_uring, network-backed) through a unified interface",
+      "source": "技术文章"
+    },
+    {
+      "title": "Filtered Vector Search: What ACORN Fixes, and What Fixes ACORN",
+      "date": "2026-08-07",
+      "url": "https://qdrant.tech/articles/filtered-vector-search-acorn/",
+      "summary": "Benchmark filtered vector search in Qdrant: how ACORN, filterable HNSW, and query planning trade recall for latency on one million points.",
+      "source": "技术文章"
+    },
+    {
+      "title": "Relevance & Evaluation",
+      "date": "2026-06-24",
+      "url": "https://qdrant.tech/articles/relevance-and-evaluation/",
+      "summary": "Understand relevance feedback, discovery, evaluation, and dataset quality.",
+      "source": "技术文章"
+    },
+    {
+      "title": "Relevance Feedback in Qdrant",
+      "date": "2026-02-20",
+      "url": "https://qdrant.tech/articles/relevance-feedback/",
+      "summary": "The story behind the vector search-native relevance feedback feature, available since 1.17.0, which increases the relevance of search results universally, cheaply, and at scale.",
+      "source": "技术文章"
+    },
+    {
+      "title": "Data Exploration with Qdrant's Distance Matrix API",
+      "date": "2025-03-11",
+      "url": "https://qdrant.tech/articles/distance-based-exploration/",
+      "summary": "Explore your data under a new angle with Qdrant's tools for dimensionality reduction, clusterization, and visualization.",
+      "source": "技术文章"
+    },
+    {
+      "title": "Why Vector Search Needs a Dedicated Database",
+      "date": "2025-02-17",
+      "url": "https://qdrant.tech/articles/dedicated-vector-search/",
+      "summary": "Why add-on vector search looks good — until you actually use it.",
+      "source": "技术文章"
+    },
+    {
+      "title": "Introducing Gridstore: Qdrant's Custom Key-Value Store",
+      "date": "2025-02-05",
+      "url": "https://qdrant.tech/articles/gridstore-key-value-storage/",
+      "summary": "Why and how we built our own key-value store. A short technical report on our procedure and results.",
+      "source": "技术文章"
+    },
+    {
+      "title": "What is Vector Quantization?",
+      "date": "2024-09-25",
+      "url": "https://qdrant.tech/articles/what-is-vector-quantization/",
+      "summary": "In this article, we'll teach you about compression methods like Scalar, Product, and Binary Quantization. Learn how to choose the best method for your specific application.",
+      "source": "技术文章"
+    },
+    {
+      "title": "Immutable Data Structures in Qdrant",
+      "date": "2024-08-20",
+      "url": "https://qdrant.tech/articles/immutable-data-structures/",
+      "summary": "Learn how immutable data structures improve vector search performance in Qdrant.",
+      "source": "技术文章"
+    },
+    {
+      "title": "Discovery Search in Qdrant",
+      "date": "2024-01-31",
+      "url": "https://qdrant.tech/articles/discovery-search/",
+      "summary": "Discovery Search, an innovative way to constrain the vector space in which a search is performed, relying only on vectors.",
+      "source": "技术文章"
+    },
+    {
+      "title": "Understanding SPLADE and Sparse Vectors",
+      "date": "2023-12-09",
+      "url": "https://qdrant.tech/articles/sparse-vectors/",
+      "summary": "Learn what sparse vectors are, how they work, and their importance in modern data processing. Explore methods like SPLADE for creating and leveraging sparse vectors efficiently.",
+      "source": "技术文章"
+    },
+    {
+      "title": "Vector Similarity: Going Beyond Full-Text Search",
+      "date": "2023-08-08",
+      "url": "https://qdrant.tech/articles/vector-similarity-beyond-search/",
+      "summary": "Use vector similarity for more than search: dissimilarity, diversity, recommendation, and discovery, with the Qdrant API for each.",
+      "source": "技术文章"
+    },
+    {
+      "title": "Faster Disk I/O for Vector Search Using io_uring",
+      "date": "2023-06-21",
+      "url": "https://qdrant.tech/articles/io_uring/",
+      "summary": "Slow disk decelerating your Qdrant deployment? Get on top of IO overhead with this one trick!",
+      "source": "技术文章"
+    },
+    {
+      "title": "Product Quantization for Vector Search",
+      "date": "2023-05-30",
+      "url": "https://qdrant.tech/articles/product-quantization/",
+      "summary": "Discover product quantization in vector search technology. Learn how it optimizes storage and accelerates search processes for high-dimensional data.",
+      "source": "技术文章"
+    },
+    {
+      "title": "Scalar Quantization for Vector Search",
+      "date": "2023-03-27",
+      "url": "https://qdrant.tech/articles/scalar-quantization/",
+      "summary": "Learn how scalar quantization turns float32 vectors into int8 in Qdrant, cutting memory 4x, and how it compares to TurboQuant.",
+      "source": "技术文章"
+    },
+    {
+      "title": "Minimal RAM to Serve 1M Vectors",
+      "date": "2022-12-07",
+      "url": "https://qdrant.tech/articles/memory-consumption/",
+      "summary": "How to properly measure RAM usage and optimize Qdrant for memory consumption.",
+      "source": "技术文章"
+    },
+    {
+      "title": "Detecting Dataset Errors with Similarity Search",
+      "date": "2022-07-18",
+      "url": "https://qdrant.tech/articles/dataset-quality/",
+      "summary": "Detect category errors in text-and-image datasets: rank items by distance from their category, use diversity search to catch what similarity misses.",
+      "source": "技术文章"
+    },
+    {
+      "title": "Advanced Introduction to Triplet Loss",
+      "date": "2022-03-24",
+      "url": "https://qdrant.tech/articles/triplet-loss/",
+      "summary": "What are the advantages of Triplet Loss over Contrastive loss and how to efficiently implement it?",
+      "source": "技术文章"
+    },
+    {
+      "title": "Metric Learning Tips & Tricks",
+      "date": "2021-05-15",
+      "url": "https://qdrant.tech/articles/metric-learning-tips/",
+      "summary": "Practical recommendations on how to train a matching model and serve it in production. Even with no labeled data.",
+      "source": "技术文章"
+    },
+    {
+      "title": "Filterable HNSW Without Recall Loss",
+      "date": "2019-11-24",
+      "url": "https://qdrant.tech/articles/filterable-hnsw/",
+      "summary": "How to make ANN search with custom filtering? Search in selected subsets without losing the results.",
+      "source": "技术文章"
+    }
+  ],
+  "ignored": [],
+  "aliases": {},
+  "archives": [
+    "https://qdrant.tech/sitemap.xml"
+  ]
+}

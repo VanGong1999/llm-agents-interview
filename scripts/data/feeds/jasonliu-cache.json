@@ -1,0 +1,345 @@
+{
+  "excluded": [
+    {
+      "title": "Two kinds of scheduled work in Codex",
+      "date": "2026-06-28",
+      "url": "https://jxnl.co/writing/2026/06/28/two-kinds-of-scheduled-work-in-codex/",
+      "summary": "A simple rule for choosing between Scheduled Tasks and Scheduled Messages in Codex.",
+      "source": "Writing"
+    },
+    {
+      "title": "Three Ways Codex Can Use a Computer",
+      "date": "2026-06-16",
+      "url": "https://jxnl.co/writing/2026/06/16/three-ways-codex-can-use-a-computer/",
+      "summary": "When to use Computer Use, Chrome, or the in-app browser in Codex.",
+      "source": "Writing"
+    },
+    {
+      "title": "Codex-maxxing",
+      "date": "2026-05-10",
+      "url": "https://jxnl.co/writing/2026/05/10/codex-maxxing/",
+      "summary": "How I use Codex as a place where long-running work can live.",
+      "source": "Writing"
+    },
+    {
+      "title": "What Music Do You Listen To?",
+      "date": "2026-04-02",
+      "url": "https://jxnl.co/writing/2026/04/02/what-music-do-you-listen-to/",
+      "summary": "My top albums and artists from Spotify — and what the mix actually says about taste.",
+      "source": "Writing"
+    },
+    {
+      "title": "Sunsetting 567 Labs and Open Sourcing the Course Content",
+      "date": "2026-02-02",
+      "url": "https://jxnl.co/writing/2026/02/02/sunsetting-567-labs/",
+      "summary": "Sunsetting 567 Labs, closing the courses today, and open sourcing the written content from transcripts as ebooks.",
+      "source": "Writing"
+    },
+    {
+      "title": "Things",
+      "date": "2026-01-24",
+      "url": "https://jxnl.co/writing/2026/01/24/things/",
+      "summary": "A list of things I've been using and plan to use.",
+      "source": "Writing"
+    },
+    {
+      "title": "Coding Agents Speaker Series: Lessons from Industry Leaders",
+      "date": "2025-09-11",
+      "url": "https://jxnl.co/writing/2025/09/11/coding-series-index/",
+      "summary": "Deep insights from the teams behind Devin, Amp, Cline, and Augment on building effective coding agents. Learn why simple approaches are winning over complex architectures in autonomous coding systems.",
+      "source": "Writing"
+    },
+    {
+      "title": "How Extend Achieves 95%+ Document Automation (Lessons from Eli Badgio)",
+      "date": "2025-09-11",
+      "url": "https://jxnl.co/writing/2025/09/11/how-extend-achieves-95-document-automation-lessons-from-eli-badgio/",
+      "summary": "Insights from Eli Badgio, CTO of Extend, on mapping document workflows, building task-specific evaluations, and implementing partial automation with human-in-the-loop approaches for 95%+ extraction accuracy.",
+      "source": "Writing"
+    },
+    {
+      "title": "How OpenBB Ditched APIs and Put RAG in the Browser (Michael Struwig)",
+      "date": "2025-09-11",
+      "url": "https://jxnl.co/writing/2025/09/11/how-openbb-ditched-apis-and-put-rag-in-the-browser-michael-struwig/",
+      "summary": "A novel approach to RAG systems that leverages the browser as a data layer, connecting agents to sensitive data without traditional APIs.",
+      "source": "Writing"
+    },
+    {
+      "title": "TurboPuffer: Object Storage-First Vector Database Architecture",
+      "date": "2025-09-11",
+      "url": "https://jxnl.co/writing/2025/09/11/turbopuffer-object-storage-first-vector-database-architecture/",
+      "summary": "Deep dive into TurboPuffer's object storage-first vector database architecture, economics of different storage approaches, and real-world implementations from companies like Notion, Linear, and Cursor.",
+      "source": "Writing"
+    },
+    {
+      "title": "Why Cognition does not use multi-agent systems",
+      "date": "2025-09-11",
+      "url": "https://jxnl.co/writing/2025/09/11/why-cognition-does-not-use-multi-agent-systems/",
+      "summary": "A deep dive into why multi-agent systems might not be the optimal approach for coding contexts, exploring context engineering, challenges of context passing between agents, and how single agents with proper context management can outperform multi-agent setups.",
+      "source": "Writing"
+    },
+    {
+      "title": "Frequently Asked Questions",
+      "date": "2025-08-10",
+      "url": "https://jxnl.co/writing/2025/08/10/frequently-asked-questions/",
+      "summary": "Comprehensive FAQ compiled from all office hours sessions across cohorts",
+      "source": "Writing"
+    },
+    {
+      "title": "Lovable, Monetization, and the Vibe Coder Economy",
+      "date": "2025-06-12",
+      "url": "https://jxnl.co/writing/2025/06/12/lovable-monetization-and-the-vibe-coder-economy/",
+      "summary": "",
+      "source": "Writing"
+    },
+    {
+      "title": "Version Control for the Vibe Coder (Part 1)",
+      "date": "2025-03-18",
+      "url": "https://jxnl.co/writing/2025/03/18/version-control-for-the-vibe-coder-part-1/",
+      "summary": "Learn how to use Git to save your work and avoid the anxiety of powerful agents like Cursor.",
+      "source": "Writing"
+    },
+    {
+      "title": "Version Control for the Vibe Coder (Part 2)",
+      "date": "2025-03-18",
+      "url": "https://jxnl.co/writing/2025/03/18/version-control-for-the-vibe-coder-part-2/",
+      "summary": "Learn how to use Git to save your work and avoid the anxiety of powerful agents like Cursor.",
+      "source": "Writing"
+    },
+    {
+      "title": "Making Money is Negative Margin",
+      "date": "2025-01-07",
+      "url": "https://jxnl.co/writing/2025/01/07/making-money-is-negative-margin/",
+      "summary": "If you truely believe you'll be successful, then making money will also be negative margin.",
+      "source": "Writing"
+    },
+    {
+      "title": "Prompt Template Resource System Specification",
+      "date": "2025-01-01",
+      "url": "https://jxnl.co/writing/2025/01/01/prompt-template-resource-system-specification/",
+      "summary": "",
+      "source": "Writing"
+    },
+    {
+      "title": "No One Has Potential But Yourself",
+      "date": "2024-12-27",
+      "url": "https://jxnl.co/writing/2024/12/27/no-one-has-potential-but-yourself/",
+      "summary": "There is no such thing as potential. Its just a projection of your own potential and values and beliefs.",
+      "source": "Writing"
+    },
+    {
+      "title": "Legal Office Hours for AI Consultants",
+      "date": "2024-12-19",
+      "url": "https://jxnl.co/writing/2024/12/19/legal-office-hours-for-ai-consultants/",
+      "summary": "This post covers legal considerations for AI consultants, including contract types, navigating IP ownership, setting up entities and bank accounts, and the advantages of different business structures like LLCs and C-Corps. It features insights from a legal expert on topics crucial for independent consultants.",
+      "source": "Writing"
+    },
+    {
+      "title": "Those Who Can Do, Must Teach: Why Teaching Makes You Better",
+      "date": "2024-11-11",
+      "url": "https://jxnl.co/writing/2024/11/11/those-who-can-do-must-teach-why-teaching-makes-you-better/",
+      "summary": "Exploring why teaching is crucial for experts and how sharing knowledge multiplies impact, improves skills, and creates lasting value.",
+      "source": "Writing"
+    },
+    {
+      "title": "Consulting writing",
+      "date": "2024-10-31",
+      "url": "https://jxnl.co/writing/2024/10/31/consulting-writing/",
+      "summary": "How writing consistently helped me close quickly",
+      "source": "Writing"
+    },
+    {
+      "title": "Content Creation Mastery: From Tweets to Long-Form",
+      "date": "2024-10-01",
+      "url": "https://jxnl.co/writing/2024/10/01/content-creation-mastery/",
+      "summary": "Master content creation from tweets to long-form articles. Learn impactful strategies to engage your audience and drive results.",
+      "source": "Writing"
+    },
+    {
+      "title": "Chasing Chase: Why I'll Never Trust Chase Bank Again, A Yuppie Nightmare",
+      "date": "2024-09-21",
+      "url": "https://jxnl.co/writing/2024/09/21/chase-bank-small-business-nightmare/",
+      "summary": "A cautionary tale of a business owner's nightmare with Chase Bank, revealing crucial banking lessons for entrepreneurs.",
+      "source": "Writing"
+    },
+    {
+      "title": "A surprising reason to not list your consulting prices",
+      "date": "2024-09-17",
+      "url": "https://jxnl.co/writing/2024/09/17/pricing-strategy-for-consultants/",
+      "summary": "Explore the pitfalls of listing consulting prices and discover effective value-based pricing strategies for maximizing earnings.",
+      "source": "Writing"
+    },
+    {
+      "title": "Affective Consulting: Referrals",
+      "date": "2024-09-13",
+      "url": "https://jxnl.co/writing/2024/09/13/consulting-referrals/",
+      "summary": "Learn effective strategies for requesting and managing consulting referrals to enhance your freelance consulting practice.",
+      "source": "Writing"
+    },
+    {
+      "title": "Content Creation Mastery: 9 Strategies to 10x Your Impact",
+      "date": "2024-09-07",
+      "url": "https://jxnl.co/writing/2024/09/07/content-creation-mastery/",
+      "summary": "Master content creation with 9 strategies to enhance impact and engagement. Learn to write attention-grabbing titles and compelling calls-to-action.",
+      "source": "Writing"
+    },
+    {
+      "title": "Best Tools for Indie Consultants",
+      "date": "2024-08-23",
+      "url": "https://jxnl.co/writing/2024/08/23/consulting-stack/",
+      "summary": "Discover essential tools and strategies for indie consultants to streamline operations and enhance professionalism in your practice.",
+      "source": "Writing"
+    },
+    {
+      "title": "How I want you to write",
+      "date": "2024-06-30",
+      "url": "https://jxnl.co/writing/2024/06/30/how-i-want-you-to-write/",
+      "summary": "Learn effective writing strategies to engage readers, craft compelling content, and enhance your storytelling approach.",
+      "source": "Writing"
+    },
+    {
+      "title": "Living My Best Life: A $20 Million Daydream",
+      "date": "2024-06-30",
+      "url": "https://jxnl.co/writing/2024/06/30/life-with-twenty-million/",
+      "summary": "Explore a $20 million daydream focusing on work-life balance, personal growth, and the pursuit of passions for a fulfilling lifestyle.",
+      "source": "Writing"
+    },
+    {
+      "title": "On Getting Recognized: The Unexpected Price of Online Success",
+      "date": "2024-06-30",
+      "url": "https://jxnl.co/writing/2024/06/30/on-getting-recognized/",
+      "summary": "Explore the challenges of online recognition and its impact on personal and professional life in today's digital age.",
+      "source": "Writing"
+    },
+    {
+      "title": "My Self-Reflection on Success and Growth",
+      "date": "2024-06-15",
+      "url": "https://jxnl.co/writing/2024/06/15/my-self-reflection-on-success-and-growth/",
+      "summary": "A self-reflection on success and growth, exploring insights into hiring, personal strengths, and professional evolution.",
+      "source": "Writing"
+    },
+    {
+      "title": "Advice to Young People, The Lies I Tell Myself",
+      "date": "2024-06-01",
+      "url": "https://jxnl.co/writing/2024/06/01/advice-to-young-people/",
+      "summary": "Discover insightful advice for young people, emphasizing choices, confidence, and personal growth through lived experiences.",
+      "source": "Writing"
+    },
+    {
+      "title": "Losing My Hands Pt. 2: The Two Jasons",
+      "date": "2024-05-29",
+      "url": "https://jxnl.co/writing/2024/05/29/losing-my-hands-part-2/",
+      "summary": "Explore the impact of a repetitive strain injury on identity and values in a personal reflection by Jason.",
+      "source": "Writing"
+    },
+    {
+      "title": "Losing my Hands, Advice and Tips for RSI",
+      "date": "2024-05-27",
+      "url": "https://jxnl.co/writing/2024/05/27/products-and-tips-for-rsi/",
+      "summary": "Explore practical advice and tips for managing RSI, drawing from a personal journey of recovery and mindful usage of hands.",
+      "source": "Writing"
+    },
+    {
+      "title": "What is prompt optimization?",
+      "date": "2024-05-22",
+      "url": "https://jxnl.co/writing/2024/05/22/what-is-prompt-optimization/",
+      "summary": "Explore prompt optimization techniques to enhance content generation quality using few-shot examples and effective evaluation methods.",
+      "source": "Writing"
+    },
+    {
+      "title": "Picking Metrics and Setting Goals",
+      "date": "2024-04-20",
+      "url": "https://jxnl.co/writing/2024/04/20/getting-goals/",
+      "summary": "Discover how to choose effective metrics and set meaningful goals by focusing on leading indicators and process over outcomes.",
+      "source": "Writing"
+    },
+    {
+      "title": "Hiring MLEs at early stage companies",
+      "date": "2024-04-08",
+      "url": "https://jxnl.co/writing/2024/04/08/hiring-mle-at-early-stage-companies/",
+      "summary": "Explore the pitfalls of hiring machine learning engineers too early in startup cycles and the need for dedicated research teams.",
+      "source": "Writing"
+    },
+    {
+      "title": "How to ask for Referrals (Among other things)",
+      "date": "2024-02-07",
+      "url": "https://jxnl.co/writing/2024/02/07/how-to-ask/",
+      "summary": "Learn effective ways to ask for referrals and improve your networking approach with simple, high-agency strategies.",
+      "source": "Writing"
+    },
+    {
+      "title": "My year at 1100ng/dL",
+      "date": "2024-02-03",
+      "url": "https://jxnl.co/writing/2024/02/03/testosterone/",
+      "summary": "Discover one man’s transformative journey of doubling testosterone levels and its effects on motivation and perception.",
+      "source": "Writing"
+    },
+    {
+      "title": "Indie Consulting",
+      "date": "2024-01-22",
+      "url": "https://jxnl.co/writing/2024/01/22/indie-consulting/",
+      "summary": "Explore the unique value of indie consulting, its differences from big firms, and how to thrive as an independent consultant.",
+      "source": "Writing"
+    },
+    {
+      "title": "A Critique on Couches",
+      "date": "2024-01-20",
+      "url": "https://jxnl.co/writing/2024/01/20/couchs/",
+      "summary": "Explore a critique on couches, challenging their role in living spaces and promoting more dynamic, multipurpose arrangements for better engagement.",
+      "source": "Writing"
+    },
+    {
+      "title": "Tips for probabilistic software",
+      "date": "2024-01-19",
+      "url": "https://jxnl.co/writing/2024/01/19/tips-probabilistic-software/",
+      "summary": "Explore key tips for developing probabilistic software and improving decision-making under uncertainty for junior engineers.",
+      "source": "Writing"
+    },
+    {
+      "title": "Public Baths",
+      "date": "2024-01-18",
+      "url": "https://jxnl.co/writing/2024/01/18/public-baths/",
+      "summary": "Exploring the contrasting experiences of public baths in America vs. Japan, highlighting cultural differences in relaxation and hygiene.",
+      "source": "Writing"
+    },
+    {
+      "title": "Anatomy of a Tweet",
+      "date": "2024-01-11",
+      "url": "https://jxnl.co/writing/2024/01/11/anatomy-of-a-tweet/",
+      "summary": "Learn effective strategies for writing impactful tweets, including crafting hooks, retaining attention, and creating engaging calls to action.",
+      "source": "Writing"
+    },
+    {
+      "title": "I used to hate rich people.",
+      "date": "2024-01-09",
+      "url": "https://jxnl.co/writing/2024/01/09/self-loathing/",
+      "summary": "A reflective piece on self-loathing and the complexities of wealth, envy, and personal growth written from a vulnerable perspective.",
+      "source": "Writing"
+    },
+    {
+      "title": "Learning to Learn",
+      "date": "2024-01-08",
+      "url": "https://jxnl.co/writing/2024/01/08/learning/",
+      "summary": "Explore effective learning strategies through the author's life experiences in academia and various hobbies.",
+      "source": "Writing"
+    },
+    {
+      "title": "Freediving under ice",
+      "date": "2023-02-05",
+      "url": "https://jxnl.co/writing/2023/02/05/freediving-ice/",
+      "summary": "Dive into the thrilling world of freediving under ice, exploring physical challenges and the beauty of underwater experiences.",
+      "source": "Writing"
+    },
+    {
+      "title": "Recommendations with Flight at Stitch Fix",
+      "date": "2022-08-01",
+      "url": "https://jxnl.co/writing/2022/08/01/stitchfix-framework/",
+      "summary": "Discover how the Flight framework enhances recommendation systems at Stitch Fix, streamlining data pipelines and improving performance.",
+      "source": "Writing"
+    }
+  ],
+  "ignored": [],
+  "aliases": {},
+  "archives": [
+    "https://jxnl.co/sitemap.xml"
+  ]
+}

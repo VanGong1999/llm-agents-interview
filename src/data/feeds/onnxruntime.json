@@ -1,0 +1,28 @@
+{
+  "id": "onnxruntime",
+  "fetchedAt": "2026-12-10",
+  "posts": [
+    {
+      "title": "Accelerating LLaMA-2 Inference with ONNX Runtime",
+      "date": "2023-11-14",
+      "url": "https://onnxruntime.ai/blogs/accelerating-llama-2",
+      "summary": "Explore how ONNX Runtime can propel your Llama2 variants for faster inference.",
+      "source": "Engineering",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Run PyTorch models on the edge",
+      "date": "2023-10-12",
+      "url": "https://onnxruntime.ai/blogs/pytorch-on-the-edge",
+      "summary": "Everything you need to know about running PyTorch models on the edge with ONNX Runtime.",
+      "source": "Engineering",
+      "topics": [
+        "推理工程"
+      ]
+    }
+  ]
+}

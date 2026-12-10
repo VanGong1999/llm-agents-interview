@@ -1,0 +1,331 @@
+{
+  "excluded": [
+    {
+      "title": "Mistral Opens Munich Hub to Advance Industrial AI in Germany",
+      "date": "2026-09-28",
+      "url": "https://mistral.ai/news/hallo-deutschland/",
+      "summary": "Mistral opens a Munich hub for Physics AI and Industrial AI research, partnering with German industry.",
+      "source": "News"
+    },
+    {
+      "title": "Mistral x Mozilla: Private, Multilingual AI Browsing",
+      "date": "2026-09-16",
+      "url": "https://mistral.ai/news/mistral-x-mozilla/",
+      "summary": "Open, private and multilingual AI is coming to your web browser. Mistral and Mozilla team up to put powerful, trustworthy AI where you already browse.",
+      "source": "News"
+    },
+    {
+      "title": "Cloudera and Mistral Partner for Sovereign Enterprise AI",
+      "date": "2026-09-10",
+      "url": "https://mistral.ai/news/mistral-x-cloudera/",
+      "summary": "Cloudera and Mistral join forces to bring specialized, sovereign AI intelligence to enterprise data, helping regulated industries innovate on their own terms.",
+      "source": "News"
+    },
+    {
+      "title": "Mistral x HUMAIN",
+      "date": "2026-08-24",
+      "url": "https://mistral.ai/news/mistral-x-humain/",
+      "summary": "",
+      "source": "News"
+    },
+    {
+      "title": "Robostral Navigate: single-camera AI navigation",
+      "date": "2026-07-08",
+      "url": "https://mistral.ai/news/robostral-navigate/",
+      "summary": "Introducing Robostral Navigate: 8B model achieving 76.6% on R2R-CE with just a single RGB camera. No depth sensors, LiDAR, or multiple cameras needed.",
+      "source": "News"
+    },
+    {
+      "title": "AI Now Summit 2026",
+      "date": "2026-05-28",
+      "url": "https://mistral.ai/news/ai-now-summit-2026/",
+      "summary": "Innovations for global enterprises solving the world’s hardest problems.",
+      "source": "News"
+    },
+    {
+      "title": "Introducing Search Toolkit",
+      "date": "2026-05-28",
+      "url": "https://mistral.ai/news/search-toolkit/",
+      "summary": "Search Toolkit is a composable framework for building production search pipelines for AI applications.",
+      "source": "News"
+    },
+    {
+      "title": "Physics AI research that’s shaping the industry.",
+      "date": "2026-05-27",
+      "url": "https://mistral.ai/news/physics-ai-research/",
+      "summary": "Published breakthroughs pushing the state of the art.",
+      "source": "News"
+    },
+    {
+      "title": "Emmi joins Mistral to accelerate the AI-native industry",
+      "date": "2026-05-23",
+      "url": "https://mistral.ai/news/accelerate-ai-native-industry/",
+      "summary": "",
+      "source": "News"
+    },
+    {
+      "title": "Workflows for work that runs the business",
+      "date": "2026-04-27",
+      "url": "https://mistral.ai/news/workflows/",
+      "summary": "Workflows is now in public preview.",
+      "source": "News"
+    },
+    {
+      "title": "Voxtral transcribes at the speed of sound.",
+      "date": "2026-02-04",
+      "url": "https://mistral.ai/news/voxtral-transcribe-2/",
+      "summary": "",
+      "source": "News"
+    },
+    {
+      "title": "Terminally online Mistral Vibe.",
+      "date": "2026-01-27",
+      "url": "https://mistral.ai/news/mistral-vibe-2-0/",
+      "summary": "",
+      "source": "News"
+    },
+    {
+      "title": "Mistral AI - KI für Deutschland",
+      "date": "2025-11-19",
+      "url": "https://mistral.ai/news/ki-fur-deutschland/",
+      "summary": "",
+      "source": "News"
+    },
+    {
+      "title": "Introducing Mistral AI Studio.",
+      "date": "2025-10-24",
+      "url": "https://mistral.ai/news/ai-studio/",
+      "summary": "",
+      "source": "News"
+    },
+    {
+      "title": "Mistral AI raises 1.7B€ to accelerate technological progress with AI",
+      "date": "2025-09-09",
+      "url": "https://mistral.ai/news/mistral-ai-raises-1-7-b-to-accelerate-technological-progress-with-ai/",
+      "summary": "",
+      "source": "News"
+    },
+    {
+      "title": "Our contribution to a global environmental standard for AI",
+      "date": "2025-07-22",
+      "url": "https://mistral.ai/news/our-contribution-to-a-global-environmental-standard-for-ai/",
+      "summary": "",
+      "source": "News"
+    },
+    {
+      "title": "Le Chat dives deep.",
+      "date": "2025-07-17",
+      "url": "https://mistral.ai/news/le-chat-dives-deep/",
+      "summary": "",
+      "source": "News"
+    },
+    {
+      "title": "Voxtral",
+      "date": "2025-07-15",
+      "url": "https://mistral.ai/news/voxtral/",
+      "summary": "",
+      "source": "News"
+    },
+    {
+      "title": "Announcing AI for Citizens",
+      "date": "2025-07-03",
+      "url": "https://mistral.ai/news/ai-for-citizens/",
+      "summary": "",
+      "source": "News"
+    },
+    {
+      "title": "Magistral",
+      "date": "2025-06-10",
+      "url": "https://mistral.ai/news/magistral/",
+      "summary": "",
+      "source": "News"
+    },
+    {
+      "title": "Introducing Mistral Code",
+      "date": "2025-06-04",
+      "url": "https://mistral.ai/news/mistral-code/",
+      "summary": "",
+      "source": "News"
+    },
+    {
+      "title": "Codestral Embed",
+      "date": "2025-05-28",
+      "url": "https://mistral.ai/news/codestral-embed/",
+      "summary": "",
+      "source": "News"
+    },
+    {
+      "title": "Devstral",
+      "date": "2025-05-21",
+      "url": "https://mistral.ai/news/devstral/",
+      "summary": "",
+      "source": "News"
+    },
+    {
+      "title": "Introducing Le Chat Enterprise",
+      "date": "2025-05-07",
+      "url": "https://mistral.ai/news/le-chat-enterprise/",
+      "summary": "",
+      "source": "News"
+    },
+    {
+      "title": "Medium is the new large.",
+      "date": "2025-05-07",
+      "url": "https://mistral.ai/news/mistral-medium-3/",
+      "summary": "",
+      "source": "News"
+    },
+    {
+      "title": "Mistral OCR",
+      "date": "2025-03-06",
+      "url": "https://mistral.ai/news/mistral-ocr/",
+      "summary": "",
+      "source": "News"
+    },
+    {
+      "title": "Mistral Saba",
+      "date": "2025-02-17",
+      "url": "https://mistral.ai/news/mistral-saba/",
+      "summary": "",
+      "source": "News"
+    },
+    {
+      "title": "The all new le Chat: Your AI assistant for life and work",
+      "date": "2025-02-06",
+      "url": "https://mistral.ai/news/all-new-le-chat/",
+      "summary": "",
+      "source": "News"
+    },
+    {
+      "title": "Purr-fectly informed",
+      "date": "2025-01-16",
+      "url": "https://mistral.ai/news/mistral-afp/",
+      "summary": "",
+      "source": "News"
+    },
+    {
+      "title": "Mistral has entered the chat",
+      "date": "2024-11-18",
+      "url": "https://mistral.ai/news/mistral-chat/",
+      "summary": "",
+      "source": "News"
+    },
+    {
+      "title": "Mistral Moderation API",
+      "date": "2024-11-07",
+      "url": "https://mistral.ai/news/mistral-moderation/",
+      "summary": "",
+      "source": "News"
+    },
+    {
+      "title": "Un Ministral, des Ministraux",
+      "date": "2024-10-16",
+      "url": "https://mistral.ai/news/ministraux/",
+      "summary": "",
+      "source": "News"
+    },
+    {
+      "title": "AI in abundance",
+      "date": "2024-09-17",
+      "url": "https://mistral.ai/news/september-24-release/",
+      "summary": "",
+      "source": "News"
+    },
+    {
+      "title": "Build, tweak, repeat",
+      "date": "2024-08-07",
+      "url": "https://mistral.ai/news/build-tweak-repeat/",
+      "summary": "",
+      "source": "News"
+    },
+    {
+      "title": "Large Enough",
+      "date": "2024-07-24",
+      "url": "https://mistral.ai/news/mistral-large-2407/",
+      "summary": "",
+      "source": "News"
+    },
+    {
+      "title": "Mistral NeMo",
+      "date": "2024-07-18",
+      "url": "https://mistral.ai/news/mistral-nemo/",
+      "summary": "",
+      "source": "News"
+    },
+    {
+      "title": "Codestral Mamba",
+      "date": "2024-07-16",
+      "url": "https://mistral.ai/news/codestral-mamba/",
+      "summary": "",
+      "source": "News"
+    },
+    {
+      "title": "MathΣtral",
+      "date": "2024-07-16",
+      "url": "https://mistral.ai/news/mathstral/",
+      "summary": "",
+      "source": "News"
+    },
+    {
+      "title": "My Tailor is Mistral",
+      "date": "2024-06-05",
+      "url": "https://mistral.ai/news/customization/",
+      "summary": "",
+      "source": "News"
+    },
+    {
+      "title": "Codestral",
+      "date": "2024-05-29",
+      "url": "https://mistral.ai/news/codestral/",
+      "summary": "",
+      "source": "News"
+    },
+    {
+      "title": "The Mistral AI Non-Production License",
+      "date": "2024-05-29",
+      "url": "https://mistral.ai/news/mistral-ai-non-production-license-mnpl/",
+      "summary": "",
+      "source": "News"
+    },
+    {
+      "title": "Cheaper, Better, Faster, Stronger",
+      "date": "2024-04-17",
+      "url": "https://mistral.ai/news/mixtral-8x22b/",
+      "summary": "",
+      "source": "News"
+    },
+    {
+      "title": "Au Large",
+      "date": "2024-02-26",
+      "url": "https://mistral.ai/news/mistral-large/",
+      "summary": "",
+      "source": "News"
+    },
+    {
+      "title": "Le Chat",
+      "date": "2024-02-26",
+      "url": "https://mistral.ai/news/le-chat-mistral/",
+      "summary": "",
+      "source": "News"
+    },
+    {
+      "title": "La Plateforme",
+      "date": "2023-12-11",
+      "url": "https://mistral.ai/news/la-plateforme/",
+      "summary": "",
+      "source": "News"
+    },
+    {
+      "title": "Mixtral of experts",
+      "date": "2023-12-11",
+      "url": "https://mistral.ai/news/mixtral-of-experts/",
+      "summary": "",
+      "source": "News"
+    }
+  ],
+  "ignored": [
+    "https://mistral.ai/news/mistral-crash-dynamics/",
+    "https://mistral.ai/news/mistral-makes-sovereign-open-weight-ai-to-frontier/"
+  ],
+  "aliases": {}
+}

@@ -1,0 +1,1460 @@
+{
+  "id": "sierra",
+  "fetchedAt": "2026-12-10",
+  "posts": [
+    {
+      "title": "Full-stack AI: Why the whole system matters",
+      "date": "2026-12-09",
+      "url": "https://sierra.ai/blog/full-stack-ai",
+      "summary": "Harvey and Sierra's joint report shows how models, tools, information and evaluations together decide whether AI can be trusted with real work. Three findings.",
+      "source": "Blog",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "When agents call agents: what we've learned since fleming-1",
+      "date": "2026-12-08",
+      "url": "https://sierra.ai/blog/ai-agent-call-detection",
+      "summary": "As more AI agents pick up the phone, most companies still can't tell them apart from people. Here's what we've learned since launching fleming-1 about spotting AI callers, setting rules for them, and giving them a better way in, starting with healthcare.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Natural multilingual conversations",
+      "date": "2026-12-06",
+      "url": "https://sierra.ai/blog/natural-multilingual-conversations",
+      "summary": "Voice agents built on Sierra can now handle the nuances of multilingual conversations out of the box, following callers into a new language whether or not they ask — making the whole experience feel more natural.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Evolving Pinecone: The AI Agent Sierra runs on",
+      "date": "2026-12-03",
+      "url": "https://sierra.ai/blog/evolving-pinecone-the-ai-agent-sierra-runs-on",
+      "summary": "Over 95% of Sierra employees use Pinecone, our internal AI agent, every week. Here's what has held up since building it, and what we're still figuring out.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "AI Agents in Healthcare: 4 Lessons from HLTH 2026",
+      "date": "2026-11-25",
+      "url": "https://sierra.ai/blog/ai-agents-healthcare-hlth-2026",
+      "summary": "What Blue Cross Blue Shield Association and Cigna said at HLTH 2026 about launching healthcare AI agents at scale: speed, capabilities, personal agents and trust.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "News & Blog",
+      "date": "2026-11-23",
+      "url": "https://sierra.ai/blog/engineering",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "News & Blog",
+      "date": "2026-11-23",
+      "url": "https://sierra.ai/blog/research",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "News & Blog - Corporate",
+      "date": "2026-11-23",
+      "url": "https://sierra.ai/blog/corporate",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "News & Blog - Industry",
+      "date": "2026-11-23",
+      "url": "https://sierra.ai/blog/industry",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "News & Blog - Product",
+      "date": "2026-11-23",
+      "url": "https://sierra.ai/blog/product",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How personal agents will change customer experience",
+      "date": "2026-11-19",
+      "url": "https://sierra.ai/blog/personal-agents-insights",
+      "summary": "Personal agents are becoming a new way for customers to interact with businesses. Here’s what that shift means for customer experience, trust, and brand control.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Ghostwriter’s performance review",
+      "date": "2026-11-18",
+      "url": "https://sierra.ai/blog/ghostwriters-performance-review",
+      "summary": "We asked five customers for feedback on Ghostwriter. One theme runs through all of their answers: by the time someone sits down to look at a problem, Ghostwriter has usually found it, understood the cause, or drafted a change to fix it.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Releasing Personal Agent Protocol 1.0",
+      "date": "2026-11-13",
+      "url": "https://sierra.ai/blog/releasing-poppy",
+      "summary": "Today we're releasing version 1.0 of Personal Agent Protocol (Poppy). It's on for everyone who uses Muse, Meta's AI agent, enabled for every merchant on Shopify, and live with multiple design partners.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Meet Mossy: designing a voice you can see",
+      "date": "2026-11-09",
+      "url": "https://sierra.ai/blog/mossy",
+      "summary": "How one Sierra designer used AI to take a project from idea to production in two weeks, and learnings along the way.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Two years of APX",
+      "date": "2026-11-09",
+      "url": "https://sierra.ai/blog/two-years-of-apx",
+      "summary": "Two years ago we launched the APX program, and our first two APX classes have done incredible work.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Accelerators take care of the basics",
+      "date": "2026-11-05",
+      "url": "https://sierra.ai/blog/accelerators",
+      "summary": "Accelerators create and maintain workflows out-of-the-box along with basic integrations and guardrails, freeing up your team to focus on what truly differentiates your business.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Sierra inducted into JPMorganChase Hall of Innovation",
+      "date": "2026-11-05",
+      "url": "https://sierra.ai/blog/jpmorganchase-hall-of-innovation",
+      "summary": "Sierra today announced its induction into JPMorganChase’s Hall of Innovation. The award was presented to Bret Taylor, Co-founder and CEO of Sierra, at J.P. Morgan’s 18th annual Technology Innovation Symposium.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Redesigning Agent Studio around Ghostwriter",
+      "date": "2026-11-02",
+      "url": "https://sierra.ai/blog/redesigning-agent-studio-around-ghostwriter",
+      "summary": "We’ve redesigned Agent Studio around Ghostwriter, so you can go from asking why resolution rates dropped to examining the conversations, updating a journey, and testing the fix — all in one conversation.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Introducing Compliance Console",
+      "date": "2026-10-28",
+      "url": "https://sierra.ai/blog/introducing-compliance-console",
+      "summary": "Compliance Console gives companies the guardrails and controls to help their agents follow the rules that apply to them, across channels, use cases, states, and countries.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Sierra is on Google Cloud Marketplace",
+      "date": "2026-10-26",
+      "url": "https://sierra.ai/blog/sierra-is-on-google-cloud-marketplace",
+      "summary": "Sierra is now available on Google Cloud Marketplace, making it easier for companies to build with Sierra using their existing Google Cloud commitments.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "𝜏-Entity: Can voice agents get the details right?",
+      "date": "2026-10-22",
+      "url": "https://sierra.ai/blog/tau-entity-can-voice-agents-get-the-details-right",
+      "summary": "Today we’re introducing 𝜏-Entity, a benchmark that measures whether an agent can capture a detail correctly, recognize when it might be wrong, and repair the mistake.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "评测"
+      ]
+    },
+    {
+      "title": "𝜏-i18n: Evaluation across languages and beyond task completion",
+      "date": "2026-10-21",
+      "url": "https://sierra.ai/blog/tau-i18n",
+      "summary": "𝜏-i18n extends 𝜏-Voice to five more languages: Spanish, Brazilian Portuguese, Hindi, Korean, and Mandarin.",
+      "source": "Blog",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "From conversation to payment: Sierra and Stripe",
+      "date": "2026-10-20",
+      "url": "https://sierra.ai/blog/from-conversation-to-payment-sierra-and-stripe",
+      "summary": "Our partnership with Stripe allows customers to have a conversation, pay, and get their receipt all on the same call.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Sharing a draft of Personal Agent Protocol",
+      "date": "2026-10-09",
+      "url": "https://sierra.ai/blog/poppy",
+      "summary": "Today we’re publishing a draft of Personal Agent Protocol, known as Poppy, and announcing additional design partners.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Caller ID in the age of agents",
+      "date": "2026-10-08",
+      "url": "https://sierra.ai/blog/caller-id-in-the-age-of-agents",
+      "summary": "Introducing fleming-1, Sierra’s own model for detecting when the caller on a phone call is another agent.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Introducing Personal Agent Protocol",
+      "date": "2026-10-06",
+      "url": "https://sierra.ai/blog/introducing-personal-agent-protocol",
+      "summary": "We’re excited to announce Personal Agent Protocol — an open standard Meta and Sierra are developing along with industry partners at Genesys, Instinct, Rocket, Shopify, Stripe, and Walmart that defines how personal agents interact with businesses.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Ghostwriter: When AI goes from tool to teammate",
+      "date": "2026-09-28",
+      "url": "https://sierra.ai/blog/ghostwriter-ai-tool-to-teammate",
+      "summary": "Ghostwriter now works alongside your team in Slack and Teams — always on, proactive, and asynchronous. It’s moved past doing what you asked to noticing what you missed and proposing what you haven’t tried.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Your agent, laid bare",
+      "date": "2026-09-22",
+      "url": "https://sierra.ai/blog/your-agent-laid-bare-and-why-it-matters",
+      "summary": "For decades, enterprise software was a black box — hard for companies to understand, implement, adapt, and integrate, or even replace. With Sierra, nothing is hidden. It’s easy to build an agent, understand the actions it takes, integrate it with existing systems, and make changes directly.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Sierra achieves AIUC-1 certification",
+      "date": "2026-09-17",
+      "url": "https://sierra.ai/blog/sierra-achieves-aiuc-1-certification",
+      "summary": "Sierra is now AIUC-1 certified, following an independent audit by Schellman and extensive testing by the Artificial Intelligence Underwriting Company.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Next gen multimodal agents: an interface that morphs with the conversation",
+      "date": "2026-09-10",
+      "url": "https://sierra.ai/blog/multimodal-agents",
+      "summary": "Sierra’s multimodal agents bring voice, text, and visuals into the same conversation, so customers get the best of each medium without having to pick just one.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Hyper-𝜏-bench: Evaluating agents that build agents",
+      "date": "2026-09-08",
+      "url": "https://sierra.ai/blog/hyper-t-bench-evaluating-agents-that-build-agents",
+      "summary": "Today we’re open-sourcing hyper-𝜏-bench, a new long horizon agent evaluation that measures how well models can not only act as an agent, but construct one.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "评测"
+      ]
+    },
+    {
+      "title": "Sophisticated agents for the most demanding companies: Sierra launches in Korea",
+      "date": "2026-08-25",
+      "url": "https://sierra.ai/blog/sierra-launches-in-korea",
+      "summary": "We are excited to announce that we are opening an office in Seoul. South Korea is home to some of the world’s most complex businesses, across the largest industries, and we’re looking forward to serving them.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Release governance: guardrails for agents at scale",
+      "date": "2026-08-20",
+      "url": "https://sierra.ai/blog/release-governance-guardrails-for-agents-at-scale",
+      "summary": "Software teams don’t ship without linting, code review, and canary deploys. Release governance brings that same discipline to Sierra: the checks, approvals, and staged rollouts that move a change safely from a builder’s Workspace to a live customer conversation.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Building in Germany, Austria and Switzerland",
+      "date": "2026-08-14",
+      "url": "https://sierra.ai/blog/building-in-dach",
+      "summary": "We’re excited to share that we are opening an office in Munich to serve companies across Germany, Austria and Switzerland.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Defense in depth in the age of agents",
+      "date": "2026-08-13",
+      "url": "https://sierra.ai/blog/defense-in-depth-in-the-age-of-agents",
+      "summary": "At Sierra, we build agents using goals and guardrails so they can think and reason independently, whether originating a mortgage, disputing a charge, or helping select the right pair of skis. That freedom is what makes them so powerful — and the guardrails they are given so important.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "The follow-up is the sale",
+      "date": "2026-08-12",
+      "url": "https://sierra.ai/blog/the-follow-up-is-the-sale",
+      "summary": "With Sierra’s long-running Horizon agents, insurers can now proactively engage every prospective customer over days, weeks, or months — staying with them until they buy or move on.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Teaching agents to navigate janky IVR systems",
+      "date": "2026-08-11",
+      "url": "https://sierra.ai/blog/navigating-ivr-systems",
+      "summary": "Agents built on Sierra can now navigate the most challenging IVR systems out of the box: they understand when to call, how to get through a multi-level menu, when to stay silent, and how to recognize when they’ve reached a person.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Introducing Voice Personas",
+      "date": "2026-08-07",
+      "url": "https://sierra.ai/blog/introducing-voice-personas",
+      "summary": "What an agent does and how it expresses itself are two different things. Today, we’re launching Voice Personas so you can design both.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Rent the intelligence, own the relationship",
+      "date": "2026-08-04",
+      "url": "https://sierra.ai/blog/context-engine",
+      "summary": "Meet Context Engine, which turns what a business knows into decisions an agent can act on when an outcome is on the line. It’s what enables long-running Horizon agents that can pursue business outcomes over days, weeks or months, with every interaction making the next one a little smarter so that your competitive…",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Plaid and Sierra partner to move AI agents from conversations to business outcomes",
+      "date": "2026-08-03",
+      "url": "https://sierra.ai/blog/our-partnership-with-plaid",
+      "summary": "Through our partnership, customers can now securely connect their bank accounts with Plaid directly within Sierra’s agent.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Agency: Secure, scalable sandboxes for agents",
+      "date": "2026-07-29",
+      "url": "https://sierra.ai/blog/agency-secure-scalable-sandboxes-for-agents",
+      "summary": "The hardest part of building great agents isn’t the model — it’s everything around it. That’s where Agency comes in, the infrastructure that gives every Pinecone session and every task for Ghostwriter (our agent-building agent for customers) a secure place to live and run.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "We’re excited to share that Sierra is acquiring Takeoff",
+      "date": "2026-07-23",
+      "url": "https://sierra.ai/blog/sierra-acquires-takeoff",
+      "summary": "Since the beginning of this year Takeoff has gone from $0 in ARR to nearly 8 figures of revenue as of earlier this month. We’re energized to have the opportunity to accelerate and scale our platform with Sierra’s partnership and trust around the world.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Building Sierra’s MCP Gateway: An engineering iceberg",
+      "date": "2026-07-22",
+      "url": "https://sierra.ai/blog/building-sierras-mcp-gateway-an-engineering-iceberg",
+      "summary": "Sharing the biggest lessons we learned building Sierra’s MCP Gateway — and what it looks like to build software in an AI-first engineering organization.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "The next Horizon in agents",
+      "date": "2026-07-16",
+      "url": "https://sierra.ai/blog/horizon",
+      "summary": "Today, Sierra is announcing Horizon, a platform that enables agents to pursue long-horizon goals, like originating a loan or getting prior authorization for a healthcare procedure.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Pinecone: Harnessing the wisdom of the workforce",
+      "date": "2026-07-15",
+      "url": "https://sierra.ai/blog/pinecone-harnessing-the-wisdom-of-the-workforce",
+      "summary": "As frontier models become more capable, companies are increasingly asking themselves the same question: What’s our moat? We believe a large part of the answer lies in context.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "AI-pilling our company: lessons learned",
+      "date": "2026-07-09",
+      "url": "https://sierra.ai/blog/ai-pilling-our-company-lessons-learned",
+      "summary": "Our AI acceleration team has been developing agents for employees across every department at Sierra. Here’s what they built — and lessons learned along the way.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Let your customers shape your agents",
+      "date": "2026-06-30",
+      "url": "https://sierra.ai/blog/let-your-customers-shape-your-agents",
+      "summary": "Experiments in Agent Studio lets teams run A/B tests on agent changes, measuring outcomes like resolution rate and churn reduction to see what actually improves the customer experience. Built-in statistical confidence and gradual rollout controls make it easy to validate a winning variant and ship it with proof, not…",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "A new kind of builder",
+      "date": "2026-06-15",
+      "url": "https://sierra.ai/blog/how-customer-teams-became-software-builders",
+      "summary": "The people closest to your customers have the best context for improving the experience. Now they’re the ones building the agents.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Discovering what’s possible with AI for CX",
+      "date": "2026-06-12",
+      "url": "https://sierra.ai/blog/discovering-what-s-possible-with-ai-for-cx",
+      "summary": "Every CX leader right now is being asked the same question: What are you doing with AI? This series shares some of the earliest answers from the teams figuring it out.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Outcomemaxxing",
+      "date": "2026-06-03",
+      "url": "https://sierra.ai/blog/outcomemaxxing",
+      "summary": "The future of applied AI won’t be measured by consumption, but by outcomes achieved.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "AI-native product localization",
+      "date": "2026-05-28",
+      "url": "https://sierra.ai/blog/ai-native-product-localization",
+      "summary": "One Sierra engineer localized Agent Studio in four months — mostly solo, with AI coding agents. Here’s what the process revealed about coordination overhead, feedback loops, and the changing shape of software engineering.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Sierra Lands in The 6",
+      "date": "2026-05-21",
+      "url": "https://sierra.ai/blog/sierra-lands-in-the-6",
+      "summary": "We’re excited to share that Sierra has opened an office in Toronto — now with about a dozen employees, and a growing number of customers.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Agent Strategist: Your PhD in applied AI",
+      "date": "2026-05-19",
+      "url": "https://sierra.ai/blog/agent-strategist-your-phd-in-applied-ai",
+      "summary": "Meet the Agent Strategist. Last year, this role barely existed. Today, it’s our fastest-growing team.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Voice AI is only as good as what it hears",
+      "date": "2026-05-18",
+      "url": "https://sierra.ai/blog/voice-ai-is-only-as-good-as-what-it-hears",
+      "summary": "We’ve built a transcription platform that dynamically routes across providers, incorporates a customer’s context, supports 70+ languages, and adapts to real-world variability, improving both agent effectiveness and customer satisfaction.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "𝜏-knowledge: benchmarking agents on realistic knowledge",
+      "date": "2026-05-13",
+      "url": "https://sierra.ai/blog/tau-knowledge",
+      "summary": "𝜏-knowledge measures how well agents can work through messy, evolving knowledge bases to complete complex, multi-step tasks. While models are improving, they still struggle to reliably use this information in practice, leaving a large gap to real-world performance.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "评测"
+      ]
+    },
+    {
+      "title": "Who monitors the monitors?",
+      "date": "2026-05-07",
+      "url": "https://sierra.ai/blog/agent-monitoring",
+      "summary": "Sierra’s always-on evaluation layer use an LLM-as-judge to review every conversation so businesses can track agent quality and customer sentiment. But who evaluates the monitors?",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Context engineering: the key to great agents",
+      "date": "2026-05-05",
+      "url": "https://sierra.ai/blog/context-engineering-the-key-to-great-agents",
+      "summary": "Getting LLMs the right context, at the right time, is the central challenge in building sophisticated, real-world agents. The solution: Context engineering.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "𝜏-voice: benchmarking real-time voice agents",
+      "date": "2026-05-01",
+      "url": "https://sierra.ai/blog/tau-voice-benchmarking-real-time-voice-agents-on-real-world-tasks",
+      "summary": "𝜏-voice is a benchmark for real-time voice agents on 278 grounded customer-service tasks across retail, airline, and telecom. It pairs deterministic, end-to-end task scoring with realistic, controllable audio — diverse personas, environmental noise, and free-form turn-taking.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "对齐与安全",
+        "评测"
+      ]
+    },
+    {
+      "title": "The AI-native interview",
+      "date": "2026-04-22",
+      "url": "https://sierra.ai/blog/the-ai-native-interview",
+      "summary": "We’ve redesigned our engineering interview process from the ground up.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "μ-Bench: an open multilingual transcription benchmark",
+      "date": "2026-04-20",
+      "url": "https://sierra.ai/blog/mu-bench-an-open-multilingual-transcription-benchmark",
+      "summary": "μ-Bench is an open multilingual transcription benchmark built from customer service phone calls across five locales. It aims to measure transcription providers on the errors that matter in production: not just how closely transcripts match their reference, but whether they preserve the speaker’s intent.",
+      "source": "Blog",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "Golden articles: Evaluating and improving search",
+      "date": "2026-04-14",
+      "url": "https://sierra.ai/blog/evaluating-and-improving-search",
+      "summary": "Search evaluation shouldn’t be static—it should reflect what actually helps resolve real customer issues. By measuring performance daily against production conversations and feeding those signals back into the system, we’ve built a continuously improving system for resolving customers’ needs.",
+      "source": "Blog",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "Industry first: PCI-compliant agents",
+      "date": "2026-04-07",
+      "url": "https://sierra.ai/blog/payments",
+      "summary": "Sierra is introducing the first Level 1 PCI-compliant payment capability for AI agents across chat and voice. Now, agents can handle the complete transaction within one conversation – no holds or transfers.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Meet Linnaeus and Darwin: Search models that drive higher resolution rates",
+      "date": "2026-04-03",
+      "url": "https://sierra.ai/blog/meet-linnaeus-and-darwin-the-sierra-search-team",
+      "summary": "Our purpose-built retrieval and reranking models outperform off-the-shelf ones, driving up to 16 percentage point improvements in resolution rates.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Explorer: The agent-optimizing agent",
+      "date": "2026-04-01",
+      "url": "https://sierra.ai/blog/explorer",
+      "summary": "Explorer is Sierra’s agent-optimizing agent — continuously analyzing conversations in the background, surfacing what’s happening, why, and exactly what to do about it. Here’s how hundreds of businesses are using it to continuously improve their agents and customer experience.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Agents as a service",
+      "date": "2026-03-25",
+      "url": "https://sierra.ai/blog/agents-as-a-service",
+      "summary": "Sierra is reimagining software for the agent era—where you simply describe the outcome, and intelligent agents build, execute, and continuously improve the work for you. Meet Ghostwriter, the agent that creates and optimizes other agents, turning your ideas into production-ready customer experiences without clicks,…",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Building in Australia",
+      "date": "2026-03-23",
+      "url": "https://sierra.ai/blog/sierra-comes-to-australia",
+      "summary": "Sierra is expanding to Sydney, bringing its AI agents to help Australian companies deliver faster, more human customer experiences.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "𝜏³-Bench: Advancing agent evaluation to knowledge and voice",
+      "date": "2026-03-18",
+      "url": "https://sierra.ai/blog/bench-advancing-agent-benchmarking-to-knowledge-and-voice",
+      "summary": "We’re releasing 𝜏³-Bench, expanding agent evaluation to two new frontiers: knowledge retrieval and voice — the real-world conditions where agents are most likely to break.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "评测",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Building in Spain",
+      "date": "2026-03-12",
+      "url": "https://sierra.ai/blog/building-in-spain",
+      "summary": "Sierra is already working with a number of the biggest businesses in Spain to build better, more human experiences with AI. We’re excited to build deeper partnerships as we open our office in Madrid.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Preserving agent behavior while serving LLMs reliably",
+      "date": "2026-02-13",
+      "url": "https://sierra.ai/blog/model-failover",
+      "summary": "Keeping an AI agent online isn’t enough — its behavior must remain consistent under provider stress. Here’s how we built the infrastructure to make that possible.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Year two in review",
+      "date": "2026-02-06",
+      "url": "https://sierra.ai/blog/year-two-in-review",
+      "summary": "Sierra is heading into year three with over $150M in ARR, powered by rapid adoption from some of the world’s largest companies. The growth reflects a simple idea: when AI is built around real jobs to be done (not experiments), even the biggest enterprises can see meaningful impact fast.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Expert Answers: Turn everyday support conversations into compounding knowledge",
+      "date": "2026-01-22",
+      "url": "https://sierra.ai/blog/expert-answers",
+      "summary": "Expert Answers automatically generates and improves knowledge articles from resolved customer conversations, helping your AI agent deliver more accurate, up-to-date responses over time.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Sierra and Stellarus: Advancing a new model for AI-powered healthcare member experience",
+      "date": "2026-01-12",
+      "url": "https://sierra.ai/blog/sierra-and-stellarus",
+      "summary": "Sierra is partnering with Stellarus to help health plans like Blue Shield of California deploy AI agents.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Workspaces: move fast without breaking things",
+      "date": "2025-12-18",
+      "url": "https://sierra.ai/blog/workspaces",
+      "summary": "Workspaces bring multi-player mode to agent development—letting teams build in parallel across code and no-code, test thoroughly, merge safely, and release with full control.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Building in France",
+      "date": "2025-12-15",
+      "url": "https://sierra.ai/blog/building-in-france",
+      "summary": "Sierra is expanding to France, where we’ll help leading companies—from luxury houses to aerospace innovators—deliver exceptional customer experiences with AI.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Visual Attachments: A new dimension for chat agents",
+      "date": "2025-12-09",
+      "url": "https://sierra.ai/blog/visual-attachments-a-new-dimension-for-chat-agents",
+      "summary": "Chatting with an agent shouldn’t feel like decoding a wall of text. Visual attachments make multi-step conversations easier to navigate, giving people a smarter, more intuitive way to move through a flow.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Aspiring to omotenashi: Sierra launches in Japan",
+      "date": "2025-12-04",
+      "url": "https://sierra.ai/blog/sierra-in-japan",
+      "summary": "We’re excited to share that we’re opening a Tokyo office, and SoftBank Vision Fund 2 has invested in Sierra.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "SiriusXM and Sierra announce a deeper collaboration with the launch of Agent Data Platform",
+      "date": "2025-12-04",
+      "url": "https://sierra.ai/blog/siriusxm-adp-announcement",
+      "summary": "SiriusXM will be the first business to adopt Sierra’s groundbreaking new Agent Data Platform",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Constellation of models: the architecture powering Sierra’s agents",
+      "date": "2025-12-03",
+      "url": "https://sierra.ai/blog/constellation-of-models",
+      "summary": "Agents built on Sierra are assembled from 15+ purpose-built models working in concert, so they can handle complex tasks with speed, precision, and on-brand execution.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "The new Black Friday playbook",
+      "date": "2025-11-28",
+      "url": "https://sierra.ai/blog/the-new-black-friday-playbook",
+      "summary": "5 ways e-commerce leaders use AI agents to turn peak season into a competitive advantage",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Sierra hits $100M ARR milestone in 7 quarters",
+      "date": "2025-11-21",
+      "url": "https://sierra.ai/blog/100m-arr",
+      "summary": "Sierra just hit $100M in ARR — seven quarters after we launched in February 2024. That’s a heck of a lot quicker than we expected, and makes Sierra one of the fastest-growing enterprise software companies in history.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Change agents: Safelite",
+      "date": "2025-11-18",
+      "url": "https://sierra.ai/blog/ai-agents-in-action-safelite",
+      "summary": "How Safelite is transforming auto glass services for customers and insurance partners.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Change agents: Redfin",
+      "date": "2025-11-13",
+      "url": "https://sierra.ai/blog/ai-agents-in-action-redfin",
+      "summary": "Redfin launches first of its kind AI conversational search experience",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Improving voice performance with post-training",
+      "date": "2025-11-12",
+      "url": "https://sierra.ai/blog/voice-post-training",
+      "summary": "Post-training helps our customers’ voice agents achieve shorter, clearer, and more human-like conversations.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Agent Studio 2.0: from technology to product",
+      "date": "2025-11-05",
+      "url": "https://sierra.ai/blog/agent-studio-2-0",
+      "summary": "With Agent Studio 2.0, Sierra unlocks the full power of code for every team. New capabilities like Journeys, Workspaces, and the Integration Library make building advanced, deeply integrated agents faster, easier, and more collaborative than ever.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Insights 2.0: AI that improves your AI",
+      "date": "2025-11-05",
+      "url": "https://sierra.ai/blog/insights",
+      "summary": "Discover how Sierra’s Insights, now with Explorer and Expert Answers, uses AI to reveal customer truths at scale and turn them into continuous improvement.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Introducing Agent Data Platform",
+      "date": "2025-11-05",
+      "url": "https://sierra.ai/blog/agent-data-platform",
+      "summary": "Sierra’s first-of-its-kind Agent Data Platform (ADP) gives agents memory, context, and intelligence — turning every interaction into a human, personalized experience. Powered by Agent OS, ADP helps companies move from answering questions to anticipating needs.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "对齐与安全",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Sierra Agent OS 2.0: from answers to memory and action",
+      "date": "2025-11-05",
+      "url": "https://sierra.ai/blog/agent-os-2-0",
+      "summary": "Sierra’s first-of-its-kind Agent Data Platform (ADP) gives agents memory, context, and intelligence — turning every interaction into a human, personalized experience. Powered by Agent OS, ADP helps companies move from answering questions to anticipating needs.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "对齐与安全",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Change agents: Funnel Leasing",
+      "date": "2025-11-04",
+      "url": "https://sierra.ai/blog/ai-agents-in-action-funnel-leasing",
+      "summary": "AI agents in action: Funnel Leasing",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Singapore, here we come",
+      "date": "2025-11-03",
+      "url": "https://sierra.ai/blog/singapore",
+      "summary": "Sierra is expanding to Southeast Asia with a new Singapore office, strengthening our commitment to helping businesses across the region deliver more human customer experiences with AI.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Confidence in every conversation",
+      "date": "2025-10-29",
+      "url": "https://sierra.ai/blog/confidence-in-every-conversation",
+      "summary": "Sierra’s supervisors and Monitors make powerful systems dependable — combining real-time correction with continuous evaluation so businesses can trust every conversation, everywhere.",
+      "source": "Blog",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "Change agents: Rocket Mortgage",
+      "date": "2025-10-27",
+      "url": "https://sierra.ai/blog/ai-agents-in-action-rocket-mortgage",
+      "summary": "AI agents in action: Rocket Mortgage",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Change agents: Chime",
+      "date": "2025-10-23",
+      "url": "https://sierra.ai/blog/ai-agents-in-action-chime",
+      "summary": "Discover how AI is transforming CX from a cost center to a brand-building engine through faster, more personalized support at scale.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Publish your agent to ChatGPT",
+      "date": "2025-10-23",
+      "url": "https://sierra.ai/blog/publish-to-chatgpt",
+      "summary": "Reach hundreds of millions of ChatGPT users with a single click — bringing your Sierra-built experiences into ChatGPT while maintaining full control and brand integrity.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "𝜏-Bench leaderboard: compare, explore, and understand agent performance",
+      "date": "2025-10-13",
+      "url": "https://sierra.ai/blog/t-bench-leaderboard",
+      "summary": "Introducing the 𝜏-Bench leaderboard — a community-driven platform where researchers can submit, verify, and compare results while exploring model behavior through interactive tools.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Agent calling versus call my agent",
+      "date": "2025-10-10",
+      "url": "https://sierra.ai/blog/outbound-calls",
+      "summary": "Outbound voice is one of the hardest channels to get right — but when done well, it drives real results. From qualifying leads to confirming deliveries, Sierra’s agents make every call feel fast, natural, and human.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Engineering low-latency voice agents",
+      "date": "2025-10-09",
+      "url": "https://sierra.ai/blog/voice-latency",
+      "summary": "Inside Sierra’s approach to low-latency voice: engineering every millisecond to make agents sound faster, smarter, and more human.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Multilingual voice: building agents that speak to everyone",
+      "date": "2025-10-08",
+      "url": "https://sierra.ai/blog/multilingual-voice-agents",
+      "summary": "Multilingual voice agents aren’t just a feature — they’re a bridge to better, more inclusive customer experiences.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Load testing: how Sierra scales for surges",
+      "date": "2025-10-07",
+      "url": "https://sierra.ai/blog/load-testing",
+      "summary": "When demand spikes, reliability matters most. We load-test Sierra’s platform at massive scale — generating millions of calls — to guarantee agents stay fast, accurate, and reliable, no matter how high the traffic climbs.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Voice turns one",
+      "date": "2025-10-06",
+      "url": "https://sierra.ai/blog/voice-turns-one",
+      "summary": "One year after launching voice, Sierra is powering hundreds of millions of conversations — showing how natural conversation is fast becoming the most powerful customer interface.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "From LLMs to enterprise-grade agents",
+      "date": "2025-10-02",
+      "url": "https://sierra.ai/blog/enterprise-grade-agents",
+      "summary": "Sierra’s Agent OS treats agent safety as a systems problem — reducing error rates through layered defenses and constant improvement.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "对齐与安全",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Agent Traces: getting to the fix, fast",
+      "date": "2025-10-01",
+      "url": "https://sierra.ai/blog/agent-traces",
+      "summary": "Agent Traces give builders a step-by-step view into an agent’s decision-making, so they can understand not just what happened, but why.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How Voice Sims work",
+      "date": "2025-09-23",
+      "url": "https://sierra.ai/blog/how-voice-sims-work",
+      "summary": "Learn how Sierra engineered Voice Sims using a dual loop architecture to recreate lifelike conversations.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Meet Agent Studio: build sophisticated agents without code",
+      "date": "2025-09-18",
+      "url": "https://sierra.ai/blog/meet-agent-studio",
+      "summary": "Sierra’s Agent Studio empowers teams of all technical abilities to ship highly effective agents fast.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Meet the Voice Sommelier",
+      "date": "2025-09-17",
+      "url": "https://sierra.ai/blog/meet-the-voice-sommelier",
+      "summary": "Best practices for finding the right voice for your brand.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "There’s an agent for that, and it runs on Sierra",
+      "date": "2025-09-04",
+      "url": "https://sierra.ai/blog/theres-an-agent-for-that-and-it-runs-on-sierra",
+      "summary": "Today, we’re announcing that we’ve raised $350M additional capital at a valuation of $10B, led by Greenoaks, which is doubling down on Sierra.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Calling new grads: APX year 2",
+      "date": "2025-09-02",
+      "url": "https://sierra.ai/blog/apx-year-2",
+      "summary": "Are you a college senior or recent graduate? If you’re driven to turn AI theory into practice, make an impact, and learn from some of the best in our industry, we’d love to build with you.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Fast to build, faster to impact",
+      "date": "2025-09-02",
+      "url": "https://sierra.ai/blog/fast-to-build-faster-to-impact",
+      "summary": "With Sierra’s Agent OS, companies across industries are launching agents in weeks that scale globally, improve continuously, and deliver more human customer experiences from day one.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "AI agents in action",
+      "date": "2025-08-19",
+      "url": "https://sierra.ai/blog/ai-agents-in-action-brex",
+      "summary": "AI agents in action",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Simulations: the secret behind every great agent",
+      "date": "2025-08-19",
+      "url": "https://sierra.ai/blog/simulations-the-secret-behind-every-great-agent",
+      "summary": "Sierra’s platform, Agent OS, enables you to create simulated conversations between agents and mock personas ensure reliability at scale. They are a new kind of testing, for a new kind of software.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Sierra is now ISO 42001 and ISO 27001 certified",
+      "date": "2025-07-08",
+      "url": "https://sierra.ai/blog/sierra-is-now-iso-42001-and-iso-27001-certified",
+      "summary": "We’re excited to share that Sierra is now certified by an accredited certification body to both ISO 27001 and ISO 42001.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "A more reliable inference layer for foundation models",
+      "date": "2025-06-26",
+      "url": "https://sierra.ai/blog/a-more-reliable-inference-layer-for-foundation-models",
+      "summary": "A more reliable inference layer for foundation models",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The challenge with rolling your own agent",
+      "date": "2025-06-17",
+      "url": "https://sierra.ai/blog/the-challenge-with-rolling-your-own-agent",
+      "summary": "Short “time to demo” masks the challenge of building agents that can reliably take action without supervision, safely represent a brand, and operate at the scale needed to handle millions of customer interactions a year.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "The future is build with, not build versus buy",
+      "date": "2025-06-17",
+      "url": "https://sierra.ai/blog/the-future-is-build-with-not-build-versus-buy",
+      "summary": "Sierra’s platform gives businesses the freedom to build as much or as little of their agent as they choose.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Five ways to use AI agents: healthcare",
+      "date": "2025-06-16",
+      "url": "https://sierra.ai/blog/five-ways-to-use-ai-agents-healthcare",
+      "summary": "Here are five ways Sierra agents can already make an impact in healthcare.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "𝜏-Bench: Benchmarking AI Agents for the Real-world",
+      "date": "2025-06-11",
+      "url": "https://sierra.ai/resources/research/tau-bench",
+      "summary": "𝜏-Bench: Benchmarking AI Agents for the Real-world",
+      "source": "Research",
+      "topics": [
+        "Agent",
+        "评测"
+      ]
+    },
+    {
+      "title": "𝜏²-bench",
+      "date": "2025-06-10",
+      "url": "https://sierra.ai/blog/benchmarking-agents-in-collaborative-real-world-scenarios",
+      "summary": "Benchmarking agents in collaborative real-world scenarios",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "评测"
+      ]
+    },
+    {
+      "title": "Building more human voice experiences",
+      "date": "2025-05-22",
+      "url": "https://sierra.ai/blog/building-more-human-voice-experiences",
+      "summary": "Here are three lessons we’ve learned building great voice experiences with our customers, for their customers.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Serving customer experience and engineering teams—all from one platform",
+      "date": "2025-05-21",
+      "url": "https://sierra.ai/blog/serving-customer-experience-and-engineering-teams-all-from-one-platform",
+      "summary": "Sierra’s Agent OS is the only platform that supports both no code and programmatic agent development. Our unique approach enables companies to mix and match—choosing the right approach for their business needs, and scaling their agent development as those needs evolve.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "AI agents in action",
+      "date": "2025-04-24",
+      "url": "https://sierra.ai/blog/ai-agents-in-action",
+      "summary": "AI agents in action",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "AI agents drive customer retention",
+      "date": "2025-04-17",
+      "url": "https://sierra.ai/blog/ai-agents-drive-customer-retention",
+      "summary": "AI agents drive customer retention",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "London calling",
+      "date": "2025-04-15",
+      "url": "https://sierra.ai/blog/london-calling",
+      "summary": "We are excited to announce that Suveer Kothari will be joining Sierra as head of our new(ish) London office, which serves companies across the UK and Europe.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Five ways to use AI agents: financial services",
+      "date": "2025-04-08",
+      "url": "https://sierra.ai/blog/five-ways-to-use-ai-agents-financial-services",
+      "summary": "Five ways to use AI agents: financial services",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "What is an AI agent?",
+      "date": "2025-04-01",
+      "url": "https://sierra.ai/blog/what-is-an-AI-agent-why-does-my-business-need-one",
+      "summary": "What is an AI agent?",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Same Platform, Different Personalities.",
+      "date": "2025-03-20",
+      "url": "https://sierra.ai/blog/same-platform-different-personalities",
+      "summary": "Your AI agent is an extension of your brand’s voice, values, and customer experience. As Harmony, Duncan Smuthers, and Barbra all show, Sierra can help your business build better, more human customer experiences with AI.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "𝜏-bench",
+      "date": "2025-03-18",
+      "url": "https://sierra.ai/blog/tau-bench-shaping-development-evaluation-agents",
+      "summary": "We explore how Sierra’s 𝜏-bench is shaping the development and evaluation of agents.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "评测"
+      ]
+    },
+    {
+      "title": "Gardening Week: Evergreen Engineering",
+      "date": "2025-03-13",
+      "url": "https://sierra.ai/blog/gardening-week-evergreen-engineering",
+      "summary": "At Sierra, we value intensity and craftsmanship—Gardening Week is an investment in the long-term quality of our software.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Outcome-based pricing for AI Agents",
+      "date": "2024-12-10",
+      "url": "https://sierra.ai/blog/outcome-based-pricing-for-ai-agents",
+      "summary": "Outcome-based pricing for AI Agents",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Announcing the Sierra APX program",
+      "date": "2024-11-12",
+      "url": "https://sierra.ai/blog/apx-program",
+      "summary": "Taking inspiration from the APM program, we’re announcing the APX program, an 18-month rotational program that gives new graduates the opportunity to build AI agents as both an Agent Engineer and an Agent Product Manager—all within the context of a young and fast-growing company.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Sierra speaks",
+      "date": "2024-10-09",
+      "url": "https://sierra.ai/blog/sierra-speaks",
+      "summary": "Sierra brings conversational AI to every phone call",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Bye bye, bots: 5 reasons to say “Hello!” to AI agents",
+      "date": "2024-09-06",
+      "url": "https://sierra.ai/blog/bye-bye-bots",
+      "summary": "Chatbots continue to fall short of customer and company expectations, struggling to solve problems, communicate with clarity, or self-improve over time. Sierra’s AI agents offer a superior alternative by handling complex tasks, communicating using natural language, and continuously improving to meet evolving customer…",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Shipping and scaling AI agents",
+      "date": "2024-07-25",
+      "url": "https://sierra.ai/blog/shipping-and-scaling-ai-agents",
+      "summary": "Sierra agents are refreshing SiriusXM radios, debugging Sonos setup flows, and managing OluKai returns and exchanges. In this post, we share lessons from building AI agents at scale.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Meet the AI agent engineer",
+      "date": "2024-07-11",
+      "url": "https://sierra.ai/blog/meet-the-ai-agent-engineer",
+      "summary": "Agent engineers at Sierra design, build, and maintain our AI agents. They tackle problems at the intersection of software engineering, frontier AI deployment, and the most pressing challenges of our customers.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "The holiday rush has started: How OluKai and Sonos gear up for the season with AI",
+      "date": "2024-07-02",
+      "url": "https://sierra.ai/blog/holiday-readiness",
+      "summary": "For most direct-to-consumer and retail brands, the holiday season is the busiest time of year. Not only does this season represent a massive revenue opportunity, but demand surges stress-test systems and staffing. Deploying an AI agent makes it possible for companies to get ahead of the rush, scale up, deliver a better…",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "𝜏-Bench: Benchmarking AI agents for the real-world",
+      "date": "2024-06-20",
+      "url": "https://sierra.ai/blog/benchmarking-ai-agents",
+      "summary": "Sierra’s AI research team is on a mission to advance the frontier of conversational AI agents. In this research paper, we present a new benchmark for evaluating AI agents’ performance and reliability in real-world settings, with dynamic user and tool interaction. Read on for a synopsis of our inaugural publication.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "评测"
+      ]
+    },
+    {
+      "title": "𝜏²-bench",
+      "date": "2024-06-17",
+      "url": "https://sierra.ai/resources/research/tau-squared-bench",
+      "summary": "𝜏²-bench challenges AI agents not just to reason and act, but to coordinate, guide, and assist a user in achieving a shared objective.",
+      "source": "Research",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "𝜏³-bench",
+      "date": "2024-06-17",
+      "url": "https://sierra.ai/resources/research/tau-3-bench-knowledge",
+      "summary": "𝜏³-bench: advancing agent benchmarking to knowledge",
+      "source": "Research",
+      "topics": [
+        "Agent",
+        "评测"
+      ]
+    },
+    {
+      "title": "𝜏³-bench: Voice",
+      "date": "2024-06-17",
+      "url": "https://sierra.ai/resources/research/tau-3-bench",
+      "summary": "𝜏³-bench: advancing agent benchmarking to voice",
+      "source": "Research",
+      "topics": [
+        "Agent",
+        "评测"
+      ]
+    },
+    {
+      "title": "The Agent Development Life Cycle",
+      "date": "2024-06-03",
+      "url": "https://sierra.ai/blog/agent-development-life-cycle",
+      "summary": "An autonomous AI agent is a new type of software that requires a new approach to development. Sierra has developed a novel, integrated approach to developing agents, from development to testing and release management. We call this the Agent Development Life Cycle.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "The Guide to AI Agents",
+      "date": "2024-05-23",
+      "url": "https://sierra.ai/blog/ai-agents-guide",
+      "summary": "AI agents are autonomous software systems that can reason, make decisions, and pursue goals with creativity and flexibility. They’ll soon be everywhere, helping consumers, employees, and businesses alike.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Meet Sierra, the conversational AI platform for businesses",
+      "date": "2024-02-13",
+      "url": "https://sierra.ai/blog/introducing-sierra",
+      "summary": "Sierra is the conversational AI platform for businesses, enabling every company to create always-on, delightful, conversational customer experiences for everything from support to retail, recommendations, subscription management, and more.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    }
+  ]
+}

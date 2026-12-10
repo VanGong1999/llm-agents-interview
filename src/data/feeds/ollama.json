@@ -1,0 +1,674 @@
+{
+  "id": "ollama",
+  "fetchedAt": "2026-12-10",
+  "posts": [
+    {
+      "title": "Making open models work for long-horizon agentic workloads",
+      "date": "2026-11-16",
+      "url": "https://ollama.com/blog/open-models-long-horizon-agents",
+      "summary": "Prefix caching helps coding agents stay fast as conversations grow. Prompts, tool calls, and inference routing determine how much work the model can reuse.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Speech models in Ollama",
+      "date": "2026-10-24",
+      "url": "https://ollama.com/blog/speech-models",
+      "summary": "Ollama now supports speech models, starting with Phonon from Gradium. Read text aloud in five languages and dozens of voices, streamed as it is generated, over 100 times faster than real time on Apple Silicon.",
+      "source": "Blog",
+      "topics": [
+        "推理工程"
+      ]
+    },
+    {
+      "title": "Clef is available on Ollama's cloud",
+      "date": "2026-10-19",
+      "url": "https://ollama.com/blog/clef",
+      "summary": "Clef, a 27B multimodal decision model from Cloudflare, is now available on Ollama. Run it locally or on Ollama's cloud.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Reflection's Beam is freely available on Ollama for a limited time",
+      "date": "2026-10-16",
+      "url": "https://ollama.com/blog/reflection-beam",
+      "summary": "Reflection's first open-weight model is now available on Ollama, and free for a limited time only. Beam is designed for software engineering, reasoning, and long-running agentic tasks. Access Beam through Ollama's cloud.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Run AI agents safely with Ollama and Fly.io",
+      "date": "2026-10-13",
+      "url": "https://ollama.com/blog/fly-io-sprites",
+      "summary": "AI agents can now use Ollama's cloud models safely inside Fly.io's cloud computers.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Ollama now supports Jev-style decision models",
+      "date": "2026-09-29",
+      "url": "https://ollama.com/blog/ollama-now-supports-jev-style-decision-models",
+      "summary": "Ollama now supports decision models, based on TypeSafe's Jev API for fast, typed decisions. Decision models can now be run at no cost with low latency. Based on text, decision models answer yes-or-no questions, choices and scores about it, with a probability for every option.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Ollama's transparent pricing",
+      "date": "2026-08-31",
+      "url": "https://ollama.com/blog/transparent-pricing",
+      "summary": "Ollama's Pro, Max, and Team plans now use industry-standard per-token pricing with usage included on every plan.",
+      "source": "Blog",
+      "topics": [
+        "推理工程"
+      ]
+    },
+    {
+      "title": "Claude Desktop support with Ollama",
+      "date": "2026-08-25",
+      "url": "https://ollama.com/blog/claude-desktop",
+      "summary": "Claude Desktop can now be configured to work with Ollama as a third-party gateway provider, making it possible to use open models in Claude.",
+      "source": "Blog",
+      "topics": [
+        "推理工程"
+      ]
+    },
+    {
+      "title": "NVIDIA Nemotron 3.5 Lightning",
+      "date": "2026-08-11",
+      "url": "https://ollama.com/blog/nemotron-3-5-lightning",
+      "summary": "NVIDIA Nemotron 3.5 Lightning is now available on Ollama. It's a 30 billion parameter (3B active) open model built for agents that stay running, gathering context, calling tools, and working through multi-step tasks on your own hardware.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Muse Glimmer from Meta Superintelligence Labs is now available",
+      "date": "2026-08-10",
+      "url": "https://ollama.com/blog/muse-glimmer",
+      "summary": "Meta's Muse Glimmer, the first open model released by Meta Superintelligence Labs, is now available. Muse Glimmer is a 30B multimodal model released under the Apache 2.0 license, designed for local coding agents, and accelerated by Ollama's MLX engine with new native DFlash and image input support.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Ollama: all aboard open models",
+      "date": "2026-07-09",
+      "url": "https://ollama.com/blog/all-aboard-open-models",
+      "summary": "Serving 8.9 million developers, Ollama has raised $88M from Benchmark, Theory Ventures, 8VC, Y Combinator, and many incredible angel investors.",
+      "source": "Blog",
+      "topics": [
+        "评测",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Faster Gemma 4 on MLX with multi-token prediction",
+      "date": "2026-06-29",
+      "url": "https://ollama.com/blog/faster-gemma-4-mlx-mtp",
+      "summary": "Gemma 4 is now significantly faster in Ollama 0.31 on Apple Silicon via multi-token prediction (MTP), powered by MLX. Performance is now up to 90% faster when used with coding agents, as measured using the Aider polyglot benchmark.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布",
+        "评测"
+      ]
+    },
+    {
+      "title": "Ollama's highest performance on Apple Silicon yet with MLX",
+      "date": "2026-06-11",
+      "url": "https://ollama.com/blog/mlx-performance",
+      "summary": "Ollama's MLX engine has been updated to deliver its highest performance on Apple Silicon yet. Models output higher quality responses, respond faster, and use less memory.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Improved performance and model support with GGUF",
+      "date": "2026-06-05",
+      "url": "https://ollama.com/blog/improved-performance-and-model-support-with-gguf",
+      "summary": "Ollama 0.30 is now available with improved performance and GGUF model compatibility through llama.cpp. This augments Ollama's MLX engine on Apple silicon, bringing support to more models on a wider range of hardware.",
+      "source": "Blog",
+      "topics": [
+        "推理工程"
+      ]
+    },
+    {
+      "title": "NVIDIA Nemotron 3 Ultra",
+      "date": "2026-06-04",
+      "url": "https://ollama.com/blog/nemotron-3-ultra",
+      "summary": "NVIDIA Nemotron 3 Ultra is built for high-throughput reasoning and long-running agent workflows.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "OpenJarvis: a local-first personal AI is now available to run with Ollama",
+      "date": "2026-05-28",
+      "url": "https://ollama.com/blog/openjarvis",
+      "summary": "OpenJarvis v1.0 is now available: an open-source framework for building personal AI agents that run on your own hardware, with Ollama support built-in.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Ollama is now powered by MLX on Apple Silicon in preview",
+      "date": "2026-03-30",
+      "url": "https://ollama.com/blog/mlx",
+      "summary": "Today, we're previewing the fastest way to run Ollama on Apple silicon, powered by MLX, Apple's machine learning framework.",
+      "source": "Blog",
+      "topics": [
+        "推理工程"
+      ]
+    },
+    {
+      "title": "The simplest and fastest way to setup OpenClaw",
+      "date": "2026-02-23",
+      "url": "https://ollama.com/blog/openclaw-tutorial",
+      "summary": "Setup OpenClaw in under two minutes with a single Ollama command.",
+      "source": "Blog",
+      "topics": [
+        "推理工程"
+      ]
+    },
+    {
+      "title": "Subagents and web search in Claude Code",
+      "date": "2026-02-16",
+      "url": "https://ollama.com/blog/web-search-subagents-claude-code",
+      "summary": "Ollama now supports subagents and web search in Claude Code.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "OpenClaw",
+      "date": "2026-02-01",
+      "url": "https://ollama.com/blog/openclaw",
+      "summary": "OpenClaw is a personal AI assistant that connects your messaging apps to local AI coding agents, all running on your own device.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "ollama launch",
+      "date": "2026-01-23",
+      "url": "https://ollama.com/blog/launch",
+      "summary": "ollama launch is a new command which sets up and runs coding tools like Claude Code, OpenCode, and Codex with local or cloud models. No environment variables or config files needed.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Image generation (experimental)",
+      "date": "2026-01-20",
+      "url": "https://ollama.com/blog/image-generation",
+      "summary": "Generate images locally with Ollama on macOS. Windows and Linux support coming soon.",
+      "source": "Blog",
+      "topics": [
+        "推理工程"
+      ]
+    },
+    {
+      "title": "Claude Code with Anthropic API compatibility",
+      "date": "2026-01-16",
+      "url": "https://ollama.com/blog/claude",
+      "summary": "Ollama is now compatible with the Anthropic Messages API, making it possible to use tools like Claude Code with open models.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "OpenAI Codex with Ollama",
+      "date": "2026-01-15",
+      "url": "https://ollama.com/blog/codex",
+      "summary": "Open models can be used with OpenAI's Codex CLI through Ollama. Codex can read, modify, and execute code in your working directory using models such as gpt-oss:20b, gpt-oss:120b, or other open-weight alternatives.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "OpenAI gpt-oss-safeguard",
+      "date": "2025-10-29",
+      "url": "https://ollama.com/blog/gpt-oss-safeguard",
+      "summary": "Ollama is partnering with OpenAI and ROOST (Robust Open Online Safety Tools) to bring the latest gpt-oss-safeguard reasoning models to users for safety classification tasks. gpt-oss-safeguard models are available in two sizes: 20B and 120B, and are permissively licensed under the Apache 2.0 license.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "对齐与安全",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "MiniMax M2",
+      "date": "2025-10-28",
+      "url": "https://ollama.com/blog/minimax-m2",
+      "summary": "MiniMax M2 is now available on Ollama's cloud. It's a model built for coding and agentic workflows.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "NVIDIA DGX Spark performance",
+      "date": "2025-10-23",
+      "url": "https://ollama.com/blog/nvidia-spark-performance",
+      "summary": "We ran performance tests on release day firmware and an updated Ollama version to see how Ollama performs.",
+      "source": "Blog",
+      "topics": [
+        "推理工程"
+      ]
+    },
+    {
+      "title": "New coding models & integrations",
+      "date": "2025-10-16",
+      "url": "https://ollama.com/blog/coding-models",
+      "summary": "GLM-4.6 and Qwen3-coder-480B are available on Ollama’s cloud service with easy integrations to the tools you are familiar with. Qwen3-Coder-30B has been updated for faster, more reliable tool calling in Ollama’s new engine.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Qwen3-VL",
+      "date": "2025-10-14",
+      "url": "https://ollama.com/blog/qwen3-vl",
+      "summary": "Ollama now supports Alibaba's Qwen3-VL.",
+      "source": "Blog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "NVIDIA DGX Spark",
+      "date": "2025-10-13",
+      "url": "https://ollama.com/blog/nvidia-spark",
+      "summary": "The latest NVIDIA DGX Spark is here! Ollama has partnered with NVIDIA to ensure it runs fast and efficiently out-of-the-box.",
+      "source": "Blog",
+      "topics": [
+        "推理工程"
+      ]
+    },
+    {
+      "title": "Web search",
+      "date": "2025-09-24",
+      "url": "https://ollama.com/blog/web-search",
+      "summary": "A new web search API is now available in Ollama. Ollama provides a generous free tier of web searches for individuals to use, and higher rate limits are available via Ollama’s cloud.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "New model scheduling",
+      "date": "2025-09-23",
+      "url": "https://ollama.com/blog/new-model-scheduling",
+      "summary": "Ollama now includes a significantly improved model scheduling system, reducing crashes due to out of memory issues, maximizing GPU utilization and performance, especially on multi-GPU systems.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Cloud models",
+      "date": "2025-09-19",
+      "url": "https://ollama.com/blog/cloud-models",
+      "summary": "Cloud models are now in preview, letting you run larger models with fast, datacenter-grade hardware. You can keep using your local tools while running larger models that wouldn’t fit on a personal computer.",
+      "source": "Blog",
+      "topics": [
+        "对齐与安全",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "OpenAI gpt-oss",
+      "date": "2025-08-05",
+      "url": "https://ollama.com/blog/gpt-oss",
+      "summary": "Ollama partners with OpenAI to bring gpt-oss to Ollama and its community.",
+      "source": "Blog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Ollama's new app",
+      "date": "2025-07-30",
+      "url": "https://ollama.com/blog/new-app",
+      "summary": "Ollama's new app is now available for macOS and Windows.",
+      "source": "Blog",
+      "topics": [
+        "推理工程"
+      ]
+    },
+    {
+      "title": "Secure Minions: private collaboration between Ollama and frontier models",
+      "date": "2025-06-03",
+      "url": "https://ollama.com/blog/secureminions",
+      "summary": "Secure Minions is a secure protocol built by Stanford's Hazy Research lab to allow encrypted local-remote communication.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Thinking",
+      "date": "2025-05-30",
+      "url": "https://ollama.com/blog/thinking",
+      "summary": "Ollama now has the ability to enable or disable thinking. This gives users the flexibility to choose the model’s thinking behavior for different applications and use cases.",
+      "source": "Blog",
+      "topics": [
+        "推理工程"
+      ]
+    },
+    {
+      "title": "Streaming responses with tool calling",
+      "date": "2025-05-28",
+      "url": "https://ollama.com/blog/streaming-tool",
+      "summary": "Ollama now supports streaming responses with tool calling. This enables all chat applications to stream content and also call tools in real time.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Ollama's new engine for multimodal models",
+      "date": "2025-05-15",
+      "url": "https://ollama.com/blog/multimodal-models",
+      "summary": "Ollama now supports new multimodal models with its new engine.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Minions: where local and cloud LLMs meet",
+      "date": "2025-02-25",
+      "url": "https://ollama.com/blog/minions",
+      "summary": "Avanika Narayan, Dan Biderman, and Sabri Eyuboglu from Christopher Ré's Stanford Hazy Research lab, along with Avner May, Scott Linderman, James Zou, have developed a way to shift a substantial portion of LLM workloads to consumer devices by having small on-device models (such as Llama 3.2 with Ollama) collaborate with…",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Structured outputs",
+      "date": "2024-12-06",
+      "url": "https://ollama.com/blog/structured-outputs",
+      "summary": "Ollama now supports structured outputs making it possible to constrain a model's output to a specific format defined by a JSON schema. The Ollama Python and JavaScript libraries have been updated to support structured outputs.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Ollama Python library 0.4 with function calling improvements",
+      "date": "2024-11-25",
+      "url": "https://ollama.com/blog/functions-as-tools",
+      "summary": "With Ollama Python library version 0.4, functions can now be provided as tools. The library now also has full typing support and new examples have been added.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Llama 3.2 Vision",
+      "date": "2024-11-06",
+      "url": "https://ollama.com/blog/llama3.2-vision",
+      "summary": "Llama 3.2 Vision 11B and 90B models are now available in Ollama.",
+      "source": "Blog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "IBM Granite 3.0 models",
+      "date": "2024-10-21",
+      "url": "https://ollama.com/blog/ibm-granite",
+      "summary": "Ollama partners with IBM to bring Granite 3.0 models to Ollama.",
+      "source": "Blog",
+      "topics": [
+        "推理工程"
+      ]
+    },
+    {
+      "title": "Llama 3.2 goes small and multimodal",
+      "date": "2024-09-25",
+      "url": "https://ollama.com/blog/llama3.2",
+      "summary": "Ollama partners with Meta to bring Llama 3.2 to Ollama.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Reduce hallucinations with Bespoke-Minicheck",
+      "date": "2024-09-18",
+      "url": "https://ollama.com/blog/reduce-hallucinations-with-bespoke-minicheck",
+      "summary": "Bespoke-Minicheck is a new grounded factuality checking model developed by Bespoke Labs that is now available in Ollama. It can fact-check responses generated by other models to detect and reduce hallucinations.",
+      "source": "Blog",
+      "topics": [
+        "推理工程"
+      ]
+    },
+    {
+      "title": "Tool support",
+      "date": "2024-07-25",
+      "url": "https://ollama.com/blog/tool-support",
+      "summary": "Ollama now supports tool calling with popular models such as Llama 3.1. This enables a model to answer a given prompt using tool(s) it knows about, making it possible for models to perform more complex tasks or interact with the outside world.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Google Gemma 2",
+      "date": "2024-06-27",
+      "url": "https://ollama.com/blog/gemma2",
+      "summary": "Gemma 2 is now available on Ollama in 3 sizes - 2B, 9B and 27B.",
+      "source": "Blog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "An entirely open-source AI code assistant inside your editor",
+      "date": "2024-05-31",
+      "url": "https://ollama.com/blog/continue-code-assistant",
+      "summary": "Continue enables you to easily create your own coding assistant directly inside Visual Studio Code and JetBrains with open-source LLMs.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Google announces Firebase Genkit with Ollama support",
+      "date": "2024-05-20",
+      "url": "https://ollama.com/blog/firebase-genkit",
+      "summary": "At Google IO 2024, Google announced Ollama support in Firebase Genkit, a new open-source framework for developers to build, deploy and monitor production-ready AI-powered apps.",
+      "source": "Blog",
+      "topics": [
+        "推理工程"
+      ]
+    },
+    {
+      "title": "Llama 3 is not very censored",
+      "date": "2024-04-19",
+      "url": "https://ollama.com/blog/llama-3-is-not-very-censored",
+      "summary": "Compared to Llama 2, Llama 3 feels much less censored. Meta has substantially lowered false refusal rates. Llama 3 will refuse less than 1/3 of the prompts previously refused by Llama 2.",
+      "source": "Blog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Llama 3",
+      "date": "2024-04-18",
+      "url": "https://ollama.com/blog/llama3",
+      "summary": "Llama 3 is now available to run on Ollama. This model is the next generation of Meta's state-of-the-art large language model, and is the most capable openly available LLM to date.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Embedding models",
+      "date": "2024-04-08",
+      "url": "https://ollama.com/blog/embedding-models",
+      "summary": "Embedding models are available in Ollama, making it easy to generate vector embeddings for use in search and retrieval augmented generation (RAG) applications.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Ollama now supports AMD graphics cards",
+      "date": "2024-03-14",
+      "url": "https://ollama.com/blog/amd-preview",
+      "summary": "Ollama now supports AMD graphics cards in preview on Windows and Linux. All the features of Ollama can now be accelerated by AMD graphics cards on Ollama for Linux and Windows.",
+      "source": "Blog",
+      "topics": [
+        "推理工程"
+      ]
+    },
+    {
+      "title": "Windows preview",
+      "date": "2024-02-15",
+      "url": "https://ollama.com/blog/windows-preview",
+      "summary": "Ollama is now available on Windows in preview, making it possible to pull, run and create large language models in a new native Windows experience. Ollama on Windows includes built-in GPU acceleration, access to the full model library, and serves the Ollama API including OpenAI compatibility.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "OpenAI compatibility",
+      "date": "2024-02-08",
+      "url": "https://ollama.com/blog/openai-compatibility",
+      "summary": "Ollama now has initial compatibility with the OpenAI Chat Completions API, making it possible to use existing tooling built for OpenAI with local models via Ollama.",
+      "source": "Blog",
+      "topics": [
+        "推理工程"
+      ]
+    },
+    {
+      "title": "Vision models",
+      "date": "2024-02-02",
+      "url": "https://ollama.com/blog/vision-models",
+      "summary": "New vision models are now available: LLaVA 1.6, in 7B, 13B and 34B parameter sizes. These models support higher resolution images, improved text recognition and logical reasoning.",
+      "source": "Blog",
+      "topics": [
+        "推理工程"
+      ]
+    },
+    {
+      "title": "Python & JavaScript Libraries",
+      "date": "2024-01-23",
+      "url": "https://ollama.com/blog/python-javascript-libraries",
+      "summary": "The initial versions of the Ollama Python and JavaScript libraries are now available, making it easy to integrate your Python or JavaScript, or Typescript app with Ollama in a few lines of code. Both libraries include all the features of the Ollama REST API, are familiar in design, and compatible with new and previous…",
+      "source": "Blog",
+      "topics": [
+        "推理工程"
+      ]
+    },
+    {
+      "title": "Building LLM-Powered Web Apps with Client-Side Technology",
+      "date": "2023-10-13",
+      "url": "https://ollama.com/blog/building-llm-powered-web-apps",
+      "summary": "Recreate one of the most popular LangChain use-cases with open source, locally running software - a chain that performs Retrieval-Augmented Generation, or RAG for short, and allows you to “chat with your documents”",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Ollama is now available as an official Docker image",
+      "date": "2023-10-05",
+      "url": "https://ollama.com/blog/ollama-is-now-available-as-an-official-docker-image",
+      "summary": "Ollama can now run with Docker Desktop on the Mac, and run inside Docker containers with GPU acceleration on Linux.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Leveraging LLMs in your Obsidian Notes",
+      "date": "2023-09-21",
+      "url": "https://ollama.com/blog/llms-in-obsidian",
+      "summary": "This post walks through how you could incorporate a local LLM using Ollama in Obsidian, or potentially any note taking tool.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How to prompt Code Llama",
+      "date": "2023-09-09",
+      "url": "https://ollama.com/blog/how-to-prompt-code-llama",
+      "summary": "This guide walks through the different ways to structure prompts for Code Llama and its different variations and features including instructions, code completion and fill-in-the-middle (FIM).",
+      "source": "Blog",
+      "topics": [
+        "推理工程"
+      ]
+    },
+    {
+      "title": "Run Code Llama locally",
+      "date": "2023-08-24",
+      "url": "https://ollama.com/blog/run-code-llama-locally",
+      "summary": "Meta's Code Llama is now available on Ollama to try.",
+      "source": "Blog",
+      "topics": [
+        "推理工程"
+      ]
+    },
+    {
+      "title": "Run Llama 2 uncensored locally",
+      "date": "2023-08-01",
+      "url": "https://ollama.com/blog/run-llama2-uncensored-locally",
+      "summary": "This post will give some example comparisons running Llama 2 uncensored model versus its censored model.",
+      "source": "Blog",
+      "topics": [
+        "模型发布"
+      ]
+    }
+  ]
+}

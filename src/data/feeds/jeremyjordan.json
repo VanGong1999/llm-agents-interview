@@ -1,0 +1,354 @@
+{
+  "id": "jeremyjordan",
+  "fetchedAt": "2026-12-10",
+  "posts": [
+    {
+      "title": "Training extremely large neural networks across thousands of GPUs.",
+      "date": "2025-02-27",
+      "url": "https://www.jeremyjordan.me/distributed-training/",
+      "summary": "In this blog post, we'll discuss techniques such as data and model parallelism which allow us to distribute the model training process across a large cluster of machines.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Understanding the Transformer architecture for neural networks",
+      "date": "2023-05-06",
+      "url": "https://www.jeremyjordan.me/transformer-architecture/",
+      "summary": "The attention mechanism allows us to merge a variable-length sequence of vectors into a fixed-size context vector. What if we could use this mechanism to entirely replace recurrence for sequential modeling? This blog post covers the Transformer architecture which explores such an approach.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Managing your machine learning infrastructure as code with Terraform",
+      "date": "2022-07-27",
+      "url": "https://www.jeremyjordan.me/terraform/",
+      "summary": "Let's say you want to deploy a recommender system at your company. A typical architecture might include a set of inference servers to run your embedding and ranking models, an approximate nearest neighbor index to select a set of candidate items that match your query, a database to retrieve features",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "A simple solution for monitoring ML systems.",
+      "date": "2021-01-03",
+      "url": "https://www.jeremyjordan.me/ml-monitoring/",
+      "summary": "This blog post aims to provide a simple, open-source solution for monitoring ML systems. We'll discuss industry-standard monitoring tools and practices for software systems and how they can be adapted to monitor ML systems.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Effective testing for machine learning systems.",
+      "date": "2020-08-19",
+      "url": "https://www.jeremyjordan.me/testing-ml/",
+      "summary": "In this blog post, we'll cover what testing looks like for traditional software development, why testing machine learning systems can be different, and discuss some strategies for writing effective tests for machine learning systems. We'll also clarify the distinction between the closely related",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Building machine learning products: a problem well-defined is a problem half-solved.",
+      "date": "2019-09-22",
+      "url": "https://www.jeremyjordan.me/ml-requirements/",
+      "summary": "Previously, I wrote about organizing machine learning projects where I presented the framework that I use for building and deploying models. However, that framework operates on the implicit assumption that you already know generally what your model should do.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Introduction to recurrent neural networks.",
+      "date": "2019-06-09",
+      "url": "https://www.jeremyjordan.me/introduction-to-recurrent-neural-networks/",
+      "summary": "In this post, I'll discuss a third type of neural networks, recurrent neural networks, for learning from sequential data. For some classes of data, the order in which we receive observations is important. As an example, consider the two following sentences:",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Organizing machine learning projects: project management guidelines.",
+      "date": "2018-09-02",
+      "url": "https://www.jeremyjordan.me/ml-projects-guide/",
+      "summary": "The goal of this document is to provide a common framework for approaching machine learning projects that can be referenced by practitioners. If you build ML models, this post is for you.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "An overview of object detection: one-stage methods.",
+      "date": "2018-07-11",
+      "url": "https://www.jeremyjordan.me/object-detection-one-stage/",
+      "summary": "In this post, I'll discuss an overview of deep learning techniques for object detection using convolutional neural networks. Object detection is useful for understanding what's in an image, describing both what is in an image and where those objects are found.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Evaluating image segmentation models.",
+      "date": "2018-05-30",
+      "url": "https://www.jeremyjordan.me/evaluating-image-segmentation-models/",
+      "summary": "When evaluating a standard machine learning model, we usually classify our predictions into four categories: true positives, false positives, true negatives, and false negatives. However, for the dense prediction task of image segmentation, it's not immediately clear what counts as a \"true positive\" and, more…",
+      "source": "Blog",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "An overview of semantic image segmentation.",
+      "date": "2018-05-22",
+      "url": "https://www.jeremyjordan.me/semantic-segmentation/",
+      "summary": "In this post, I'll discuss how to use convolutional neural networks for the task of semantic image segmentation. Image segmentation is a computer vision task in which we label specific regions of an image according to what's being shown.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Common architectures in convolutional neural networks.",
+      "date": "2018-04-20",
+      "url": "https://www.jeremyjordan.me/convnet-architectures/",
+      "summary": "In this post, I'll discuss commonly used architectures for convolutional networks. As you'll see, almost all CNN architectures follow the same general design principles of successively applying convolutional layers to the input, periodically downsampling the spatial dimensions while increasing the number of feature…",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introduction to autoencoders.",
+      "date": "2018-03-19",
+      "url": "https://www.jeremyjordan.me/autoencoders/",
+      "summary": "Autoencoders are an unsupervised learning technique in which we leverage neural networks for the task of representation learning. Specifically, we'll design a neural network architecture such that we impose a bottleneck in the network which forces a compressed knowledge representation of the original input. If the…",
+      "source": "Blog",
+      "topics": [
+        "可解释性",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Setting the learning rate of your neural network.",
+      "date": "2018-03-02",
+      "url": "https://www.jeremyjordan.me/nn-learning-rate/",
+      "summary": "In previous posts, I've discussed how we can train neural networks using backpropagation with gradient descent. One of the key hyperparameters to set in order to train a neural network is the learning rate for gradient descent.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Learning from imbalanced data.",
+      "date": "2018-02-16",
+      "url": "https://www.jeremyjordan.me/imbalanced-data/",
+      "summary": "In this blog post, I'll discuss a number of considerations and techniques for dealing with imbalanced data when training a machine learning model. The blog post will rely heavily on a sklearn contributor package called imbalanced-learn to implement the discussed techniques.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Normalizing your data (specifically, input and batch normalization).",
+      "date": "2018-01-27",
+      "url": "https://www.jeremyjordan.me/batch-normalization/",
+      "summary": "In this post, I'll discuss considerations for normalizing your data - with a specific focus on neural networks. In order to understand the concepts discussed, it's important to have an understanding of gradient descent.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Hyperparameter tuning for machine learning models.",
+      "date": "2017-11-02",
+      "url": "https://www.jeremyjordan.me/hyperparameter-tuning/",
+      "summary": "When creating a machine learning model, you'll be presented with design choices as to how to define your model architecture. Often times, we don't immediately know what the optimal model architecture should be for a given model, and thus we'd like to be able to explore a",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Generalizing value functions for large state spaces.",
+      "date": "2017-10-03",
+      "url": "https://www.jeremyjordan.me/rl-generalizing-value-functions/",
+      "summary": "Up until now, we've discussed the concept of a value function primarily as a lookup table. As our agent visits specific state-action pairs and continues to explore an environment, we update the value of that state-action pair independent of any other state-action pairs. When we'd",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Implementations of Monte Carlo and Temporal Difference learning.",
+      "date": "2017-10-02",
+      "url": "https://www.jeremyjordan.me/rl-learning-implementations/",
+      "summary": "In the previous post [https://www.jeremyjordan.me/rl-learning-methods/], I discussed two different learning methods for reinforcement learning, Monte Carlo learning and temporal difference learning. I then provided a unifying view by considering $n$-step TD learning and establishing hybrid learning method, $TD\\left(…",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Learning in a stochastic environment.",
+      "date": "2017-09-26",
+      "url": "https://www.jeremyjordan.me/rl-learning-methods/",
+      "summary": "Previously, I discussed how we can use the Markov Decision Process [https://www.jeremyjordan.me/markov-decision-process] for planning in stochastic environments. For the process of planning, we already have an understanding of our environment via access to information given by the transfer function and reward function.…",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Overview of reinforcement learning.",
+      "date": "2017-08-09",
+      "url": "https://www.jeremyjordan.me/overview-of-reinforcement-learning/",
+      "summary": "Reinforcement learning is a method of learning where we teach the computer to perform some task by providing it with feedback as it performs actions. This is different from supervised learning in that we don't explicitly provide correct and incorrect examples of how the task should be completed, we",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Convolutional neural networks.",
+      "date": "2017-07-26",
+      "url": "https://www.jeremyjordan.me/convolutional-neural-networks/",
+      "summary": "In my introductory post [https://www.jeremyjordan.me/neural-networks-representation/] on neural networks, I introduced the concept of a neural network that looked something like this. As it turns out, there are many different neural network architectures [http://www.asimovinstitute.org/neural-network-zoo/], each with…",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Deep neural networks: preventing overfitting.",
+      "date": "2017-07-25",
+      "url": "https://www.jeremyjordan.me/deep-neural-networks-preventing-overfitting/",
+      "summary": "In previous posts, I've introduced the concept of neural networks [https://www.jeremyjordan.me/neural-networks-representation/] and discussed how we can train neural networks [https://www.jeremyjordan.me/neural-networks-training/]. For these posts, we examined neural networks that looked like this. However, many of the…",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Evaluating a machine learning model.",
+      "date": "2017-07-21",
+      "url": "https://www.jeremyjordan.me/evaluating-a-machine-learning-model/",
+      "summary": "So you've built a machine learning model and trained it on some data... now what? In this post, I'll discuss how to evaluate your model, and practical advice for improving the model based on what we learn evaluating it. I'll answer questions like: * How well is my",
+      "source": "Blog",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "Neural networks: training with backpropagation.",
+      "date": "2017-07-18",
+      "url": "https://www.jeremyjordan.me/neural-networks-training/",
+      "summary": "In my first post on neural networks, I discussed a model representation for neural networks and how we can feed in inputs and calculate an output. We calculated this output, layer by layer, by combining the inputs from the previous layer with weights for each neuron-neuron connection. I mentioned",
+      "source": "Blog",
+      "topics": [
+        "可解释性",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Gradient descent.",
+      "date": "2017-07-14",
+      "url": "https://www.jeremyjordan.me/gradient-descent/",
+      "summary": "Gradient descent is an optimization technique commonly used in training machine learning algorithms. Often when we're building a machine learning model, we'll develop a cost function which is capable of measuring how well our model is doing. This function will penalize any error our model makes (by assigning",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Feature selection for a machine learning model.",
+      "date": "2017-07-04",
+      "url": "https://www.jeremyjordan.me/feature-selection/",
+      "summary": "Feature selection can be an important part of the machine learning process as it has the ability to greatly improve the performance of our models. While it might seem intuitive to provide your model with all of the information you have with the thinking that the more data you provide",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Neural networks: activation functions.",
+      "date": "2017-07-04",
+      "url": "https://www.jeremyjordan.me/neural-networks-activation-functions/",
+      "summary": "Activation functions are used to determine the firing of neurons in a neural network. Given a linear combination of inputs and weights from the previous layer, the activation function controls how we'll pass that information on to the next layer. An ideal activation function is both nonlinear and differentiable.",
+      "source": "Blog",
+      "topics": [
+        "可解释性",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Neural networks: representation.",
+      "date": "2017-06-29",
+      "url": "https://www.jeremyjordan.me/intro-to-neural-networks/",
+      "summary": "This post aims to discuss what a neural network is and how we represent it in a machine learning model. Subsequent posts will cover more advanced topics such as training and optimizing a model, but I've found it's helpful to first have a solid understanding of what it",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "K-nearest neighbors.",
+      "date": "2017-06-18",
+      "url": "https://www.jeremyjordan.me/k-nearest-neighbors/",
+      "summary": "Many machine learning techniques involve building a model that is capable of representing the data and then finding the optimal parameters for the model to minimize error. K-nearest neighbors, however, is an example of instance-based learning where we instead simply store the training data and use it to",
+      "source": "Blog",
+      "topics": [
+        "预训练与数据"
+      ]
+    },
+    {
+      "title": "Decision trees.",
+      "date": "2017-06-07",
+      "url": "https://www.jeremyjordan.me/decision-trees/",
+      "summary": "Decision trees are one of the oldest and most widely-used machine learning models, due to the fact that they work well with noisy or missing data, can easily be ensembled to form more robust predictors, and are incredibly fast at runtime. Moreover, you can directly visual your model's",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Preparing data for a machine learning model.",
+      "date": "2017-05-30",
+      "url": "https://www.jeremyjordan.me/preparing-data-for-a-machine-learning-model/",
+      "summary": "Before you're ready to feed a dataset into your machine learning model of choice, it's important to do some preprocessing so the data behaves nicely for our model. In an ideal world, you'll have a perfectly clean dataset with no errors or missing values present. In the",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Machine learning overview.",
+      "date": "2017-05-29",
+      "url": "https://www.jeremyjordan.me/machine-learning-overview/",
+      "summary": "Preface: this post is for the complete novice in the field of machine learning in an attempt to orient readers for my other posts on machine learning. This is a high-level view of machine learning. What the heck is machine learning? The whole concept of machine learning is figuring",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Linear regression.",
+      "date": "2017-05-14",
+      "url": "https://www.jeremyjordan.me/linear-regression/",
+      "summary": "Linear regression is used to predict an outcome given some input value(s). While machine learning classifiers use features to predict a discrete label for a given instance or example, machine learning regressors have the ability use features to predict a continuous outcome for a given instance or example. For",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    }
+  ]
+}

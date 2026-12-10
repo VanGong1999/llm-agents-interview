@@ -1,0 +1,237 @@
+---
+import { feedCompanies, feedGroups } from '../lib/feeds';
+import { FEATURED_MINIMUM, FEATURED_TOPICS, PAGE_SIZE, rankFeatured } from '../lib/feed-posts.mjs';
+import { url } from '../lib/urls';
+
+const { posts, publisher = 'all', featured = false } = Astro.props;
+const allPublishers = publisher === 'all';
+const available = (values) => [...new Set(values)];
+const topics = available(posts.flatMap(p => p.topics));
+const sources = available(posts.map(p => p.source)).sort();
+const years = available(posts.map(p => p.date.slice(0, 4))).sort().reverse();
+const featuredPosts = featured ? posts.filter(p => p.score >= FEATURED_MINIMUM) : [];
+const initial = featured ? rankFeatured(featuredPosts) : posts;
+const topicButtons = FEATURED_TOPICS.filter(topic => topics.includes(topic));
+const publishers = new Set(posts.map(p => p.publisher));
+---
+<div class="post-browser" data-post-browser data-archive={url(`feeds/archive/${publisher}.json`)} data-default={featured ? 'featured' : 'all'} data-publisher={allPublishers ? url('feeds/') : ''}>
+  {featured && (
+    <div class="feed-mode">
+      <div class="feed-tabs" role="group" aria-label="文章范围">
+        <button type="button" data-mode="featured" aria-pressed="true">技术精选 <small>{featuredPosts.length.toLocaleString('zh-CN')}</small></button>
+        <button type="button" data-mode="all" aria-pressed="false">全部文章 <small>{posts.length.toLocaleString('zh-CN')}</small></button>
+      </div>
+      <details class="feed-criteria">
+        <summary>精选标准</summary>
+        <p>按标题和摘要识别架构实现、实验指标、复现实践和训练推理方法，再兼顾来源多样性。评分随收录信息更新。</p>
+      </details>
+    </div>
+  )}
+  <form class="post-tools" data-post-tools role="search">
+    <label class="inline-search">
+      <span aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="搜索标题、摘要或来源" aria-label="搜索文章" />
+    </label>
+    <select name="topic" aria-label="文章专题">
+      <option value="">全部专题</option>
+      {[...topicButtons, ...topics.filter(topic => !topicButtons.includes(topic)).sort()].map(t => <option value={t}>{t}</option>)}
+    </select>
+    {allPublishers && (
+      <>
+        <select name="group" aria-label="来源类型">
+          <option value="">全部类型</option>
+          {Object.entries(feedGroups).map(([id, name]) => <option value={id}>{name}</option>)}
+        </select>
+        <select name="publisher" aria-label="文章来源">
+          <option value="">全部来源</option>
+          {feedCompanies.filter(c => publishers.has(c.id)).sort((a, b) => a.name.localeCompare(b.name)).map(c => <option value={c.id}>{c.name}</option>)}
+        </select>
+      </>
+    )}
+    {!allPublishers && sources.length > 1 && (
+      <select name="source" aria-label="来源栏目">
+        <option value="">全部栏目</option>
+        {sources.map(s => <option value={s}>{s}</option>)}
+      </select>
+    )}
+    <select name="year" aria-label="发布年份">
+      <option value="">全部年份</option>
+      {years.map(y => <option value={y}>{y}</option>)}
+    </select>
+    <button type="button" data-post-reset hidden>重置筛选</button>
+  </form>
+  {allPublishers && (
+    <div class="post-filters" role="group" aria-label="常用专题">
+      {topicButtons.map(topic => <button type="button" data-topic={topic} aria-pressed="false">{topic}</button>)}
+    </div>
+  )}
+  <p class="post-count" data-post-count aria-live="polite">显示 {Math.min(initial.length, PAGE_SIZE)} / {initial.length.toLocaleString('zh-CN')} 篇</p>
+  <ol class="post-timeline" data-post-results>
+    {initial.slice(0, PAGE_SIZE).map(p => (
+      <li>
+        <time datetime={p.date}>{p.date}</time>
+        <div>
+          <a class="post-title" href={p.url} target="_blank" rel="noreferrer">{p.title}</a>
+          {p.summary && <p>{p.summary}</p>}
+          <div class="post-meta">
+            {allPublishers ? <a class="post-source" href={url(`feeds/${p.publisher}/`)}>{p.publisherName}</a> : <span class="post-source">{p.source}</span>}
+            {p.topics.map(t => <span>{t}</span>)}
+            {featured && p.reasons.map(reason => <span class="post-evidence">{reason}</span>)}
+          </div>
+        </div>
+      </li>
+    ))}
+  </ol>
+  <p class="post-empty" data-post-empty hidden></p>
+  <button class="post-more" type="button" data-post-more hidden={initial.length <= PAGE_SIZE}>加载更多文章</button>
+</div>
+<script>
+  import { compareByDate, FEATURED_MINIMUM, PAGE_SIZE, rankFeatured } from '../lib/feed-posts.mjs';
+
+  for (const root of document.querySelectorAll<HTMLElement>('[data-post-browser]')) {
+    const tools = root.querySelector<HTMLFormElement>('[data-post-tools]')!;
+    const fields = [...tools.querySelectorAll<HTMLInputElement | HTMLSelectElement>('[name]')];
+    const topic = tools.querySelector<HTMLSelectElement>('[name=topic]')!;
+    const count = root.querySelector<HTMLElement>('[data-post-count]')!;
+    const results = root.querySelector<HTMLOListElement>('[data-post-results]')!;
+    const empty = root.querySelector<HTMLElement>('[data-post-empty]')!;
+    const more = root.querySelector<HTMLButtonElement>('[data-post-more]')!;
+    const reset = tools.querySelector<HTMLButtonElement>('[data-post-reset]')!;
+    const modes = [...root.querySelectorAll<HTMLButtonElement>('[data-mode]')];
+    const shortcuts = [...root.querySelectorAll<HTMLButtonElement>('[data-topic]')];
+    const defaultMode = root.dataset.default!;
+    const publisherBase = root.dataset.publisher;
+    const params = new URLSearchParams(location.search);
+    let mode = modes.some(button => button.dataset.mode === params.get('mode')) ? params.get('mode')! : defaultMode;
+    let limit = PAGE_SIZE;
+    let requestId = 0;
+    let debounce: ReturnType<typeof setTimeout>;
+    type Post = { title: string; url: string; date: string; summary: string; topics: string[]; reasons: string[]; source: string; publisher: string; publisherName: string; group: string; score: number };
+    let archive: Promise<Post[]> | undefined;
+
+    for (const field of fields) {
+      const value = params.get(field.name) || '';
+      if (field instanceof HTMLInputElement || [...field.options].some(option => option.value === value)) field.value = value;
+    }
+
+    function renderPost(post: Post) {
+      const item = document.createElement('li');
+      const time = document.createElement('time');
+      time.dateTime = time.textContent = post.date;
+      const body = document.createElement('div');
+      const link = document.createElement('a');
+      link.className = 'post-title';
+      link.href = post.url;
+      link.target = '_blank';
+      link.rel = 'noreferrer';
+      link.textContent = post.title;
+      body.append(link);
+      if (post.summary) {
+        const description = document.createElement('p');
+        description.textContent = post.summary;
+        body.append(description);
+      }
+      const meta = document.createElement('div');
+      meta.className = 'post-meta';
+      const source = publisherBase ? document.createElement('a') : document.createElement('span');
+      source.className = 'post-source';
+      source.textContent = publisherBase ? post.publisherName : post.source;
+      if (source instanceof HTMLAnchorElement) source.href = `${publisherBase}${post.publisher}/`;
+      meta.append(source);
+      for (const label of post.topics) {
+        const chip = document.createElement('span');
+        chip.textContent = label;
+        meta.append(chip);
+      }
+      for (const reason of mode === 'featured' ? post.reasons : []) {
+        const chip = document.createElement('span');
+        chip.className = 'post-evidence';
+        chip.textContent = reason;
+        meta.append(chip);
+      }
+      body.append(meta);
+      item.append(time, body);
+      return item;
+    }
+
+    async function apply(clearLimit = true) {
+      if (clearLimit) limit = PAGE_SIZE;
+      const current = ++requestId;
+      const filters = Object.fromEntries(fields.map(field => [field.name, field.value.trim()]));
+      const terms = (filters.q || '').toLowerCase().split(/\s+/).filter(Boolean);
+      for (const name of Object.keys(filters)) {
+        if (filters[name]) params.set(name, filters[name]);
+        else params.delete(name);
+      }
+      if (mode === defaultMode) params.delete('mode');
+      else params.set('mode', mode);
+      const search = params.toString();
+      history.replaceState(history.state, '', `${location.pathname}${search ? '?' + search : ''}${location.hash}`);
+      for (const button of modes) button.setAttribute('aria-pressed', String(button.dataset.mode === mode));
+      for (const button of shortcuts) button.setAttribute('aria-pressed', String(button.dataset.topic === filters.topic));
+      reset.hidden = !Object.values(filters).some(Boolean) && mode === defaultMode;
+      count.textContent = '正在读取文章…';
+      empty.hidden = true;
+      results.setAttribute('aria-busy', 'true');
+      more.disabled = true;
+      try {
+        archive ??= fetch(root.dataset.archive!).then(response => {
+          if (!response.ok) throw new Error('Article archive unavailable');
+          return response.json() as Promise<Post[]>;
+        }).catch(error => {
+          archive = undefined;
+          throw error;
+        });
+        const posts = await archive;
+        if (current !== requestId) return;
+        const matched = posts.filter(post =>
+          (mode !== 'featured' || post.score >= FEATURED_MINIMUM) &&
+          (!filters.topic || post.topics.includes(filters.topic)) &&
+          (!filters.group || post.group === filters.group) &&
+          (!filters.publisher || post.publisher === filters.publisher) &&
+          (!filters.source || post.source === filters.source) &&
+          (!filters.year || post.date.startsWith(filters.year)) &&
+          (!terms.length || terms.every(term => `${post.title} ${post.summary} ${post.publisherName} ${post.source} ${post.topics.join(' ')}`.toLowerCase().includes(term)))
+        );
+        const ordered = mode === 'featured' ? rankFeatured(matched) : matched.sort(compareByDate);
+        const page = ordered.slice(0, limit);
+        results.replaceChildren(...page.map(renderPost));
+        count.textContent = `显示 ${page.length.toLocaleString('zh-CN')} / ${matched.length.toLocaleString('zh-CN')} 篇`;
+        empty.textContent = '没有匹配的文章。请调整关键词或筛选条件。';
+        empty.hidden = matched.length > 0;
+        more.textContent = '加载更多文章';
+        more.hidden = matched.length <= limit;
+      } catch {
+        if (current !== requestId) return;
+        count.textContent = '完整文章档案暂不可用';
+        more.textContent = '重试加载';
+        more.hidden = false;
+      } finally {
+        if (current === requestId) {
+          more.disabled = false;
+          results.removeAttribute('aria-busy');
+        }
+      }
+    }
+
+    function applyNow() {
+      clearTimeout(debounce);
+      void apply();
+    }
+
+    tools.addEventListener('submit', event => { event.preventDefault(); applyNow(); });
+    tools.addEventListener('change', applyNow);
+    tools.querySelector('input')!.addEventListener('input', () => {
+      clearTimeout(debounce);
+      debounce = setTimeout(applyNow, 160);
+    });
+    reset.addEventListener('click', () => { tools.reset(); mode = defaultMode; applyNow(); });
+    for (const button of modes) button.addEventListener('click', () => { mode = button.dataset.mode!; applyNow(); });
+    for (const button of shortcuts) button.addEventListener('click', () => {
+      topic.value = topic.value === button.dataset.topic ? '' : button.dataset.topic!;
+      applyNow();
+    });
+    more.addEventListener('click', () => { limit += PAGE_SIZE; void apply(false); });
+    if (mode !== defaultMode || fields.some(field => field.value)) void apply();
+  }
+</script>

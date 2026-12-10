@@ -1,0 +1,564 @@
+{
+  "excluded": [
+    {
+      "title": "Future of this Blog - matthewmcateer.me",
+      "date": "2023-03-08",
+      "url": "https://matthewmcateer.me/blog/future-of-this-blog/",
+      "summary": "and what do Ancient Roman shipwrecks have to do with it?",
+      "source": "Blog"
+    },
+    {
+      "title": "StableDiffusion at 30 (days) - matthewmcateer.me",
+      "date": "2022-09-22",
+      "url": "https://matthewmcateer.me/blog/stablediffusion-at-30-days/",
+      "summary": "A short list of tools and capabilites that have been created in only the first month of StableDiffusion's public existence.",
+      "source": "Blog"
+    },
+    {
+      "title": "Is LaMDA Sentient/Sapient/Conscious? - matthewmcateer.me",
+      "date": "2022-06-14",
+      "url": "https://matthewmcateer.me/blog/is-lamda-sentient-sapient-conscious/",
+      "summary": "It all depends on your definition(s) of sentience, sapience, and consciousness",
+      "source": "Blog"
+    },
+    {
+      "title": "Black Swan events and the new Cold War - matthewmcateer.me",
+      "date": "2022-03-24",
+      "url": "https://matthewmcateer.me/blog/new-cold-war-thoughts/",
+      "summary": "Deterrence ladders, contingency plans, RAND corporation documents, and making sense of the threat of nuclear annihilation.",
+      "source": "Blog"
+    },
+    {
+      "title": "Until Next Time - matthewmcateer.me",
+      "date": "2021-09-20",
+      "url": "https://matthewmcateer.me/blog/until-next-time/",
+      "summary": "A brief (on a cosmic scale) hiatus, to focus on writing a new book.",
+      "source": "Blog"
+    },
+    {
+      "title": "Dog Age Estimation - matthewmcateer.me",
+      "date": "2021-09-18",
+      "url": "https://matthewmcateer.me/blog/dog-age-estimation/",
+      "summary": "Estimating ages of dogs from images.",
+      "source": "Blog"
+    },
+    {
+      "title": "Apple's NeuralHash CSAM Problems go beyond Privacy Violation - matthewmcateer.me",
+      "date": "2021-08-18",
+      "url": "https://matthewmcateer.me/blog/apple-neuralhash-csam-problems/",
+      "summary": "If you thought ransomware was bad, you ain't seen nothing yet",
+      "source": "Blog"
+    },
+    {
+      "title": "Hyperbolic Recommender Systems - matthewmcateer.me",
+      "date": "2021-07-11",
+      "url": "https://matthewmcateer.me/blog/hyperbolic-recommender-systems/",
+      "summary": "How exotic geometries can have more practical use-cases than you might think",
+      "source": "Blog"
+    },
+    {
+      "title": "Ultra-High-throughput screening workflow - matthewmcateer.me",
+      "date": "2021-06-07",
+      "url": "https://matthewmcateer.me/blog/uhts-workflow/",
+      "summary": "A sorely-needed example of how concepts in drug discovery screening are put together at scale",
+      "source": "Blog"
+    },
+    {
+      "title": "Proxy Segmentation for Cells - matthewmcateer.me",
+      "date": "2021-04-25",
+      "url": "https://matthewmcateer.me/blog/proxy-segmentation-for-cells/",
+      "summary": "For when your segmentation labels are almost unhelpfully vague",
+      "source": "Blog"
+    },
+    {
+      "title": "What guides the value of an NFT? - matthewmcateer.me",
+      "date": "2021-03-27",
+      "url": "https://matthewmcateer.me/blog/what-guides-the-value-of-an-nft/",
+      "summary": "Why NFTs can be so expensive, and what motivations could make someone spend so much on them.",
+      "source": "Blog"
+    },
+    {
+      "title": "What are NFTs, and how do you make them? - matthewmcateer.me",
+      "date": "2021-03-21",
+      "url": "https://matthewmcateer.me/blog/what-are-nfts-and-how-do-you-make-them/",
+      "summary": "How NFTs work, and what you're actually buying when you bid on or purchase one.",
+      "source": "Blog"
+    },
+    {
+      "title": "Fractals in FaunaDB - matthewmcateer.me",
+      "date": "2021-02-17",
+      "url": "https://matthewmcateer.me/blog/fractals-in-faunadb/",
+      "summary": "Refurbishing an old query language exercise",
+      "source": "Blog"
+    },
+    {
+      "title": "2020 in Review - matthewmcateer.me",
+      "date": "2020-12-27",
+      "url": "https://matthewmcateer.me/blog/reviewing-2020/",
+      "summary": "Holy F***!!",
+      "source": "Blog"
+    },
+    {
+      "title": "Reacting to Alphafold 2.0 - matthewmcateer.me",
+      "date": "2020-12-01",
+      "url": "https://matthewmcateer.me/blog/reacting-to-alphafold-2/",
+      "summary": "Has protein folding actually been solved?",
+      "source": "Blog"
+    },
+    {
+      "title": "Site Upgrade - matthewmcateer.me",
+      "date": "2020-11-30",
+      "url": "https://matthewmcateer.me/blog/site-upgrade/",
+      "summary": "Quick tour of the new features",
+      "source": "Blog"
+    },
+    {
+      "title": "How to Train your Energy Model - matthewmcateer.me",
+      "date": "2020-11-21",
+      "url": "https://matthewmcateer.me/blog/how-to-train-your-energy-model/",
+      "summary": "Reconstructing an OpenAI paper from scratch",
+      "source": "Blog"
+    },
+    {
+      "title": "Excess COVID-19 Deaths - matthewmcateer.me",
+      "date": "2020-09-17",
+      "url": "https://matthewmcateer.me/blog/excess-covid-deaths/",
+      "summary": "Have 200K+ Americans really died from COVID?",
+      "source": "Blog"
+    },
+    {
+      "title": "Clothing Automata - matthewmcateer.me",
+      "date": "2020-08-28",
+      "url": "https://matthewmcateer.me/blog/clothing-automata/",
+      "summary": "Reproducing the 'Self-Classifying MNIST', except cutting the network size by 2/3",
+      "source": "Blog"
+    },
+    {
+      "title": "Research Software Engineering Habits (that need to be unlearned) - matthewmcateer.me",
+      "date": "2020-07-17",
+      "url": "https://matthewmcateer.me/blog/research-swe-habits/",
+      "summary": "A few issues with research software engineering, from someone who saw a lot of it up close",
+      "source": "Blog"
+    },
+    {
+      "title": "Game Theory and TF.js - matthewmcateer.me",
+      "date": "2020-07-08",
+      "url": "https://matthewmcateer.me/blog/game-theory-and-tfjs/",
+      "summary": "Two tutorials in One",
+      "source": "Blog"
+    },
+    {
+      "title": "Bayes and COVID - matthewmcateer.me",
+      "date": "2020-05-25",
+      "url": "https://matthewmcateer.me/blog/bayes-and-covid/",
+      "summary": "What to do when your housemates have varying levels of caution",
+      "source": "Blog"
+    },
+    {
+      "title": "Privacy-protecting DBs - matthewmcateer.me",
+      "date": "2020-04-20",
+      "url": "https://matthewmcateer.me/blog/echo-state-networks/",
+      "summary": "The future of privacy for databases",
+      "source": "Blog"
+    },
+    {
+      "title": "Evacuating NYC via Canonball Run - matthewmcateer.me",
+      "date": "2020-03-31",
+      "url": "https://matthewmcateer.me/blog/evacuating-nyc-via-canonball-run/",
+      "summary": "or how I managed to use a global pandemic as an excuse to cross the canonball run off my bucket list",
+      "source": "Blog"
+    },
+    {
+      "title": "COVID Conflict Resolution - matthewmcateer.me",
+      "date": "2020-03-25",
+      "url": "https://matthewmcateer.me/blog/covid-conflict-resolution/",
+      "summary": "What to do when your housemates have varying levels of caution",
+      "source": "Blog"
+    },
+    {
+      "title": "Original Position Fallacy - matthewmcateer.me",
+      "date": "2020-03-19",
+      "url": "https://matthewmcateer.me/blog/original-position-fallacy/",
+      "summary": "The opposite of the golden rule, and why it's relevant now",
+      "source": "Blog"
+    },
+    {
+      "title": "Why you should care about COVID-19, even if you're a healthy young person - matthewmcateer.me",
+      "date": "2020-03-12",
+      "url": "https://matthewmcateer.me/blog/why-you-should-care-about-covid/",
+      "summary": "Dying from BASE Jumping is statistically less likely than dying from COVID-19 as a young person",
+      "source": "Blog"
+    },
+    {
+      "title": "Serially-escalating Algorithm Challenges - matthewmcateer.me",
+      "date": "2020-02-23",
+      "url": "https://matthewmcateer.me/blog/serially-escalating-algorithm-challenges/",
+      "summary": "Encountering NP-Complete problems in coding interviews",
+      "source": "Blog"
+    },
+    {
+      "title": "Finding Signal in the Noise that is Genomics - matthewmcateer.me",
+      "date": "2020-01-26",
+      "url": "https://matthewmcateer.me/blog/signal-noise-genomics/",
+      "summary": "Some important concepts when dealing with extremely noisy genomic data",
+      "source": "Blog"
+    },
+    {
+      "title": "Lessons from the Twenty-Tens - matthewmcateer.me",
+      "date": "2019-12-31",
+      "url": "https://matthewmcateer.me/blog/lessons-from-the-twenty-tens/",
+      "summary": "Reflections on the important things learned over the past decade",
+      "source": "Blog"
+    },
+    {
+      "title": "Converse Bucket List - matthewmcateer.me",
+      "date": "2019-12-28",
+      "url": "https://matthewmcateer.me/blog/converse-bucket-list/",
+      "summary": "Things to do and see before THEY die",
+      "source": "Blog"
+    },
+    {
+      "title": "Analyzing Plasma Proteomes with Reservoir Computing - matthewmcateer.me",
+      "date": "2019-12-22",
+      "url": "https://matthewmcateer.me/blog/plasma-proteomes-reservoir/",
+      "summary": "Things to do and see before THEY die",
+      "source": "Blog"
+    },
+    {
+      "title": "NeurIPS 2019 Reflections - matthewmcateer.me",
+      "date": "2019-12-15",
+      "url": "https://matthewmcateer.me/blog/neurips-2019-reflections/",
+      "summary": "Highlights, Lowlights, and the Unexpected",
+      "source": "Blog"
+    },
+    {
+      "title": "Building a better Patent Classifier - matthewmcateer.me",
+      "date": "2019-12-05",
+      "url": "https://matthewmcateer.me/blog/building-a-better-patent-classifier/",
+      "summary": "Building a classifier to tell you whether your LIDAR patent will be approved",
+      "source": "Blog"
+    },
+    {
+      "title": "Battle of the dimensionality counter-curses - matthewmcateer.me",
+      "date": "2019-12-04",
+      "url": "https://matthewmcateer.me/blog/dimensionality-counter-curses/",
+      "summary": "Evaluating performance of common and uncommon dimensionality reduction tools",
+      "source": "Blog"
+    },
+    {
+      "title": "MuZero for solved games - matthewmcateer.me",
+      "date": "2019-11-29",
+      "url": "https://matthewmcateer.me/blog/muzero-for-solved-games/",
+      "summary": "How to use MuZero for your own Overkill purposes",
+      "source": "Blog"
+    },
+    {
+      "title": "Gaussian KDE from Scratch - matthewmcateer.me",
+      "date": "2019-11-19",
+      "url": "https://matthewmcateer.me/blog/gaussian-kde-from-scratch/",
+      "summary": "Understanding KDE inside and out",
+      "source": "Blog"
+    },
+    {
+      "title": "Under-Investigated Fields List (Version 1.0) - matthewmcateer.me",
+      "date": "2019-09-26",
+      "url": "https://matthewmcateer.me/blog/under-investigated-fields/",
+      "summary": "Nominations for fields that are not being researched as much as they should be",
+      "source": "Blog"
+    },
+    {
+      "title": "Zero-Knowledge Proofs Simplified - matthewmcateer.me",
+      "date": "2019-08-18",
+      "url": "https://matthewmcateer.me/blog/zk-proofs-simplified/",
+      "summary": "Demonstrating how these go beyond 'take my word for it' with a simple python example",
+      "source": "Blog"
+    },
+    {
+      "title": "My Experience with Forever Labs - matthewmcateer.me",
+      "date": "2019-07-20",
+      "url": "https://matthewmcateer.me/blog/my-experience-with-forever-labs/",
+      "summary": "Banking my stem cells by removing bone marrow",
+      "source": "Blog"
+    },
+    {
+      "title": "ICML 2019 Reflections - matthewmcateer.me",
+      "date": "2019-06-16",
+      "url": "https://matthewmcateer.me/blog/icml-2019-reflections/",
+      "summary": "Common themes in the research, and my first time here",
+      "source": "Blog"
+    },
+    {
+      "title": "Turning my Coworker's Chihuahua into a Bear - matthewmcateer.me",
+      "date": "2019-06-07",
+      "url": "https://matthewmcateer.me/blog/turning-my-coworkers-chihuahua-into-a-bear/",
+      "summary": "Demo of Few-Shot Unsupervised Image-to-Image Translation",
+      "source": "Blog"
+    },
+    {
+      "title": "Fractals in BigQuery - matthewmcateer.me",
+      "date": "2019-04-09",
+      "url": "https://matthewmcateer.me/blog/fractals-in-bigquery/",
+      "summary": "Doing recursive queries without the option of using the RECURSIVE clause",
+      "source": "Blog"
+    },
+    {
+      "title": "Teaching an LSTM how XOR works - matthewmcateer.me",
+      "date": "2019-04-07",
+      "url": "https://matthewmcateer.me/blog/teaching-an-lstm-how-xor-works/",
+      "summary": "Another response to a low-level request for research",
+      "source": "Blog"
+    },
+    {
+      "title": "Training a Snake in OpenAI Gym - matthewmcateer.me",
+      "date": "2019-04-05",
+      "url": "https://matthewmcateer.me/blog/training-a-snake-in-openai-gym/",
+      "summary": "A response to a low-level request for research",
+      "source": "Blog"
+    },
+    {
+      "title": "New Website - matthewmcateer.me",
+      "date": "2019-03-25",
+      "url": "https://matthewmcateer.me/blog/new-website/",
+      "summary": "And what I'm looking to do with this one.",
+      "source": "Blog"
+    },
+    {
+      "title": "How to approach algorithm problems - matthewmcateer.me",
+      "date": "2019-02-23",
+      "url": "https://matthewmcateer.me/blog/how-to-approach-algorithm-problems/",
+      "summary": "An example that's probably closer to what you're experiencing in coding interviews",
+      "source": "Blog"
+    },
+    {
+      "title": "Using TPUs in Google Colab (properly) - matthewmcateer.me",
+      "date": "2019-02-07",
+      "url": "https://matthewmcateer.me/blog/using-tpus-in-google-colab/",
+      "summary": "A simple way to use TPUs with minimal hardware optimization",
+      "source": "Blog"
+    },
+    {
+      "title": "Probabilistic Programming and Aging - matthewmcateer.me",
+      "date": "2019-01-13",
+      "url": "https://matthewmcateer.me/blog/probabilistic-programming-and-aging/",
+      "summary": "Important actuarial concepts and what you can do with them",
+      "source": "Blog"
+    },
+    {
+      "title": "Exploring latent spaces with TFP - matthewmcateer.me",
+      "date": "2018-12-20",
+      "url": "https://matthewmcateer.me/blog/exploring-latent-spaces-with-tfp/",
+      "summary": "Reconstructing a famous example with TFP",
+      "source": "Blog"
+    },
+    {
+      "title": "An introduction to probabilistic programming, now available in TensorFlow Probability - matthewmcateer.me",
+      "date": "2018-12-10",
+      "url": "https://matthewmcateer.me/blog/an-introduction-to-probabilistic-programming-now-available-in-tensorflow-probability/",
+      "summary": "Announcement for the work I did with the TFP Team at Google",
+      "source": "Blog"
+    },
+    {
+      "title": "When Not to use Blockhain - matthewmcateer.me",
+      "date": "2018-11-29",
+      "url": "https://matthewmcateer.me/blog/when-not-to-use-blockchain/",
+      "summary": "Where blockchain should be avoided (and where it actually works)",
+      "source": "Blog"
+    },
+    {
+      "title": "Influence Functions from scratch - matthewmcateer.me",
+      "date": "2018-10-27",
+      "url": "https://matthewmcateer.me/blog/basics-of-influence-functions/",
+      "summary": "Finding which data instances stand out the most",
+      "source": "Blog"
+    },
+    {
+      "title": "Blockchain Data Science - matthewmcateer.me",
+      "date": "2018-06-17",
+      "url": "https://matthewmcateer.me/blog/blockchain-data-science/",
+      "summary": "Practicalities beyond the buzzwords",
+      "source": "Blog"
+    },
+    {
+      "title": "Customizing QR Codes - matthewmcateer.me",
+      "date": "2018-04-28",
+      "url": "https://matthewmcateer.me/blog/customizing-qr-codes/",
+      "summary": "Making images part of QR Codes",
+      "source": "Blog"
+    },
+    {
+      "title": "Cognitive Toolkit Must-Haves - matthewmcateer.me",
+      "date": "2018-04-21",
+      "url": "https://matthewmcateer.me/blog/cognitive-toolkit-must-haves/",
+      "summary": "Hueristics and mental models (that you'll thank me for later)",
+      "source": "Blog"
+    },
+    {
+      "title": "Building a Stellar Registry - matthewmcateer.me",
+      "date": "2018-02-23",
+      "url": "https://matthewmcateer.me/blog/building-a-stellar-registry/",
+      "summary": "Making a robust star-naming service",
+      "source": "Blog"
+    },
+    {
+      "title": "Literature parsing for mutation classification - matthewmcateer.me",
+      "date": "2017-12-21",
+      "url": "https://matthewmcateer.me/blog/literature-parsing-for-mutation-classification/",
+      "summary": "Automating the work of Grad Students",
+      "source": "Blog"
+    },
+    {
+      "title": "Lessons Learned from Algorithmic Trading - matthewmcateer.me",
+      "date": "2017-10-15",
+      "url": "https://matthewmcateer.me/blog/lessons-learned-from-algo-trading/",
+      "summary": "What all overconfident programmers should know before attempting algorithmic trading.",
+      "source": "Blog"
+    },
+    {
+      "title": "The breakdown of social media's sociology model - matthewmcateer.me",
+      "date": "2017-09-15",
+      "url": "https://matthewmcateer.me/blog/the-breakdown-of-social-medias-sociology-model/",
+      "summary": "A summary of some people's greivances, and a new project I'm working on",
+      "source": "Blog"
+    },
+    {
+      "title": "100 Lessons Learned from Shutting down my Anti-Aging company - matthewmcateer.me",
+      "date": "2017-06-30",
+      "url": "https://matthewmcateer.me/blog/lessons-learned-from-shutting-down-my-anti-aging-company/",
+      "summary": "Making the most of the intangible assets",
+      "source": "Blog"
+    },
+    {
+      "title": "Four Stage Model for getting what you want - matthewmcateer.me",
+      "date": "2017-06-24",
+      "url": "https://matthewmcateer.me/blog/four-stage-model-for-getting-what-you-want/",
+      "summary": "(Yet another ) framework for personal development",
+      "source": "Blog"
+    },
+    {
+      "title": "Face-Generating GAN - matthewmcateer.me",
+      "date": "2016-11-26",
+      "url": "https://matthewmcateer.me/blog/face-generating-gan/",
+      "summary": "Using a good face-classifier to teach generators how to make nonexistent people.",
+      "source": "Blog"
+    },
+    {
+      "title": "Review of the Hive Global Leader's Program - matthewmcateer.me",
+      "date": "2016-05-03",
+      "url": "https://matthewmcateer.me/blog/review-of-the-hive-global-leaders-program/",
+      "summary": "An interesting group organized by the former iConnect Founder & CEO",
+      "source": "Blog"
+    },
+    {
+      "title": "Making sense of LLVM - matthewmcateer.me",
+      "date": "2015-05-29",
+      "url": "https://matthewmcateer.me/blog/making-sense-of-llvm/",
+      "summary": "Understanding how new programming languages are put together in the modern day",
+      "source": "Blog"
+    },
+    {
+      "title": "Bearcoin Protocol Implementation - matthewmcateer.me",
+      "date": "2015-04-25",
+      "url": "https://matthewmcateer.me/blog/bearcoin-a-protocol-implementation/",
+      "summary": "The cryptocurrency that's upfront about how bearish you should be",
+      "source": "Blog"
+    },
+    {
+      "title": "Directed evolution for aging - matthewmcateer.me",
+      "date": "2015-04-19",
+      "url": "https://matthewmcateer.me/blog/directed-evolution-for-aging/",
+      "summary": "What Project AgeTuneUp is all about",
+      "source": "Blog"
+    },
+    {
+      "title": "Aging Interventions - matthewmcateer.me",
+      "date": "2014-10-28",
+      "url": "https://matthewmcateer.me/blog/aging-interventions/",
+      "summary": "Curated list of longevity interventions (partial consequence of my undergraduate thesis research)",
+      "source": "Blog"
+    },
+    {
+      "title": "Defining Aging - matthewmcateer.me",
+      "date": "2014-01-07",
+      "url": "https://matthewmcateer.me/blog/defining-aging/",
+      "summary": "Competing definitions, Gompertz Law, and the 2nd law of thermodynamics",
+      "source": "Blog"
+    },
+    {
+      "title": "Important Rules for studying Biology - matthewmcateer.me",
+      "date": "2013-07-23",
+      "url": "https://matthewmcateer.me/blog/new-cpf1-crispr/",
+      "summary": "Lessons that any good biologist must learn (and that many unfortunately do not)",
+      "source": "Blog"
+    },
+    {
+      "title": "Color out of Space - matthewmcateer.me",
+      "date": "2013-04-14",
+      "url": "https://matthewmcateer.me/blog/color-out-of-space/",
+      "summary": "Call for help in replicating a truly unique qualia",
+      "source": "Blog"
+    },
+    {
+      "title": "Bitcoin Simplified - matthewmcateer.me",
+      "date": "2013-03-14",
+      "url": "https://matthewmcateer.me/blog/bitcoin-simplified/",
+      "summary": "As simple of an explanation as I have found useful for talking about Bitcoin",
+      "source": "Blog"
+    },
+    {
+      "title": "Learning to Appreciate Brainf**k - matthewmcateer.me",
+      "date": "2013-02-05",
+      "url": "https://matthewmcateer.me/blog/learning-to-appreciate-brainf/",
+      "summary": "Recognizing the brilliance of this joke programming language",
+      "source": "Blog"
+    },
+    {
+      "title": "Mooser's Train - matthewmcateer.me",
+      "date": "2012-12-23",
+      "url": "https://matthewmcateer.me/blog/moosers-train/",
+      "summary": "An Unconventional Origami Piece",
+      "source": "Blog"
+    },
+    {
+      "title": "Nitpicking the movie 'Contagion' - matthewmcateer.me",
+      "date": "2012-08-09",
+      "url": "https://matthewmcateer.me/blog/nitpicking-contagion/",
+      "summary": "Finally, a (mostly) realistic pandemic disaster movie",
+      "source": "Blog"
+    },
+    {
+      "title": "Getting started with Biohacking - matthewmcateer.me",
+      "date": "2012-02-17",
+      "url": "https://matthewmcateer.me/blog/getting-started-with-biohacking/",
+      "summary": "A quick guide on how to learn the biology necessary for biohacking.",
+      "source": "Blog"
+    },
+    {
+      "title": "Chaos and Aging - matthewmcateer.me",
+      "date": "2012-02-06",
+      "url": "https://matthewmcateer.me/blog/chaos-and-aging/",
+      "summary": "A super simple overview of quantifying instability, and what it has to do with aging",
+      "source": "Blog"
+    },
+    {
+      "title": "Mutation Wish List - matthewmcateer.me",
+      "date": "2011-08-13",
+      "url": "https://matthewmcateer.me/blog/mutation-wish-list/",
+      "summary": "A running wish-list of human genotypes",
+      "source": "Blog"
+    },
+    {
+      "title": "Why Aging - matthewmcateer.me",
+      "date": "2011-06-28",
+      "url": "https://matthewmcateer.me/blog/why-aging/",
+      "summary": "Motivations for studying aging out of all possible concentrations",
+      "source": "Blog"
+    }
+  ],
+  "ignored": [],
+  "aliases": {
+    "https://matthewmcateer.me/blog/game-theory-and-tfjs": "https://matthewmcateer.me/blog/game-theory-and-tfjs/"
+  },
+  "archives": [
+    "https://matthewmcateer.me/sitemap.xml"
+  ]
+}

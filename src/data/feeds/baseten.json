@@ -1,0 +1,2959 @@
+{
+  "id": "baseten",
+  "fetchedAt": "2026-12-10",
+  "posts": [
+    {
+      "title": "Run Kimi K3.1 Pro with inline safety monitoring",
+      "date": "2026-12-07",
+      "url": "https://www.baseten.co/blog/run-kimi-k31-pro-with-inline-safety-monitoring/",
+      "summary": "We're bringing Goodfire's safety monitoring to Kimi K3.1 Pro, flagging unintended behaviors from model activations with minimal compute overhead.",
+      "source": "Blog",
+      "topics": [
+        "对齐与安全",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Least-privilege access for inference workloads",
+      "date": "2026-11-25",
+      "url": "https://www.baseten.co/blog/least-privilege-access-for-inference-workloads/",
+      "summary": "Give each deployment only the cloud access and network connections it needs, with short-lived credentials, sealed volumes, and egress restrictions.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Deploy private Hugging Face models without sharing your access token",
+      "date": "2026-11-24",
+      "url": "https://www.baseten.co/blog/deploy-private-hugging-face-models-without-sharing-your-access-token/",
+      "summary": "Baseten partnered with Hugging Face to ship read-only Trusted Publishers, and is the first inference provider to pull private weights with short-lived tokens.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "The platform for inference, training, and execution",
+      "date": "2026-11-24",
+      "url": "https://www.baseten.co/blog/open-weight-models-beat-the-closed-frontier-on-legal-tasks-with-harvey/",
+      "summary": "Results from training Muse Spark Open, Nemotron 3.5 Super VL, Beam 1.0, and Inkling 2 Small on agentic legal work",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "模型发布",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Post-train your own medical ASR model to outperform the frontier",
+      "date": "2026-11-23",
+      "url": "https://www.baseten.co/blog/post-train-your-own-medical-asr-model-to-outperform-the-frontier/",
+      "summary": "How Besimple adapted Nemotron 3.5 Transcribe and Qwen3-ASR to medical terminology using Baseten Training.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "How we secure 100+ clusters across 20+ clouds",
+      "date": "2026-11-20",
+      "url": "https://www.baseten.co/blog/how-we-secure-100-clusters-across-20-clouds/",
+      "summary": "We design clusters to be secure by default and apply controls that hold every cluster we run on to that design.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Improved controls for the new era of cyberattacks",
+      "date": "2026-11-20",
+      "url": "https://www.baseten.co/blog/improved-controls-for-the-new-era-of-cyberattacks/",
+      "summary": "Cyber threats are increasing in volume, speed, and sophistication. This is our approach to staying ahead of them, alongside the controls we offer our customers.",
+      "source": "Blog",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Meet bison-1 and groundhog-1, frontier American decision models",
+      "date": "2026-11-20",
+      "url": "https://www.baseten.co/blog/meet-bison-1-and-groundhog-1/",
+      "summary": "Meet bison-1 and groundhog-1: open decision models on an American backbone (Gemma 4). bison-1 is the #1-ranked decision model on Artificial Analysis.",
+      "source": "Blog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Deferred tool loading: Make your agent 62.5% cheaper without changing your model or harness",
+      "date": "2026-11-19",
+      "url": "https://www.baseten.co/blog/deferred-tool-loading-without-changing-model-harness/",
+      "summary": "We brought deferred tool loading to open models, making coding agents up to 62% cheaper and 26% faster with the exact same model and harness.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Baseten is now available on Microsoft Foundry",
+      "date": "2026-11-17",
+      "url": "https://www.baseten.co/blog/baseten-is-now-available-on-microsoft-foundry/",
+      "summary": "Enterprises on Azure can now run frontier open models powered by Baseten in Microsoft Foundry.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Introducing the Baseten Voice Agent Stack: own and optimize voice agents end-to-end",
+      "date": "2026-11-16",
+      "url": "https://www.baseten.co/blog/introducing-the-baseten-voice-agent-stack/",
+      "summary": "The Baseten Voice Agent Stack is customizable, low-latency infrastructure for building and running production voice agents at scale.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "How to make flash models even faster: optimizing DeepSeek V4.1 Flash 1017",
+      "date": "2026-11-10",
+      "url": "https://www.baseten.co/blog/how-to-make-flash-models-even-faster-optimizing-deepseek-v41-flash-1017-fast/",
+      "summary": "We applied techniques like kernel fusion, Programmatic Dependent Launch (PDL), host loop minimization to optimize a cost-effective and high quality open model.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "The platform for inference, training, and execution",
+      "date": "2026-11-10",
+      "url": "https://www.baseten.co/blog/how-baseten-and-genspark-trained-a-research-model-to-outperform-opus/",
+      "summary": "Genspark worked with Baseten Applied Research to post-train Qwen3.5-397B into a specialized deep research model that outperforms the closed frontier.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "推理工程",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "The platform for inference, training, and execution",
+      "date": "2026-11-06",
+      "url": "https://www.baseten.co/blog/introducing-serverless-loops/",
+      "summary": "Loops is now generally available. Post-train on frontier open models and deploy directly to Baseten Dedicated Inference.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Building the Agent Cloud: Introducing Baseten Sandboxes",
+      "date": "2026-11-05",
+      "url": "https://www.baseten.co/blog/building-the-agent-cloud-introducing-baseten-sandboxes/",
+      "summary": "Baseten Sandboxes let agents run long tasks securely and statefully, with instant pause and resume. They’re the first piece of our cloud for agents.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Introducing Baseten Grid",
+      "date": "2026-11-04",
+      "url": "https://www.baseten.co/blog/introducing-baseten-grid/",
+      "summary": "Put the right model to work on every task and cut AI coding spend, with intelligent routing, unified access, and enterprise control.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Introducing Baseten Router: a Pareto-optimal model router for coding tasks",
+      "date": "2026-11-04",
+      "url": "https://www.baseten.co/blog/introducing-baseten-router/",
+      "summary": "Baseten Router picks the right model per coding task, within 0.8 pts of Opus 5.5’s pass rate at 72% lower cost. Now in public preview on Baseten Grid.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "The building blocks of the open frontier",
+      "date": "2026-11-03",
+      "url": "https://www.baseten.co/blog/the-building-blocks-of-the-open-frontier/",
+      "summary": "This week we’re expanding our inference platform with three launches alongside our fresh new website.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Autoscaling schedules: reduce cold-start delays for predictable traffic",
+      "date": "2026-11-02",
+      "url": "https://www.baseten.co/blog/autoscaling-schedules-reduce-cold-start-delays-for-predictable-traffic/",
+      "summary": "Use autoscaling schedules to start replicas before your traffic arrives, so requests don’t wait on cold starts.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Baseten and Postman: Building reliable, cost-efficient agents for the enterprise",
+      "date": "2026-11-02",
+      "url": "https://www.baseten.co/blog/baseten-postman-building-agents-for-enterprise/",
+      "summary": "Baseten is Postman’s recommended inference partner for enterprise agents.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "BDN Sealed Volumes: publish once, mount anywhere",
+      "date": "2026-11-02",
+      "url": "https://www.baseten.co/blog/bdn-sealed-volumes-publish-once-mount-anywhere/",
+      "summary": "BDN Sealed Volumes do for model data what container images do for code: publish once, get a digest, mount it anywhere. Mounts take seconds.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Introducing Baseten’s newest engineering leaders",
+      "date": "2026-11-02",
+      "url": "https://www.baseten.co/blog/introducing-basetens-newest-engineering-leaders/",
+      "summary": "We’re excited to welcome Bryan Vann, Ilina Mitra, Jaikumar Ganesh, and Rahmi Marasli to Baseten!",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "The fastest delta weight syncs in the world",
+      "date": "2026-11-02",
+      "url": "https://www.baseten.co/blog/the-fastest-delta-weight-syncs-in-the-world/",
+      "summary": "770GB of weights previously took 36 seconds to sync on average; now they take 15, with a sub-second request pause, 7.5x faster than previous SOTA.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "The fastest, lowest-cost batch transcription with Qwen3-ASR",
+      "date": "2026-11-02",
+      "url": "https://www.baseten.co/blog/fastest-lowest-cost-qwen3-asr-batch-transcription/",
+      "summary": "Transcribe an hour of audio with Qwen3-ASR for 1/10th of a cent, with 7x higher throughput, 6.9x lower latency, and no meaningful effect on quality.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "The platform for inference, training, and execution",
+      "date": "2026-11-02",
+      "url": "https://www.baseten.co/blog/decisions-for-a-penny-introducing-joey-1/",
+      "summary": "A week ago we shipped mammoth-1 (27B) and elephant-1 (9B), the #1-ranked decision model of their sizes. Today we’re adding joey-1, our fastest, cheapest model.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Best open-source models for post-training",
+      "date": "2026-11-01",
+      "url": "https://www.baseten.co/blog/best-open-source-models-for-post-training/",
+      "summary": "Compare top open-source models for post-training. Learn what drives cost and which model fits use case.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "New MCP and skill for coding agents to use Baseten",
+      "date": "2026-11-01",
+      "url": "https://www.baseten.co/blog/new-mcp-and-skill-for-coding-agents-to-use-baseten/",
+      "summary": "The Baseten MCP server and skill cut agent task time and cost by 7.5% on average, and by roughly 50% for backend-heavy tasks.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "The platform for inference, training, and execution",
+      "date": "2026-10-23",
+      "url": "https://www.baseten.co/blog/introducing-the-baseten-environment-network/",
+      "summary": "Access a network of highly vetted partners to build custom RL environments to accelerate your post-training efforts.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "The platform for inference, training, and execution",
+      "date": "2026-10-21",
+      "url": "https://www.baseten.co/blog/the-best-decision-models-in-the-world-mammoth-1-and-elephant-1/",
+      "summary": "mammoth-1 and elephant-1 are decision models trained by our internal research team, Base Labs. They are open-source and free to try for a week.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Beam: Efficient reasoning for coding and agentic workloads",
+      "date": "2026-10-16",
+      "url": "https://www.baseten.co/blog/reflection-beam-launch/",
+      "summary": "Beam is now available on Baseten. Reflection’s 501B open-weight MoE model is built for efficient reasoning in coding and agentic workflows, with 1M context.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "上下文与记忆",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Announcing NVIDIA Nemotron 3.5 Super VL on Baseten",
+      "date": "2026-10-15",
+      "url": "https://www.baseten.co/blog/nvidia-nemotron-35-super-vl-launch/",
+      "summary": "Nemotron 3.5 Super VL is now on Baseten. It is an open 120B-A12B MoE model built for agent workflows across text, images, and video.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Muse Spark Open, an open-weight model for coding agents",
+      "date": "2026-10-15",
+      "url": "https://www.baseten.co/blog/muse-spark-open-launch/",
+      "summary": "Muse Spark Open is now available on Baseten. This 816B open-weight omnimodal model is optimized for coding agent workflows, with a 1M token context.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Deploy Runway’s video models on Baseten",
+      "date": "2026-10-14",
+      "url": "https://www.baseten.co/blog/deploy-runway-video-models-dedicated-inference/",
+      "summary": "You can now deploy Runway’s Gen-4.5 and Aleph 2.0 on secure, single-tenant environments on Baseten.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Delivering real-time text-to-speech with Gradium",
+      "date": "2026-10-13",
+      "url": "https://www.baseten.co/blog/delivering-fast-real-time-text-to-speech-with-gradium/",
+      "summary": "Achieve natural-sounding conversational experiences using Gradium TTS on Baseten.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Project Beacon: Bringing safety signals to open models at scale",
+      "date": "2026-10-09",
+      "url": "https://www.baseten.co/blog/safe-open-models-baseten-goodfire/",
+      "summary": "Baseten partners with Goodfire AI to bring safety controls to open model inference.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "对齐与安全",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "What makes a high-quality NVFP4 quantization?",
+      "date": "2026-10-09",
+      "url": "https://www.baseten.co/blog/what-makes-a-high-quality-nvfp4-quantization/",
+      "summary": "NVFP4 makes models smaller and faster, but quantizing some layers can hurt quality. An intuitive look at how to choose which layers can run at 4 bits.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Agentic inference optimization: 50-90% faster engines",
+      "date": "2026-10-02",
+      "url": "https://www.baseten.co/blog/agentic-inference-optimization-faster-than-sota/",
+      "summary": "Claude Code with Fable 5 built a Qwen 3.6 inference engine that beat vLLM by up to 90% on decode speed and 2.3x on TTFT, using MetaInfer skills on one B200.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Securing the open frontier with NVIDIA OpenShell and Blaxel sandboxes",
+      "date": "2026-09-28",
+      "url": "https://www.baseten.co/blog/announcing-carbon/",
+      "summary": "Baseten is a launch partner for the NVIDIA Open Agent Safety Platform and supports OpenShell in the latest generation of Blaxel Sandboxes.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Fine-tune on your LangSmith traces with Baseten Loops",
+      "date": "2026-09-24",
+      "url": "https://www.baseten.co/blog/fine-tune-on-your-langsmith-traces-with-baseten-loops/",
+      "summary": "LangSmith Fine-Tuning is in public beta today, and its open-source CLI, smithtune, trains on Baseten Loops.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Introducing Inkling-Small: small and mighty multimodal AI",
+      "date": "2026-09-23",
+      "url": "https://www.baseten.co/blog/introducing-inkling-small/",
+      "summary": "Thinking Machines’ new Inkling-Small is now available on Baseten.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "NVIDIA Nemotron 3 Diarization: real-time speaker labels at a cent per audio hour",
+      "date": "2026-09-23",
+      "url": "https://www.baseten.co/blog/nvidia-nemotron-3-diarization/",
+      "summary": "NVIDIA Nemotron 3 Diarization answers who spoke when, 300ms–1s behind live, alongside any ASR.",
+      "source": "Blog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Introducing Baseten Hosted Tools",
+      "date": "2026-09-16",
+      "url": "https://www.baseten.co/blog/introducing-baseten-hosted-tools/",
+      "summary": "Hosted tool execution on the inference backend augments model capabilities and lowers latency.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "DeepSeek-V4.1-Flash: more efficient prefill for coding agents",
+      "date": "2026-09-11",
+      "url": "https://www.baseten.co/blog/deepseek-v41-flash-more-efficient-prefill-for-coding-agents/",
+      "summary": "Discover DeepSeek-V4.1-Flash, a 552B multimodal MoE model featuring a Causal Encoder-Decoder architecture and efficient KV caching.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Blaxel is joining Baseten to build the future of agentic infrastructure",
+      "date": "2026-09-10",
+      "url": "https://www.baseten.co/blog/blaxel-is-joining-baseten-to-build-the-future-of-agentic-cloud/",
+      "summary": "Baseten has acquired Blaxel.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "How Baseten makes pyannote’s diarization models 9.6x faster",
+      "date": "2026-09-09",
+      "url": "https://www.baseten.co/blog/how-baseten-makes-pyannotes-diarization-models-96x-faster/",
+      "summary": "Using quality-aware quantization, index-based clustering, and scheduling optimizations",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Baseten leads Coval’s voice AI benchmark",
+      "date": "2026-09-08",
+      "url": "https://www.baseten.co/blog/baseten-leads-covals-voice-ai-benchmark/",
+      "summary": "Baseten defines the quality-latency Pareto frontier for STT in Coval's benchmarks.",
+      "source": "Blog",
+      "topics": [
+        "评测",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "The platform for inference, training, and execution",
+      "date": "2026-09-08",
+      "url": "https://www.baseten.co/blog/optimizing-delta-weight-syncs-for-managed-rollouts/",
+      "summary": "How Baseten runs managed RL rollouts for frontier open-weights models across independent rollout clusters in under 40 seconds.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The efficient frontier of LLM inference",
+      "date": "2026-09-02",
+      "url": "https://www.baseten.co/blog/the-efficient-frontier-of-llm-inference/",
+      "summary": "Inference techniques either move a deployment along the latency–throughput frontier or push the entire frontier out, creating more efficiency to allocate.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Agentic kernels in production",
+      "date": "2026-08-29",
+      "url": "https://www.baseten.co/blog/agentic-kernels-in-production/",
+      "summary": "Baseten's agentic kernel optimization framework cuts latency by 42.3% on Qwen-Image and by 15.2% on FLUX.2.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "GLM 5.3: Scaling with post-training, intuitively explained",
+      "date": "2026-08-28",
+      "url": "https://www.baseten.co/blog/glm-53/",
+      "summary": "GLM 5.3's gains came entirely from post-training. An intuitive look at the environment design, RL algorithms, and infrastructure behind the leap.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "How to run any open model inside DeepSeek Harness",
+      "date": "2026-08-25",
+      "url": "https://www.baseten.co/blog/how-to-run-any-open-model-inside-deepseek-harness/",
+      "summary": "Learn how to power DeepSeek Harness with Baseten Model APIs and run open models like Kimi K3, GLM 5.2, and DeepSeek V4 Pro in under 5 minutes.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How leading platforms ensure observability for LLM inference",
+      "date": "2026-08-24",
+      "url": "https://www.baseten.co/blog/how-leading-platforms-ensure-observability-for-llm-inference/",
+      "summary": "Learn how metrics, logs, and traces work together to catch slow responses, errors, and failed deployments before users do.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Inference engineering for DeepSeek V4 Pro 0813",
+      "date": "2026-08-14",
+      "url": "https://www.baseten.co/blog/inference-engineering-for-deepseek-v4-pro-0813/",
+      "summary": "DeepSeek V4 Pro 0813 is a 1.7T-parameter open frontier model under the MIT license and is available for inference today on Baseten model APIs.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Baseten delivers open-source inference for You.com",
+      "date": "2026-08-13",
+      "url": "https://www.baseten.co/blog/baseten-delivers-open-source-inference-for-youcom/",
+      "summary": "Baseten is proud to power the inference behind You.com's search and answer stack.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Introducing NVIDIA Nemotron 3.5 Lightning",
+      "date": "2026-08-11",
+      "url": "https://www.baseten.co/blog/introducing-nemotron-35-lightning/",
+      "summary": "NVIDIA’s Nemotron 3.5 Lightning, now on Baseten, delivers high-throughput, efficient reasoning for faster and more accurate agentic workflows.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Introducing NVIDIA Nemotron 3.5 ASR Streaming",
+      "date": "2026-08-04",
+      "url": "https://www.baseten.co/blog/introducing-nvidia-nemotron-35-asr-streaming/",
+      "summary": "Deploy NVIDIA Nemotron 3.5 ASR for low-latency, production-ready speech recognition with 6x higher throughput and multilingual support.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Laguna S 2.1 goes Greek: a repository-scale game transformation",
+      "date": "2026-08-03",
+      "url": "https://www.baseten.co/blog/laguna-s-21-goes-greek/",
+      "summary": "We put Poolside’s new Laguna S 2.1 model to the test, tasking it with a repository-scale transformation of the open-source game Hypersomnia.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Fine-tuning Qwen3-TTS for high-quality voice cloning",
+      "date": "2026-07-31",
+      "url": "https://www.baseten.co/blog/fine-tuning-qwen3-tts-for-high-quality-voice-cloning/",
+      "summary": "A guide to fine-tuning Qwen3-TTS for high-quality voice cloning, comparing ICL, speaker-embedding-only, and fine-tuning approaches with a full training recipe.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "预训练与数据",
+        "模型发布",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "22,580: GPT-2 to Kimi K3, explained",
+      "date": "2026-07-30",
+      "url": "https://www.baseten.co/blog/22580-gpt-2-to-kimi-k3-explained/",
+      "summary": "Twenty-two thousand five hundred and eighty. That’s how many GPT-2 (2019) models fit inside KimiK3 (2026).",
+      "source": "Blog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "How to run Kimi K3 in any harness: routing with Baseten Switch",
+      "date": "2026-07-30",
+      "url": "https://www.baseten.co/blog/how-to-run-kimi-k3-in-any-harness-routing-with-baseten-switch/",
+      "summary": "The easiest way to run a mix of open and closed models in your harness.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Announcing Baseten for Model Labs",
+      "date": "2026-07-29",
+      "url": "https://www.baseten.co/blog/announcing-baseten-for-model-labs/",
+      "summary": "We're excited to launch a new platform designed specifically for model labs.",
+      "source": "Blog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "How to build a day-0 API for Kimi K3",
+      "date": "2026-07-27",
+      "url": "https://www.baseten.co/blog/how-to-build-a-day-zero-api-for-kimi-k3/",
+      "summary": "Baseten has day-0 support for Kimi K3 on our Model APIs. Kimi K3 is a new 2.8T-parameter open frontier model.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Making Kimi K3 tokenization 18x faster for million-token agentic workloads",
+      "date": "2026-07-27",
+      "url": "https://www.baseten.co/blog/making-kimi-k3-tokenization-18x-faster-for-million-token-agentic-workloads/",
+      "summary": "We built the Baseten Tokenizer (Basetenkenizer) to optimize tokenization for long input sequences, starting with Kimi K3.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How we built the new fastest API for GLM-5.2",
+      "date": "2026-07-26",
+      "url": "https://www.baseten.co/blog/how-we-built-the-new-fastest-api-for-glm-52/",
+      "summary": "Baseten’s GLM-5.2 API shows state-of-the-art TTFT and TPS on both third-party benchmarks and real-world usage.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "评测",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "H100 vs. H200 GPUs",
+      "date": "2026-07-23",
+      "url": "https://www.baseten.co/blog/h100-vs-h200-gpus/",
+      "summary": "A practical guide to choosing the right GPU for your model size, traffic, and long-context needs.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "How to choose an AI model: lessons from Notion and Gamma",
+      "date": "2026-07-23",
+      "url": "https://www.baseten.co/blog/how-to-choose-a-model-lessons-from-notion-and-gamma/",
+      "summary": "Takeaways from Notion and Gamma on picking AI models: swap for cost and reliability, match model to task, and lean into open-weight models.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How to optimize LLM inference speed and reduce costs in production",
+      "date": "2026-07-23",
+      "url": "https://www.baseten.co/blog/how-to-optimize-llm-inference-speed-and-reduce-costs-in-production/",
+      "summary": "Cut LLM inference latency and cost with continuous batching, speculative decoding, quantization, and more. Learn which techniques fit your workload.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introducing GLM-5.2 Fast",
+      "date": "2026-07-23",
+      "url": "https://www.baseten.co/blog/introducing-glm-52-fast/",
+      "summary": "Introducing our new tier of Fast Model APIs.",
+      "source": "Blog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "GLM 5.2 with vision",
+      "date": "2026-07-22",
+      "url": "https://www.baseten.co/blog/glm-52-with-vision/",
+      "summary": "Is it possible to post-train vision onto GLM 5.2 without having any impact on its raw text-only capabilities?",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Fast, accurate retrieval with NVIDIA Nemotron 3 Embed",
+      "date": "2026-07-16",
+      "url": "https://www.baseten.co/blog/ai-retrieval-nvidia-nemotron-3-embed/",
+      "summary": "NVIDIA Nemotron 3 Embed models are now available in Baseten.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Real-time video generation inference on Baseten",
+      "date": "2026-07-16",
+      "url": "https://www.baseten.co/blog/real-time-video-generation-inference-on-baseten/",
+      "summary": "We run Wan 2.2 video generation in 2.75 seconds per clip, a 53.6x improvement over the baseline implementation.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Meet Inkling: Thinking Machines Lab's new customizable model",
+      "date": "2026-07-15",
+      "url": "https://www.baseten.co/blog/meet-inkling-thinking-machines-labs-new-model/",
+      "summary": "Thinking Machines Lab's newest model, Inkling, is available day 0 on Baseten.",
+      "source": "Blog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Introducing Step 3.7 Flash: multimodal reasoning at scale",
+      "date": "2026-07-14",
+      "url": "https://www.baseten.co/blog/introducing-step-37-flash-multimodal-reasoning/",
+      "summary": "StepFun's Step 3.7 Flash is now available in the Baseten Model Library in a hardware-efficient configuration.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Building with NVIDIA Nemotron 3 Ultra and LangChain Deep Agents Code on Baseten",
+      "date": "2026-07-08",
+      "url": "https://www.baseten.co/blog/nvidia-nemotron-3-ultra-and-langchain-deep-agents-on-baseten/",
+      "summary": "Build frontier AI agents with NVIDIA Nemotron 3 Ultra and LangChain Deep Agents on Baseten—top open-model agent accuracy at 10× lower cost.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "H100 vs. H200 vs. B200: which GPU should you use?",
+      "date": "2026-07-02",
+      "url": "https://www.baseten.co/blog/h100-vs-h200-vs-b200-which-gpu-should-you-use/",
+      "summary": "H100, H200, and B200 GPUs each make different tradeoffs in memory, compute, and cost. Learn which one fits your model size, traffic, and budget.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "AI training vs. inference: what's the difference?",
+      "date": "2026-06-25",
+      "url": "https://www.baseten.co/blog/ai-training-vs-inference/",
+      "summary": "AI training teaches models to learn from data. Inference is what runs in production. Learn the key differences in hardware, cost, and optimization.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "How to run GLM-5.2 in any harness",
+      "date": "2026-06-25",
+      "url": "https://www.baseten.co/blog/how-to-run-glm-52-in-any-harness/",
+      "summary": "Learn how to use GLM-5.2 at 280+ TPS inside Claude Code, Codex, Deep Agents CLI, or any harness.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Live draft model training for speculative decoding",
+      "date": "2026-06-25",
+      "url": "https://www.baseten.co/blog/live-draft-model-training-for-speculative-decoding/",
+      "summary": "We developed a technique for live draft model training for speculative decoding, leading to a 20% increase in median accept rate, 100%+ on constrained traffic.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "How we built the world’s fastest API for GLM-5.2",
+      "date": "2026-06-23",
+      "url": "https://www.baseten.co/blog/how-we-built-the-worlds-fastest-api-for-glm-52/",
+      "summary": "GLM-5.2 at 280+ tokens per second on NVIDIA Blackwell with KV-aware routing, PD disaggregation, Multi-Token Prediction, NVFP4, and more optimizations",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "NVIDIA BioNeMo Agent Toolkit on Baseten",
+      "date": "2026-06-23",
+      "url": "https://www.baseten.co/blog/nvidia-bionemo-agent-toolkit-on-baseten/",
+      "summary": "Empowering AI agents to accelerate scientific discovery",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "The best open-source large language models (LLMs)",
+      "date": "2026-06-17",
+      "url": "https://www.baseten.co/blog/the-best-open-source-large-language-models-llms/",
+      "summary": "We compare 9 top open-source LLMs in production. Find the best model for agentic coding, long-context reasoning, cost, and speed.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Rolling deployments for zero-downtime model updates",
+      "date": "2026-06-12",
+      "url": "https://www.baseten.co/blog/rolling-deployments-zero-downtime-model-updates/",
+      "summary": "Update models incrementally without downtime or doubling GPU spend. Teams ship 50–60% more often, with pause, resume, and rollback controls mid-rollout.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Mercury 2, the first reasoning diffusion LLM, is now on Baseten",
+      "date": "2026-06-11",
+      "url": "https://www.baseten.co/blog/mercury-2-is-now-available-on-baseten/",
+      "summary": "Inception's Mercury 2 is the fastest reasoning LLM, 5-10x faster than leading speed-optimized models at comparable quality.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introducing NVIDIA Nemotron 3 Ultra: The Nemotron 3.x family is here!",
+      "date": "2026-06-04",
+      "url": "https://www.baseten.co/blog/nvidia-nemotron-3x-model-family/",
+      "summary": "Are you tired of waiting 17 minutes for a code change?",
+      "source": "Blog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "MAI-Thinking-1 is coming to Baseten",
+      "date": "2026-06-02",
+      "url": "https://www.baseten.co/blog/mai-thinking-1/",
+      "summary": "Giving control back to our customers who want to own their intelligence",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "NVIDIA Cosmos 3: Robots finally take over",
+      "date": "2026-06-01",
+      "url": "https://www.baseten.co/blog/nvidia-cosmos-3-robots-finally-take-over/",
+      "summary": "NVIDIA's Cosmos 3 might be the most important AI model of the year. Almost nobody will see its output.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Timestep distillation: 2.5x faster FLUX.2 image generation",
+      "date": "2026-05-29",
+      "url": "https://www.baseten.co/blog/faster-image-generation-timestep-distillation-flux2/",
+      "summary": "Timestep distillation compresses FLUX.2 denoising steps from 20 to 8, achieving 2.5x faster image generation without noticeable quality loss.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Post-training frontier legal agents with Baseten Research",
+      "date": "2026-05-27",
+      "url": "https://www.baseten.co/blog/post-training-frontier-legal-agents-with-baseten-research/",
+      "summary": "Post-training a 27B open-weight model to the frontier on Harvey LAB with Baseten Research",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Powering Inference for the Continual Learning Era",
+      "date": "2026-05-27",
+      "url": "https://www.baseten.co/blog/powering-inference-for-the-continual-learning-era/",
+      "summary": "How Trajectory went from research to production at scale with Baseten.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Sub-second image generation with Flux.2 and Qwen-Image",
+      "date": "2026-05-18",
+      "url": "https://www.baseten.co/blog/sub-second-image-generation-flux2-and-qwen-image/",
+      "summary": "2.3x faster Flux.2 [dev] and 1.6x faster Qwen-Image on NVIDIA Blackwell GPUs using quantization, optimized attention kernels, and runtime improvements.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Cost-efficient, high-performance TTS with Qwen3-TTS",
+      "date": "2026-05-14",
+      "url": "https://www.baseten.co/blog/cost-efficient-high-performance-qwen3-tts/",
+      "summary": "We optimized Qwen3-TTS to $3 per 1M characters. 90% lower-cost than closed-source alternatives, with high fidelity for voice agents and voice cloning.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Baseten Loops SDK",
+      "date": "2026-05-08",
+      "url": "https://www.baseten.co/blog/introducing-the-baseten-loops-sdk/",
+      "summary": "A training SDK that supports long sequence length, async RL, and one-click checkpoint deploys on the Baseten Inference Stack.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "DFlash: 3x faster LLM inference",
+      "date": "2026-05-08",
+      "url": "https://www.baseten.co/blog/dflash-faster-llm-inference/",
+      "summary": "DFlash beats EAGLE's 2x speedup ceiling with parallel token prediction. Baseten's implementation hits 3x speedups on Qwen3-8B, 10-30% faster than vLLM.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Inference Infrastructure for AI Labs",
+      "date": "2026-05-06",
+      "url": "https://www.baseten.co/blog/introducing-baseten-frontier-gateway/",
+      "summary": "Production-grade Inference Infrastructure for AI Labs",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "NVIDIA Nemotron 3 Nano Omni: Build multimodal agents on Baseten",
+      "date": "2026-04-28",
+      "url": "https://www.baseten.co/blog/nvidia-nemotron-3-nano-omni/",
+      "summary": "NVIDIA Nemotron 3 Nano Omni is an open multimodal foundation model that unifies audio, images, and videos into a single context.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布",
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How we built RBAC that scales for the enterprise",
+      "date": "2026-04-23",
+      "url": "https://www.baseten.co/blog/rbac-from-the-ground-up-solving-for-autonomy-vs-control/",
+      "summary": "We built our permission model to scale from 3-person teams to 5,000-person enterprises, with nested teams, restricted environments, and granular API keys.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Harnesses are everything. Here's how to optimize yours.",
+      "date": "2026-04-16",
+      "url": "https://www.baseten.co/blog/harnesses-are-everything-heres-how-to-optimize-yours/",
+      "summary": "Three things you can do right now to make your harness output orthogonal to slop.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "The platform for inference, training, and execution",
+      "date": "2026-04-13",
+      "url": "https://www.baseten.co/blog/how-to-train-custom-eagle-3-heads-for-speculative-decoding/",
+      "summary": "How to train custom EAGLE-3 heads for speculative decoding",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "How the Baseten Delivery Network (BDN) makes cold starts fast",
+      "date": "2026-04-09",
+      "url": "https://www.baseten.co/blog/how-the-baseten-delivery-network-bdn-makes-cold-starts-fast/",
+      "summary": "We built BDN using a tiered caching system that eliminates upstream dependencies at runtime, making cold starts 2-3x faster and more reliable.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Sub-3 millisecond named entity recognition (NER) inference",
+      "date": "2026-04-06",
+      "url": "https://www.baseten.co/blog/sub-3-millisecond-named-entity-recognition-ner-inference/",
+      "summary": "Baseten Embeddings Inference (BEI) now supports NER inference at sub-3 ms client-side and 1 ms server-side, 7x faster than typical solutions.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "The platform for inference, training, and execution",
+      "date": "2026-03-31",
+      "url": "https://www.baseten.co/blog/baseten-training-an-autoresearch-substrate/",
+      "summary": "Why Baseten Training and autoresearch are a match made in heaven",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "The platform for inference, training, and execution",
+      "date": "2026-03-31",
+      "url": "https://www.baseten.co/blog/open-source-llm-training-is-a-mess-here-is-how-it-all-works/",
+      "summary": "There are too many libraries in the open-source LLM training ecosystem, and nobody tells you which ones actually matter, or how they relate.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "I spent 31 hours on the math behind TurboQuant so you don't have to",
+      "date": "2026-03-27",
+      "url": "https://www.baseten.co/blog/i-spent-31-hours-on-the-math-behind-turboquant-so-you-dont-have-to/",
+      "summary": "A deep dive by Baseten's research team breaking down the math behind TurboQuant",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Introducing the Baseten Delivery Network: Fast cold starts for big models",
+      "date": "2026-03-19",
+      "url": "https://www.baseten.co/blog/baseten-delivery-network-fast-cold-starts-big-models/",
+      "summary": "Cut cold starts by 2–3x for models with billions or trillions of parameters, even when burst scaling to 1,000s of replicas.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Secure your harness: how to run NVIDIA's NemoClaw with frontier open source models",
+      "date": "2026-03-19",
+      "url": "https://www.baseten.co/blog/secure-your-harness/",
+      "summary": "Run always-on AI agents in isolated sandboxes with private inference and open source models at 4–8x lower cost",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "NVIDIA Nemotron 3 Super for agentic AI in financial services",
+      "date": "2026-03-11",
+      "url": "https://www.baseten.co/blog/introducing-nemotron-3-super/",
+      "summary": "Day-zero support for NVIDIA Nemotron 3 Super, a 120B hybrid MoE model with 12B active params, 1M token context, and over 50% faster token generation.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布",
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "How we built the fastest GLM 5 API",
+      "date": "2026-03-06",
+      "url": "https://www.baseten.co/blog/how-we-built-the-fastest-glm-5-api/",
+      "summary": "Via MTP speculative decoding, optimized MoE & sparse attention kernels, we hit 186+ tokens/sec on GLM-5 independently benchmarked by Artificial Analysis",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "评测",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "How we built the fastest GLM-5 on Artificial Analysis",
+      "date": "2026-03-04",
+      "url": "https://www.baseten.co/blog/how-we-built-the-fastest-glm-5-on-artificial-analysis/",
+      "summary": "We achieved 200+ tokens per second on GLM-5.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Outperforming frontier models on emergency medicine documentation",
+      "date": "2026-03-03",
+      "url": "https://www.baseten.co/blog/outperforming-frontier-models-on-emergency-medicine-documentation/",
+      "summary": "We trained a specialist model that beats frontier Gemini models on clinical documentation and runs 6–8x faster.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "4-Bit Quantization for Inference Optimization",
+      "date": "2026-02-18",
+      "url": "https://www.baseten.co/blog/four-bits/",
+      "summary": "This writeup on FLUX.2 [dev] inference optimization reveals exactly how we achieved a 1.6x speed improvement with no perceptible quality loss.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Announcing the acquihire of Inferless by Baseten",
+      "date": "2026-02-14",
+      "url": "https://www.baseten.co/blog/announcing-the-acquihire-of-inferless-by-baseten/",
+      "summary": "The Inferless team is joining Baseten to accelerate innovation in inference infrastructure. blah blah",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "MiniMax M2.5: Intelligence too cheap to meter, RL process rewards, real-world productivity",
+      "date": "2026-02-13",
+      "url": "https://www.baseten.co/blog/minimax-m2-5-intelligence-too-cheap-to-meter-rl-process-rewards-real-world-produc/",
+      "summary": "RL behind MiniMax M2.5 and why it excels in knowledge work",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "The Michael Scott Paper Company of AI",
+      "date": "2026-02-13",
+      "url": "https://www.baseten.co/blog/the-michael-scott-paper-company-of-ai/",
+      "summary": "Open-source doesn't need to wait out the frontier labs. It just has to wait out the gap.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "How we built the fastest Kimi K2.5 on Artificial Analysis",
+      "date": "2026-02-11",
+      "url": "https://www.baseten.co/blog/how-we-built-the-fastest-kimi-k2-5-on-artificial-analysis/",
+      "summary": "Using a custom-built EAGLE-3 speculator model along with an in-house INT4 to NVFP4 conversion, we achieved 340+ tokens per second on Kimi K2.5.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "The platform for inference, training, and execution",
+      "date": "2026-02-11",
+      "url": "https://www.baseten.co/blog/distillation-without-the-dark/",
+      "summary": "Replicating black-box on-policy distillation on the Baseten stack",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "AI model performance metrics explained",
+      "date": "2026-02-09",
+      "url": "https://www.baseten.co/blog/ai-model-performance-metrics-explained/",
+      "summary": "Dive into the key model performance metrics for inference and when they matter most.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Fine-tuning models, AI and Hollywood: A conversation with Oxen’s founder Greg",
+      "date": "2026-02-05",
+      "url": "https://www.baseten.co/blog/fine-tuning-models-ai-and-hollywood-a-conversation-with-oxen-s-founder-greg/",
+      "summary": "In this interview with Greg, founder of Oxen AI, we discuss his journey from IBM Watson to building fine-tuning infrastructure.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "How to run LLM performance benchmarks (and why you should)",
+      "date": "2026-02-05",
+      "url": "https://www.baseten.co/blog/how-to-run-llm-performance-benchmarks-and-why-you-should/",
+      "summary": "Learn how to run InferenceMAX benchmarks and build your own tailored to your workload.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "评测",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "OpenClaw + Kimi K2.5 on Baseten = frontier agent performance with OSS",
+      "date": "2026-02-04",
+      "url": "https://www.baseten.co/blog/openclaw-kimi-k2-5-on-baseten-frontier-agent-performance-with-oss/",
+      "summary": "OpenClaw + Kimi K2.5 on Baseten: frontier agent performance with open-source models. Outperforms Opus 4.5 and 8x cheaper. Install in 2min.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "The Baseten Inference Stack at NVIDIA Dynamo Day",
+      "date": "2026-02-03",
+      "url": "https://www.baseten.co/blog/nvidia-dynamo-day-baseten-inference-stack/",
+      "summary": "How NVIDIA Dynamo fits into the Baseten Inference Stack, plus highlights from what we shared at Dynamo Day.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "If we can't design neat latent structures, then maybe we can Bitter Lesson it through self-study",
+      "date": "2026-01-26",
+      "url": "https://www.baseten.co/blog/self-study/",
+      "summary": "They very existence of Claude's Constitution shows that self-study, to a certain extent, just works.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Open-sourcing Baseten’s suffix automaton MTP accelerator",
+      "date": "2026-01-23",
+      "url": "https://www.baseten.co/blog/boosting-mtp-acceptance-rates-in-baseten-speculation-engine/",
+      "summary": "We've open-sourced a library from the Baseten Speculation Engine to boost MTP acceptance rates by up to 40% using Suffix Automaton Decoding.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Wan 2.2 video generation in less than 60 seconds",
+      "date": "2026-01-22",
+      "url": "https://www.baseten.co/blog/wan-2-2-video-generation-in-less-than-60-seconds/",
+      "summary": "Baseten delivers three times faster Wan 2.2 inference on NVIDIA Blackwell GPUs than the default runtime",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "The fastest Whisper — with streaming and diarization",
+      "date": "2026-01-15",
+      "url": "https://www.baseten.co/blog/the-fastest-whisper-transcription-with-streaming-and-diarization/",
+      "summary": "Baseten powers the fastest, most accurate, and cost-efficient Whisper transcription on the market, with streaming and diarization.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Build AI agents in production (without writing code)",
+      "date": "2026-01-14",
+      "url": "https://www.baseten.co/blog/production-ai-for-non-technical-knowledge-workers-langchain-agent-builder-with-gl/",
+      "summary": "Learn how to build AI agents that are fast and performant with natural language",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "A Q&A From Inference To Training: The Inside Story Of Baseten’s Newest Product",
+      "date": "2026-01-07",
+      "url": "https://www.baseten.co/blog/a-q-a-from-inference-to-training-the-inside-story-of-baseten-s-newest-product/",
+      "summary": "Baseten launched a new training infrastructure that lets teams bring their existing code and run it on scalable compute with no heavy abstractions.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Baseten AI Wrapped: 3 trends to help you build better in 2026",
+      "date": "2025-12-22",
+      "url": "https://www.baseten.co/blog/baseten-ai-wrapped-3-trends-to-help-you-build-better-in-2026/",
+      "summary": "Infrastructure learnings that will help you engineer better AI apps",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "NVIDIA Nemotron 3 Nano: Build Agentic AI Applications on Baseten",
+      "date": "2025-12-15",
+      "url": "https://www.baseten.co/blog/nvidia-nemotron-3-nano/",
+      "summary": "Baseten is excited to launch day-zero support for NVIDIA Nemotron 3 Nano. A high-accuracy, high-efficiency open model.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Parsed + Baseten: Building Models That Touch Grass",
+      "date": "2025-12-10",
+      "url": "https://www.baseten.co/blog/parsed-baseten/",
+      "summary": "Today we are excited to share that Parsed is joining Baseten.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "DeepSeek V3.2's path to GPT-5-level performance: sparse attention, RL at scale, and context reuse",
+      "date": "2025-12-05",
+      "url": "https://www.baseten.co/blog/deepseek-v3-2/",
+      "summary": "The top 3 direction‑setting contributions of the DeepSeek-V3.2 every ML engineer should know, explained intuitively",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "模型发布",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Enterprise vision intelligence with Mistral AI and Baseten",
+      "date": "2025-12-02",
+      "url": "https://www.baseten.co/blog/enterprise-vision-intelligence-with-mistral-ai-and-baseten/",
+      "summary": "Mistral 3 is Mistral AI's new open model, licensed for commercial use under Apache 2.0, built for daily tasks in the enterprise with vision input capabilities.",
+      "source": "Blog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Kimi K2 Thinking at 140+ TPS on NVIDIA Blackwell",
+      "date": "2025-11-12",
+      "url": "https://www.baseten.co/blog/kimi-k2-thinking-at-140-tps-on-nvidia-blackwell/",
+      "summary": "Our model performance team built the fastest API (300 ms TTFT, 140+ TPS) for Kimi K2 Thinking, a 1T param open model that matches GPT-5 and Sonnet 4.5.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "BYO SWE-grep: automatically train blazing fast search sub-agents on your knowledge base (Pt. 1)",
+      "date": "2025-11-11",
+      "url": "https://www.baseten.co/blog/byo-swe-grep/",
+      "summary": "RL-trained search subagents that learn your knowledge base’s structure for fast, reliable retrieval",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "上下文与记忆",
+        "Agentic RL"
+      ]
+    },
+    {
+      "title": "Purpose-built LLMs for dental note-taking",
+      "date": "2025-11-05",
+      "url": "https://www.baseten.co/blog/purpose-built-llms-for-dental-note-taking/",
+      "summary": "Frontier thinking model performance at a fraction of the latency.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Tool Calling in Inference",
+      "date": "2025-11-05",
+      "url": "https://www.baseten.co/blog/tool-calling-in-inference/",
+      "summary": "Dive into the basics of tool calling, why tool calling quality fluctuates between providers, and how Baseten builds reliable and scalable tool calling for LLMs.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Lumina: building self-improving evaluation through customer-in-the-loop refinement",
+      "date": "2025-10-30",
+      "url": "https://www.baseten.co/blog/lumina-building-self-improving-evaluation-through-customer-in-the-loop-refinement/",
+      "summary": "Lumina: an adaptive evaluation engine that learns to judge like a subject matter expert.",
+      "source": "Blog",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "Train AI Models When You Want. Deploy on Ultra Performant Infrastructure. Baseten Training Is GA.",
+      "date": "2025-10-30",
+      "url": "https://www.baseten.co/blog/baseten-training-is-ga/",
+      "summary": "After months of working with early users, we have received very positive feedback and are ready to make our training product GA for all Baseten customers.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Attention-based attribution: what your model is actually looking at",
+      "date": "2025-10-28",
+      "url": "https://www.baseten.co/blog/attention-based-attribution/",
+      "summary": "Cosine similarity is cosplay. Attention is attribution.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "High-performance agents for financial services with NVIDIA Nemotron on Baseten",
+      "date": "2025-10-28",
+      "url": "https://www.baseten.co/blog/high-performance-agents-for-financial-services-with-nvidia-nemotron-on-baseten/",
+      "summary": "Day-zero support for NVIDIA Nemotron Nano V2 VL, a powerful vision language model with use cases for document processing and more in financial services",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Robust, sample efficient SFT with prompt mutations",
+      "date": "2025-10-27",
+      "url": "https://www.baseten.co/blog/robust-sample-efficient-sft-with-prompt-mutations/",
+      "summary": "Low-KL divergence prompt mutations: better performance at a fraction of the cost.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Training loss predicts evaluation performance, even for non-verifiable tasks",
+      "date": "2025-10-27",
+      "url": "https://www.baseten.co/blog/training-loss-predicts-evaluation-performance-even-for-non-verifiable-tasks/",
+      "summary": "Loss: the cheapest evaluation you’ll ever run.",
+      "source": "Blog",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "How we made the fastest GPT-OSS on NVIDIA GPUs 60% faster",
+      "date": "2025-10-24",
+      "url": "https://www.baseten.co/blog/how-we-made-the-fastest-gpt-oss-on-nvidia-gpus-60-percent-faster/",
+      "summary": "We added advanced model performance techniques like EAGLE-3 speculative decoding to make our GPT-OSS 120B implementation even faster.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "DeepSeek-OCR and the Unreasonable Usefulness of Compression",
+      "date": "2025-10-23",
+      "url": "https://www.baseten.co/blog/deepseek-ocr-and-the-unreasonable-usefulness-of-compression/",
+      "summary": "Why DeepSeek-OCR's 10x more efficient compression unlocks faster, cheaper intelligence, and how to run it performantly on Baseten",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Building production AI for regulated industries with a leading digital insurer",
+      "date": "2025-10-20",
+      "url": "https://www.baseten.co/blog/building-production-ai-for-regulated-industries-with-a-leading-digital-insurer/",
+      "summary": "From frontier OpenAI/Google models to open-source — delivering 8x the speed and outperforming GPT-5-level accuracy.",
+      "source": "Blog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "2x faster inference with KV cache-aware routing",
+      "date": "2025-10-16",
+      "url": "https://www.baseten.co/blog/how-baseten-achieved-2x-faster-inference-with-nvidia-dynamo/",
+      "summary": "KV cache-aware routing is part of the Baseten Inference Stack's optimized infrastructure. With it, we often see 2x faster TTFT in production.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "From Sketch to 3D Model: Building a flower card generator with open source AI",
+      "date": "2025-10-10",
+      "url": "https://www.baseten.co/blog/from-sketch-to-3d-model-building-a-flower-card-generator-with-open-source-ai/",
+      "summary": "Learn how to transform Autodesk's WaLa research model into a production API that converts sketches into shareable 3D flower cards using Truss and Netlify",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Building AI agents, open code, and open source: A conversation with Dax",
+      "date": "2025-10-09",
+      "url": "https://www.baseten.co/blog/building-ai-agents-open-code-and-open-source-a-conversation-with-dax/",
+      "summary": "Dax Raad, creator of OpenCode and Zen, discusses the launch of Zen, the philosophy behind building in open source, and why terminal-based workflows matter.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Baseten brings AI video to life on Nebius",
+      "date": "2025-10-06",
+      "url": "https://www.baseten.co/blog/ai-video-nebius-baseten-inference-stack/",
+      "summary": "Video generation workloads are long-running, consume a lot of memory, and require stable scaling. Baseten and Nebius deliver the infrastructure they demand.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Making Zed fast: A conversation with Richard Feldman",
+      "date": "2025-09-23",
+      "url": "https://www.baseten.co/blog/making-zed-fast-a-conversation-with-richard-feldman/",
+      "summary": "How Zed achieves blazing-fast performance through custom graphics rendering, their vision for real-time code collaboration, and thoughtful AI integration.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Building the future of AI infrastructure: Q&A with Baseten Co-founder Amir Haghighat",
+      "date": "2025-09-15",
+      "url": "https://www.baseten.co/blog/building-the-future-of-ai-infrastructure-amir-haghighat/",
+      "summary": "A Q&A with Amir Haghighat about the company's founding journey, our series D and our pivot from traditional ML to generative AI.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "A letter to the C-suite: the shifting role of MLEs",
+      "date": "2025-09-08",
+      "url": "https://www.baseten.co/blog/the-shifting-role-of-mles/",
+      "summary": "Your MLEs are brilliant, but you’re giving them the wrong job.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "How Baseten MCM, our cloud ecosystem partners, and NVIDIA drive fast, reliable inference at scale",
+      "date": "2025-09-03",
+      "url": "https://www.baseten.co/blog/mcm-cloud-ecosystem-partners-nvidia/",
+      "summary": "We are celebrating our cloud ecosystem partners and Nvidia as they are core to helping us power Inference at scale for our customers.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "HTTP vs. WebSockets vs. gRPC for AI model inference",
+      "date": "2025-08-29",
+      "url": "https://www.baseten.co/blog/http-vs-websockets-vs-grpc/",
+      "summary": "The tradeoffs of using HTTP, WebSockets or gRPC for AI model inference",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How to fine-tune gpt-oss-120b with Baseten and Axolotl",
+      "date": "2025-08-19",
+      "url": "https://www.baseten.co/blog/how-to-fine-tune-gpt-oss-120b-with-baseten-and-axolotl/",
+      "summary": "We're releasing a new training recipe with Axolotl to fine-tune gpt-oss-120b.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "预训练与数据",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Fine-tuning small open-source LLMs to outperform large closed-source models by 60% on specialized tasks",
+      "date": "2025-08-15",
+      "url": "https://www.baseten.co/blog/fine-tuning-small-open-source-llms-to-outperform-large-closed-source-models-by-60/",
+      "summary": "27B open-source model outperforms biggest OpenAI/Anthropic/Google models on real healthcare task.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "From prompt to production: Baseten inference in your IDE with Cline",
+      "date": "2025-08-13",
+      "url": "https://www.baseten.co/blog/from-prompt-to-production-baseten-inference-in-your-ide-with-cline/",
+      "summary": "Get started with Kimi K3, Qwen3 Coder, and DeepSeek R1 via Baseten with Cline",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Zero to real-time text-to-speech: The complete Orpheus + WebSockets tutorial",
+      "date": "2025-08-08",
+      "url": "https://www.baseten.co/blog/zero-to-real-time-text-to-speech-the-complete-orpheus-websockets-tutorial/",
+      "summary": "Orpheus is a leading open-source TTS model. Use WebSockets with Orpheus to stream text in and audio out.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "How we run GPT OSS 120B at 500+ tokens per second on NVIDIA GPUs",
+      "date": "2025-08-07",
+      "url": "https://www.baseten.co/blog/sota-performance-for-gpt-oss-120b-on-nvidia-gpus/",
+      "summary": "How we optimized GPT OSS 120B for state-of-the-art latency and throughput on launch day.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Run Qwen3 Embedding on NVIDIA Blackwell GPUs",
+      "date": "2025-07-29",
+      "url": "https://www.baseten.co/blog/run-qwen3-embedding-on-nvidia-blackwell-gpus/",
+      "summary": "Baseten Embeddings Inference on Blackwell GPUs (B200s) delivers over 3x higher throughput compared to TEI and vLLM for production embedding models at scale.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Amnesiac generalist behemoths are not the future of language models",
+      "date": "2025-07-28",
+      "url": "https://www.baseten.co/blog/amnesiac-generalist-behemoths-are-not-the-future-of-language-models/",
+      "summary": "You don’t need a generic genius. You need a specialist learner.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Zero to real-time transcription: The complete Whisper V3 streaming tutorial",
+      "date": "2025-07-28",
+      "url": "https://www.baseten.co/blog/zero-to-real-time-transcription-the-complete-whisper-v3-websockets-tutorial/",
+      "summary": "Whisper V3 is a leading open-source audio transcription model for speech-to-text use cases. Use WebSockets with Whisper to stream audio in and text out.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Voxtral vs. Whisper: Build a Voice-Controlled Smart Home App",
+      "date": "2025-07-24",
+      "url": "https://www.baseten.co/blog/understanding-voxtral-vs-whisper-build-a-voice-controlled-smart-home-app/",
+      "summary": "Understand Voxtral, the leading voice function-calling model, by building a voice-controlled smart home app",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Kimi K2 Explained: The 1 Trillion Parameter Model",
+      "date": "2025-07-18",
+      "url": "https://www.baseten.co/blog/kimi-k2-explained-the-1-trillion-parameter-model-redefining-how-to-build-agents/",
+      "summary": "How Kimi works under the hood and how to run it today to power your agents",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Building reliable AI agents",
+      "date": "2025-07-15",
+      "url": "https://www.baseten.co/blog/how-to-build-reliable-ai-agents/",
+      "summary": "Agentic AI workflows are compound AI systems. This blog breaks down the models, infra, and orchestration needed to build and run them in production.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "The bitter lesson of LLM evals",
+      "date": "2025-07-13",
+      "url": "https://www.baseten.co/blog/the-bitter-lesson-of-llm-evals/",
+      "summary": "Turning expert judgment into a compounding moat. Because in LLM evals, scaling care beats scaling compute.",
+      "source": "Blog",
+      "topics": [
+        "评测",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How we built Multi-cloud Capacity Management (MCM)",
+      "date": "2025-06-23",
+      "url": "https://www.baseten.co/blog/how-we-built-multi-cloud-capacity-management/",
+      "summary": "We built Multi-cloud Capacity Management to unify 20+ clouds into a global GPU pool, enabling infinite scaling and 99.99% uptime for mission-critical workloads.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Your client code matters: 12x higher embedding throughput with Python and Rust",
+      "date": "2025-06-12",
+      "url": "https://www.baseten.co/blog/your-client-code-matters-10x-higher-embedding-throughput-with-python-and-rust/",
+      "summary": "Boost embedding throughput by up to 12x with the Baseten Performance Client, a Python library for processing high-volume workloads.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Forward deployed engineering on the frontier of AI",
+      "date": "2025-06-10",
+      "url": "https://www.baseten.co/blog/forward-deployed-engineering/",
+      "summary": "How forward deployed engineers (FDEs) accelerate value, shape product, and how to build and scale an effective team.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "How Baseten multi-cloud capacity management (MCM) unifies deployments",
+      "date": "2025-06-09",
+      "url": "https://www.baseten.co/blog/how-baseten-multi-cloud-capacity-management-mcm-powers-cloud-self-hosted-and-hybr/",
+      "summary": "Baseten's MCM system unifies GPU capacity across clouds, letting you run inference in our cloud, yours, or both—99.99 % uptime, low latency, compliance-ready.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Introducing Model APIs and Training",
+      "date": "2025-05-21",
+      "url": "https://www.baseten.co/blog/introducing-model-apis-and-training/",
+      "summary": "Today we're launching two new products to serve the inference lifecycle: production-ready Model APIs and Training infrastructure.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Introducing our new brand",
+      "date": "2025-05-19",
+      "url": "https://www.baseten.co/blog/introducing-our-new-brand/",
+      "summary": "We believe inference is the foundation of all AI going forward. That's what our new look is all about.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Canopy Labs selects Baseten as preferred inference provider for Orpheus TTS models",
+      "date": "2025-05-05",
+      "url": "https://www.baseten.co/blog/canopy-labs-selects-baseten-as-preferred-inference-provider-for-orpheus-tts-model/",
+      "summary": "Canopy Labs recommends that startups run Orpheus TTS, their open source speech synthesis model, on Baseten for production",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Day zero benchmarks for Qwen 3 with SGLang on Baseten",
+      "date": "2025-04-29",
+      "url": "https://www.baseten.co/blog/day-zero-benchmarks-for-qwen-3-with-sglang-on-baseten/",
+      "summary": "Qwen 3 235B: open-source MoE LLM brings frontier reasoning to 4 H100 GPUs. See benchmarks, SGLang setup, and FP8 tips for cost-efficient inferencing.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "评测",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Accelerating inference with NVIDIA B200 GPUs",
+      "date": "2025-04-18",
+      "url": "https://www.baseten.co/blog/accelerating-inference-nvidia-b200-gpus/",
+      "summary": "NVIDIA B200 GPUs improve cost, throughput, and latency for use cases like code generation, search, reasoning, agents, and more.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Building performant embedding workflows with Chroma and Baseten",
+      "date": "2025-04-11",
+      "url": "https://www.baseten.co/blog/building-performant-embedding-workflows-with-chroma-and-baseten/",
+      "summary": "Integrate Chroma’s open-source vector database with Baseten’s fast inference engine for efficient, real-time embedding inference in your AI-native apps.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "The best open-source embedding models",
+      "date": "2025-04-04",
+      "url": "https://www.baseten.co/blog/the-best-open-source-embedding-models/",
+      "summary": "Discover the best open-source embedding models for search, RAG, and recommendations—curated picks for performance, speed, and cost-efficiency.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "How we built BEI: high-throughput embedding, reranker, and classifier inference",
+      "date": "2025-03-27",
+      "url": "https://www.baseten.co/blog/how-we-built-bei-high-throughput-embedding-inference/",
+      "summary": "Discover how we optimized embedding, reranker, and classifier inference using TensorRT-LLM, doubling throughput and achieving ultra-low latency at scale.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "上下文与记忆",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introducing Baseten Embeddings Inference: The fastest embeddings solution available",
+      "date": "2025-03-27",
+      "url": "https://www.baseten.co/blog/introducing-baseten-embeddings-inference-bei/",
+      "summary": "Baseten Embeddings Inference (BEI) delivers 2x higher throughput and 10% lower latency for production embedding, reranker and classification models at scale.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Resurrecting the salmon: seeing clearer inside LLMs with domain-specific SAEs",
+      "date": "2025-02-15",
+      "url": "https://www.baseten.co/blog/resurrecting-the-salmon/",
+      "summary": "A powerful, efficient, and domain-robust strategy for safeguarding medical-text generation.",
+      "source": "Blog",
+      "topics": [
+        "对齐与安全",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How multi-node inference works for massive LLMs like DeepSeek-R1",
+      "date": "2025-02-13",
+      "url": "https://www.baseten.co/blog/how-multi-node-inference-works-llms-deepseek-r1/",
+      "summary": "Running DeepSeek-R1 on H100 GPUs requires multi-node inference to connect the 16 H100s needed to hold the model weights.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Testing Llama 3.3 70B inference performance on NVIDIA GH200 in Lambda Cloud",
+      "date": "2025-02-07",
+      "url": "https://www.baseten.co/blog/testing-llama-inference-performance-nvidia-gh200-lambda-cloud/",
+      "summary": "The NVIDIA GH200 Superchip combines an NVIDIA Hopper GPU with an ARM CPU via high-bandwidth interconnect",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Baseten Chains is now GA for production compound AI systems",
+      "date": "2025-02-06",
+      "url": "https://www.baseten.co/blog/baseten-chains-for-production-compound-ai-systems/",
+      "summary": "Baseten Chains delivers ultra-low-latency compound AI at scale, with custom hardware per model and simplified model orchestration.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Private, secure DeepSeek-R1 in production in US & EU data centers",
+      "date": "2025-01-28",
+      "url": "https://www.baseten.co/blog/private-secure-deepseek-r1-in-production-in-us-eu-data-centers/",
+      "summary": "Dedicated deployments of DeepSeek-R1 and DeepSeek-V3 offer private, secure, high-performance inference that's cheaper than OpenAI",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Why mechanistic interpretability needs a paradigm inversion",
+      "date": "2025-01-13",
+      "url": "https://www.baseten.co/blog/mechanistic-interpretability/",
+      "summary": "The conventional scaling paradigm for language models themselves may be fundamentally misaligned with interp.",
+      "source": "Blog",
+      "topics": [
+        "对齐与安全",
+        "可解释性",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "New observability features: activity logging, LLM metrics, and metrics dashboard customization",
+      "date": "2024-12-20",
+      "url": "https://www.baseten.co/blog/activity-logging-llm-metrics-dashboard-customization/",
+      "summary": "We added three new observability features for improved monitoring and debugging: an activity log, LLM metrics, and customizable metrics dashboards.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "A quick introduction to speculative decoding",
+      "date": "2024-12-19",
+      "url": "https://www.baseten.co/blog/a-quick-introduction-to-speculative-decoding/",
+      "summary": "Speculative decoding improves LLM inference latency by using a smaller model to generate draft tokens that the larger target model can accept during inference.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How we built production-ready speculative decoding with TensorRT-LLM",
+      "date": "2024-12-19",
+      "url": "https://www.baseten.co/blog/how-we-built-production-ready-speculative-decoding-with-tensorrt-llm/",
+      "summary": "Our TensorRT-LLM Engine Builder now supports speculative decoding, which can improve LLM inference speeds.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introducing our Speculative Decoding Engine Builder integration for ultra-low-latency LLM inference",
+      "date": "2024-12-19",
+      "url": "https://www.baseten.co/blog/speculative-decoding-engine-builder-integration/",
+      "summary": "Our new Speculative Decoding integration can cut latency in half for production LLM workloads.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Generally Available: The fastest, most accurate and cost-efficient Whisper transcription",
+      "date": "2024-12-11",
+      "url": "https://www.baseten.co/blog/the-fastest-most-accurate-and-cost-efficient-whisper-transcription/",
+      "summary": "At Baseten, we've built the most performant (2400x real-time factor), accurate, and cost-efficient speech-to-text pipeline for production AI audio transcription",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Introducing Custom Servers: Deploy production-ready model servers from Docker images",
+      "date": "2024-12-05",
+      "url": "https://www.baseten.co/blog/deploy-production-model-servers-from-docker-images/",
+      "summary": "Deploy production-ready model servers on Baseten directly from any Docker image using just a YAML file.",
+      "source": "Blog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Create custom environments for deployments on Baseten",
+      "date": "2024-11-14",
+      "url": "https://www.baseten.co/blog/custom-environments-for-deployments-on-baseten/",
+      "summary": "Test and deploy ML models reliably with production-ready custom environments, persistent endpoints, and seamless CI/CD.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Introducing canary deployments on Baseten",
+      "date": "2024-10-31",
+      "url": "https://www.baseten.co/blog/canary-deployments-on-baseten/",
+      "summary": "Our canary deployments feature lets you roll out new model deployments with minimal risk to your end-user experience.",
+      "source": "Blog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Evaluating NVIDIA H200 Tensor Core GPUs for LLM inference",
+      "date": "2024-10-22",
+      "url": "https://www.baseten.co/blog/evaluating-nvidia-h200-gpus-for-llm-inference/",
+      "summary": "Are NVIDIA H200 GPUs cost-effective for model inference? We tested an 8xH200 cluster provided by Lambda to discover suitable inference workload profiles.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "评测",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Export your model inference metrics to your favorite observability tool",
+      "date": "2024-10-02",
+      "url": "https://www.baseten.co/blog/export-model-inference-metrics-to-observability-tools/",
+      "summary": "Export model inference metrics like response time and hardware utilization to observability platforms like Grafana, New Relic, Datadog, and Prometheus.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Baseten partners with Google Cloud to deliver high-performance AI infrastructure to a broader audience",
+      "date": "2024-09-26",
+      "url": "https://www.baseten.co/blog/baseten-partners-with-google-cloud-to-deliver-high-performance-ai-infra/",
+      "summary": "Baseten is now on Google Cloud Marketplace, empowering organizations with the tools to build and scale AI applications effortlessly.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Introducing Baseten Hybrid: control and flexibility in your cloud and ours",
+      "date": "2024-09-26",
+      "url": "https://www.baseten.co/blog/baseten-hybrid-control-and-flexibility-in-your-cloud-and-ours/",
+      "summary": "Baseten Hybrid is a multi-cloud solution that enables you to run inference in your cloud—with optional spillover into ours.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Building high-performance compound AI applications with MongoDB Atlas and Baseten",
+      "date": "2024-09-17",
+      "url": "https://www.baseten.co/blog/building-high-performance-compound-ai-applications-with-mongodb-atlas-and-baseten/",
+      "summary": "Using MongoDB Atlas and Baseten’s Chains framework for compound AI, you can build high-performance compound AI systems.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "How to build function calling and JSON mode for open-source and fine-tuned LLMs",
+      "date": "2024-09-12",
+      "url": "https://www.baseten.co/blog/how-to-build-function-calling-and-json-mode-for-open-source-and-fine-tuned-llms/",
+      "summary": "Use a state machine to generate token masks for logit biasing to enable function calling and structured output at the model server level.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introducing function calling and structured output for open-source and fine-tuned LLMs",
+      "date": "2024-09-12",
+      "url": "https://www.baseten.co/blog/function-calling-and-structured-output-for-llms/",
+      "summary": "Add function calling and structured output capabilities to any open-source or fine-tuned large language model supported by TensorRT-LLM automatically.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "推理工程",
+        "模型发布",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The best open-source image generation model",
+      "date": "2024-08-29",
+      "url": "https://www.baseten.co/blog/the-best-open-source-image-generation-model/",
+      "summary": "Explore the strengths and weaknesses of state-of-the-art image generation models like FLUX.1, Stable Diffusion 3, SDXL Lightning, and Playground 2.5.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "How to double tokens per second for Llama 3 with Medusa",
+      "date": "2024-08-20",
+      "url": "https://www.baseten.co/blog/how-to-double-tokens-per-second-for-llama-3-with-medusa/",
+      "summary": "We observe up to a 122% increase in tokens per second for Llama 3 after training custom Medusa heads and running the updated model with TensorRT-LLM",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "SPC hackathon winners build with Llama 3.1 on Baseten",
+      "date": "2024-08-16",
+      "url": "https://www.baseten.co/blog/spc-hackathon-winners-build-with-llama-3-1-on-baseten/",
+      "summary": "SPC hackathon winner TestNinja and finalist VibeCheck used Baseten to power apps for test generation and mood board creation.",
+      "source": "Blog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Introducing Baseten Self-hosted",
+      "date": "2024-08-08",
+      "url": "https://www.baseten.co/blog/baseten-self-hosted/",
+      "summary": "Gain granular control over data locality, align with strict compliance standards, meet specific performance requirements, and more with Baseten Self-hosted.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Compound AI systems explained",
+      "date": "2024-08-06",
+      "url": "https://www.baseten.co/blog/compound-ai-systems-explained/",
+      "summary": "Compound AI systems combine multiple models and processing steps, and are forming the next generation of AI products.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Introducing automatic LLM optimization with TensorRT-LLM Engine Builder",
+      "date": "2024-08-01",
+      "url": "https://www.baseten.co/blog/automatic-llm-optimization-with-tensorrt-llm-engine-builder/",
+      "summary": "The TensorRT-LLM Engine Builder empowers developers to deploy extremely efficient and performant inference servers for open source and fine-tuned LLMs.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Deploying custom ComfyUI workflows as APIs",
+      "date": "2024-07-25",
+      "url": "https://www.baseten.co/blog/deploying-custom-comfyui-workflows-as-apis/",
+      "summary": "Easily package your ComfyUI workflow to use any custom node or model checkpoint.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Ten reasons to join Baseten",
+      "date": "2024-07-25",
+      "url": "https://www.baseten.co/blog/ten-reasons-to-join-baseten/",
+      "summary": "Baseten is a Series B startup building infrastructure for AI. We're actively hiring for many roles — here are ten reasons to join the Baseten team.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "How to serve 10,000 fine-tuned LLMs from a single GPU",
+      "date": "2024-07-23",
+      "url": "https://www.baseten.co/blog/how-to-serve-10-000-fine-tuned-llms-from-a-single-gpu/",
+      "summary": "LoRA swapping with TRT-LLM supports in-flight batching and loads LoRA weights in 1-2 ms, enabling each request to hit a different fine-tune.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Using asynchronous inference in production",
+      "date": "2024-07-11",
+      "url": "https://www.baseten.co/blog/using-asynchronous-inference-in-production/",
+      "summary": "Learn how async inference works, protects against common inference failures, is applied in common use cases, and more.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Building multi-component AI workflows at scale with Chains",
+      "date": "2024-07-02",
+      "url": "https://www.baseten.co/blog/baseten-chains-explained/",
+      "summary": "A delightful developer experience for building and deploying compound ML inference workflows",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Introducing Baseten Chains",
+      "date": "2024-06-27",
+      "url": "https://www.baseten.co/blog/introducing-baseten-chains/",
+      "summary": "Learn about Baseten's new Chains framework for deploying complex ML inference workflows across compound AI systems using multiple models and components",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Comparing few-step image generation models",
+      "date": "2024-06-14",
+      "url": "https://www.baseten.co/blog/comparing-few-step-image-generation-models/",
+      "summary": "Few-step image generation models like LCMs, SDXL Turbo, and SDXL Lightning can generate images fast, but there's a tradeoff when it comes to speed vs quality.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "How latent consistency models work",
+      "date": "2024-06-04",
+      "url": "https://www.baseten.co/blog/how-latent-consistency-models-work/",
+      "summary": "Latent Consistency Models (LCMs) improve on generative AI methods to produce high-quality images in just 2-4 steps, taking less than a second for inference.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "What I learned as a forward-deployed engineer working at an AI startup",
+      "date": "2024-05-31",
+      "url": "https://www.baseten.co/blog/what-i-learned-as-a-forward-deployed-engineer-working-at-an-ai-startup/",
+      "summary": "My first six months at Baseten exposed me to a huge range of exciting engineering challenges as I learned how to make an impact as a forward-deployed engineer.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Control plane vs workload plane in model serving infrastructure",
+      "date": "2024-05-30",
+      "url": "https://www.baseten.co/blog/control-plane-vs-workload-plane-in-model-serving-infrastructure/",
+      "summary": "A separation of concerns between a control plane and workload planes enables multi-cloud, multi-region model serving and self-hosted inference.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Comparing tokens per second across LLMs",
+      "date": "2024-05-09",
+      "url": "https://www.baseten.co/blog/comparing-tokens-per-second-across-llms/",
+      "summary": "To accurately compare tokens per second between different large language models, we need to adjust for tokenizer efficiency.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "CI/CD for AI model deployments",
+      "date": "2024-04-30",
+      "url": "https://www.baseten.co/blog/ci-cd-for-ai-model-deployments/",
+      "summary": "In this article, we outline a continuous integration and continuous deployment (CI/CD) pipeline for using AI models in production.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Streaming real-time text to speech with XTTS V2",
+      "date": "2024-04-18",
+      "url": "https://www.baseten.co/blog/streaming-real-time-text-to-speech-with-xtts-v2/",
+      "summary": "In this tutorial, we'll build a streaming endpoint for the XTTS V2 text to speech model with real-time narration and 200 ms time to first chunk.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Continuous vs dynamic batching for AI inference",
+      "date": "2024-04-05",
+      "url": "https://www.baseten.co/blog/continuous-vs-dynamic-batching-for-ai-inference/",
+      "summary": "Learn how to increase throughput with minimal impact on latency during model inference with continuous and dynamic batching.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Using fractional H100 GPUs for efficient model serving",
+      "date": "2024-03-28",
+      "url": "https://www.baseten.co/blog/using-fractional-h100-gpus-for-efficient-model-serving/",
+      "summary": "Multi-Instance GPUs enable splitting a single H100 GPU across two model serving instances for performance that matches or beats an A100 GPU at a 20% lower cost.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "33% faster LLM inference with FP8 quantization",
+      "date": "2024-03-14",
+      "url": "https://www.baseten.co/blog/33-faster-llm-inference-with-fp8-quantization/",
+      "summary": "Quantizing open-source LLMs to FP8 resulted in near-zero perplexity gains and yielded material performance improvements across latency, throughput, and cost.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Benchmarking fast Mistral 7B inference",
+      "date": "2024-03-14",
+      "url": "https://www.baseten.co/blog/benchmarking-fast-mistral-7b-inference/",
+      "summary": "Running Mistral 7B in FP8 on H100 GPUs with TensorRT-LLM, we achieve best in class time to first token and tokens per second on independent benchmarks.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "评测",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "High performance ML inference with NVIDIA TensorRT",
+      "date": "2024-03-12",
+      "url": "https://www.baseten.co/blog/high-performance-ml-inference-with-nvidia-tensorrt/",
+      "summary": "Use TensorRT to achieve 40% lower latency for SDXL and sub-200ms time to first token for Mixtral 8x7B on A100 and H100 GPUs.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "FP8: Efficient model inference with 8-bit floating point numbers",
+      "date": "2024-03-07",
+      "url": "https://www.baseten.co/blog/fp8-efficient-model-inference-with-8-bit-floating-point-numbers/",
+      "summary": "The FP8 data format has an expanded dynamic range versus INT8 which allows for quantizing weights and activations for more LLMs without loss of output quality.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The benefits of globally distributed infrastructure for model serving",
+      "date": "2024-03-01",
+      "url": "https://www.baseten.co/blog/the-benefits-of-globally-distributed-infrastructure-for-ml-model-serving/",
+      "summary": "Multi-cloud and multi-region infrastructure for model serving provides availability, redundancy, lower latency, cost savings, and data residency compliance.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "40% faster Stable Diffusion XL inference with NVIDIA TensorRT",
+      "date": "2024-02-22",
+      "url": "https://www.baseten.co/blog/40-faster-stable-diffusion-xl-inference-with-nvidia-tensorrt/",
+      "summary": "Using NVIDIA TensorRT to optimize each component of the SDXL pipeline, we improved SDXL inference latency by 40% and throughput by 70% on NVIDIA H100 GPUs.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Why GPU utilization matters for model inference",
+      "date": "2024-02-20",
+      "url": "https://www.baseten.co/blog/why-gpu-utilization-matters-for-model-inference/",
+      "summary": "Save money on high-traffic model inference workloads by increasing GPU utilization to maximize performance per dollar for LLMs, SDXL, Whisper, and more.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The best open-source large language model",
+      "date": "2024-02-09",
+      "url": "https://www.baseten.co/blog/the-best-open-source-large-language-model/",
+      "summary": "Explore the best open-source large language models for 2025 for any budget, license, and use case.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Unlocking the full power of NVIDIA H100 GPUs for ML inference with TensorRT",
+      "date": "2024-02-06",
+      "url": "https://www.baseten.co/blog/unlocking-the-full-power-of-nvidia-h100-gpus-for-ml-inference-with-tensorrt/",
+      "summary": "Double or triple throughput at same-or-better latencies by switching to H100 GPUs from A100s for model inference with TensorRT/TensorRT-LLM.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How to benchmark image generation models like Stable Diffusion XL",
+      "date": "2024-01-31",
+      "url": "https://www.baseten.co/blog/how-to-benchmark-image-generation-models-like-stable-diffusion-xl/",
+      "summary": "Benchmarking Stable Diffusion XL performance across latency, throughput, and cost depends on factors from hardware to model variant to inference config.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "评测",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Introduction to quantizing ML models",
+      "date": "2024-01-31",
+      "url": "https://www.baseten.co/blog/introduction-to-quantizing-ml-models/",
+      "summary": "Quantizing ML models like LLMs makes it possible to run big models on less expensive GPUs. But it must be done carefully to avoid quality reduction.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Understanding performance benchmarks for LLM inference",
+      "date": "2024-01-12",
+      "url": "https://www.baseten.co/blog/understanding-performance-benchmarks-for-llm-inference/",
+      "summary": "This guide helps you interpret LLM performance metrics to make direct comparisons on latency, throughput, and cost.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "评测",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Faster Mixtral inference with TensorRT-LLM and quantization",
+      "date": "2023-12-22",
+      "url": "https://www.baseten.co/blog/faster-mixtral-inference-with-tensorrt-llm-and-quantization/",
+      "summary": "Mixtral 8x7B structurally has faster inference than similarly-powerful Llama 2 70B, but we can make it even faster using TensorRT-LLM and int8 quantization.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Playground v2 vs Stable Diffusion XL 1.0 for text-to-image generation",
+      "date": "2023-12-13",
+      "url": "https://www.baseten.co/blog/playground-v2-vs-stable-diffusion-xl-1-0-for-text-to-image-generation/",
+      "summary": "Playground v2, a new text-to-image model, matches SDXL's speed & quality with a unique AAA game-style aesthetic. Ideal choice varies by use case & art taste.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "How to serve your ComfyUI model behind an API endpoint",
+      "date": "2023-12-08",
+      "url": "https://www.baseten.co/blog/how-to-serve-your-comfyui-model-behind-an-api-endpoint/",
+      "summary": "This guide details deploying ComfyUI image generation pipelines via API for app integration, using Truss for packaging & production deployment.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "NVIDIA A10 vs A10G for ML model inference",
+      "date": "2023-11-28",
+      "url": "https://www.baseten.co/blog/nvidia-a10-vs-a10g-for-ml-model-inference/",
+      "summary": "The A10, an Ampere-series GPU, excels in tasks like running 7B parameter LLMs. AWS's A10G variant, similar in GPU memory & bandwidth, is mostly interchangeable.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "上下文与记忆",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "GPT vs Llama: Migrate to open source LLMs seamlessly",
+      "date": "2023-11-22",
+      "url": "https://www.baseten.co/blog/gpt-vs-mistral-migrate-to-open-source-llms-with-minor-code-changes/",
+      "summary": "Use ChatCompletions API to test open-source LLMs like Llama in your AI app with just three minor code modifications.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Stable Video Diffusion now available",
+      "date": "2023-11-22",
+      "url": "https://www.baseten.co/blog/stable-video-diffusion/",
+      "summary": "Stability AI announced the release of Stable Video Diffusion, marking a huge leap forward for open source novel video synthesis",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "A checklist for switching to open source ML models",
+      "date": "2023-11-21",
+      "url": "https://www.baseten.co/blog/a-checklist-for-switching-to-open-source-ml-models/",
+      "summary": "Transitioning from using ML models via closed source APIs to open source ML models? This checklist provides all necessary resources for the shift.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Open source alternatives for machine learning models",
+      "date": "2023-11-21",
+      "url": "https://www.baseten.co/blog/open-source-alternatives-for-machine-learning-models/",
+      "summary": "Building on top of open source models gives you access to a wide range of capabilities that you would otherwise lack from a black box endpoint provider.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "A guide to LLM inference and performance",
+      "date": "2023-11-17",
+      "url": "https://www.baseten.co/blog/llm-transformer-inference-guide/",
+      "summary": "Learn if LLM inference is compute or memory bound to fully utilize GPU power. Get insights on better GPU resource utilization.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "上下文与记忆",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Pinning ML model revisions for compatibility and security",
+      "date": "2023-11-09",
+      "url": "https://www.baseten.co/blog/pinning-ml-model-revisions-for-compatibility-and-security/",
+      "summary": "Pin versions of open source packages like PyPi's transformers to avoid breaking changes or security issues; similarly, pin model revisions for stability.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Deployment and inference for open source text embedding models",
+      "date": "2023-11-02",
+      "url": "https://www.baseten.co/blog/deployment-and-inference-for-open-source-text-embedding-models/",
+      "summary": "Text embedding models convert text into semantic vectors. Numerous open source models cater to search, recommendation, classification & LLM-augmented retrieval.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "上下文与记忆",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "NVIDIA A10 vs A100 GPUs for LLM and Stable Diffusion inference",
+      "date": "2023-09-15",
+      "url": "https://www.baseten.co/blog/nvidia-a10-vs-a100-gpus-for-llm-and-stable-diffusion-inference/",
+      "summary": "This article compares two popular GPUs—the NVIDIA A10 and A100—for model inference and discusses the option of using multi-GPU instances for larger models.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "SDXL inference in under 2 seconds: the ultimate guide to Stable Diffusion optimization",
+      "date": "2023-08-30",
+      "url": "https://www.baseten.co/blog/sdxl-inference-in-under-2-seconds-the-ultimate-guide-to-stable-diffusion-optimiza/",
+      "summary": "SDXL 1.0 initially takes 8-10 seconds for a 1024x1024px image on A100 GPU. Learn how to reduce this to just 1.92 seconds on the same hardware.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Build your own open-source ChatGPT with Llama 2 and Chainlit",
+      "date": "2023-08-23",
+      "url": "https://www.baseten.co/blog/build-your-own-open-source-chatgpt-with-llama-2-and-chainlit/",
+      "summary": "Llama 2 rivals GPT-3.5 in quality and powers ChatGPT. Chainlit helps build ChatGPT-like interfaces. This guide shows creating such interfaces with Llama 2.",
+      "source": "Blog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "AI Infrastructure: Build vs. Buy",
+      "date": "2023-07-28",
+      "url": "https://www.baseten.co/blog/ai-infrastructure-build-vs-buy/",
+      "summary": "Should you build or buy your ML infra? We break down the tradeoffs, technical considerations, and when each approach makes sense.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Build a chatbot with Llama 2 and LangChain",
+      "date": "2023-07-27",
+      "url": "https://www.baseten.co/blog/build-a-chatbot-with-llama-2-and-langchain/",
+      "summary": "Build a ChatGPT-style chatbot with open-source Llama 2 and LangChain in a Python notebook.",
+      "source": "Blog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Deploying and using Stable Diffusion XL 1.0",
+      "date": "2023-07-26",
+      "url": "https://www.baseten.co/blog/deploying-and-using-stable-diffusion-xl-1-0/",
+      "summary": "Deploy Stable Diffusion XL 1.0 for free to generate images from text prompts and invoke Stable Diffusion with the Baseten Python client.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Model autoscaling features on Baseten",
+      "date": "2023-07-07",
+      "url": "https://www.baseten.co/blog/model-autoscaling-features-on-baseten/",
+      "summary": "Scale replica count up and down in response to traffic, with scale to zero and fast cold starts.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Three techniques to adapt LLMs for any use case",
+      "date": "2023-06-15",
+      "url": "https://www.baseten.co/blog/three-techniques-to-adapt-llms-for-any-use-case/",
+      "summary": "Prompt engineering, embeddings, vector databases, and fine-tuning are ways to adapt Large Language Models (LLMs) to run on your data for your use case",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Understanding NVIDIA’s Datacenter GPU line",
+      "date": "2023-05-23",
+      "url": "https://www.baseten.co/blog/understanding-nvidias-datacenter-gpu-line/",
+      "summary": "This guide helps you navigate NVIDIA’s datacenter GPU lineup and map it to your model serving needs.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Comparing GPUs across architectures and tiers",
+      "date": "2023-05-22",
+      "url": "https://www.baseten.co/blog/comparing-gpus-across-architectures-and-tiers/",
+      "summary": "So what are reliable metrics for comparing GPUs across architectures and tiers? We’ll consider core count, FLOPS, VRAM, and TDP.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Comparing NVIDIA GPUs for AI: T4 vs A10",
+      "date": "2023-04-27",
+      "url": "https://www.baseten.co/blog/comparing-nvidia-gpus-for-ai-t4-vs-a10/",
+      "summary": "Comparing NVIDIA T4 vs. A10 GPUs for AI training/art: We analyze price & specs to determine the best GPU for ML.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Baseten announces HIPAA compliance",
+      "date": "2023-03-28",
+      "url": "https://www.baseten.co/blog/baseten-announces-hipaa-compliance/",
+      "summary": "Baseten is a HIPAA-compliant MLOps platform for fine-tuning, deploying, and monitoring ML models on secure model infrastructure.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Baseten achieves SOC 2 Type II certification",
+      "date": "2023-03-08",
+      "url": "https://www.baseten.co/blog/soc-2-type-2/",
+      "summary": "Baseten, an MLOps platform for model deployment & fine-tuning, now boasts SOC 2 type 2 certification, ensuring data security, privacy, and confidentiality.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "How we achieved SOC 2 and HIPAA compliance as an early-stage company",
+      "date": "2023-03-08",
+      "url": "https://www.baseten.co/blog/how-we-achieved-soc-2-and-hipaa-compliance-as-an-early-stage-company/",
+      "summary": "Baseten is a SOC 2 Type II certified and HIPAA compliant platform for fine-tuning, deploying, and serving ML models, LLMs, and AI models.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Technical deep dive: Truss live reload",
+      "date": "2023-02-17",
+      "url": "https://www.baseten.co/blog/technical-deep-dive-truss-live-reload/",
+      "summary": "Truss' live reload feature revolutionizes iterative development, turning the lengthy 3-30 minute model deployment process into an almost instant task.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Serving four million Riffusion requests in two days",
+      "date": "2022-12-21",
+      "url": "https://www.baseten.co/blog/serving-four-million-riffusion-requests-in-two-days/",
+      "summary": "Riffusion is a fine-tuned version of Stable Diffusion. Baseten served Riffusion over four million times in a couple of days, serving top-of-hacker-news traffic.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Accelerating model deployment: 100X faster dev loops with development deployments",
+      "date": "2022-12-08",
+      "url": "https://www.baseten.co/blog/100x-faster-dev-loops-with-draft-models/",
+      "summary": "Baseten's development deployments speed up ML model dev loops, replacing slow workflows with a live reload system for quick, seconds-long testing updates.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Build with OpenAI’s Whisper model in five minutes",
+      "date": "2022-10-18",
+      "url": "https://www.baseten.co/blog/openai-whisper-in-five-minutes/",
+      "summary": "Deploy OpenAI Whisper for free on Baseten instantly from our model library. Or stick around to learn how to package and deploy Whisper with Truss.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Why we built and open-sourced a model serving solution",
+      "date": "2022-08-05",
+      "url": "https://www.baseten.co/blog/why-we-open-sourced-truss/",
+      "summary": "Truss, our open-sourced bridge for model development to deployment, saves time for data scientists and ML engineers on MLOps tasks in model serving.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Four ML models that accelerate content creation",
+      "date": "2022-06-02",
+      "url": "https://www.baseten.co/blog/four-ml-models-that-accelerate-content-creation/",
+      "summary": "Philip Kiely, our technical writer, demonstrates four tasks in his content creation process, highlighting models that enhance speed and quality of work.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Baseten achieves SOC 2 Type 1 certification",
+      "date": "2022-03-16",
+      "url": "https://www.baseten.co/blog/soc-2-type-1/",
+      "summary": "In March, Baseten completed a rigorous audit by Sensiba San Filippo LLP, a leading CPA firm, to achieve SOC 2 Type 1 certification",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "How Baseten is using \"docs as code\" to build best-in-class documentation",
+      "date": "2022-03-09",
+      "url": "https://www.baseten.co/blog/docs-as-code/",
+      "summary": "\"Docs as code\" uses code tools/practices for documentation, easing engineers' contributions, enhancing quality, and saving time.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Designing parental leave at an early stage startup",
+      "date": "2022-02-02",
+      "url": "https://www.baseten.co/blog/designing-parental-leave-at-an-early-stage-startup/",
+      "summary": "Hear how Paige, Baseten's first designer and sixth employee, helped shape Baseten's parental leave policy",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Part 1: Working at an early stage company as an early stage engineer",
+      "date": "2021-11-29",
+      "url": "https://www.baseten.co/blog/new-grad-part-1/",
+      "summary": "Follow along on my journey from college senior at the University of Illinois at Urbana-Champaign to new grad engineer at Baseten",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Working at an early stage company as an early stage engineer",
+      "date": "2021-11-02",
+      "url": "https://www.baseten.co/blog/working-at-an-early-stage-company-as-an-early-stage-engineer/",
+      "summary": "Follow along on my journey from college senior at the University of Illinois at Urbana-Champaign to new grad engineer at Baseten",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Introducing Baseten",
+      "date": "2021-05-20",
+      "url": "https://www.baseten.co/blog/introducing-baseten/",
+      "summary": "Introducing the fastest way to build applications powered by machine learning",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    }
+  ]
+}

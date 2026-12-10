@@ -1,0 +1,30 @@
+{
+  "excluded": [
+    {
+      "title": "Use Agents or Be Left Behind? A Personal Guide to Automating Your Own Work",
+      "date": "2026-01-13",
+      "url": "https://timdettmers.com/2026/01/13/use-agents-or-be-left-behind/",
+      "summary": "If you are reading this, you probably feel the FOMO. Maybe you have seen the Twitter threads about coding agents completing entire features in minutes. Maybe a colleague mentioned they are “10x more productive” now — or “Influencers” saying AGI is here and you need to learn their particular thing now. Maybe you tried…",
+      "source": "Blog"
+    },
+    {
+      "title": "How to Choose Your Grad School",
+      "date": "2022-03-13",
+      "url": "https://timdettmers.com/2022/03/13/how-to-choose-your-grad-school/",
+      "summary": "If you are reading this, then you probably finished the long and arduous journey to grad school. You emerged victoriously, and this success is well-deserved. But which school should you choose? How to make a right choice if all schools look great in their own way? This blog post is centered around these questions. It…",
+      "source": "Blog"
+    },
+    {
+      "title": "On Creativity in Academia",
+      "date": "2019-09-03",
+      "url": "https://timdettmers.com/2019/09/03/creativity-in-academia/",
+      "summary": "I recently had a discussion about creativity with a colleague. We were discussing music and how creative many bands and groups are. At the end of our conversation, my friend told me, half-sarcastic-half-serious, how much more creative the people in the music industry are than him and that he just cannot find good ideas…",
+      "source": "Blog"
+    }
+  ],
+  "ignored": [],
+  "aliases": {},
+  "archives": [
+    "https://timdettmers.com/wp-json/wp/v2/posts"
+  ]
+}

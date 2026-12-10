@@ -1,0 +1,111 @@
+{
+  "excluded": [
+    {
+      "title": "How AlphaSense Uses Fast Inference for Agentic Research",
+      "date": "2026-09-30",
+      "url": "https://www.cerebras.ai/blog/how-alphasense-uses-fast-inference-to-make-agentic-research-interactive",
+      "summary": "Learn how AlphaSense uses fast Cerebras inference to make agentic research more interactive, responsive, and effective for knowledge workers.",
+      "source": "Blog"
+    },
+    {
+      "title": "The Economics of AI Reasoning",
+      "date": "2026-06-17",
+      "url": "https://www.cerebras.ai/blog/the-economics-of-ai-reasoning",
+      "summary": "Reasoning boosts AI accuracy, but at a steep cost. Explore test-time compute, agent performance, speed tradeoffs, and when thinking hurts.",
+      "source": "Blog"
+    },
+    {
+      "title": "Case Study - Cognition x Cerebras",
+      "date": "2026-05-01",
+      "url": "https://www.cerebras.ai/blog/case-study-cognition-x-cerebras",
+      "summary": "Powered by Cerebras Inference, Cognition’s SWE-1.5 and the SWE-grep family deliver frontier-level coding performance up to 13x faster than general-purpose models—keeping developers in flow while they explore codebases, ship features, and debug complex systems",
+      "source": "Blog"
+    },
+    {
+      "title": "Partner Spotlight: Armis + Cerebras Enable Teams Build and Secure Software Faster",
+      "date": "2026-03-27",
+      "url": "https://www.cerebras.ai/blog/partner-spotlight-armis",
+      "summary": "At Cerebras, we’ve always believed that speed changes what’s possible. In software development, that means more than faster generation or faster inference. It means faster iteration, faster validation, and faster action. That’s why we’re excited to spotlight Armis, whose Armis Centrix™ for Application Security unifies…",
+      "source": "Blog"
+    },
+    {
+      "title": "Cerebras October Highlights​​​​",
+      "date": "2025-11-03",
+      "url": "https://www.cerebras.ai/blog/cerebras-february-2026-highlights",
+      "summary": "This marks the first release in our fast-inference collaboration with OpenAI, coming just one month after announcing the partnership. Codex-Spark is built for real-time software development, where responsiveness matters as much as intelligence. It’s exceptionally fast at targeted edits, logic revisions, and frontend…",
+      "source": "Blog"
+    },
+    {
+      "title": "Cerebras October Highlights​​​​",
+      "date": "2025-11-03",
+      "url": "https://www.cerebras.ai/blog/cerebras-october-2025-highlights",
+      "summary": "Cerebras is the fastest inference provider for OpenAI's newest model. Enabling real-time reasoning about AI safety policies with full configurability and zero black-box limits.",
+      "source": "Blog"
+    },
+    {
+      "title": "Cerebras April Highlights​​​​",
+      "date": "2025-07-02",
+      "url": "https://www.cerebras.ai/blog/cerebras-june-highlights",
+      "summary": "This is your exclusive invitation to Supernova Paris: THE VIP Experience at the RAISE Summit in Paris.",
+      "source": "Blog"
+    },
+    {
+      "title": "Cerebras May 2025 Newsletter",
+      "date": "2025-06-02",
+      "url": "https://www.cerebras.ai/blog/cerebras-may-2025-newsletter",
+      "summary": "From beating Nvidia with a new world record for Meta’s Llama 4 Maverick model, to launching the fastest real-time reasoning with Qwen3 32B, to powering developer favorite tools like OpenRouter and Quora’s Poe, May was another record-breaking month for Cerebras.",
+      "source": "Blog"
+    },
+    {
+      "title": "Cerebras April Highlights​​​​",
+      "date": "2025-05-02",
+      "url": "https://www.cerebras.ai/blog/cerebras-april-highlights",
+      "summary": "Meta has launched the new Llama API with Cerebras as its fast inference partner, unlocking groundbreaking opportunities for a global developer audience. With the world’s most popular open-source models now running up to 18x faster than traditional GPU solutions, developers can build a new generation of…",
+      "source": "Blog"
+    },
+    {
+      "title": "Revolutionizing Life Science and Healthcare with Generative AI",
+      "date": "2024-08-20",
+      "url": "https://www.cerebras.ai/blog/revolutionizing-life-science-and-healthcare-with-generative-ai",
+      "summary": "Healthcare currently accounts for 17% of GDP in the United States, making it one of the country’s largest economic sectors and an industry with immense potential to transform the human experience and improve the lives of its citizens. In recent years, we’ve witnessed a technological revolution that’s reshaping the way…",
+      "source": "Blog"
+    },
+    {
+      "title": "Sandia Awards Major Contract to Cerebras Systems",
+      "date": "2022-11-02",
+      "url": "https://www.cerebras.ai/blog/sandia-awards-major-contract-to-cerebras-systems",
+      "summary": "Learn more about what impressed Sandia Labs about Cerebras Systems, and our past achievements in the intersection of artificial intelligence and simulation.",
+      "source": "Blog"
+    },
+    {
+      "title": "If You're Doing Pharma and Life Sciences AI Research Without a Cerebras System, You're Doing it Wrong",
+      "date": "2022-01-14",
+      "url": "https://www.cerebras.ai/blog/if-youre-doing-pharma-and-life-sciences-research-without-cerebras-system-youre-doing-it-wrong",
+      "summary": "Cerebras AI accelerator systems make it possible to train complex models using huge datasets at the speed of science",
+      "source": "Blog"
+    },
+    {
+      "title": "Scaling and Operationalizing AI in Government",
+      "date": "2021-10-18",
+      "url": "https://www.cerebras.ai/blog/scaling-and-operationalizing-ai-in-government",
+      "summary": "Gil Haberman, Senior Director of Product Marketing Scaling and Operationalizing AI in Government Today at AI World Government 2021, […]",
+      "source": "Blog"
+    },
+    {
+      "title": "Andy Hock Talk: EPCC Webinar June 2021",
+      "date": "2021-07-02",
+      "url": "https://www.cerebras.ai/blog/andy-hock-talk-epcc-webinar-june-2021",
+      "summary": "Learn more about the Cerebras CS-1 as Andy Hock discusses large scale #AI for data-driven innovation. In this video, he […]",
+      "source": "Blog"
+    },
+    {
+      "title": "NYSE Executive Vice Chairman, Betty Liu, in conversation with Andrew Feldman, CEO at Cerebras",
+      "date": "2020-10-01",
+      "url": "https://www.cerebras.ai/blog/nyse-executive-vice-chairman-betty-liu-in-conversation-with-andrew-feldman-ceo-at-cerebras",
+      "summary": "Featuring interviews with NYSE Executive Vice Chairman Betty Liu and business leaders from the comfort of their homes to educate […]",
+      "source": "Blog"
+    }
+  ],
+  "ignored": [],
+  "aliases": {}
+}

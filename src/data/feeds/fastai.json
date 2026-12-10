@@ -1,0 +1,798 @@
+{
+  "id": "fastai",
+  "fetchedAt": "2026-12-10",
+  "posts": [
+    {
+      "title": "Build to Last",
+      "date": "2025-10-30",
+      "url": "https://www.fast.ai/posts/2025-10-30-build-to-last.html",
+      "summary": "Chris Lattner on software craftsmanship and AI",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Let’s Build the GPT Tokenizer: A Complete Guide to Tokenization in LLMs",
+      "date": "2025-10-16",
+      "url": "https://www.fast.ai/posts/2025-10-16-karpathy-tokenizers.html",
+      "summary": "A text and code version of Karpathy’s famous tokenizer video.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How to Solve it With Code course now available",
+      "date": "2025-10-15",
+      "url": "https://www.fast.ai/posts/2025-10-15-solveit2.html",
+      "summary": "An email sent to all fast.ai forum users.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "A New Chapter for fast.ai: How To Solve It With Code",
+      "date": "2024-11-07",
+      "url": "https://www.fast.ai/posts/2024-11-07-solveit.html",
+      "summary": "fast.ai is joining Answer.AI, and we’re announcing a new kind of educational experience, ‘How To Solve It With Code’",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "A new old kind of R&D lab",
+      "date": "2023-12-12",
+      "url": "https://www.fast.ai/posts/2023-12-12-launch.html",
+      "summary": "Answer.AI is a new kind of AI R&D lab which creates practical end-user products based on foundational research breakthroughs.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "AI Safety and the Age of Dislightenment",
+      "date": "2023-07-10",
+      "url": "https://www.fast.ai/posts/2023-11-07-dislightenment.html",
+      "summary": "Model licensing & surveillance will likely be counterproductive by concentrating power in unsustainable ways",
+      "source": "Blog",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Is Avoiding Extinction from AI Really an Urgent Priority?",
+      "date": "2023-05-30",
+      "url": "https://www.fast.ai/posts/2023-05-31-extinction.html",
+      "summary": "The history of technology suggests that the greatest risks come not from the tech, but from the people who control it",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "From Deep Learning Foundations to Stable Diffusion",
+      "date": "2023-04-04",
+      "url": "https://www.fast.ai/posts/2023-04-04-part2-2023.html",
+      "summary": "We’ve released our new course with over 30 hours of video content.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "GPT 4 and the Uncharted Territories of Language",
+      "date": "2023-03-20",
+      "url": "https://www.fast.ai/posts/2023-03-20-wittgenstein.html",
+      "summary": "Language is a source of limitation and liberation. GPT 4 pushes this idea to the extreme by giving us access to unlimited language.",
+      "source": "Blog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "1st Two Lessons of From Deep Learning Foundations to Stable Diffusion",
+      "date": "2022-10-19",
+      "url": "https://www.fast.ai/posts/2022-10-19-part2-2022-preview.html",
+      "summary": "4 videos from Practical Deep Learning for Coders Part 2, 2022 have been released as a special early preview of the new course.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Deep Learning Foundations Signup, Open Source Scholarships, & More",
+      "date": "2022-09-23",
+      "url": "https://www.fast.ai/posts/2022-09-23-part2-2022-signup.html",
+      "summary": "Signups are now open for Practical Deep Learning for Coders Part 2, 2022. Scholarships are available for fast.ai community contributors, open source developers, and diversity scholars.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "From Deep Learning Foundations to Stable Diffusion",
+      "date": "2022-09-16",
+      "url": "https://www.fast.ai/posts/2022-09-16-part2-2022.html",
+      "summary": "Practical Deep Learning for Coders part 2, 2022",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Practical Deep Learning for Coders 2022",
+      "date": "2022-07-21",
+      "url": "https://www.fast.ai/posts/2022-07-21-dl-coders-22.html",
+      "summary": "A complete from-scratch rewrite of fast.ai’s most popular course, that’s been 2 years in the making.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Qualitative humanities research is crucial to AI",
+      "date": "2022-06-01",
+      "url": "https://www.fast.ai/posts/2022-06-01-qualitative.html",
+      "summary": "Following the thread of any seemingly quantitative issue in AI ethics (such as determining if software to rate loan applicants is racially biased or evaluating YouTube’s recommendation system) quickly leads to a host of qualitative questions. Unfortunately, there is often a large divide between computer scientists and…",
+      "source": "Blog",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "AI Harms are Societal, Not Just Individual",
+      "date": "2022-05-17",
+      "url": "https://www.fast.ai/posts/2022-05-17-societal-harms.html",
+      "summary": "In the west, our ideas of harm are largely anchored to an individual being harmed by a particular action at a discrete moment in time. Yet the harms caused by algorithmic systems are often collective and communal.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "7 Great Lightning Talks Related to Data Science Ethics",
+      "date": "2022-03-14",
+      "url": "https://www.fast.ai/posts/2022-03-14-ADSN-ethics.html",
+      "summary": "Lightning talks by Australian experts on a range of topics related to data science ethics, including machine learning in medicine, explainability, Indigenous-led AI, and the role of policy",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Avoiding Data Disasters",
+      "date": "2021-11-04",
+      "url": "https://www.fast.ai/posts/2021-11-04-data-disasters.html",
+      "summary": "Things can go disastrously wrong on data science and machine learning projects when we undervalue data work, use data in contexts that it wasn’t gathered for, or ignore the crucial role that humans play in the data science pipeline.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "11 Short Videos About AI Ethics",
+      "date": "2021-08-16",
+      "url": "https://www.fast.ai/posts/2021-08-17-eleven-videos.html",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Getting Specific about AI Risks (an AI Taxonomy)",
+      "date": "2021-08-16",
+      "url": "https://www.fast.ai/posts/2021-08-16-ai-taxonomy.html",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "fastai A Layered API for Deep Learning",
+      "date": "2021-08-13",
+      "url": "https://www.fast.ai/posts/2020-02-13-fastai-A-Layered-API-for-Deep-Learning.html",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Is GitHub Copilot a blessing, or a curse?",
+      "date": "2021-07-19",
+      "url": "https://www.fast.ai/posts/2021-07-19-copilot.html",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "fast.ai releases new deep learning course, four libraries, and 600-page book",
+      "date": "2020-08-21",
+      "url": "https://www.fast.ai/posts/2020-08-21-fastai2-launch.html",
+      "summary": "We’re releasing Practical Deep Learning for Coders (2020), fastai v2, fastcore, and fastgpu.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Forward from the ‘Deep Learning for Coders’ Book",
+      "date": "2020-08-20",
+      "url": "https://www.fast.ai/posts/2020-08-20-soumith-forward.html",
+      "summary": "To celebrate the release of fast.ai’s new course, book, and software libraries on August 21st, we’re making available the foreword that Soumith Chintala (the co-creator of PyTorch) wrote for the book",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Applied Data Ethics, a new free course, is essential for all working in tech",
+      "date": "2020-08-19",
+      "url": "https://www.fast.ai/posts/2020-08-19-data-ethics.html",
+      "summary": "Free, online course from fast.ai and University of San Francisco Data Institute covering disinformation, bias & fairness, ethical foundations, practical tools, privacy & surveillance, the silicon valley ecosystem, and algorithmic colonialism.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Self-supervised learning and computer vision",
+      "date": "2020-01-13",
+      "url": "https://www.fast.ai/posts/2020-01-13-self_supervised.html",
+      "summary": "Pretrain a model using labels that are naturally part of the input data, instead of using external labels",
+      "source": "Blog",
+      "topics": [
+        "预训练与数据",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The problem with metrics is a big problem for AI",
+      "date": "2019-09-24",
+      "url": "https://www.fast.ai/posts/2019-09-24-metrics.html",
+      "summary": "Unthinkingly optimizing metrics can lead to a variety of grave harms, and what most current AI approaches do is to optimize metrics.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "new fast.ai course: A Code-First Introduction to Natural Language Processing",
+      "date": "2019-07-08",
+      "url": "https://www.fast.ai/posts/2019-07-08-fastai-nlp.html",
+      "summary": "fast.ai’s newest course is Code-First Intro to NLP. It covers a blend of traditional NLP techniques, recent deep learning approaches, and urgent ethical issues.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Deep Learning from the Foundations",
+      "date": "2019-06-28",
+      "url": "https://www.fast.ai/posts/2019-06-28-course-p2v3.html",
+      "summary": "Today we are releasing a new course, Deep Learning from the Foundations, which shows how to build a state of the art deep learning model from scratch.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "fast.ai Embracing Swift for Deep Learning",
+      "date": "2019-03-06",
+      "url": "https://www.fast.ai/posts/2019-03-06-fastai-swift.html",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Dairy farming, solar panels, and diagnosing Parkinson’s disease: what can you do with deep learning?",
+      "date": "2019-02-21",
+      "url": "https://www.fast.ai/posts/2019-02-21-dl-projects.html",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Some thoughts on zero-day threats in AI, and OpenAI’s GPT-2",
+      "date": "2019-02-15",
+      "url": "https://www.fast.ai/posts/2019-02-15-openai-gp2.html",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Five Things That Scare Me About AI",
+      "date": "2019-01-29",
+      "url": "https://www.fast.ai/posts/2019-01-29-five-scary-things.html",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "fast.ai Diversity Fellows and Sponsors Wanted",
+      "date": "2019-01-28",
+      "url": "https://www.fast.ai/posts/2019-01-28-diversity-fellowships.html",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Practical Deep Learning for Coders 2019",
+      "date": "2019-01-24",
+      "url": "https://www.fast.ai/posts/2019-01-23-course-v3.html",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "One year of deep learning",
+      "date": "2019-01-02",
+      "url": "https://www.fast.ai/posts/2019-01-02-one-year-of-deep-learning.html",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The new fast.ai research datasets collection, on AWS Open Data",
+      "date": "2018-10-16",
+      "url": "https://www.fast.ai/posts/2018-10-18-aws-datasets.html",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "fastai v1 for PyTorch: Fast and accurate neural nets using modern best practices",
+      "date": "2018-10-02",
+      "url": "https://www.fast.ai/posts/2018-10-02-fastai-ai.html",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introduction to Machine Learning for Coders: Launch",
+      "date": "2018-09-26",
+      "url": "https://www.fast.ai/posts/2018-09-26-ml-launch.html",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "AI Ethics Resources",
+      "date": "2018-09-24",
+      "url": "https://www.fast.ai/posts/2018-09-24-ai-ethics-resources.html",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Practical Deep Learning for Coders, part-time Diversity Fellowships, Fall 2018",
+      "date": "2018-08-16",
+      "url": "https://www.fast.ai/posts/2018-08-16-diversity-fellowships.html",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Google’s AutoML: Cutting Through the Hype",
+      "date": "2018-07-23",
+      "url": "https://www.fast.ai/posts/2018-07-23-auto-ml-3.html",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "An Opinionated Introduction to AutoML and Neural Architecture Search",
+      "date": "2018-07-16",
+      "url": "https://www.fast.ai/posts/2018-07-16-auto-ml2.html",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "What do machine learning practitioners actually do?",
+      "date": "2018-07-12",
+      "url": "https://www.fast.ai/posts/2018-07-12-auto-ml-1.html",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "AdamW and Super-convergence is now the fastest way to train neural nets",
+      "date": "2018-07-02",
+      "url": "https://www.fast.ai/posts/2018-07-02-adam-weight-decay.html",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Launching Cutting Edge Deep Learning for Coders: 2018 edition",
+      "date": "2018-05-07",
+      "url": "https://www.fast.ai/posts/2018-05-05-part2-launch.html",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "An Introduction to Deep Learning for Tabular Data",
+      "date": "2018-04-29",
+      "url": "https://www.fast.ai/posts/2018-04-29-categorical-embeddings.html",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "A Discussion about Accessibility in AI at Stanford",
+      "date": "2018-04-10",
+      "url": "https://www.fast.ai/posts/2018-04-10-stanford-salon.html",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Practical Deep Learning for Coders 2018",
+      "date": "2018-01-26",
+      "url": "https://www.fast.ai/posts/2018-01-26-v2-launch.html",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "New Opportunities For New Deep Learning Practitioners",
+      "date": "2018-01-09",
+      "url": "https://www.fast.ai/posts/2018-01-09-diversity-sponsors.html",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Deep Learning Diversity Fellowship Applications Now Open",
+      "date": "2018-01-02",
+      "url": "https://www.fast.ai/posts/2018-01-02-diversity-2018.html",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "What you need to do deep learning",
+      "date": "2017-11-16",
+      "url": "https://www.fast.ai/posts/2017-11-16-what-you-need.html",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Credible sources of accurate information about AI",
+      "date": "2017-09-19",
+      "url": "https://www.fast.ai/posts/2017-09-19-accurate-info.html",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Can Neural Nets Detect Sexual Orientation? A Data Scientist’s Perspective",
+      "date": "2017-09-13",
+      "url": "https://www.fast.ai/posts/2017-09-13-kosinski.html",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introducing Pytorch for fast.ai",
+      "date": "2017-09-08",
+      "url": "https://www.fast.ai/posts/2017-09-08-introducing-pytorch-for-fastai.html",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Advice to Medical Experts Interested in AI",
+      "date": "2017-08-21",
+      "url": "https://www.fast.ai/posts/2017-08-21-ai-in-medicine.html",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Sponsor a Deep Learning Diversity Scholarship",
+      "date": "2017-08-17",
+      "url": "https://www.fast.ai/posts/2017-08-17-diversity-sponsors.html",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Diversity Crisis in AI, 2017 edition",
+      "date": "2017-08-16",
+      "url": "https://www.fast.ai/posts/2017-08-16-diversity-crisis.html",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Announcing fast.ai diversity scholarships",
+      "date": "2017-08-15",
+      "url": "https://www.fast.ai/posts/2017-08-15-diversity.html",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Cutting Edge Deep Learning for Coders: Launching Deep Learning Part 2",
+      "date": "2017-07-28",
+      "url": "https://www.fast.ai/posts/2017-07-28-deep-learning-part-two-launch.html",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Thoughts on OpenAI, reinforcement learning, and killer robots",
+      "date": "2017-07-28",
+      "url": "https://www.fast.ai/posts/2017-07-28-killer-robots.html",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "New fast.ai course: Computational Linear Algebra",
+      "date": "2017-07-17",
+      "url": "https://www.fast.ai/posts/2017-07-17-num-lin-alg.html",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Alternatives to a Degree to Prove Yourself in Deep Learning",
+      "date": "2017-04-06",
+      "url": "https://www.fast.ai/posts/2017-04-06-alternatives.html",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Machine learning hasn’t been commoditized yet, but that doesn’t mean you need a PhD",
+      "date": "2017-03-17",
+      "url": "https://www.fast.ai/posts/2017-03-17-not-commoditized-no-phd.html",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Deep Learning: Not Just for Silicon Valley",
+      "date": "2017-02-27",
+      "url": "https://www.fast.ai/posts/2017-02-27-not-just-silicon-valley.html",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Deep Learning For Coders - Full notes and transcripts now available",
+      "date": "2017-02-24",
+      "url": "https://www.fast.ai/posts/2017-02-24-captions-and-notes.html",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Diversity and International Fellowships for Deep Learning Part 2",
+      "date": "2017-01-28",
+      "url": "https://www.fast.ai/posts/2017-01-28-diversity-international-part-ii.html",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Practical Deep Learning Part 2 - Integrating Recent Advances and Classic Machine Learning",
+      "date": "2017-01-17",
+      "url": "https://www.fast.ai/posts/2017-01-17-curriculum2.html",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Big deep learning news: Google Tensorflow chooses Keras",
+      "date": "2017-01-03",
+      "url": "https://www.fast.ai/posts/2017-01-03-keras.html",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Where is AI/ML actually adding value at your company?",
+      "date": "2016-12-29",
+      "url": "https://www.fast.ai/posts/2016-12-29-uses-of-ai.html",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The Deep Learning MOOC is now available!",
+      "date": "2016-12-24",
+      "url": "https://www.fast.ai/posts/2016-12-24-mooc.html",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "(Update - problem resolved!) Azure and AWS’s ‘GPU general availability’ lies",
+      "date": "2016-12-19",
+      "url": "https://www.fast.ai/posts/2016-12-19-gpu-lies.html",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "So you are interested in deep learning",
+      "date": "2016-12-19",
+      "url": "https://www.fast.ai/posts/2016-12-19-favorite-posts.html",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "It used to be called big data and now it’s called deep learning",
+      "date": "2016-11-17",
+      "url": "https://www.fast.ai/posts/2016-11-17-not-all-the-same.html",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The Diversity Crisis in AI, and fast.ai Diversity Fellowship",
+      "date": "2016-10-09",
+      "url": "https://www.fast.ai/posts/2016-10-09-diversity-in-ai.html",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "A unique path to deep learning expertise",
+      "date": "2016-10-08",
+      "url": "https://www.fast.ai/posts/2016-10-08-overview.html",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Providing a Good Education in Deep Learning",
+      "date": "2016-10-08",
+      "url": "https://www.fast.ai/posts/2016-10-08-teaching-philosophy.html",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The First Certificate in Deep Learning",
+      "date": "2016-10-08",
+      "url": "https://www.fast.ai/posts/2016-10-08-course-background.html",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "What We Will Cover in the First Deep Learning Certificate",
+      "date": "2016-10-08",
+      "url": "https://www.fast.ai/posts/2016-10-08-curriculum.html",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Launching fast.ai",
+      "date": "2016-10-07",
+      "url": "https://www.fast.ai/posts/2016-10-07-fastai-launch.html",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    }
+  ]
+}

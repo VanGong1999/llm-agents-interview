@@ -8,14 +8,15 @@
     "build": "node scripts/validate.mjs && astro build && pagefind --site dist",
     "preview": "astro preview --host 127.0.0.1",
     "validate": "node scripts/validate.mjs",
-    "check:math": "node scripts/check-math.mjs"
+    "check:math": "node scripts/check-math.mjs",
+    "fetch:feeds": "node scripts/fetch-feeds.mjs",
+    "import:grokbot": "node scripts/import-grokbot.mjs"
   },
   "engines": {
     "node": ">=22.23.4"
   },
   "dependencies": {
     "astro": "^7.4.13",
-    "force-graph": "^1.52.0",
     "marked": "^18.3.0"
   },
   "devDependencies": {

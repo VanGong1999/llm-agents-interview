@@ -1,0 +1,105 @@
+{
+  "excluded": [
+    {
+      "title": "How a global fintech scaled coding agent traffic with Dedicated Model Inference",
+      "date": "2026-09-18",
+      "url": "https://www.together.ai/blog/global-fintech-scales-coding-agent-traffic-with-dedicated-model-inference",
+      "summary": "Inside a global bank's shift to self-serve dedicated inference: how Together's DMI gave engineering teams direct control over scaling, models, and testing.",
+      "source": "Blog"
+    },
+    {
+      "title": "Together AI announces strategic partnership with Moonshot AI to natively serve Kimi models",
+      "date": "2026-07-29",
+      "url": "https://www.together.ai/blog/together-ai-announces-strategic-partnership-with-moonshot-ai-to-natively-serve-kimi-models",
+      "summary": "Together AI partners with Moonshot AI to natively serve Kimi models, starting with the 2.8T parameter Kimi K3, with day zero access and post-training.",
+      "source": "Blog"
+    },
+    {
+      "title": "Announcing our $800M Series C to accelerate the shift to open-source AI",
+      "date": "2026-07-01",
+      "url": "https://www.together.ai/blog/announcing-our-series-c",
+      "summary": "We raised $800M to accelerate the shift to open-source AI. Here's why the economics of closed models don't scale, and what we're building next.",
+      "source": "Blog"
+    },
+    {
+      "title": "Announcing Together AI and Adaption Partnership",
+      "date": "2026-04-30",
+      "url": "https://www.together.ai/blog/announcing-together-ai-and-adaption-partnership",
+      "summary": "Together AI and Adaption partner to bring Together Fine-Tuning natively into Adaptive Data, helping teams optimize datasets, run fine-tuning, evaluate results, and deploy stronger open models.",
+      "source": "Blog"
+    },
+    {
+      "title": "Together AI acquires Refuel.ai to unlock data for developers and businesses building production-grade AI applications",
+      "date": "2025-05-15",
+      "url": "https://www.together.ai/blog/together-ai-acquires-refuel-ai",
+      "summary": "Together AI acquires Refuel.ai, bringing its data cleaning and structuring models, including Refuel LLM-2, into the Inference and Fine-tuning Platform.",
+      "source": "Blog"
+    },
+    {
+      "title": "Together AI Awarded ClusterMAX™ Gold Rating by SemiAnalysis",
+      "date": "2025-03-27",
+      "url": "https://www.together.ai/blog/clustermax-gold",
+      "summary": "SemiAnalysis awards Together AI a Gold rating in its ClusterMAX system for evaluating GPU cloud providers on performance, scalability, and cost.",
+      "source": "Blog"
+    },
+    {
+      "title": "Together AI becomes NVIDIA Cloud Partner to bolster accelerated AI offerings",
+      "date": "2025-03-11",
+      "url": "https://www.together.ai/blog/nvidia-cloud-partner",
+      "summary": "Together AI becomes an NVIDIA Cloud Partner, adding NVIDIA Blackwell reference architecture and over 200 MW of datacenter capacity to its GPU Clusters.",
+      "source": "Blog"
+    },
+    {
+      "title": "Together AI Announces $305M Series B to Scale AI Acceleration Cloud for Open Source and Enterprise AI",
+      "date": "2025-02-20",
+      "url": "https://www.together.ai/blog/together-ai-announcing-305m-series-b",
+      "summary": "Together AI raises a $305 million Series B led by General Catalyst and Prosperity7 to expand its AI cloud and deploy NVIDIA Blackwell GPUs.",
+      "source": "Blog"
+    },
+    {
+      "title": "Together AI acquires CodeSandbox to launch first-of-its-kind code interpreter for generative AI",
+      "date": "2024-12-12",
+      "url": "https://www.together.ai/blog/codesandbox-acquisition-together-code-interpreter",
+      "summary": "Together AI acquires CodeSandbox, the Amsterdam-based developer sandbox platform used by over 4.5 million developers monthly, to build Code Interpreter.",
+      "source": "Blog"
+    },
+    {
+      "title": "Together AI welcomes Kai Mak as CRO to accelerate gen AI adoption for AI natives and enterprises globally",
+      "date": "2024-09-10",
+      "url": "https://www.together.ai/blog/together-ai-welcomes-kai-mak",
+      "summary": "Together AI names Kai Mak Chief Revenue Officer, its first C-level appointment outside the co-founding team, to lead growth with enterprises and AI natives.",
+      "source": "Blog"
+    },
+    {
+      "title": "Our $102.5M Series A",
+      "date": "2023-11-29",
+      "url": "https://www.together.ai/blog/series-a",
+      "summary": "Announcing Together AI $102.5M Series A funding lead by Kleiner Perkins, with participation from an incredible group of investors, including NVIDIA and Emergence Capital.",
+      "source": "Blog"
+    },
+    {
+      "title": "Together’s $20M seed funding to build open-source AI and cloud platform",
+      "date": "2023-05-15",
+      "url": "https://www.together.ai/blog/seed-funding",
+      "summary": "Together raises a $20 million seed round led by Lux Capital to build open-source generative AI models and a cloud platform accessible to anyone.",
+      "source": "Blog"
+    }
+  ],
+  "ignored": [
+    "https://www.together.ai/blog/accelerate-inference-large-scale-workloads",
+    "https://www.together.ai/blog/arcee-ai",
+    "https://www.together.ai/blog/batch-llm-inference",
+    "https://www.together.ai/blog/dippy-ai",
+    "https://www.together.ai/blog/how-to-fine-tune-llms",
+    "https://www.together.ai/blog/how-zomato-built-an-ai-customer-support-bot-that-doubled-customer-satisfaction",
+    "https://www.together.ai/blog/kv-cache",
+    "https://www.together.ai/blog/llm-inference",
+    "https://www.together.ai/blog/open-source-llms",
+    "https://www.together.ai/blog/optimizing-training-workloads-for-gpu-clusters",
+    "https://www.together.ai/blog/rag-vs-fine-tuning",
+    "https://www.together.ai/blog/serverless-ai-inference",
+    "https://www.together.ai/blog/sota-search-stack-for-llms",
+    "https://www.together.ai/blog/what-are-llms"
+  ],
+  "aliases": {}
+}

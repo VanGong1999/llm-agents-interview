@@ -1,0 +1,1484 @@
+{
+  "excluded": [
+    {
+      "title": "Post-quantum SSH on the Hub",
+      "date": "2026-12-08",
+      "url": "https://huggingface.co/blog/ssh-post-quantum",
+      "summary": "On **Wednesday, December 9, 2026 at 09:00 UTC**, we will rotate the SSH host keys of `hf.co` (Git over SSH), `ssh.hf.space` (Spaces) and `ssh.hf.jobs` (Jobs). Each new set includes a post-quantum host key. You can optionally use post-quantum SSH keys on your account.",
+      "source": "Blog"
+    },
+    {
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "date": "2026-12-03",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "summary": "A Blog post by QVAC on Hugging Face",
+      "source": "Blog"
+    },
+    {
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "date": "2026-12-02",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "summary": "A Blog post by ServiceNow-AI on Hugging Face",
+      "source": "Blog"
+    },
+    {
+      "title": "AutoFA: Towards Targeted AI Improvement",
+      "date": "2026-11-30",
+      "url": "https://huggingface.co/blog/nvidia/autofa",
+      "summary": "A Blog post by NVIDIA on Hugging Face",
+      "source": "Blog"
+    },
+    {
+      "title": "Edge AI in wonderland",
+      "date": "2026-11-30",
+      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "summary": "A Blog post by Arm on Hugging Face",
+      "source": "Blog"
+    },
+    {
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "date": "2026-11-30",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "summary": "A Blog post by Hugging Face on Hugging Face",
+      "source": "Blog"
+    },
+    {
+      "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
+      "date": "2026-11-20",
+      "url": "https://huggingface.co/blog/inkling2mini",
+      "summary": "TLDR; Inkling 2 Mini is a new looped transformer model. It’s a multimodal Mixture-of-Experts with \\~26B *physical* total and 3B active parameters per token. It uses a neat trick to increase capacity: some layers are visited in a loop that repeats three times, which makes it work like it had more parameters. It supports…",
+      "source": "Blog"
+    },
+    {
+      "title": "Rumble-2-Flash: an open 0.5B speech model for 40+ languages",
+      "date": "2026-11-18",
+      "url": "https://huggingface.co/blog/rumble-2-flash",
+      "summary": "Today we're open sourcing Rumble-2-Flash under the Apache 2.0 license. It's a 0.5B-parameter speech recognition model for 40+ languages that competes with models 3-60x its size.",
+      "source": "Blog"
+    },
+    {
+      "title": "Pay for Hugging Face Hub with your Google Cloud Account",
+      "date": "2026-11-10",
+      "url": "https://huggingface.co/blog/hub-gcp-marketplace",
+      "summary": "You can now link your Hugging Face organization to your Google Cloud account, so that your Hugging Face usage shows up on your Google Cloud bill instead of being charged to a credit card. Get started on the Google Cloud Marketplace.",
+      "source": "Blog"
+    },
+    {
+      "title": "Your Experts Have Partners. There's HOPE for Keeping Them Together",
+      "date": "2026-11-09",
+      "url": "https://huggingface.co/blog/amazon/higher-order-pruning-experts",
+      "summary": "A Blog post by Amazon on Hugging Face",
+      "source": "Blog"
+    },
+    {
+      "title": "Dharma Field Extractor: Any Document In, Structured Fields in JSON Out",
+      "date": "2026-11-04",
+      "url": "https://huggingface.co/blog/Dharma-AI/dharma-field-extractor",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "Palette: teaching a small model to build decks in your design language",
+      "date": "2026-11-03",
+      "url": "https://huggingface.co/blog/ibm-research/palette-deck-building",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "Announcing Project ProtoStar: Making Publicly Funded Science AI-Ready",
+      "date": "2026-10-29",
+      "url": "https://huggingface.co/blog/announcing-project-protostar",
+      "summary": "*An initiative bringing together universities, research organizations, industry, and the open science community to make publicly funded research easier to discover, reuse, and build upon.*",
+      "source": "Blog"
+    },
+    {
+      "title": "Granite Switch 4.1.1 — Update models like you update software",
+      "date": "2026-10-29",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-1",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "How Specializing the Vocabulary of SLMs Can Cut Inference Cost by 77% in Real Applications",
+      "date": "2026-10-21",
+      "url": "https://huggingface.co/blog/Dharma-AI/vocabx-vocabulary-specialization",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "Welcome Beam: a 501B open model you can own, customize, and scale",
+      "date": "2026-10-16",
+      "url": "https://huggingface.co/blog/reflection-beam",
+      "summary": "Beam by Reflection is out on Hugging Face! It is the first model from the new US lab, Reflection, and it’s open! It's a mixture-of-experts (MoEs) model with 501B parameters (23B active per token), supports text as input, has a **context window of 1M tokens**, and is released under the Apache 2.0 license.",
+      "source": "Blog"
+    },
+    {
+      "title": "Apertus 1.5 Release Notes",
+      "date": "2026-10-15",
+      "url": "https://huggingface.co/blog/swiss-ai/apertus-v15-release-notes",
+      "summary": "A Blog post by Swiss AI Initiative on Hugging Face",
+      "source": "Blog"
+    },
+    {
+      "title": "Welcome FLUX.3 Image Klein in Diffusers",
+      "date": "2026-10-15",
+      "url": "https://huggingface.co/blog/flux-3",
+      "summary": "Black Forest Labs FLUX.3 Image Klein is here, and it runs in Diffusers from day one. One model does text-to-image and multi-reference image-to-image, and it adds something new, the **layout control**. You write bounding boxes into the prompt to say where each part of the image should go, or which parts of a reference…",
+      "source": "Blog"
+    },
+    {
+      "title": "Introducing Falcon ASR",
+      "date": "2026-10-07",
+      "url": "https://huggingface.co/blog/tiiuae/falcon-asr",
+      "summary": "A Blog post by Technology Innovation Institute on Hugging Face",
+      "source": "Blog"
+    },
+    {
+      "title": "Jun Kim, oMLX creator and maintainer, joins Hugging Face to support the MLX community",
+      "date": "2026-09-22",
+      "url": "https://huggingface.co/blog/omlx",
+      "summary": "We are super excited to welcome Jun as our newest team member 🔥. We are completely invested in local AI, and MLX is a central piece of the ecosystem. We are delighted that Jun chose us to set up home and continue contributing to MLX.",
+      "source": "Blog"
+    },
+    {
+      "title": "Rebuilding AUTOMATIC1111 with Gradio Workflow",
+      "date": "2026-09-10",
+      "url": "https://huggingface.co/blog/gradio-workflow-1111",
+      "summary": "In our last post, we built five small `gr.Workflow` graphs and hinted at what it would take to build something as complex as AUTOMATIC1111's stable-diffusion-webui. In this post we walk you through **Workflow1111**, where we have rebuilt most of AUTOMATIC1111's feature set as a single workflow canvas.",
+      "source": "Blog"
+    },
+    {
+      "title": "Wire It, Run It, Deploy It: AI Workflows in Gradio",
+      "date": "2026-08-25",
+      "url": "https://huggingface.co/blog/gradio-workflow-guide",
+      "summary": "Most interesting AI apps are pipelines. You generate an image, then cut out its background if you want to, or edit it into something new. You write a script, then generate a voice for it, or swap the voice while keeping the script the same. We usually wire these steps together in Python, and the moment something looks…",
+      "source": "Blog"
+    },
+    {
+      "title": "State of Open Models: Summer 2026 Observations",
+      "date": "2026-08-14",
+      "url": "https://huggingface.co/blog/state-of-open-models-summer-2026",
+      "summary": "In the AI world, time feels compressed. A few months after our spring report in our biannual analysis worked through the ecosystem, there are quite a few findings that we have observed until this summer. This report lays out these observations from January to August 2026 and presents the data behind each one.",
+      "source": "Blog"
+    },
+    {
+      "title": "Thinking of ACE? We Can Do It with Fewer Tokens",
+      "date": "2026-08-11",
+      "url": "https://huggingface.co/blog/ibm-research/altk-evolve-sldd",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "date": "2026-07-21",
+      "title": "Grabette: an open system to record robot-manipulation data. *And build a shared dataset, together.*",
+      "url": "https://huggingface.co/blog/grabette",
+      "summary": "*Record your own manipulation tasks in minutes with a handheld gripper, turn them into robot-ready datasets automatically, and help grow an open, collaborative dataset for robot learning.*",
+      "source": "Blog"
+    },
+    {
+      "date": "2026-07-15",
+      "title": "Welcome Inkling by Thinking Machines",
+      "url": "https://huggingface.co/blog/thinkingmachines-inkling",
+      "summary": "Inkling is Thinking Machines' family of open multimodal models, and it now spans two generations on the Hub:",
+      "source": "Blog"
+    },
+    {
+      "date": "2026-07-10",
+      "title": "Profiling in PyTorch (Part 3): Attention is all you profile",
+      "url": "https://huggingface.co/blog/torch-attention-profile",
+      "summary": "This is the third post of Profiling in PyTorch , a series where we slowly build the skill of reading profiler traces and use it to drive optimization:",
+      "source": "Blog"
+    },
+    {
+      "date": "2026-06-11",
+      "title": "Profiling in PyTorch (Part 2): From nn.Linear to a Fused MLP",
+      "url": "https://huggingface.co/blog/torch-mlp-fusion",
+      "summary": "This is the second post of Profiling in PyTorch , a series where we slowly build the skill of reading profiler traces and use it to drive optimization:",
+      "source": "Blog"
+    },
+    {
+      "date": "2026-06-09",
+      "title": "Migrating Your GitHub CI to Hugging Face Jobs",
+      "url": "https://huggingface.co/blog/github-ci-hf-jobs",
+      "summary": "If you have a GitHub repository and you have GitHub Actions enabled, you probably use GitHub-hosted runners for CI. That is the default for many projects because it is simple: add a workflow, write `runs-on: ubuntu-latest`, and GitHub gives you a machine.",
+      "source": "Blog"
+    },
+    {
+      "date": "2026-05-27",
+      "title": "Reachy Mini goes fully local",
+      "url": "https://huggingface.co/blog/local-reachy-mini-conversation",
+      "summary": "After building your Reachy Mini, you'll install the conversation app and start talking to it. Until now, you had to send your audio to a server. But not anymore. Today we'll walk you through running the whole stack locally.",
+      "source": "Blog"
+    },
+    {
+      "date": "2026-05-27",
+      "title": "Shipping a Trillion Parameters With a Hub Bucket: Delta Weight Sync in TRL",
+      "url": "https://huggingface.co/blog/delta-weight-sync",
+      "summary": "Two ways to ship the same weights. Red is wall-clock time during which no tokens are being generated.",
+      "source": "Blog"
+    },
+    {
+      "date": "2026-04-01",
+      "title": "gradio.Server: Any Custom Frontend with Gradio's Backend",
+      "url": "https://huggingface.co/blog/introducing-gradio-server",
+      "summary": "A few weeks ago, we wrote about one-shotting full web apps with `gr.HTML`: building rich, interactive frontends entirely inside Gradio using custom HTML, CSS, and JavaScript. That unlocked a lot. But what if that's not enough?",
+      "source": "Blog"
+    },
+    {
+      "date": "2026-03-09",
+      "title": "LeRobot v0.5.0: Scaling Every Dimension",
+      "url": "https://huggingface.co/blog/lerobot-release-v050",
+      "summary": "With over 200 merged PRs and over 50 new contributors since v0.4.0, LeRobot v0.5.0 is our biggest release yet — expanding in every direction at once. More robots (including our first humanoid), more policies (including the comeback of autoregressive VLAs), faster datasets, simulation environments you can load straight…",
+      "source": "Blog"
+    },
+    {
+      "date": "2026-03-05",
+      "title": "Introducing Modular Diffusers - Composable Building Blocks for Diffusion Pipelines",
+      "url": "https://huggingface.co/blog/modular-diffusers",
+      "summary": "Modular Diffusers introduces a new way to build diffusion pipelines by composing reusable blocks. Instead of writing entire pipelines from scratch, you can mix and match blocks to create workflows tailored to your needs! This complements the existing `DiffusionPipeline` class with a more flexible, composable…",
+      "source": "Blog"
+    },
+    {
+      "date": "2026-02-20",
+      "title": "GGML and llama.cpp join HF to ensure the long-term progress of Local AI",
+      "url": "https://huggingface.co/blog/ggml-joins-hf",
+      "summary": "We are super happy to announce that GGML, creators of Llama.cpp, are joining HF in order to keep future AI open. 🔥",
+      "source": "Blog"
+    },
+    {
+      "date": "2025-11-25",
+      "title": "Welcome FLUX.2 - BFL’s new open image generation model 🤗",
+      "url": "https://huggingface.co/blog/flux-2",
+      "summary": "FLUX.2 is the recent series of image generation models from Black Forest Labs, preceded by the Flux.1 series. It is an entirely new model with a **new architecture** and pre-training done from scratch! generation_teaser In this post, we discuss the key changes introduced in FLUX.2, performing inference with it under…",
+      "source": "Blog"
+    },
+    {
+      "date": "2025-11-13",
+      "title": "Building for an Open Future - our new partnership with Google Cloud",
+      "url": "https://huggingface.co/blog/google-cloud",
+      "summary": "Today, we are happy to announce a new and deeper partnership with Google Cloud, to enable companies to build their own AI with open models.",
+      "source": "Blog"
+    },
+    {
+      "date": "2025-10-29",
+      "title": "Building a Healthcare Robot from Simulation to Deployment with NVIDIA Isaac",
+      "url": "https://huggingface.co/blog/lerobotxnvidia-healthcare",
+      "summary": "Simulation has been a cornerstone in medical imaging to address the data gap. However, in healthcare robotics until now, it's often been too slow, siloed, or difficult to translate into real-world systems.",
+      "source": "Blog"
+    },
+    {
+      "date": "2025-10-28",
+      "title": "Voice Cloning with Consent",
+      "url": "https://huggingface.co/blog/voice-consent-gate",
+      "summary": "_In this blog post, we introduce the idea of a 'voice consent gate' to support voice cloning with consent. We provide an example Space and accompanying code to start the ball rolling on the idea._",
+      "source": "Blog"
+    },
+    {
+      "date": "2025-10-27",
+      "title": "huggingface_hub v1.0: Five Years of Building the Foundation of Open Machine Learning",
+      "url": "https://huggingface.co/blog/huggingface-hub-v1",
+      "summary": "**TL;DR:** After five years of development, `huggingface_hub` has reached v1.0 - a milestone that marks the library's maturity as the Python package powering **200,000 dependent libraries** and providing core functionality for accessing over 2 million public models, 0.5 million public datasets, and 1 million public…",
+      "source": "Blog"
+    },
+    {
+      "date": "2025-10-27",
+      "title": "Streaming datasets: 100x More Efficient",
+      "url": "https://huggingface.co/blog/streaming-datasets",
+      "summary": "Loading data, especially at the terabyte scale, is a major pain in any machine learning workflow. We suffered this while training SmolLM3, at one point we had to wait 3 hours before each run to download enough data.",
+      "source": "Blog"
+    },
+    {
+      "date": "2025-10-24",
+      "title": "LeRobot v0.4.0: Supercharging OSS Robot Learning",
+      "url": "https://huggingface.co/blog/lerobot-release-v040",
+      "summary": "We're thrilled to announce a series of significant advancements across LeRobot, designed to make open-source robot learning more powerful, scalable, and user-friendly than ever before! From revamped datasets to versatile editing tools, new simulation environments, and a groundbreaking plugin system for hardware,…",
+      "source": "Blog"
+    },
+    {
+      "date": "2025-09-16",
+      "title": "LeRobotDataset:v3.0: Bringing large-scale datasets to lerobot",
+      "url": "https://huggingface.co/blog/lerobot-datasets-v3",
+      "summary": "**TL;DR** Today we release `LeRobotDataset:v3`! In our previous `LeRobotDataset:v2` release, we stored one episode per file, hitting file-system limitations when scaling datasets to millions of episodes. `LeRobotDataset:v3` packs multiple episodes in a single file, using relational metadata to retrieve information at…",
+      "source": "Blog"
+    },
+    {
+      "date": "2025-09-09",
+      "title": "mmBERT: ModernBERT goes Multilingual",
+      "url": "https://huggingface.co/blog/mmbert",
+      "summary": "If you are interested in trying out the models yourself, some example boilerplate is available at the end of this blogpost!",
+      "source": "Blog"
+    },
+    {
+      "date": "2025-07-29",
+      "title": "Introducing Trackio: A Lightweight Experiment Tracking Library from Hugging Face",
+      "url": "https://huggingface.co/blog/trackio",
+      "summary": "TL;DR: Trackio is a new, open-source, and free experiment tracking Python library that provides a local dashboard and seamless integration with Hugging Face Spaces for easy sharing and collaboration. Since `trackio` is a drop-in replacement for `wandb`, you can get started with the syntax you already know!",
+      "source": "Blog"
+    },
+    {
+      "date": "2025-07-25",
+      "title": "became",
+      "url": "https://huggingface.co/blog/hf-cli",
+      "summary": "messy as new features were added over time (upload, download, cache management, repo management, etc.). Renaming the CLI is a chance to reorganize commands into a clearer, more consistent format.",
+      "source": "Blog"
+    },
+    {
+      "date": "2025-07-25",
+      "title": "Parquet Content-Defined Chunking",
+      "url": "https://huggingface.co/blog/parquet-cdc",
+      "summary": "Reduce Parquet file upload and download times on Hugging Face Hub by leveraging the new Xet storage layer and Apache Arrow’s Parquet Content-Defined Chunking (CDC) feature enabling more efficient and scalable data workflows.",
+      "source": "Blog"
+    },
+    {
+      "date": "2025-07-09",
+      "title": "Reachy Mini – The Open-Source Robot for Today's and Tomorrow's AI Builders",
+      "url": "https://huggingface.co/blog/reachy-mini",
+      "summary": "Tiny price, small size, huge possibilities. Code, learn, share with AI builders of all ages, all around the globe.",
+      "source": "Blog"
+    },
+    {
+      "date": "2025-05-23",
+      "title": "Dell Enterprise Hub is all you need to build AI on premises",
+      "url": "https://huggingface.co/blog/dell-ai-applications",
+      "summary": "This week at Dell Tech World, we announced the new version of Dell Enterprise Hub, with a complete suite of models and applications to easily build AI running on premises with Dell AI servers and AI PCs.",
+      "source": "Blog"
+    },
+    {
+      "date": "2025-05-19",
+      "title": "Microsoft and Hugging Face expand collaboration to make open models easy to use on Azure",
+      "url": "https://huggingface.co/blog/azure-ai-foundry",
+      "summary": "Today at the Microsoft Build conference, Satya Nadella announced an expanded collaboration with Hugging Face, to make its wide diversity of open models easy to deploy on Azure secure infrastructure.",
+      "source": "Blog"
+    },
+    {
+      "date": "2025-04-29",
+      "title": "OUTPUT",
+      "url": "https://huggingface.co/blog/llama-guard-4",
+      "summary": "If your application does not require moderation on some of the supported categories, you can ignore the ones you are not interested in, as follows:",
+      "source": "Blog"
+    },
+    {
+      "date": "2025-04-16",
+      "title": "17 Reasons Why Gradio Isn't Just Another UI Library",
+      "url": "https://huggingface.co/blog/why-gradio-stands-out",
+      "summary": "We hear this a lot, and while Gradio does let you create interactive UIs with minimal Python code, calling Gradio a \"UI library\" misses the bigger picture! Gradio is **more** than a UI library—it's a framework for **interacting with machine learning models** through both UIs and APIs, providing strong guarantees around…",
+      "source": "Blog"
+    },
+    {
+      "date": "2025-04-14",
+      "title": "4M Models Scanned: Protect AI \\+ Hugging Face 6 Months In",
+      "url": "https://huggingface.co/blog/pai-6-month",
+      "summary": "Hugging Face and Protect AI partnered in October 2024 to enhance machine learning (ML) model security through Guardian’s scanning technology for the community of developers who explore and use models from the Hugging Face Hub. The partnership has been a natural fit from the start—Hugging Face is on a mission to…",
+      "source": "Blog"
+    },
+    {
+      "date": "2025-04-14",
+      "title": "Hugging Face to sell open-source robots thanks to Pollen Robotics acquisition 🤖",
+      "url": "https://huggingface.co/blog/hugging-face-pollen-robotics-acquisition",
+      "summary": "HFxReachy2 *Simon Alibert and Rémi Cadène from the LeRobot team with Reachy 1 — Photo: Léa Crespi*",
+      "source": "Blog"
+    },
+    {
+      "date": "2025-04-09",
+      "title": "Hugging Face and Cloudflare Partner to Make Real-Time Speech and Video Seamless with FastRTC",
+      "url": "https://huggingface.co/blog/fastrtc-cloudflare",
+      "summary": "We're excited to announce a new partnership between Cloudflare and Hugging Face that gives FastRTC developers instant access to enterprise-grade WebRTC infrastructure with a Hugging Face token.",
+      "source": "Blog"
+    },
+    {
+      "date": "2025-04-04",
+      "title": "Journey to 1 Million Gradio Users!",
+      "url": "https://huggingface.co/blog/gradio-1m",
+      "summary": "5 years ago, we launched Gradio as a simple Python library to let researchers at Stanford easily demo computer vision models with a web interface.",
+      "source": "Blog"
+    },
+    {
+      "date": "2025-03-19",
+      "title": "AI Policy @🤗: Response to the White House AI Action Plan RFI",
+      "url": "https://huggingface.co/blog/ai-action-wh-2025",
+      "summary": "On March 14, we submitted Hugging Face's response to the White House Office of Science and Technology Policy's request for information on the White House AI Action Plan. We took this opportunity to (re-)assert the fundamental role that open AI systems and open science play in enabling the technology to be more…",
+      "source": "Blog"
+    },
+    {
+      "date": "2025-03-18",
+      "title": "Xet is on the Hub",
+      "url": "https://huggingface.co/blog/xet-on-the-hub",
+      "summary": "Want to skip the details and get straight to faster uploads and downloads with bigger files than ever before?",
+      "source": "Blog"
+    },
+    {
+      "date": "2025-02-27",
+      "title": "HuggingFace, IISc partner to supercharge model building on India's diverse languages",
+      "url": "https://huggingface.co/blog/iisc-huggingface-collab",
+      "summary": "The Indian Institute of Science IISc and ARTPARK partner with Hugging Face to enable developers across the globe to access Vaani, India's most diverse open-source, multi-modal, multi-lingual dataset. Both organisations share a commitment to building inclusive, accessible, and state-of-the-art AI technologies that honor…",
+      "source": "Blog"
+    },
+    {
+      "date": "2025-02-25",
+      "title": "FastRTC: The Real-Time Communication Library for Python",
+      "url": "https://huggingface.co/blog/fastrtc",
+      "summary": "In the last few months, many new real-time speech models have been released and entire companies have been founded around both open and closed source models. To name a few milestones:",
+      "source": "Blog"
+    },
+    {
+      "date": "2025-02-20",
+      "title": "SmolVLM2: Bringing Video Understanding to Every Device",
+      "url": "https://huggingface.co/blog/smolvlm2",
+      "summary": "SmolVLM2 represents a fundamental shift in how we think about video understanding - moving from massive models that require substantial computing resources to efficient models that can run anywhere. Our goal is simple: make video understanding accessible across all devices and use cases, from phones to servers.",
+      "source": "Blog"
+    },
+    {
+      "date": "2025-02-12",
+      "title": "From Chunks to Blocks: Accelerating Uploads and Downloads on the Hub",
+      "url": "https://huggingface.co/blog/from-chunks-to-blocks",
+      "summary": "Content-defined chunking (CDC) plays a central role in enabling deduplication within a Xet-backed repository. The idea is straightforward: break each file’s data into chunks, store only unique ones, reap the benefits.",
+      "source": "Blog"
+    },
+    {
+      "date": "2025-02-04",
+      "title": "Example of indexing the causal mask and using mask_mod",
+      "url": "https://huggingface.co/blog/pi0",
+      "summary": "causal_mask = generate_causal_mask(your_samples) # should be[batch, head, q_len, kv_len] # Now we need to wrap this mask def precomputed_mask_factory(precomputed_mask: torch.Tensor) -> _mask_mod_signature: def mask_mod(b, h, q_idx, kv_idx): return precomputed_mask[b][h][q_idx][kv_idx] return mask_mod…",
+      "source": "Blog"
+    },
+    {
+      "date": "2025-01-31",
+      "title": "The AI tools for Art Newsletter",
+      "url": "https://huggingface.co/blog/ai-art-newsletter-jan-25",
+      "summary": "The AI space is moving so fast it’s hard to believe that a year ago we still struggled to generate people with the correct amount of fingers 😂.",
+      "source": "Blog"
+    },
+    {
+      "date": "2025-01-27",
+      "title": "State of open video generation models in Diffusers",
+      "url": "https://huggingface.co/blog/video_gen",
+      "summary": "OpenAI’s Sora demo marked a striking advance in AI-generated video last year and gave us a glimpse of the potential capabilities of video generation models. The impact was immediate and since that demo, the video generation space has become increasingly competitive with major players and startups producing their own…",
+      "source": "Blog"
+    },
+    {
+      "date": "2024-12-19",
+      "title": "Finally, a Replacement for BERT",
+      "url": "https://huggingface.co/blog/modernbert",
+      "summary": "This blog post introduces ModernBERT, a family of state-of-the-art encoder-only models representing improvements over older generation encoders across the board, with a **8192** sequence length, better downstream performance and much faster processing.",
+      "source": "Blog"
+    },
+    {
+      "date": "2024-12-17",
+      "title": "Welcome to the Falcon 3 Family of Open Models!",
+      "url": "https://huggingface.co/blog/falcon3",
+      "summary": "We introduce Falcon3, a family of decoder-only large language models under 10 billion parameters, developed by Technology Innovation Institute (TII) in Abu Dhabi. By pushing the boundaries of performance and training efficiency, this release reflects our ongoing commitment to advancing open and accessible large…",
+      "source": "Blog"
+    },
+    {
+      "date": "2024-12-10",
+      "title": "LeMaterial: an open source initiative to accelerate materials discovery and research",
+      "url": "https://huggingface.co/blog/lematerial",
+      "summary": "Today, we are thrilled to announce the launch of **LeMaterial**, an open-source collaborative project led by *Entalpic* and *Hugging Face*. LeMaterial aims to simplify and accelerate materials research, making it easier to train ML models, identify novel materials and explore chemical spaces. ⚛️🤗",
+      "source": "Blog"
+    },
+    {
+      "date": "2024-12-09",
+      "title": "Use Hugging Face models with Amazon Bedrock",
+      "url": "https://huggingface.co/blog/bedrock-marketplace",
+      "summary": "We are excited to announce that popular open models from Hugging Face are now available on Amazon Bedrock in the new Bedrock Marketplace! AWS customers can now deploy 83 open models with Bedrock Marketplace to build their Generative AI applications.",
+      "source": "Blog"
+    },
+    {
+      "date": "2024-12-03",
+      "title": "Investing in Performance: Fine-tune small models with LLM insights - a CFM case study",
+      "url": "https://huggingface.co/blog/cfm-case-study",
+      "summary": "**_Overview:_** _This article presents a deep dive into Capital Fund Management’s (CFM) use of open-source large language models (LLMs) and the Hugging Face (HF) ecosystem to optimize Named Entity Recognition (NER) for financial data. By leveraging_ **_LLM-assisted labeling_** _with_ **_HF Inference Endpoints_** _and…",
+      "source": "Blog"
+    },
+    {
+      "date": "2024-12-02",
+      "title": "Open Source Developers Guide to the EU AI Act",
+      "url": "https://huggingface.co/blog/eu-ai-act-for-oss-developers",
+      "summary": "*The EU AI Act, the world’s first comprehensive legislation on artificial intelligence, has officially come into force, and it’s set to impact the way we develop and use AI – including in the open source community. If you’re an open source developer navigating this new landscape, you’re probably wondering what this…",
+      "source": "Blog"
+    },
+    {
+      "date": "2024-11-26",
+      "title": "Load images",
+      "url": "https://huggingface.co/blog/smolvlm",
+      "summary": "image1 = load_image(\"https://huggingface.co/spaces/HuggingFaceTB/SmolVLM/resolve/main/example_images/rococo.jpg\") image2 = load_image(\"https://huggingface.co/spaces/HuggingFaceTB/SmolVLM/resolve/main/example_images/rococo_1.jpg\")",
+      "source": "Blog"
+    },
+    {
+      "date": "2024-11-26",
+      "title": "Rearchitecting Hugging Face Uploads and Downloads",
+      "url": "https://huggingface.co/blog/rearchitecting-uploads-and-downloads",
+      "summary": "As part of Hugging Face's Xet team’s work to improve Hugging Face Hub’s storage backend, we analyzed a 24 hour window of Hugging Face upload requests to better understand access patterns. On October 11th, 2024, we saw:",
+      "source": "Blog"
+    },
+    {
+      "date": "2024-11-20",
+      "title": "From Files to Chunks: Improving HF Storage Efficiency",
+      "url": "https://huggingface.co/blog/from-files-to-chunks",
+      "summary": "Hugging Face stores over 30 PB of models, datasets, and spaces in Git LFS repositories. Because Git stores and versions at the file level, any change to a file requires re-uploading the full asset – expensive operations when average Parquet and CSV files on the Hub range between 200-300 MB, average Safetensor files…",
+      "source": "Blog"
+    },
+    {
+      "date": "2024-11-12",
+      "title": "Pandas example",
+      "url": "https://huggingface.co/blog/researcher-dataset-sharing",
+      "summary": "import pandas as pd df = pd.read_parquet(\"hf://datasets/neuralwork/arxiver/data/train.parquet\")",
+      "source": "Blog"
+    },
+    {
+      "date": "2024-10-28",
+      "title": "Expert Support case study: Bolstering a RAG app with LLM-as-a-Judge",
+      "url": "https://huggingface.co/blog/digital-green-llm-judge",
+      "summary": "There are an estimated 500 million smallholder farmers globally: they play a critical role in global food security. Timely access to accurate information is essential for these farmers to make informed decisions and improve their yields.",
+      "source": "Blog"
+    },
+    {
+      "date": "2024-10-24",
+      "title": "A Deepdive into Aya Expanse: Advancing the Frontier of Multilinguality",
+      "url": "https://huggingface.co/blog/aya-expanse",
+      "summary": "With the release of the Aya Expanse family, featuring 8B and 32B parameter models, we are addressing one of the most urgent challenges in AI: the lack of highly performant multilingual models that can rival the capabilities of monolingual ones. While AI has made tremendous progress, there remains a stark gap in the…",
+      "source": "Blog"
+    },
+    {
+      "date": "2024-10-23",
+      "title": "CinePile 2.0 - making stronger datasets with adversarial refinement",
+      "url": "https://huggingface.co/blog/cinepile2",
+      "summary": "In this blog post we share the journey of releasing CinePile 2.0, a significantly improved version of our long video QA dataset. The improvements in the new dataset rely on a new approach that we coined adversarial dataset refinement.",
+      "source": "Blog"
+    },
+    {
+      "date": "2024-10-23",
+      "title": "Introducing SynthID Text",
+      "url": "https://huggingface.co/blog/synthid-text",
+      "summary": "Do you find it difficult to tell if text was written by a human or generated by AI? Being able to identify AI-generated content is essential to promoting trust in information, and helping to address problems such as misattribution and misinformation. Today, Google DeepMind and Hugging Face are excited to launch SynthID…",
+      "source": "Blog"
+    },
+    {
+      "date": "2024-10-22",
+      "title": "🧨 Diffusers welcomes Stable Diffusion 3.5 Large",
+      "url": "https://huggingface.co/blog/sd3-5",
+      "summary": "Stable Diffusion 3.5 is the improved variant of its predecessor, Stable Diffusion 3. As of today, the models are available on the Hugging Face Hub and can be used with 🧨 Diffusers.",
+      "source": "Blog"
+    },
+    {
+      "date": "2024-10-22",
+      "title": "Deploying Speech-to-Speech on Hugging Face",
+      "url": "https://huggingface.co/blog/s2s_endpoint",
+      "summary": "Speech-to-Speech (S2S) is an exciting new project from Hugging Face that combines several advanced models to create a seamless, almost magical experience: you speak, and the system responds with a synthesized voice.",
+      "source": "Blog"
+    },
+    {
+      "date": "2024-10-10",
+      "title": "A Security Review of Gradio 5",
+      "url": "https://huggingface.co/blog/gradio-5-security",
+      "summary": "In the past few years, Gradio (>6 million monthly Pypi installs) has become the default way to build machine learning web applications in Python. In just a few lines of code, you can create a user interface for an image generation app, a chatbot, or any other kind of ML app _and_ share it with others using Gradio’s…",
+      "source": "Blog"
+    },
+    {
+      "date": "2024-10-10",
+      "title": "Introducing the AMD 5th Gen EPYC™ CPU",
+      "url": "https://huggingface.co/blog/huggingface-amd-turin",
+      "summary": "AMD has just unveiled its 5th generation of server-grade EPYC CPU based on Zen5 architecture - also known as `Turin`. It provides a significant boost in performance, especially with a higher number of core count reaching up to `192` and `384` threads.",
+      "source": "Blog"
+    },
+    {
+      "date": "2024-10-09",
+      "title": "Welcome, Gradio 5",
+      "url": "https://huggingface.co/blog/gradio-5",
+      "summary": "We’ve been hard at work over the past few months, and we are excited to now announce the **stable release of Gradio 5**.",
+      "source": "Blog"
+    },
+    {
+      "date": "2024-10-08",
+      "title": "confidence threshold",
+      "url": "https://huggingface.co/blog/dynamic_speculation_lookahead",
+      "summary": "To revert to the **heuristic** or **constant** (as in Leviathan et al.) approaches, simply set `num_assistant_tokens_schedule` to `'heuristic'` or `'constant'`, respectively, set `assistant_confidence_threshold=0` and `num_assistant_tokens=5` as follows: ```python # Use 'heuristic' or 'constant' or 'dynamic'…",
+      "source": "Blog"
+    },
+    {
+      "date": "2024-10-05",
+      "title": "Improving Parquet Dedupe on Hugging Face Hub",
+      "url": "https://huggingface.co/blog/improve_parquet_dedupe",
+      "summary": "The Xet team at Hugging Face is working on improving the efficiency of the Hub's storage architecture to make it easier and quicker for users to store and update data and models. As Hugging Face hosts nearly 11PB of datasets with Parquet files alone accounting for over 2.2PB of that storage, optimizing Parquet storage…",
+      "source": "Blog"
+    },
+    {
+      "date": "2024-10-03",
+      "title": "A Short Summary of Chinese AI Global Expansion",
+      "url": "https://huggingface.co/blog/chinese-ai-expansion",
+      "summary": "In the early 15th century, Zheng He (also known as Chong Ho), a Chinese mariner and explorer during the early Ming Dynasty, led seven major naval expeditions, known as the \"Voyages to the Western Oceans\". His journey traced a path that went through Southeast Asia, the Middle East and then reached out to Africa. It was…",
+      "source": "Blog"
+    },
+    {
+      "date": "2024-09-30",
+      "title": "Converting Vertex-Colored Meshes to Textured Meshes",
+      "url": "https://huggingface.co/blog/vertex-colored-to-textured-mesh",
+      "summary": "Vertex colors are a straightforward way to add color information directly to a mesh's vertices. This is often the way generative 3D models like InstantMesh produce meshes. However, most applications prefer UV-mapped, textured meshes.",
+      "source": "Blog"
+    },
+    {
+      "date": "2024-09-23",
+      "title": "Exploring the Daily Papers Page on Hugging Face",
+      "url": "https://huggingface.co/blog/daily-papers",
+      "summary": "In the fast-paced world of research, staying up-to-date with the latest advancements is crucial. To help developers and researchers keep a pulse on the cutting-edge of AI, Hugging Face introduced the Daily Papers page. Since its launch, Daily Papers has featured high-quality research selected by AK and researchers from…",
+      "source": "Blog"
+    },
+    {
+      "date": "2024-09-04",
+      "title": "Hugging Face partners with TruffleHog to Scan for Secrets",
+      "url": "https://huggingface.co/blog/trufflesecurity-partnership",
+      "summary": "We're excited to announce our partnership and integration with Truffle Security, bringing TruffleHog's powerful secret scanning features to our platform as part of our ongoing commitment to security.",
+      "source": "Blog"
+    },
+    {
+      "date": "2024-08-21",
+      "title": "Example using DataCollatorWithFlattening",
+      "url": "https://huggingface.co/blog/packing-with-FA2",
+      "summary": "For `TRL` users, the example below shows how to use the new feature with `SFTTrainer`.",
+      "source": "Blog"
+    },
+    {
+      "date": "2024-08-06",
+      "title": "2024 Security Feature Highlights",
+      "url": "https://huggingface.co/blog/2024-security-features",
+      "summary": "Security is a top priority at Hugging Face, and we're committed to continually enhancing our defenses to safeguard our users. In our ongoing security efforts, we have developed a range of security features designed to empower users to protect themselves and their assets. In this blog post, we'll take a look at our…",
+      "source": "Blog"
+    },
+    {
+      "date": "2024-07-16",
+      "title": "How we leveraged distilabel to create an Argilla 2.0 Chatbot",
+      "url": "https://huggingface.co/blog/argilla-chatbot",
+      "summary": "Discover how to build a Chatbot for a tool of your choice (Argilla 2.0 in this case) that can understand technical documentation and chat with users about it.",
+      "source": "Blog"
+    },
+    {
+      "date": "2024-07-10",
+      "title": "Experimenting with Automatic PII Detection on the Hub using Presidio",
+      "url": "https://huggingface.co/blog/presidio-pii-detection",
+      "summary": "At Hugging Face, we've noticed a concerning trend in machine learning (ML) datasets hosted on our Hub: Undocumented private information about individuals. This poses some unique challenges for ML practitioners. In this blog post, we'll explore different types of datasets containing a type of private information known…",
+      "source": "Blog"
+    },
+    {
+      "date": "2024-06-24",
+      "title": "Ethics and Society Newsletter #6: Building Better AI: The Importance of Data Quality",
+      "url": "https://huggingface.co/blog/ethics-soc-6",
+      "summary": "In February, Reddit announced a new content partnership with Google where they would provide data that would power the new Generative AI based search engine using Retrieval Augmented Generation (RAG). That attempt did not go as planned, and soon, people were seeing recommendations like adding glue to pizza:",
+      "source": "Blog"
+    },
+    {
+      "date": "2024-06-20",
+      "title": "Data Is Better Together: A Look Back and Forward",
+      "url": "https://huggingface.co/blog/dibt",
+      "summary": "For the past few months, we have been working on the Data Is Better Together initiative. With this collaboration between Hugging Face and Argilla and the support of the open-source ML community, our goal has been to empower the open-source community to create impactful datasets collectively.",
+      "source": "Blog"
+    },
+    {
+      "date": "2024-06-13",
+      "title": "A Hugging Face Accelerate Story of Multiple Backends: FSDP and DeepSpeed",
+      "url": "https://huggingface.co/blog/deepspeed-to-fsdp-and-back",
+      "summary": "There are two popular implementations of the ZeRO Redundancy Optimizer (Zero) algorithm in the community, one from DeepSpeed and the other from PyTorch. Hugging Face Accelerate exposes both these frameworks for the end users to train/tune their models. This blog highlights the differences between how these backends are…",
+      "source": "Blog"
+    },
+    {
+      "date": "2024-06-12",
+      "title": "🧨 Diffusers welcomes Stable Diffusion 3",
+      "url": "https://huggingface.co/blog/sd3",
+      "summary": "Stable Diffusion 3 (SD3), Stability AI’s latest iteration of the Stable Diffusion family of models, is now available on the Hugging Face Hub and can be used with 🧨 Diffusers.",
+      "source": "Blog"
+    },
+    {
+      "date": "2024-05-31",
+      "title": "Space secrets leak disclosure",
+      "url": "https://huggingface.co/blog/space-secrets-disclosure",
+      "summary": "Earlier this week our team detected unauthorized access to our Spaces platform, specifically related to Spaces secrets. As a consequence, we have suspicions that a subset of Spaces’ secrets could have been accessed without authorization.",
+      "source": "Blog"
+    },
+    {
+      "date": "2024-05-21",
+      "title": "Build AI on premise with Dell Enterprise Hub",
+      "url": "https://huggingface.co/blog/dell-enterprise-hub",
+      "summary": "Today we announce the Dell Enterprise Hub, a new experience on Hugging Face to easily train and deploy open models on-premise using Dell platforms.",
+      "source": "Blog"
+    },
+    {
+      "date": "2024-05-21",
+      "title": "From cloud to developers: Hugging Face and Microsoft Deepen Collaboration",
+      "url": "https://huggingface.co/blog/microsoft-collaboration",
+      "summary": "Today at Microsoft Build we are happy to announce a broad set of new features and collaborations as Microsoft and Hugging Face deepen their strategic collaboration to make open models and open source AI easier to use everywhere. Together, we will work to enable AI builders across open science, open source, cloud,…",
+      "source": "Blog"
+    },
+    {
+      "date": "2024-05-21",
+      "title": "Introducing Spaces Dev Mode for a seamless developer experience",
+      "url": "https://huggingface.co/blog/spaces-dev-mode",
+      "summary": "Hugging Face Spaces makes it easy for you to create and deploy AI-powered demos in minutes. Over 500,000 Spaces have been created by the Hugging Face community and it keeps growing! As part of Hugging Face Spaces, we recently released support for “Dev Mode”, to make your experience of building Spaces even more…",
+      "source": "Blog"
+    },
+    {
+      "date": "2024-05-14",
+      "title": "Hugging Face x LangChain : A new partner package in LangChain",
+      "url": "https://huggingface.co/blog/langchain",
+      "summary": "We are thrilled to announce the launch of **`langchain_huggingface`**, a partner package in LangChain jointly maintained by Hugging Face and LangChain. This new Python package is designed to bring the power of the latest development of Hugging Face into LangChain and keep it up to date.",
+      "source": "Blog"
+    },
+    {
+      "date": "2024-05-09",
+      "title": "Subscribe to Enterprise Hub with your AWS Account",
+      "url": "https://huggingface.co/blog/enterprise-hub-aws-marketplace",
+      "summary": "You can now upgrade your Hugging Face Organization to Enterprise using your AWS account - get started on the AWS Marketplace.",
+      "source": "Blog"
+    },
+    {
+      "date": "2024-04-16",
+      "title": "AI Apps in a Flash with Gradio's Reload Mode",
+      "url": "https://huggingface.co/blog/gradio-reload",
+      "summary": "In this post, I will show you how you can build a functional AI application quickly with Gradio's reload mode. But before we get to that, I want to explain what reload mode does and why Gradio implements its own auto-reloading logic. If you are already familiar with Gradio and want to get to building, please skip to…",
+      "source": "Blog"
+    },
+    {
+      "date": "2024-04-16",
+      "title": "Ryght’s Journey to Empower Healthcare and Life Sciences with Expert Support from Hugging Face",
+      "url": "https://huggingface.co/blog/ryght-case-study",
+      "summary": "Ryght is building an enterprise-grade generative AI platform tailored for the healthcare and life sciences sectors. Today is their official launch of Ryght Preview, now publicly available for all.",
+      "source": "Blog"
+    },
+    {
+      "date": "2024-04-08",
+      "title": "Public Policy at Hugging Face",
+      "url": "https://huggingface.co/blog/policy-blog",
+      "summary": "AI Policy at Hugging Face is a multidisciplinary and cross-organizational workstream. Instead of being part of a vertical communications or global affairs organization, our policy work is rooted in the expertise of our many researchers and developers, from Ethics and Society Regulars and the legal team to machine…",
+      "source": "Blog"
+    },
+    {
+      "date": "2024-04-04",
+      "title": "Hugging Face partners with Wiz Research to Improve AI Security",
+      "url": "https://huggingface.co/blog/hugging-face-wiz-security-blog",
+      "summary": "We are pleased to announce that we are partnering with Wiz with the goal of improving security across our platform and the AI/ML ecosystem at large.",
+      "source": "Blog"
+    },
+    {
+      "date": "2024-02-19",
+      "title": "🤗 PEFT welcomes new merging methods",
+      "url": "https://huggingface.co/blog/peft_merging",
+      "summary": "Model merging has quickly become the de-facto standard of pushing the performance limits of large language models. On the Open LLM Leaderboard, we continue to notice merged models topping up the charts. Our very own Omar Sanseviero, made a little sprint on model merging and discovered interesting findings.",
+      "source": "Blog"
+    },
+    {
+      "date": "2024-01-25",
+      "title": "Hugging Face and Google partner for open AI collaboration",
+      "url": "https://huggingface.co/blog/gcp-partnership",
+      "summary": "At Hugging Face, we want to enable all companies to build their own AI, leveraging open models and open source technologies. Our goal is to build an open platform, making it easy for data scientists, machine learning engineers and developers to access the latest models from the community, and use them within the…",
+      "source": "Blog"
+    },
+    {
+      "date": "2024-01-19",
+      "title": "PatchTSMixer in HuggingFace - Getting Started",
+      "url": "https://huggingface.co/blog/patchtsmixer",
+      "summary": "`PatchTSMixer` is a lightweight time-series modeling approach based on the MLP-Mixer architecture. It is proposed in TSMixer: Lightweight MLP-Mixer Model for Multivariate Time Series Forecasting by IBM Research authors Vijay Ekambaram, Arindam Jati, Nam Nguyen, Phanwadee Sinthong and Jayant Kalagnanam.",
+      "source": "Blog"
+    },
+    {
+      "date": "2024-01-14",
+      "title": "Run ComfyUI workflows for free with Gradio on Hugging Face Spaces",
+      "url": "https://huggingface.co/blog/run-comfyui-workflows-on-spaces",
+      "summary": "Index: - Intro - Prerequisites - Exporting your ComfyUI workflow to run on pure Python - Create a Gradio app for your ComfyUI app - Prepare it to run on Hugging Face Spaces - Exporting to Spaces and running on ZeroGPU - Conclusion",
+      "source": "Blog"
+    },
+    {
+      "date": "2024-01-04",
+      "title": "Welcome aMUSEd: Efficient Text-to-Image Generation",
+      "url": "https://huggingface.co/blog/amused",
+      "summary": "We’re excited to present an efficient non-diffusion text-to-image model named **aMUSEd**. It’s called so because it’s a open reproduction of Google's MUSE. aMUSEd’s generation quality is not the best and we’re releasing a research preview with a permissive license.",
+      "source": "Blog"
+    },
+    {
+      "date": "2023-12-06",
+      "title": "SetFitABSA: Few-Shot Aspect Based Sentiment Analysis using SetFit",
+      "url": "https://huggingface.co/blog/setfit-absa",
+      "summary": "SetFitABSA is an efficient technique to detect the sentiment towards specific aspects within the text.",
+      "source": "Blog"
+    },
+    {
+      "date": "2023-11-07",
+      "title": "Introducing Prodigy-HF",
+      "url": "https://huggingface.co/blog/prodigy-hf",
+      "summary": "Prodigy is an annotation tool made by Explosion, a company well known as the creators of spaCy. It's a fully scriptable product with a large community around it. The product has many features, including tight integration with spaCy and active learning capabilities. But the main feature of the product is that it is…",
+      "source": "Blog"
+    },
+    {
+      "date": "2023-11-03",
+      "title": "Introducing Storage Regions on the Hub",
+      "url": "https://huggingface.co/blog/regions",
+      "summary": "As part of our Enterprise Hub plan, we recently released support for **Storage Regions**.",
+      "source": "Blog"
+    },
+    {
+      "date": "2023-10-25",
+      "title": "Interactively explore your Huggingface dataset with one line of code",
+      "url": "https://huggingface.co/blog/scalable-data-inspection",
+      "summary": "The Hugging Face *datasets* library not only provides access to more than 70k publicly available datasets, but also offers very convenient data preparation pipelines for custom datasets.",
+      "source": "Blog"
+    },
+    {
+      "date": "2023-09-29",
+      "title": "Ethics and Society Newsletter #5: Hugging Face Goes To Washington and Other Summer 2023 Musings",
+      "url": "https://huggingface.co/blog/ethics-soc-5",
+      "summary": "One of the most important things to know about “ethics” in AI is that it has to do with **values**. Ethics doesn’t tell you what’s right or wrong, it provides a vocabulary of values – transparency, safety, justice – and frameworks to prioritize among them. This summer, we were able to take our understanding of values…",
+      "source": "Blog"
+    },
+    {
+      "date": "2023-09-18",
+      "title": "Introduction to 3D Gaussian Splatting",
+      "url": "https://huggingface.co/blog/gaussian-splatting",
+      "summary": "3D Gaussian Splatting is a rasterization technique described in 3D Gaussian Splatting for Real-Time Radiance Field Rendering that allows real-time rendering of photorealistic scenes learned from small samples of images. This article will break down how it works and what it means for the future of graphics.",
+      "source": "Blog"
+    },
+    {
+      "date": "2023-09-11",
+      "title": "SafeCoder vs. Closed-source Code Assistants",
+      "url": "https://huggingface.co/blog/safecoder-vs-closed-source-code-assistants",
+      "summary": "For decades, software developers have designed methodologies, processes, and tools that help them improve code quality and increase productivity. For instance, agile, test-driven development, code reviews, and CI/CD are now staples in the software industry.",
+      "source": "Blog"
+    },
+    {
+      "date": "2023-08-25",
+      "title": "Hugging Face Hub: Important Git Authentication Changes",
+      "url": "https://huggingface.co/blog/password-git-deprecation",
+      "summary": "Because we are committed to improving the security of our services, we are making changes to the way you authenticate when interacting with the Hugging Face Hub through Git. Starting from **October 1st, 2023**, we will no longer accept passwords as a way to authenticate your command-line Git operations. Instead, we…",
+      "source": "Blog"
+    },
+    {
+      "date": "2023-08-22",
+      "title": "Introducing SafeCoder",
+      "url": "https://huggingface.co/blog/safecoder",
+      "summary": "Today we are excited to announce SafeCoder - a code assistant solution built for the enterprise.",
+      "source": "Blog"
+    },
+    {
+      "date": "2023-08-10",
+      "title": "Hugging Face Hub on the AWS Marketplace: Pay with your AWS Account",
+      "url": "https://huggingface.co/blog/aws-marketplace",
+      "summary": "The Hugging Face Hub has landed on the AWS Marketplace. Starting today, you can subscribe to the Hugging Face Hub through AWS Marketplace to pay for your Hugging Face usage directly with your AWS account. This new integrated billing method makes it easy to manage payment for usage of all our managed services by all…",
+      "source": "Blog"
+    },
+    {
+      "date": "2023-08-01",
+      "title": "Practical 3D Asset Generation: A Step-by-Step Guide",
+      "url": "https://huggingface.co/blog/3d-assets",
+      "summary": "Generative AI has become an instrumental part of artistic workflows for game development. However, as detailed in my earlier post, text-to-3D lags behind 2D in terms of practical applicability. This is beginning to change. Today, we'll be revisiting practical workflows for 3D Asset Generation and taking a step-by-step…",
+      "source": "Blog"
+    },
+    {
+      "date": "2023-07-24",
+      "title": "AI Policy @🤗: Open ML Considerations in the EU AI Act",
+      "url": "https://huggingface.co/blog/eu-ai-act-oss",
+      "summary": "Like everyone else in Machine Learning, we’ve been following the EU AI Act closely at Hugging Face. It’s a ground-breaking piece of legislation that is poised to shape how democratic inputs interact with AI technology development around the world. It’s also the outcome of extensive work and negotiations between…",
+      "source": "Blog"
+    },
+    {
+      "date": "2023-07-21",
+      "title": "Results of the Open Source AI Game Jam",
+      "url": "https://huggingface.co/blog/game-jam-first-edition-results",
+      "summary": "From July 7th to July 11th, **we hosted our first Open Source AI Game Jam**, an exciting event that challenged game developers to create innovative games within a tight 48-hour window using AI.",
+      "source": "Blog"
+    },
+    {
+      "date": "2023-07-20",
+      "title": "Happy 1st anniversary 🤗 Diffusers!",
+      "url": "https://huggingface.co/blog/diffusers-turns-1",
+      "summary": "🤗 Diffusers is happy to celebrate its first anniversary! It has been an exciting year, and we're proud and grateful for how far we've come thanks to our community and open-source contributors. Last year, text-to-image models like DALL-E 2, Imagen, and Stable Diffusion captured the world's attention with their ability…",
+      "source": "Blog"
+    },
+    {
+      "date": "2023-07-17",
+      "title": "Building an AI WebTV",
+      "url": "https://huggingface.co/blog/ai-webtv",
+      "summary": "The AI WebTV is an experimental demo to showcase the latest advancements in automatic video and music synthesis.",
+      "source": "Blog"
+    },
+    {
+      "date": "2023-07-03",
+      "title": "Making a web app generator with open ML models",
+      "url": "https://huggingface.co/blog/text-to-webapp",
+      "summary": "As more code generation models become publicly available, it is now possible to do text-to-web and even text-to-app in ways that we couldn't imagine before.",
+      "source": "Blog"
+    },
+    {
+      "date": "2023-07-01",
+      "title": "Leveraging Hugging Face for complex generative AI use casess",
+      "url": "https://huggingface.co/blog/writer-case-study",
+      "summary": "In this conversation, Jeff Boudier asks Waseem Alshikh, Co-founder and CTO of Writer, about their journey from a Hugging Face user, to a customer and now an open source model contributor.",
+      "source": "Blog"
+    },
+    {
+      "date": "2023-06-26",
+      "title": "Ethics and Society Newsletter #4: Bias in Text-to-Image Models",
+      "url": "https://huggingface.co/blog/ethics-soc-4",
+      "summary": "Text-to-image (TTI) generation is all the rage these days, and thousands of TTI models are being uploaded to the Hugging Face Hub. Each modality is potentially susceptible to separate sources of bias, which begs the question: how do we uncover biases in these models? In the current blog post, we share our thoughts on…",
+      "source": "Blog"
+    },
+    {
+      "date": "2023-06-22",
+      "title": "Panel on Hugging Face",
+      "url": "https://huggingface.co/blog/panel-on-hugging-face",
+      "summary": "We are thrilled to announce the collaboration between Panel and Hugging Face! 🎉 We have integrated a Panel template in Hugging Face Spaces to help you get started building Panel apps and deploy them on Hugging Face effortlessly.",
+      "source": "Blog"
+    },
+    {
+      "date": "2023-06-20",
+      "title": "AI Policy @🤗: Response to the U.S. National Telecommunications and Information Administration’s (NTIA) Request for Comment on AI Accountability",
+      "url": "https://huggingface.co/blog/policy-ntia-rfc",
+      "summary": "On June 12th, Hugging Face submitted a response to the US Department of Commerce NTIA request for information on AI Accountability policy. In our response, we stressed the role of documentation and transparency norms in driving AI accountability processes, as well as the necessity of relying on the full range of…",
+      "source": "Blog"
+    },
+    {
+      "date": "2023-06-15",
+      "title": "Announcing our new Community Policy",
+      "url": "https://huggingface.co/blog/content-guidelines-update",
+      "summary": "As a community-driven platform that aims to advance Open, Collaborative, and Responsible Machine Learning, we are thrilled to support and maintain a welcoming space for our entire community! In support of this goal, we've updated our Content Policy.",
+      "source": "Blog"
+    },
+    {
+      "date": "2023-06-15",
+      "title": "Deploy Livebook notebooks as apps to Hugging Face Spaces",
+      "url": "https://huggingface.co/blog/livebook-app-deployment",
+      "summary": "The Elixir community has been making great strides towards Machine Learning and Hugging Face is playing an important role on making it possible. To showcase what you can already achieve with Elixir and Machine Learning today, we use Livebook to build a Whisper-based chat app and then deploy it to Hugging Face Spaces.…",
+      "source": "Blog"
+    },
+    {
+      "date": "2023-06-15",
+      "title": "Faster Stable Diffusion with Core ML on iPhone, iPad, and Mac",
+      "url": "https://huggingface.co/blog/fast-diffusers-coreml",
+      "summary": "WWDC’23 (Apple Worldwide Developers Conference) was held last week. A lot of the news focused on the Vision Pro announcement during the keynote, but there’s much more to it. Like every year, WWDC week is packed with more than 200 technical sessions that dive deep inside the upcoming features across Apple operating…",
+      "source": "Blog"
+    },
+    {
+      "date": "2023-06-06",
+      "title": "Welcome fastText to the Hugging Face Hub",
+      "url": "https://huggingface.co/blog/fasttext",
+      "summary": "fastText is a library for efficient learning of text representation and classification. Open-sourced by Meta AI in 2016, fastText integrates key ideas that have been influential in natural language processing and machine learning over the past few decades: representing sentences using bag of words and bag of n-grams,…",
+      "source": "Blog"
+    },
+    {
+      "date": "2023-06-02",
+      "title": "AI Speech Recognition in Unity",
+      "url": "https://huggingface.co/blog/unity-asr",
+      "summary": "This tutorial guides you through the process of implementing state-of-the-art Speech Recognition in your Unity game using the Hugging Face Unity API. This feature can be used for giving commands, speaking to an NPC, improving accessibility, or any other functionality where converting spoken words to text may be useful.",
+      "source": "Blog"
+    },
+    {
+      "date": "2023-06-01",
+      "title": "Announcing the Open Source AI Game Jam 🎮",
+      "url": "https://huggingface.co/blog/game-jam",
+      "summary": "We're thrilled to announce the first ever **Open Source AI Game Jam**, where you will create a game using AI tools.",
+      "source": "Blog"
+    },
+    {
+      "date": "2023-05-31",
+      "title": "Introducing BERTopic Integration with the Hugging Face Hub",
+      "url": "https://huggingface.co/blog/bertopic",
+      "summary": "We are thrilled to announce a significant update to the BERTopic Python library, expanding its capabilities and further streamlining the workflow for topic modelling enthusiasts and practitioners. BERTopic now supports pushing and pulling trained topic models directly to and from the Hugging Face Hub. This new…",
+      "source": "Blog"
+    },
+    {
+      "date": "2023-05-24",
+      "title": "Hugging Face Collaborates with Microsoft to launch Hugging Face Model Catalog on Azure",
+      "url": "https://huggingface.co/blog/hugging-face-endpoints-on-azure",
+      "summary": "Today, we are thrilled to announce that Hugging Face expands its collaboration with Microsoft to bring open-source models from the Hugging Face Hub to Azure Machine Learning. Together we built a new Hugging Face Hub Model Catalog available directly within Azure Machine Learning Studio, filled with thousands of the most…",
+      "source": "Blog"
+    },
+    {
+      "date": "2023-05-23",
+      "title": "Audit shows that safetensors is safe and ready to become the default",
+      "url": "https://huggingface.co/blog/safetensors-security-audit",
+      "summary": "Hugging Face, in close collaboration with EleutherAI and Stability AI, has ordered an external security audit of the `safetensors` library, the results of which allow all three organizations to move toward making the library the default format for saved models.",
+      "source": "Blog"
+    },
+    {
+      "date": "2023-05-23",
+      "title": "Hugging Face and IBM partner on watsonx.ai, the next-generation enterprise studio for AI builders",
+      "url": "https://huggingface.co/blog/huggingface-and-ibm",
+      "summary": "All hype aside, it's hard to deny the profound impact that AI is having on society and businesses. From startups to enterprises to the public sector, every customer we talk to is busy experimenting with large language models and generative AI, identifying the most promising use cases, and gradually bringing them to…",
+      "source": "Blog"
+    },
+    {
+      "date": "2023-05-16",
+      "title": "Large-scale Near-deduplication Behind BigCode",
+      "url": "https://huggingface.co/blog/dedup",
+      "summary": "People who are interested in document-level near-deduplication at a large scale, and have some understanding of hashing, graph and text processing.",
+      "source": "Blog"
+    },
+    {
+      "date": "2023-05-15",
+      "title": "Hugging Face Selected for the French Data Protection Agency Enhanced Support Program",
+      "url": "https://huggingface.co/blog/cnil",
+      "summary": "We are happy to announce that Hugging Face has been selected by the CNIL (French Data Protection Authority) to benefit from its Enhanced Support program! This new program picked three companies with “strong potential for economic development” out of over 40 candidates, who will receive support in understanding and…",
+      "source": "Blog"
+    },
+    {
+      "date": "2023-05-08",
+      "title": "Text-to-Video: The Task, Challenges and the Current State",
+      "url": "https://huggingface.co/blog/text-to-video",
+      "summary": "Text-to-video is next in line in the long list of incredible advances in generative models. As self-descriptive as it is, text-to-video is a fairly new computer vision task that involves generating a sequence of images from text descriptions that are both temporally and spatially consistent. While this task might seem…",
+      "source": "Blog"
+    },
+    {
+      "date": "2023-04-26",
+      "title": "Running IF with 🧨 diffusers on a Free Tier Google Colab",
+      "url": "https://huggingface.co/blog/if",
+      "summary": "**TL;DR**: We show how to run one of the most powerful open-source text to image models **IF** on a free-tier Google Colab with 🧨 diffusers.",
+      "source": "Blog"
+    },
+    {
+      "date": "2023-04-21",
+      "title": "How to host a Unity game in a Space",
+      "url": "https://huggingface.co/blog/unity-in-spaces",
+      "summary": "Did you know you can host a Unity game in a Hugging Face Space? No? Well, you can!",
+      "source": "Blog"
+    },
+    {
+      "date": "2023-04-12",
+      "title": "Creating Privacy Preserving AI with Substra",
+      "url": "https://huggingface.co/blog/owkin-substra",
+      "summary": "With the recent rise of generative techniques, machine learning is at an incredibly exciting point in its history. The models powering this rise require even more data to produce impactful results, and thus it’s becoming increasingly important to explore new methods of ethically gathering data while ensuring that data…",
+      "source": "Blog"
+    },
+    {
+      "date": "2023-03-30",
+      "title": "Ethics and Society Newsletter #3: Ethical Openness at Hugging Face",
+      "url": "https://huggingface.co/blog/ethics-soc-3",
+      "summary": "Moderating ML artifacts presents unique challenges due to the dynamic and rapidly evolving nature of these systems. In fact, as ML models become more advanced and capable of producing increasingly diverse content, the potential for harmful or unintended outputs grows, necessitating the development of robust moderation…",
+      "source": "Blog"
+    },
+    {
+      "date": "2023-03-24",
+      "title": "Train your ControlNet with diffusers 🧨",
+      "url": "https://huggingface.co/blog/train-your-controlnet",
+      "summary": "In this blog post we will go over each step in detail on how we trained the _Uncanny_ Faces model - a model on face poses based on 3D synthetic faces (the uncanny faces was an unintended consequence actually, stay tuned to see how it came through).",
+      "source": "Blog"
+    },
+    {
+      "date": "2023-03-23",
+      "title": "Jupyter X Hugging Face",
+      "url": "https://huggingface.co/blog/notebooks-hub",
+      "summary": "**We’re excited to announce improved support for Jupyter notebooks hosted on the Hugging Face Hub!**",
+      "source": "Blog"
+    },
+    {
+      "date": "2023-03-03",
+      "title": "Ultra fast ControlNet with 🧨 Diffusers",
+      "url": "https://huggingface.co/blog/controlnet",
+      "summary": "Ever since Stable Diffusion took the world by storm, people have been looking for ways to have more control over the results of the generation process. ControlNet provides a minimal interface allowing users to customize the generation process up to a great extent. With ControlNet, users can easily condition the…",
+      "source": "Blog"
+    },
+    {
+      "date": "2023-03-03",
+      "title": "Using Machine Learning to Aid Survivors and Race through Time",
+      "url": "https://huggingface.co/blog/using-ml-for-disasters",
+      "summary": "On February 6, 2023, earthquakes measuring 7.7 and 7.6 hit South Eastern Turkey, affecting 10 cities and resulting in more than 42,000 deaths and 120,000 injured as of February 21.",
+      "source": "Blog"
+    },
+    {
+      "date": "2023-03-02",
+      "title": "Ethical guidelines for developing the Diffusers library",
+      "url": "https://huggingface.co/blog/ethics-diffusers",
+      "summary": "We are on a journey to make our libraries more responsible, one commit at a time!",
+      "source": "Blog"
+    },
+    {
+      "date": "2023-03-01",
+      "title": "How Hugging Face Accelerated Development of Witty Works Writing Assistant",
+      "url": "https://huggingface.co/blog/classification-use-cases",
+      "summary": "_If you're interested in building ML solutions faster, visit the Expert Acceleration Program landing page and contact us here!_",
+      "source": "Blog"
+    },
+    {
+      "date": "2023-02-21",
+      "title": "Hugging Face and AWS partner to make AI more accessible",
+      "url": "https://huggingface.co/blog/aws-partnership",
+      "summary": "It’s time to make AI open and accessible to all. That’s the goal of this expanded long-term strategic partnership between Hugging Face and Amazon Web Services (AWS). Together, the two leaders aim to accelerate the availability of next-generation machine learning models by making them more accessible to the machine…",
+      "source": "Blog"
+    },
+    {
+      "date": "2023-02-07",
+      "title": "Generating Stories: AI for Game Development #5",
+      "url": "https://huggingface.co/blog/ml-for-games-5",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "date": "2023-01-26",
+      "title": "2D Asset Generation: AI for Game Development #4",
+      "url": "https://huggingface.co/blog/ml-for-games-4",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "date": "2023-01-20",
+      "title": "3D Asset Generation: AI for Game Development #3",
+      "url": "https://huggingface.co/blog/ml-for-games-3",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "date": "2023-01-17",
+      "title": "Welcome PaddlePaddle to the Hugging Face Hub",
+      "url": "https://huggingface.co/blog/paddlepaddle",
+      "summary": "We are happy to share an open source collaboration between Hugging Face and PaddlePaddle on a shared mission to advance and democratize AI through open source!",
+      "source": "Blog"
+    },
+    {
+      "date": "2023-01-09",
+      "title": "AI for Game Development: Creating a Farming Game in 5 Days. Part 2",
+      "url": "https://huggingface.co/blog/ml-for-games-2",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "date": "2023-01-02",
+      "title": "AI for Game Development: Creating a Farming Game in 5 Days. Part 1",
+      "url": "https://huggingface.co/blog/ml-for-games-1",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "date": "2022-12-15",
+      "title": "A Complete Guide to Audio Datasets",
+      "url": "https://huggingface.co/blog/audio-datasets",
+      "summary": "🤗 Datasets is an open-source library for downloading and preparing datasets from all domains. Its minimalistic API allows users to download and prepare datasets in just one line of Python code, with a suite of functions that enable efficient pre-processing. The number of datasets available is unparalleled, with all…",
+      "source": "Blog"
+    },
+    {
+      "date": "2022-12-15",
+      "title": "Machine Learning in development: Let's talk about bias!",
+      "url": "https://huggingface.co/blog/ethics-soc-2",
+      "summary": "_Bias in ML is ubiquitous, and Bias in ML is complex; so complex in fact that no single technical intervention is likely to meaningfully address the problems it engenders. ML models, as sociotechnical systems, amplify social trends that may exacerbate inequities and harmful biases in ways that depend on their…",
+      "source": "Blog"
+    },
+    {
+      "date": "2022-12-01",
+      "title": "Using Stable Diffusion with Core ML on Apple Silicon",
+      "url": "https://huggingface.co/blog/diffusers-coreml",
+      "summary": "Thanks to Apple engineers, you can now run Stable Diffusion on Apple Silicon using Core ML!",
+      "source": "Blog"
+    },
+    {
+      "date": "2022-11-29",
+      "title": "We are hiring interns!",
+      "url": "https://huggingface.co/blog/interns-2023",
+      "summary": "Want to help build the future at -- if we may say so ourselves -- one of the coolest places in AI? Today we’re announcing our internship program for 2023. Together with your Hugging Face mentor(s), we’ll be working on cutting edge problems in AI and machine learning.",
+      "source": "Blog"
+    },
+    {
+      "date": "2022-11-23",
+      "title": "Director of Machine Learning Insights [Part 4]",
+      "url": "https://huggingface.co/blog/ml-director-insights-4",
+      "summary": "_If you're interested in building ML solutions faster visit: hf.co/support today!_",
+      "source": "Blog"
+    },
+    {
+      "date": "2022-11-17",
+      "title": "Hugging Face Machine Learning Demos on arXiv",
+      "url": "https://huggingface.co/blog/arxiv",
+      "summary": "We’re very excited to announce that Hugging Face has collaborated with arXiv to make papers more accessible, discoverable, and fun! Starting today, Hugging Face Spaces is integrated with arXivLabs through a Demo tab that includes links to demos created by the community or the authors themselves. By going to the Demos…",
+      "source": "Blog"
+    },
+    {
+      "date": "2022-11-17",
+      "title": "Sentiment Analysis on Encrypted Data with Homomorphic Encryption",
+      "url": "https://huggingface.co/blog/sentiment-analysis-fhe",
+      "summary": "It is well-known that a sentiment analysis model determines whether a text is positive, negative, or neutral. However, this process typically requires access to unencrypted text, which can pose privacy concerns.",
+      "source": "Blog"
+    },
+    {
+      "date": "2022-09-28",
+      "title": "Image Classification with AutoTrain",
+      "url": "https://huggingface.co/blog/autotrain-image-classification",
+      "summary": "So you’ve heard all about the cool things that are happening in the machine learning world, and you want to join in. There’s just one problem – you don’t know how to code! 😱 Or maybe you’re a seasoned software engineer who wants to add some ML to your side-project, but you don’t have the time to pick up a whole new…",
+      "source": "Blog"
+    },
+    {
+      "date": "2022-09-27",
+      "title": "How 🤗 Accelerate runs very large models thanks to PyTorch",
+      "url": "https://huggingface.co/blog/accelerate-large-models",
+      "summary": "Meta AI and BigScience recently open-sourced very large language models which won't fit into memory (RAM or GPU) of most consumer hardware. At Hugging Face, part of our mission is to make even those large models accessible, so we developed tools to allow you to run those models even if you don't own a supercomputer.…",
+      "source": "Blog"
+    },
+    {
+      "date": "2022-09-22",
+      "title": "Ethics and Society Newsletter #1",
+      "url": "https://huggingface.co/blog/ethics-soc-1",
+      "summary": "Originating as an open-source company, Hugging Face was founded on some key ethical values in tech: _collaboration_, _responsibility_, and _transparency_. To code in an open environment means having your code – and the choices within – viewable to the world, associated with your account and available for others to…",
+      "source": "Blog"
+    },
+    {
+      "date": "2022-08-24",
+      "title": "Visualize proteins on Hugging Face Spaces",
+      "url": "https://huggingface.co/blog/spaces_3dmoljs",
+      "summary": "In this post we will look at how we can visualize proteins on Hugging Face Spaces.",
+      "source": "Blog"
+    },
+    {
+      "date": "2022-08-03",
+      "title": "Introducing the Private Hub: A New Way to Build With Machine Learning",
+      "url": "https://huggingface.co/blog/introducing-private-hub",
+      "summary": "Machine learning is changing how companies are building technology. From powering a new generation of disruptive products to enabling smarter features in well-known applications we all use and love, ML is at the core of the development process.",
+      "source": "Blog"
+    },
+    {
+      "date": "2022-08-01",
+      "title": "AI Policy @🤗: Comments on U.S. National AI Research Resource Interim Report",
+      "url": "https://huggingface.co/blog/us-national-ai-research-resource",
+      "summary": "In late June 2022, Hugging Face submitted a response to the White House Office of Science and Technology Policy and National Science Foundation’s Request for Information on a roadmap for implementing the National Artificial Intelligence Research Resource (NAIRR) Task Force’s interim report findings. As a platform…",
+      "source": "Blog"
+    },
+    {
+      "date": "2022-07-07",
+      "title": "Getting Started with Sentiment Analysis on Twitter",
+      "url": "https://huggingface.co/blog/sentiment-analysis-twitter",
+      "summary": "Sentiment analysis is the automatic process of classifying text data according to their polarity, such as positive, negative and neutral. Companies leverage sentiment analysis of tweets to get a sense of how customers are talking about their products and services, get insights to drive business decisions, and identify…",
+      "source": "Blog"
+    },
+    {
+      "date": "2022-06-30",
+      "title": "Policy Gradient with PyTorch",
+      "url": "https://huggingface.co/blog/deep-rl-pg",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "date": "2022-06-29",
+      "title": "Liftoff! How to get started with your first ML project 🚀",
+      "url": "https://huggingface.co/blog/your-first-ml-project",
+      "summary": "People who are new to the Machine Learning world often run into two recurring stumbling blocks. The first is choosing the right library to learn, which can be daunting when there are so many to pick from. Even once you’ve settled on a library and gone through some tutorials, the next issue is coming up with your first…",
+      "source": "Blog"
+    },
+    {
+      "date": "2022-06-28",
+      "title": "Accelerate Large Model Training using DeepSpeed",
+      "url": "https://huggingface.co/blog/accelerate-deepspeed",
+      "summary": "In this post we will look at how we can leverage the **Accelerate** library for training large models which enables users to leverage the ZeRO features of **DeeSpeed**.",
+      "source": "Blog"
+    },
+    {
+      "date": "2022-06-15",
+      "title": "Intel and Hugging Face Partner to Democratize Machine Learning Hardware Acceleration",
+      "url": "https://huggingface.co/blog/intel",
+      "summary": "The mission of Hugging Face is to democratize good machine learning and maximize its positive impact across industries and society. Not only do we strive to advance Transformer models, but we also work hard on simplifying their adoption.",
+      "source": "Blog"
+    },
+    {
+      "date": "2022-06-14",
+      "title": "Director of Machine Learning Insights [Part 3: Finance Edition]",
+      "url": "https://huggingface.co/blog/ml-director-insights-3",
+      "summary": "_If you're interested in building ML solutions faster visit hf.co/support today!_",
+      "source": "Blog"
+    },
+    {
+      "date": "2022-05-25",
+      "title": "Introducing Pull Requests and Discussions 🥳",
+      "url": "https://huggingface.co/blog/community-update",
+      "summary": "We are thrilled to announce the release of our latest collaborative features: pull requests and discussions on the Hugging Face Hub!",
+      "source": "Blog"
+    },
+    {
+      "date": "2022-05-19",
+      "title": "How Sempre Health is leveraging the Expert Acceleration Program to accelerate their ML roadmap",
+      "url": "https://huggingface.co/blog/sempre-health-eap-case-study",
+      "summary": "👋 Hello, friends! We recently sat down with Swaraj Banerjee and Larry Zhang from Sempre Health, a startup that brings behavior-based, dynamic pricing to Healthcare. They are doing some exciting work with machine learning and are leveraging our Expert Acceleration Program to accelerate their ML roadmap.",
+      "source": "Blog"
+    },
+    {
+      "date": "2022-05-17",
+      "title": "Announcing the Hugging Face Fellowship Program",
+      "url": "https://huggingface.co/blog/fellowship",
+      "summary": "The Fellowship is a network of exceptional people from different backgrounds who contribute to the Machine Learning open-source ecosystem 🚀. The goal of the program is to empower key contributors to enable them to scale their impact while inspiring others to contribute as well.",
+      "source": "Blog"
+    },
+    {
+      "date": "2022-05-17",
+      "title": "Machine Learning Experts - Sasha Luccioni",
+      "url": "https://huggingface.co/blog/sasha-luccioni-interview",
+      "summary": "🚀 _If you're interested in learning how ML Experts, like Sasha, can help accelerate your ML roadmap visit: hf.co/support. _",
+      "source": "Blog"
+    },
+    {
+      "date": "2022-05-16",
+      "title": "Gradio 3.0 is Out!",
+      "url": "https://huggingface.co/blog/gradio-blocks",
+      "summary": "Machine learning demos are an increasingly vital part of releasing a model. Demos allow anyone — not just ML engineers — to try out a model in the browser, give feedback on predictions, and build trust in the model if it performs well.",
+      "source": "Blog"
+    },
+    {
+      "date": "2022-05-13",
+      "title": "Director of Machine Learning Insights [Part 2: SaaS Edition]",
+      "url": "https://huggingface.co/blog/ml-director-insights-2",
+      "summary": "_If you or your team are interested in building ML solutions faster visit hf.co/support today!_",
+      "source": "Blog"
+    },
+    {
+      "date": "2022-05-13",
+      "title": "Student Ambassador Program’s call for applications is open!",
+      "url": "https://huggingface.co/blog/ambassadors",
+      "summary": "As an open-source company democratizing machine learning, Hugging Face believes it is essential to **teach** open-source ML to people from all backgrounds worldwide. **We aim to teach machine learning to 5 million people by 2023**.",
+      "source": "Blog"
+    },
+    {
+      "date": "2022-05-09",
+      "title": "We Raised $100 Million for Open & Collaborative Machine Learning 🚀",
+      "url": "https://huggingface.co/blog/series-c",
+      "summary": "Today we have some exciting news to share! Hugging Face has raised $100 Million in Series C funding 🔥🔥🔥 led by Lux Capital with major participations from Sequoia, Coatue and support of existing investors Addition, a_capital, SV Angel, Betaworks, AIX Ventures, Kevin Durant, Rich Kleiman from Thirty Five Ventures,…",
+      "source": "Blog"
+    },
+    {
+      "date": "2022-05-06",
+      "title": "Welcome fastai to the Hugging Face Hub",
+      "url": "https://huggingface.co/blog/fastai",
+      "summary": "Few have done as much as the fast.ai ecosystem to make Deep Learning accessible. Our mission at Hugging Face is to democratize good Machine Learning. Let's make exclusivity in access to Machine Learning, including pre-trained models, a thing of the past and let's push this amazing field even further.",
+      "source": "Blog"
+    },
+    {
+      "date": "2022-05-02",
+      "title": "Accelerate Large Model Training using PyTorch Fully Sharded Data Parallel",
+      "url": "https://huggingface.co/blog/pytorch-fsdp",
+      "summary": "In this post we will look at how we can leverage **Accelerate** Library for training large models which enables users to leverage the latest features of **PyTorch FullyShardedDataParallel (FSDP)**.",
+      "source": "Blog"
+    },
+    {
+      "date": "2022-04-25",
+      "title": "Introducing Hugging Face for Education 🤗",
+      "url": "https://huggingface.co/blog/education",
+      "summary": "Given that machine learning will make up the overwhelming majority of software development and that non-technical people will be exposed to AI systems more and more, one of the main challenges of AI is adapting and enhancing employee skills. It is also becoming necessary to support teaching staff in proactively taking…",
+      "source": "Blog"
+    },
+    {
+      "date": "2022-04-25",
+      "title": "Supercharged Customer Service with Machine Learning",
+      "url": "https://huggingface.co/blog/supercharge-customer-service-with-machine-learning",
+      "summary": "In this blog post, we will simulate a real-world customer service use case and use tools machine learning tools of the Hugging Face ecosystem to address it.",
+      "source": "Blog"
+    },
+    {
+      "date": "2022-04-22",
+      "title": "CO2 Emissions and the 🤗 Hub: Leading the Charge",
+      "url": "https://huggingface.co/blog/carbon-emissions-on-the-hub",
+      "summary": "Climate change is one of the greatest challenges that we are facing and reducing emissions of greenhouse gases such as carbon dioxide (CO2) is an important part of tackling this problem.",
+      "source": "Blog"
+    },
+    {
+      "date": "2022-03-23",
+      "title": "Machine Learning Experts - Margaret Mitchell",
+      "url": "https://huggingface.co/blog/meg-mitchell-interview",
+      "summary": "Hey friends! Welcome to Machine Learning Experts. I'm your host, Britney Muller and today’s guest is none other than Margaret Mitchell (Meg for short). Meg founded & co-led Google’s Ethical AI Group, is a pioneer in the field of Machine Learning, has published over 50 papers, and is a leading researcher in Ethical AI.",
+      "source": "Blog"
+    },
+    {
+      "date": "2022-02-02",
+      "title": "Getting Started with Sentiment Analysis using Python",
+      "url": "https://huggingface.co/blog/sentiment-analysis-python",
+      "summary": "Sentiment analysis is the automated process of tagging data according to their sentiment, such as positive, negative and neutral. Sentiment analysis allows companies to analyze data at scale, detect insights and automate processes.",
+      "source": "Blog"
+    },
+    {
+      "date": "2022-01-25",
+      "title": "Supercharged Searching on the Hugging Face Hub",
+      "url": "https://huggingface.co/blog/searching-the-hub",
+      "summary": "The `huggingface_hub` library is a lightweight interface that provides a programmatic approach to exploring the hosting endpoints Hugging Face provides: models, datasets, and Spaces.",
+      "source": "Blog"
+    },
+    {
+      "date": "2022-01-21",
+      "title": "Welcome Stable-baselines3 to the Hugging Face Hub 🤗",
+      "url": "https://huggingface.co/blog/sb3",
+      "summary": "At Hugging Face, we are contributing to the ecosystem for Deep Reinforcement Learning researchers and enthusiasts. That’s why we’re happy to announce that we integrated Stable-Baselines3 to the Hugging Face Hub.",
+      "source": "Blog"
+    },
+    {
+      "date": "2022-01-13",
+      "title": "Case Study: Millisecond Latency using Hugging Face Infinity and modern CPUs",
+      "url": "https://huggingface.co/blog/infinity-cpu-performance",
+      "summary": "December 2022 Update: Infinity is no longer offered by Hugging Face as a commercial inference solution. To deploy and accelerate your models, we recommend the following new solutions:",
+      "source": "Blog"
+    },
+    {
+      "date": "2021-12-21",
+      "title": "Gradio is joining Hugging Face!",
+      "url": "https://huggingface.co/blog/gradio-joins-hf",
+      "summary": "_Gradio is joining Hugging Face! By acquiring Gradio, a machine learning startup, Hugging Face will be able to offer users, developers, and data scientists the tools needed to get to high level results and create better models and tools..._",
+      "source": "Blog"
+    },
+    {
+      "date": "2021-10-20",
+      "title": "The Age of Machine Learning As Code Has Arrived",
+      "url": "https://huggingface.co/blog/the-age-of-ml-as-code",
+      "summary": "The 2021 edition of the State of AI Report came out last week. So did the Kaggle State of Machine Learning and Data Science Survey. There's much to be learned and discussed in these reports, and a couple of takeaways caught my attention.",
+      "source": "Blog"
+    },
+    {
+      "date": "2021-09-24",
+      "title": "Summer At Hugging Face 😎",
+      "url": "https://huggingface.co/blog/summer-at-huggingface",
+      "summary": "Summer is now officially over and these last few months have been quite busy at Hugging Face. From new features in the Hub to research and Open Source development, our team has been working hard to empower the community through open and collaborative technology.",
+      "source": "Blog"
+    },
+    {
+      "date": "2021-07-13",
+      "title": "Welcome spaCy to the Hugging Face Hub",
+      "url": "https://huggingface.co/blog/spacy",
+      "summary": "spaCy is a popular library for advanced Natural Language Processing used widely across industry. spaCy makes it easy to use and train pipelines for tasks like named entity recognition, text classification, part of speech tagging and more, and lets you build powerful applications to process and analyze large volumes of…",
+      "source": "Blog"
+    },
+    {
+      "date": "2021-05-25",
+      "title": "Using & Mixing Hugging Face Models with Gradio 2.0",
+      "url": "https://huggingface.co/blog/gradio",
+      "summary": "The **Hugging Face Model Hub** has more than 10,000 machine learning models submitted by users. You’ll find all kinds of natural language processing models that, for example, translate between Finnish and English or recognize Chinese speech. More recently, the Hub has expanded to even include models for image…",
+      "source": "Blog"
+    },
+    {
+      "date": "2021-03-23",
+      "title": "**The Partnership: Amazon SageMaker and Hugging Face**",
+      "url": "https://huggingface.co/blog/the-partnership-amazon-sagemaker-and-hugging-face",
+      "summary": "Today, we announce a strategic partnership between Hugging Face and Amazon to make it easier for companies to leverage State of the Art Machine Learning models, and ship cutting-edge NLP features faster.",
+      "source": "Blog"
+    }
+  ],
+  "ignored": [
+    "https://huggingface.co/blog/aisheets-unlock-images",
+    "https://huggingface.co/blog/anylanguagemodel",
+    "https://huggingface.co/blog/async-robot-inference",
+    "https://huggingface.co/blog/beating-gaia",
+    "https://huggingface.co/blog/community-tools",
+    "https://huggingface.co/blog/designing-positional-encoding",
+    "https://huggingface.co/blog/dots-ocr-ne",
+    "https://huggingface.co/blog/falconmamba",
+    "https://huggingface.co/blog/fast-whisper-endpoints",
+    "https://huggingface.co/blog/fine-video",
+    "https://huggingface.co/blog/fireworks-ai",
+    "https://huggingface.co/blog/friendliai-partnership",
+    "https://huggingface.co/blog/grpo-with-trl-ifstruct",
+    "https://huggingface.co/blog/helmet",
+    "https://huggingface.co/blog/hf-hub-glam-guide",
+    "https://huggingface.co/blog/huggy-lingo",
+    "https://huggingface.co/blog/hugs",
+    "https://huggingface.co/blog/infrastructure-alerting",
+    "https://huggingface.co/blog/jfrog",
+    "https://huggingface.co/blog/kaggle-integration",
+    "https://huggingface.co/blog/lerobot-datasets",
+    "https://huggingface.co/blog/nvidia-physical-ai",
+    "https://huggingface.co/blog/open-responses",
+    "https://huggingface.co/blog/openenv-turing",
+    "https://huggingface.co/blog/outlines-core",
+    "https://huggingface.co/blog/protectai",
+    "https://huggingface.co/blog/screensuite",
+    "https://huggingface.co/blog/sql-console",
+    "https://huggingface.co/blog/swift-huggingface",
+    "https://huggingface.co/blog/transformers-docs-redesign",
+    "https://huggingface.co/blog/virustotal",
+    "https://huggingface.co/blog/vlms-2025"
+  ],
+  "aliases": {},
+  "archives": [
+    "https://raw.githubusercontent.com/huggingface/blog/main/_blog.yml"
+  ]
+}

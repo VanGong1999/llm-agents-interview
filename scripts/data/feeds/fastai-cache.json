@@ -1,0 +1,520 @@
+{
+  "excluded": [
+    {
+      "title": "A Guide to Solveit Features",
+      "date": "2025-11-07",
+      "url": "https://www.fast.ai/posts/2025-11-07-solveit-features.html",
+      "summary": "An overview of the features of the Solveit platform, which is designed to make exploration and iterative development easier and faster.",
+      "source": "Blog"
+    },
+    {
+      "title": "fasttransform: Reversible Pipelines Made Simple",
+      "date": "2025-02-20",
+      "url": "https://www.fast.ai/posts/2025-02-20-fasttransform.html",
+      "summary": "Introducing fasttransform, a Python library that makes data transformations reversible and extensible through the power of multiple dispatch.",
+      "source": "Blog"
+    },
+    {
+      "title": "Mojo may be the biggest programming language advance in decades",
+      "date": "2023-05-04",
+      "url": "https://www.fast.ai/posts/2023-05-03-mojo-launch.html",
+      "summary": "Mojo is a new programming language, based on Python, which fixes Python’s performance and deployment problems.",
+      "source": "Blog"
+    },
+    {
+      "title": "My family’s unlikely homeschooling journey",
+      "date": "2022-09-06",
+      "url": "https://www.fast.ai/posts/2022-09-06-homeschooling.html",
+      "summary": "Prior to 2020, we never expected to homeschool, and now we have committed to it long-term.",
+      "source": "Blog"
+    },
+    {
+      "title": "The Jupyter+git problem is now solved",
+      "date": "2022-08-25",
+      "url": "https://www.fast.ai/posts/2022-08-25-jupyter-git.html",
+      "summary": "Previously, using git with Jupyter could create conflicts and break notebooks. With nbdev2, the problem has been totally solved.",
+      "source": "Blog"
+    },
+    {
+      "title": "nbdev+Quarto: A new secret weapon for productivity",
+      "date": "2022-07-28",
+      "url": "https://www.fast.ai/posts/2022-07-28-nbdev2.html",
+      "summary": "Our favorite tool for software engineering productivity–nbdev, now re-written with Quarto",
+      "source": "Blog"
+    },
+    {
+      "title": "Masks for COVID: Updating the evidence",
+      "date": "2022-07-04",
+      "url": "https://www.fast.ai/posts/2022-07-04-updated-masks-evidence.html",
+      "summary": "Notes taken whilst preparing a paper on mask efficacy from Nov to Jan 2022. My previous paper on this was written in April 2020 and published in the Proceedings of the National Academy of Science",
+      "source": "Blog"
+    },
+    {
+      "title": "There’s no such thing as not a math person",
+      "date": "2022-03-15",
+      "url": "https://www.fast.ai/posts/2022-03-15-math-person.html",
+      "summary": "Many cultural factors, misconceptions, stereotypes, and obstacles turn people off to math.",
+      "source": "Blog"
+    },
+    {
+      "title": "Doing Data Science for Social Good, Responsibly",
+      "date": "2021-11-23",
+      "url": "https://www.fast.ai/posts/2021-11-23-data-for-good.html",
+      "summary": "While data for social good projects can be useful, there are also pitfalls to avoid.",
+      "source": "Blog"
+    },
+    {
+      "title": "SARS-CoV-2 Spike Protein Impairment of Endothelial Function Does Not Impact Vaccine Safety",
+      "date": "2021-10-27",
+      "url": "https://www.fast.ai/posts/2021-10-27-vaccine-safety.html",
+      "summary": "All approved SARS-CoV-2 vaccines provide far more benefits than risks. The very rare risk of VITT from the AZ and JJ vaccines is not due to the spike proteins, but is most likely due to details of their formulation.",
+      "source": "Blog"
+    },
+    {
+      "title": "Statistical problems found when studying Long Covid in kids",
+      "date": "2021-10-17",
+      "url": "https://www.fast.ai/posts/2021-10-17-control-groups.html",
+      "summary": "Statistical tests need to be paired with proper data and study design to yield valid results. A recent review paper on Long Covid in children provides a useful example of how researchers can get this wrong. We use causal diagrams to decompose the problem and illustrate where errors were made.",
+      "source": "Blog"
+    },
+    {
+      "title": "Medicine is Political",
+      "date": "2021-10-12",
+      "url": "https://www.fast.ai/posts/2021-10-12-medicine-political.html",
+      "summary": "From covid-19 to HIV research to the long history of wrongly assuming women’s illnesses are psychosomatic, we have seen again and again that medicine, like all science, is political.",
+      "source": "Blog"
+    },
+    {
+      "title": "Inaccuracies, irresponsible coverage, and conflicts of interest in The New Yorker",
+      "date": "2021-09-25",
+      "url": "https://www.fast.ai/posts/2021-09-25-new-yorker.html",
+      "summary": "Letter to the editor of the New Yorker on the irresponsible description of a suicide, undisclosed financial conflicts of interest, and omission of relevant medical research and historical context in their recent long covid article",
+      "source": "Blog"
+    },
+    {
+      "title": "Australia can, and must, get R under 1.0",
+      "date": "2021-09-03",
+      "url": "https://www.fast.ai/posts/2021-09-02-covid-r.html",
+      "summary": "By using better masks, monitoring and improving indoor air quality, and rolling out rapid tests, we could quickly halt the current outbreaks in the Australian states of New South Wales (NSW) and Victoria. If we fail to do so, and open up before 80% of all Australians are vaccinated, we may have tens of thousands of…",
+      "source": "Blog"
+    },
+    {
+      "title": "fastdownload: the magic behind one of the famous 4 lines of code",
+      "date": "2021-08-02",
+      "url": "https://www.fast.ai/posts/2021-08-02-fastdownload.html",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "fastchan, a new conda mini-distribution",
+      "date": "2021-07-15",
+      "url": "https://www.fast.ai/posts/2021-07-15-fastconda.html",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "20 Years of Tech Startup Experiences in One Hour",
+      "date": "2021-05-26",
+      "url": "https://www.fast.ai/posts/2021-05-24-aihub.html",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "I violated a code of conduct",
+      "date": "2020-10-28",
+      "url": "https://www.fast.ai/posts/2020-10-28-code-of-conduct.html",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "Avoiding the smoke - how to breath clean air",
+      "date": "2020-09-11",
+      "url": "https://www.fast.ai/posts/2020-09-11-smoke-filter.html",
+      "summary": "You can use filters in your mask, your home central air, and your fans to clean the air in your home.",
+      "source": "Blog"
+    },
+    {
+      "title": "Essential Work-From-Home Advice: Cheap and Easy Ergonomic Setups",
+      "date": "2020-08-06",
+      "url": "https://www.fast.ai/posts/2020-08-06-ergonomics.html",
+      "summary": "You can permanently damage your back, neck, and wrists from working without an ergonomic setup. Learn how to create one for less at home.",
+      "source": "Blog"
+    },
+    {
+      "title": "Cloth masks can protect the wearer",
+      "date": "2020-07-10",
+      "url": "https://www.fast.ai/posts/2020-07-10-upgrade-your-mask.html",
+      "summary": "DIY masks aren’t just for protecting those around you. They can protect you too, but material and fit matters a lot. Learn what works, based on the latest research.",
+      "source": "Blog"
+    },
+    {
+      "title": "Particle sizes for mask filtration",
+      "date": "2020-06-26",
+      "url": "https://www.fast.ai/posts/2020-06-26-particle-sizes.html",
+      "summary": "SARS-CoV-2 does not float in the air. It’s expelled as large droplets, which are easily caught by a cloth mask.",
+      "source": "Blog"
+    },
+    {
+      "title": "Introducing the first cohort of USF CADE Data Ethics Research Fellows",
+      "date": "2020-06-16",
+      "url": "https://www.fast.ai/posts/2020-06-16-CADE-fellows.html",
+      "summary": "The University of San Francisco Center for Applied Data Ethics welcomes its first cohort of research fellows.",
+      "source": "Blog"
+    },
+    {
+      "title": "Masks - FAQ for Skeptics",
+      "date": "2020-04-20",
+      "url": "https://www.fast.ai/posts/2020-04-20-skeptics-masks.html",
+      "summary": "Wearing a mask decreases the number of people infected by an infectious wearer, because it reduces by around 99% the number of droplets that are ejected during speech",
+      "source": "Blog"
+    },
+    {
+      "title": "Masks for all? The science says yes.",
+      "date": "2020-04-13",
+      "url": "https://www.fast.ai/posts/2020-04-13-masks-summary.html",
+      "summary": "Most scientific evidence points in the same direction: keep your droplets to yourself - wear a mask",
+      "source": "Blog"
+    },
+    {
+      "title": "6 Important Videos about Tech, Ethics, Policy, and Government",
+      "date": "2020-03-31",
+      "url": "https://www.fast.ai/posts/2020-03-31-tech-policy-govt.html",
+      "summary": "At the CADE Tech Policy Workshop, members of local government, activists, researchers, and those in industry shared prespectives on how to understand the uses, risks, and opporutnities around government use of technology.",
+      "source": "Blog"
+    },
+    {
+      "title": "Saving The Mask",
+      "date": "2020-03-20",
+      "url": "https://www.fast.ai/posts/2020-03-20-saving-the-mask.html",
+      "summary": "An initiative from STEM teachers in Hong Kong to make reusable masks, for the community, by the community",
+      "source": "Blog"
+    },
+    {
+      "title": "Covid-19, your community, and you - a data science perspective",
+      "date": "2020-03-09",
+      "url": "https://www.fast.ai/posts/2020-03-09-coronavirus.html",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "Disinformation: what it is, why it’s pervasive, and proposed regulations",
+      "date": "2020-02-26",
+      "url": "https://www.fast.ai/posts/2020-02-26-CADE-disinformation.html",
+      "summary": "At the CADE Tech Policy Workshop, experts Renee DiResta and Guillaume Chaslot spoke on disinformation, including the dyanmics that cause it to go viral and attempts towards addressing it.",
+      "source": "Blog"
+    },
+    {
+      "title": "Tech Ethics Crisis: The Big Picture, and How We Got Here",
+      "date": "2020-02-09",
+      "url": "https://www.fast.ai/posts/2020-02-04-CADE-big-picture.html",
+      "summary": "At the CADE Tech Policy Workshop, Y-Vonne Hutchinson spoke about the role of tech in facilitating mass atrocity, and Catherine Bracy spoke on the need for empathy and collective action.",
+      "source": "Blog"
+    },
+    {
+      "title": "4 Principles for Responsible Government Use of Technology",
+      "date": "2020-01-21",
+      "url": "https://www.fast.ai/posts/2020-01-21-responsible-government.html",
+      "summary": "As governments consider new uses of technology, in public places, this raises issues around surveillance of vulnerable populations, unintended consequences, and potential misuse. There are several principles to keep in mind in how these decisions can be made in a healthier and more responsible manner.",
+      "source": "Blog"
+    },
+    {
+      "title": "Blogging with Jupyter Notebooks",
+      "date": "2020-01-20",
+      "url": "https://www.fast.ai/posts/2020-01-20-nb2md.html",
+      "summary": "With Jupyter Notebooks and fast_template, we can easily share prose, code, tables, charts, and more!",
+      "source": "Blog"
+    },
+    {
+      "title": "Your own blog with GitHub Pages and fast_template (4 part tutorial)",
+      "date": "2020-01-20",
+      "url": "https://www.fast.ai/posts/2020-01-20-blog_overview.html",
+      "summary": "Overview of 4 part series explaining how to host your own blog without any coding",
+      "source": "Blog"
+    },
+    {
+      "title": "Blogging with screenshots",
+      "date": "2020-01-19",
+      "url": "https://www.fast.ai/posts/2020-01-19-blog_screenshots.html",
+      "summary": "We show how to use fast_template’s special ‘screenshot’ feature to get high-resolution screenshots",
+      "source": "Blog"
+    },
+    {
+      "title": "Syncing your blog with your PC, and using your word processor",
+      "date": "2020-01-18",
+      "url": "https://www.fast.ai/posts/2020-01-18-gitblog.html",
+      "summary": "With GitHub Pages you can synchronize your blog with your computer, and write posts with MS Word or Google Docs",
+      "source": "Blog"
+    },
+    {
+      "title": "Your own hosted blog, the easy, free, open way (even if you’re not a computer expert)",
+      "date": "2020-01-16",
+      "url": "https://www.fast.ai/posts/2020-01-16-fast_template.html",
+      "summary": "An easy and free approach to using an entirely browser-based interface for all your blogging needs",
+      "source": "Blog"
+    },
+    {
+      "title": "Data project checklist",
+      "date": "2020-01-07",
+      "url": "https://www.fast.ai/posts/2020-01-07-data-questionnaire.html",
+      "summary": "There’s a lot more to creating useful data projects than just training an accurate model",
+      "source": "Blog"
+    },
+    {
+      "title": "nbdev: use Jupyter Notebooks for everything",
+      "date": "2019-12-02",
+      "url": "https://www.fast.ai/posts/2019-11-27-nbdev.html",
+      "summary": "nbdev is a Python programming environment which allows you to create complete python packages, including tests and a rich documentation system, all in Jupyter Notebooks",
+      "source": "Blog"
+    },
+    {
+      "title": "Concerned about the impacts of data misuse? Ways to get involved with the USF Center for Applied Data Ethics",
+      "date": "2019-11-04",
+      "url": "https://www.fast.ai/posts/2019-11-04-CADE-update.html",
+      "summary": "Three months after the launch of CADE, find out what we’ve been up to and how you can get involved.",
+      "source": "Blog"
+    },
+    {
+      "title": "8 Things You Need to Know about Surveillance",
+      "date": "2019-08-07",
+      "url": "https://www.fast.ai/posts/2019-08-07-surveillance.html",
+      "summary": "8 important truths about surveillance",
+      "source": "Blog"
+    },
+    {
+      "title": "Make Delegation Work in Python",
+      "date": "2019-08-06",
+      "url": "https://www.fast.ai/posts/2019-08-06-delegation.html",
+      "summary": "Fixing the delegation program using delegates decorator and GetAttr",
+      "source": "Blog"
+    },
+    {
+      "title": "USF Launches New Center of Applied Data Ethics",
+      "date": "2019-08-05",
+      "url": "https://www.fast.ai/posts/2019-08-05-center-applied-data-ethics.html",
+      "summary": "University of San Francisco is launching a Center of Applied Data Ethics, and Rachel Thomas is the director of the new center.",
+      "source": "Blog"
+    },
+    {
+      "title": "A LaTeX add-in for PowerPoint - my father’s day project",
+      "date": "2019-06-17",
+      "url": "https://www.fast.ai/posts/2019-06-17-latex-ppt.html",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "Was this Google Executive deeply misinformed or lying in the New York Times?",
+      "date": "2019-05-28",
+      "url": "https://www.fast.ai/posts/2019-05-28-google-nyt-mohan.html",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "Advice for Better Blog Posts",
+      "date": "2019-05-13",
+      "url": "https://www.fast.ai/posts/2019-05-13-blogging-advice.html",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "16 Things You Can Do to Make Tech More Ethical, part 3",
+      "date": "2019-05-03",
+      "url": "https://www.fast.ai/posts/2019-05-03-ethics-action-3.html",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "Decrappification, DeOldification, and Super Resolution",
+      "date": "2019-05-03",
+      "url": "https://www.fast.ai/posts/2019-05-03-decrappify.html",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "16 Things You Can Do to Make Tech More Ethical, part 2",
+      "date": "2019-04-25",
+      "url": "https://www.fast.ai/posts/2019-04-25-ethics-action-2.html",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "16 Things You Can Do to Make Tech More Ethical, part 1",
+      "date": "2019-04-22",
+      "url": "https://www.fast.ai/posts/2019-04-22-ethics-action-1.html",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "A Conversation about Tech Ethics with the New York Times Chief Data Scientist",
+      "date": "2019-03-04",
+      "url": "https://www.fast.ai/posts/2019-03-04-ethics-framework.html",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "fastec2 script: Running and monitoring long-running tasks",
+      "date": "2019-02-15",
+      "url": "https://www.fast.ai/posts/2019-02-20-fastec2-script.html",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "fastec2: AWS computer management for regular folks",
+      "date": "2019-02-15",
+      "url": "https://www.fast.ai/posts/2019-02-19-fastec2.html",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "C++11, random distributions, and Swift",
+      "date": "2019-01-13",
+      "url": "https://www.fast.ai/posts/2019-01-13-swift-random.html",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "High Performance Numeric Programming with Swift: Explorations and Reflections",
+      "date": "2019-01-10",
+      "url": "https://www.fast.ai/posts/2019-01-10-swift-numerics.html",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "What You Need to Know Before Considering a PhD",
+      "date": "2018-08-27",
+      "url": "https://www.fast.ai/posts/2018-08-27-grad-school.html",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "Now anyone can train Imagenet in 18 minutes",
+      "date": "2018-08-10",
+      "url": "https://www.fast.ai/posts/2018-08-10-fastai-diu-imagenet.html",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "What HBR Gets Wrong About Algorithms and Bias",
+      "date": "2018-08-07",
+      "url": "https://www.fast.ai/posts/2018-08-07-hbr-bias-algorithms.html",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "Training Imagenet in 3 hours for USD 25; and CIFAR10 for USD 0.26",
+      "date": "2018-04-30",
+      "url": "https://www.fast.ai/posts/2018-04-30-dawnbench-fastai.html",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "What you need to know about Facebook and Ethics",
+      "date": "2018-04-19",
+      "url": "https://www.fast.ai/posts/2018-04-19-facebook.html",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "Adding Data Science to your College Curriculum",
+      "date": "2018-02-27",
+      "url": "https://www.fast.ai/posts/2018-02-27-college-curriculum.html",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "International Fellowship applications for Part 2 now open",
+      "date": "2018-01-17",
+      "url": "https://www.fast.ai/posts/2018-01-17-international-spring-2018.html",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "Five Trends to Avoid When Founding a Startup",
+      "date": "2018-01-08",
+      "url": "https://www.fast.ai/posts/2018-01-08-startups.html",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "Making Peace with Personal Branding",
+      "date": "2017-12-18",
+      "url": "https://www.fast.ai/posts/2017-12-18-personal-brand.html",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "How (and why) to create a good validation set",
+      "date": "2017-11-13",
+      "url": "https://www.fast.ai/posts/2017-11-13-validation-sets.html",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "When Data Science Destabilizes Democracy and Facilitates Genocide",
+      "date": "2017-11-02",
+      "url": "https://www.fast.ai/posts/2017-11-02-ethics.html",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "International Fellowship applications for Part 1 now open",
+      "date": "2017-09-08",
+      "url": "https://www.fast.ai/posts/2017-09-08-international-fellowship.html",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "Notes on state of the art techniques for language modeling",
+      "date": "2017-08-25",
+      "url": "https://www.fast.ai/posts/2017-08-25-language-modeling-sota.html",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "How to Encourage Your Child’s Interest in Science and Tech",
+      "date": "2017-05-07",
+      "url": "https://www.fast.ai/posts/2017-05-07-parent.html",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "To become a data scientist, focus on coding",
+      "date": "2017-03-23",
+      "url": "https://www.fast.ai/posts/2017-03-23-focus-on-coding.html",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "How to change careers and become a data scientist - one quant’s experience",
+      "date": "2017-03-01",
+      "url": "https://www.fast.ai/posts/2017-03-01-changing-careers.html",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "How should you structure your Data Science and Engineering teams?",
+      "date": "2016-12-08",
+      "url": "https://www.fast.ai/posts/2016-12-08-org-structure.html",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "Additional Diversity Fellowship, New International Fellowships, and Deadline Extended to 10/17",
+      "date": "2016-10-12",
+      "url": "https://www.fast.ai/posts/2016-10-12-international.html",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "New Electricity",
+      "date": "2016-10-11",
+      "url": "https://www.fast.ai/posts/2016-10-11-fortune.html",
+      "summary": "",
+      "source": "Blog"
+    }
+  ],
+  "ignored": [],
+  "aliases": {},
+  "archives": [
+    "https://www.fast.ai/sitemap.xml"
+  ]
+}

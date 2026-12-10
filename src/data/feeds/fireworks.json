@@ -1,0 +1,1912 @@
+{
+  "id": "fireworks",
+  "fetchedAt": "2026-12-10",
+  "posts": [
+    {
+      "title": "Train Inkling 2 Small and GLM-5.3-Flash for free: Personalize your LLM at scale",
+      "date": "2026-12-07",
+      "url": "https://fireworks.ai/blog/train-inkling-2-small-and-glm-5.3-flash-for-free",
+      "summary": "Inkling 2 Small and GLM-5.3-Flash are free to train on Fireworks through January 7. Follow along with our GLM-5.3-Flash experiment using the cookbook and Fireworks training skills for your coding agent.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "对齐与安全",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Practitioners show where open models are closing the performance gap on real work",
+      "date": "2026-12-03",
+      "url": "https://fireworks.ai/blog/practitioners-show-where-open-models-are-closing-the-performance-gap-on-real-work",
+      "summary": "The Specialized Intelligence Index expands to 134 benchmarks across 20 fields, a one-stop destination for model evals on real work, complete with new ways to compare models, explore the rankings, and track progress over time.",
+      "source": "Blog",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "DeepSeek V4.1 Flash 1017 Ultra-fast is now generally available on Fireworks",
+      "date": "2026-12-02",
+      "url": "https://fireworks.ai/blog/ultra-fast-now-generally-available",
+      "summary": "DeepSeek V4.1 Flash 1017 Ultra-fast is generally available on Fireworks: over 1,200 tok/s on the same weights, nearly 5x our standard endpoint.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Pipeline parallelism for looped transformers like GLM 5.4",
+      "date": "2026-12-02",
+      "url": "https://fireworks.ai/research/pipeline-parallelism-for-looped-transformers",
+      "summary": "Looped models like GLM 5.4 add compute to every token, which compounds over long agent prompts. Two pipeline layouts that keep prefill efficient.",
+      "source": "Research",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "When to mix open and closed AI models: Data from 1,259 tasks",
+      "date": "2026-11-30",
+      "url": "https://fireworks.ai/blog/hidden-cost-of-one-default-ai-model",
+      "summary": "On 93% of tasks GPT-6 Astra completed, another model did the same work for less. See when to keep your default model, switch, or mix open and closed models.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Hy4 Flash on Fireworks: Tencent's open model for cost-efficient professional work",
+      "date": "2026-11-25",
+      "url": "https://fireworks.ai/blog/hy4-flash-on-fireworks",
+      "summary": "Hy4 Flash from Tencent is live on Fireworks serverless. It's on the score-cost Pareto frontier for every Specialized Intelligence Index benchmark we ran.",
+      "source": "Blog",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "Kimi K3.1 Pro vs K3 and Claude Opus 5.5: Should You Switch?",
+      "date": "2026-11-18",
+      "url": "https://fireworks.ai/blog/should-you-switch-your-agents-to-kimi-k3-1-pro",
+      "summary": "Kimi K3.1 Pro outscores Kimi K3 on 14 of 17 benchmarks but regresses on contract review. See where it replaces Claude Opus 5.5 and where pairing models wins.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布",
+        "评测"
+      ]
+    },
+    {
+      "title": "What MiniMax M3.1 Flash reveals about choosing and combining models",
+      "date": "2026-11-17",
+      "url": "https://fireworks.ai/blog/what-minimax-m3-1-flash-reveals-about-choosing-and-combining-models",
+      "summary": "Where does MiniMax M3.1 Flash fit in your application? Explore domain benchmark results on quality, cost and speed, plus simulations of model combinations.",
+      "source": "Blog",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "Kimi K3.1 Pro on Fireworks: More Intelligence per Dollar, Delivered Fast",
+      "date": "2026-11-04",
+      "url": "https://fireworks.ai/blog/kimi-k3-1-pro-fireworks",
+      "summary": "Kimi K3.1 Pro from Moonshot AI is live on Fireworks. It's #1 on Sierra’s τ³-Banking on our Specialized Intelligence Index and runs on serverless or dedicated.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Fireworks unveils new products at Forge",
+      "date": "2026-11-03",
+      "url": "https://fireworks.ai/blog/fireworks-unveils-new-products-at-forge-to-help-companies-build-specialized-intelligence",
+      "summary": "At Forge, Fireworks unveiled new products to help companies build AI around their own expertise, data, and tasks, with faster inference, more model choice, new evaluation and serving capabilities, and greater enterprise control.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "评测",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Muse Spark Open on Fireworks: Meta’s Open Weights Model, Available on US Serverless",
+      "date": "2026-10-20",
+      "url": "https://fireworks.ai/blog/meta-muse-spark-open",
+      "summary": "Muse Spark Open, Meta’s open weights model, is live on Fireworks: #1 on Vals AI’s Harvey Legal Agent Benchmark, on US-only serverless with zero data retention.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Train Muse Glimmer for free: Our recipe for out-betting Jev",
+      "date": "2026-10-20",
+      "url": "https://fireworks.ai/blog/train-muse-glimmer-for-free",
+      "summary": "Fireworks Free Weights Club kicks off with Muse Glimmer: better predictions on Kalshi, a reproducible training recipe, and free SFT through December 7.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "预训练与数据"
+      ]
+    },
+    {
+      "title": "Kimi K3 on Fireworks: Fast RL at Frontier Scale",
+      "date": "2026-10-12",
+      "url": "https://fireworks.ai/research/kimi-k3-on-fireworks-fast-rl-at-frontier-scale",
+      "summary": "How Fireworks optimizes training, rollouts, and weight updates for reinforcement learning on Kimi K3, with serverless LoRA training for your own experiments.",
+      "source": "Research",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Reinforcement learning: Why alignment of numerics and MoE routing matter",
+      "date": "2026-09-30",
+      "url": "https://fireworks.ai/blog/reinforcement-learning-why-alignment-of-numerics-and-MoE-routing-matter",
+      "summary": "Frontier training requires co-optimized training and inference: Fireworks develops and validates the trainer and rollout engine together so teams can scale reinforcement learning with alignment across numerics, kernels, and MoEs.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "推理工程",
+        "对齐与安全",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Fireworks AI",
+      "date": "2026-09-28",
+      "url": "https://fireworks.ai/blog/multi-region-deployment",
+      "summary": "Use state-of-the-art, open-source LLMs and image models at blazing fast speed, or fine-tune and deploy your own at no additional cost with Fireworks AI!",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Every byte counts: ARCv3 and the case for cross-region RL",
+      "date": "2026-09-23",
+      "url": "https://fireworks.ai/blog/arcv3-and-the-case-for-cross-region-rl",
+      "summary": "Fireworks’ ARCv3 delivers lossless BF16 weight updates nearly 50% smaller than ARCv2, making cross-region reinforcement learning more practical.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Introducing Ember-1",
+      "date": "2026-09-23",
+      "url": "https://fireworks.ai/blog/ember-1",
+      "summary": "Ember-1 is a new specialized model from Fireworks Research that delivers Kimi K3’s quality with 40% fewer tokens.",
+      "source": "Blog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Specialized Intelligence Index: Real-Work AI Benchmarks",
+      "date": "2026-09-22",
+      "url": "https://fireworks.ai/blog/specialized-intelligence-index-ai-benchmarks",
+      "summary": "Compare open, closed, and specialized models on practitioner-built benchmarks for healthcare, legal, finance, cybersecurity, support, and software.",
+      "source": "Blog",
+      "topics": [
+        "对齐与安全",
+        "评测"
+      ]
+    },
+    {
+      "title": "Model Routing for LLMs: What 18 Models Show on DeepSWE",
+      "date": "2026-09-21",
+      "url": "https://fireworks.ai/blog/llm-model-routing-deepswe",
+      "summary": "An oracle router over 18 models scores 97.6% on DeepSWE at $1.88 a task, vs. 74.1% for the best single model. See how Fireworks Nexus picks per task.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "DeepSeek-V4.1-Flash vs GPT-6 Astra: Coding Benchmarks",
+      "date": "2026-09-14",
+      "url": "https://fireworks.ai/blog/deepseek-v4-1-flash-vs-astra-benchmarks",
+      "summary": "DeepSeek-V4.1-Flash scores 74.34% on DeepSWE at $0.43 per task, 15x below GPT-6 Astra. Compare Terminal-Bench 2.1 and HLE results on Fireworks.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布",
+        "评测"
+      ]
+    },
+    {
+      "title": "Specialized Intelligence: When to Train Your Own Model",
+      "date": "2026-09-09",
+      "url": "https://fireworks.ai/blog/specialized-intelligence-train-your-own-model",
+      "summary": "Move from renting closed frontier models to training open models you own. See the four stages, five training patterns, and a tuned Kimi K3 test.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Training API Now GA: Custom RL and Fine-Tuning Loops",
+      "date": "2026-08-31",
+      "url": "https://fireworks.ai/blog/training-api-general-availability",
+      "summary": "The Fireworks Training API is generally available. Write your own RL or fine-tuning loop in Python while Fireworks runs the training and rollout infrastructure.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "DeepSeek V4 Pro CyberGym Results: Security Agent Costs",
+      "date": "2026-08-26",
+      "url": "https://fireworks.ai/blog/deepseek-v4-pro-cybergym-security-benchmark",
+      "summary": "DeepSeek V4 Pro 0813 ran 840 CyberGym security tasks with zero refusals at $2.50 per solved task, about half Kimi K3's cost. See how it stacks up to GPT-5.5.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布",
+        "对齐与安全",
+        "评测"
+      ]
+    },
+    {
+      "title": "DeepSeek V4 Pro vs. Fable 5: SWE-Bench and Cost per Task",
+      "date": "2026-08-26",
+      "url": "https://fireworks.ai/blog/deepseek-v4-pro-vs-fable-5-benchmarks",
+      "summary": "DeepSeek V4 Pro 0813 hits 95.2% on SWE-Bench Verified at $0.309 per solved task vs. $0.808 for Fable 5. Compare four benchmarks and routing results.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "评测"
+      ]
+    },
+    {
+      "title": "J-Lens Interpretability on Kimi K3 and Qwen3.5-9B",
+      "date": "2026-08-12",
+      "url": "https://fireworks.ai/research/j-lens-interpretability-kimi-k3-qwen",
+      "summary": "We fit Anthropic's J-Lens probe to Kimi K3 and Qwen3.5-9B and read task vocabulary in hidden states before it reaches the output. See results and limits.",
+      "source": "Research",
+      "topics": [
+        "模型发布",
+        "可解释性"
+      ]
+    },
+    {
+      "title": "Muse Glimmer 30B by Meta: Open Model for Always-On Agents",
+      "date": "2026-08-10",
+      "url": "https://fireworks.ai/blog/meta-muse-glimmer-30b",
+      "summary": "Run Meta's Muse Glimmer 30B on Fireworks. The Apache 2.0 model has 128K+ context and leads its size class on MCP Atlas and SWE-Bench Pro, per Meta.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布",
+        "评测",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Voyage AI Embedding and Reranking Models for RAG",
+      "date": "2026-08-05",
+      "url": "https://fireworks.ai/blog/voyage-ai-embedding-reranking-models",
+      "summary": "Run Voyage 4 embeddings, Voyage Multimodal 3.5, and Voyage ReRank 2.5 on Fireworks, so your RAG pipeline embeds, reranks, and generates behind one API.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "LoRA vs. Full Fine-Tuning: Three Tests Before You Switch",
+      "date": "2026-07-30",
+      "url": "https://fireworks.ai/research/lora-vs-full-fine-tuning-tests",
+      "summary": "Before you switch from LoRA to full fine-tuning, test data coverage, learning rate, and rank. Qwen3.5-9B experiments show which lever moved quality.",
+      "source": "Research",
+      "topics": [
+        "后训练与 RL",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Fine-Tune an Embedding Model for Domain Retrieval",
+      "date": "2026-07-29",
+      "url": "https://fireworks.ai/blog/fine-tune-embedding-model",
+      "summary": "Contrastive fine-tuning lifted Qwen3-Embedding-8B by 39% nDCG@100 on legal citation retrieval in minutes. Get the recipe and code to fine-tune on your data.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "模型发布",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Kimi K3: US-only Serverless Inference and Day-0 Training",
+      "date": "2026-07-27",
+      "url": "https://fireworks.ai/blog/kimi-k3-fireworks",
+      "summary": "Run Kimi K3 (2.8T params, 1M context) on US-only Serverless with Zero Data Retention by default. Train it Day-0 in the Serverless Training private preview.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Fireworks Nexus: Cut AI Coding Costs With Open Models",
+      "date": "2026-07-26",
+      "url": "https://fireworks.ai/blog/fireworks-nexus-open-model-routing",
+      "summary": "Fireworks Nexus routes routine AI coding work to open models like GLM-5.2 and Kimi-K3, with team budgets and spend tracking. Keep the tools your engineers use.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Kimi K3 LoRA Fine-Tuning With Serverless Training",
+      "date": "2026-07-26",
+      "url": "https://fireworks.ai/blog/kimi-k3-lora-fine-tuning",
+      "summary": "Train LoRA adapters on Kimi K3 with pay-per-token Serverless Training, then deploy them with Multi-LoRA or live merge. See RL results and runnable code.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Kimi K3 vs Fable 5: Benchmarks, Cost, and Routing",
+      "date": "2026-07-21",
+      "url": "https://fireworks.ai/research/kimi-k3-vs-fable-5",
+      "summary": "Kimi K3 matches Fable 5 on SWE tasks (92.4% vs 92.6%) at up to 50x lower cost on Fireworks. See where each model wins and how routing beats both.",
+      "source": "Research",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "MiniMax M3 Sparse Attention Kernel on NVIDIA Blackwell",
+      "date": "2026-07-10",
+      "url": "https://fireworks.ai/research/minimax-m3-sparse-attention-kernel-blackwell",
+      "summary": "Fireworks' KV-stationary kernel for MiniMax M3 sparse attention reaches ~980 TFLOP/s on one B200, ~1.6× open-source MSA. See the design and benchmarks.",
+      "source": "Research",
+      "topics": [
+        "评测",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "LangChain Deep Agents on NVIDIA Nemotron 3 Ultra",
+      "date": "2026-07-09",
+      "url": "https://fireworks.ai/blog/langchain-deep-agents-nvidia-nemotron-3-ultra",
+      "summary": "LangChain tuned Deep Agents for NVIDIA Nemotron 3 Ultra at roughly 10x lower cost per run than closed models. Run and post-train it on Fireworks.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Best Open Source LLMs in 2026: 9 Models Compared",
+      "date": "2026-07-08",
+      "url": "https://fireworks.ai/blog/best-open-source-llms",
+      "summary": "Compare GLM 5.2, Kimi K3, DeepSeek-V4-Pro, and six more open LLMs on benchmarks, context windows, and license status to pick the right model for you.",
+      "source": "Blog",
+      "topics": [
+        "评测",
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "GLM 5.2 Fast: One Engineer-Month of Work in Four Days",
+      "date": "2026-07-07",
+      "url": "https://fireworks.ai/blog/glm-5-2-fast-engineering-productivity",
+      "summary": "A Fireworks engineer used GLM 5.2 Fast via FireConnect in Claude Code to ship a month-sized GPU scheduler feature in four days for $218 in tokens.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "GLM 5.2 Fast: Faster Serverless Inference, Same Quality",
+      "date": "2026-06-30",
+      "url": "https://fireworks.ai/blog/glm-5-2-fast-inference",
+      "summary": "Run GLM 5.2 Fast on Fireworks serverless with no reserved GPUs: same weights and quality, full 1M-token context, enabled with one model ID switch.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Frontier RL Training Infrastructure for GLM 5.2",
+      "date": "2026-06-24",
+      "url": "https://fireworks.ai/blog/frontier-rl-training-infrastructure-glm-5-2",
+      "summary": "Run on-policy RL on GLM 5.2 with batch-invariant serving and zero-KLD train/serve alignment through the Fireworks Training API. See the validation results.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "对齐与安全",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Open-Source Worker Agents With a Closed-Source Advisor",
+      "date": "2026-06-24",
+      "url": "https://fireworks.ai/research/open-source-worker-closed-source-advisor",
+      "summary": "GLM-5.2 and Kimi-K2.6 workers that consult Claude Opus 4.8 once per task raised resolve rates on three agent benchmarks at 19–67% lower cost than Opus.",
+      "source": "Research",
+      "topics": [
+        "Agent",
+        "模型发布",
+        "评测"
+      ]
+    },
+    {
+      "title": "GLM 5.2 API: Open Coding Model With 1M-Token Context",
+      "date": "2026-06-16",
+      "url": "https://fireworks.ai/blog/glm-5-2-api",
+      "summary": "GLM 5.2 is live on Fireworks serverless: an MIT-licensed coding model with a 1M-token context, validated at 91.4% on GPQA-Diamond. Start building today.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Prepaid Billing Migration: Credits and Auto Reload",
+      "date": "2026-06-15",
+      "url": "https://fireworks.ai/blog/fireworks-prepaid-billing",
+      "summary": "Fireworks self-serve accounts moved to prepaid credits on July 1, 2026. See how usage draws down your balance and how auto reload prevents service pauses.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Kimi K2.7 Code: Fewer Reasoning Tokens for Coding Agents",
+      "date": "2026-06-12",
+      "url": "https://fireworks.ai/blog/kimi-k2-7-code-agentic-coding",
+      "summary": "Kimi K2.7 Code scores 21.8% higher than K2.6 on Kimi Code Bench v2 with about 30% fewer reasoning tokens. Run it on Fireworks at $0.95/$4.00 per 1M tokens.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "MiniMax M3 Launch: Long Context, Multimodal Agentic Coding",
+      "date": "2026-06-12",
+      "url": "https://fireworks.ai/blog/minimax-m3",
+      "summary": "MiniMax M3 is live on Fireworks with Day-0 support: 500K-token context, image and video input, and agentic coding at M2.7 pricing. Start building today.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Qwen 3.7 Plus API: Multimodal Agent Model on Serverless",
+      "date": "2026-06-12",
+      "url": "https://fireworks.ai/blog/qwen-3-7-plus-api",
+      "summary": "Run Qwen 3.7 Plus on Fireworks serverless with image input, selectable thinking, a 262K context window, and OpenAI- and Anthropic-compatible APIs.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布",
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "NVIDIA Nemotron 3 Ultra: Deploy and Fine-Tune Day Zero",
+      "date": "2026-06-04",
+      "url": "https://fireworks.ai/blog/nvidia-nemotron-3-ultra",
+      "summary": "Nemotron 3 Ultra (550B total, 55B active, up to 1M context) runs on Fireworks on-demand deployments. Fine-tune with SFT or DPO, then serve on the same stack.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "模型发布",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Agent Execution Tax: A 720-Run Browser Agent Benchmark",
+      "date": "2026-05-20",
+      "url": "https://fireworks.ai/blog/agent-execution-tax-browser-agent-benchmark",
+      "summary": "Malformed JSON retries cost Gemini 2.5 Flash a 22.9% execution tax across 720 WebVoyager runs, while Kimi K2.5 paid 0.0%. Compare cost per successful task.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布",
+        "评测"
+      ]
+    },
+    {
+      "title": "Best Open Source LLMs Compared: 7 Models Reviewed",
+      "date": "2026-05-19",
+      "url": "https://fireworks.ai/blog/best-open-source-llms-compared",
+      "summary": "Compare Kimi K2.5, DeepSeek v3.2, GLM-5, and 4 more open models on GSM8K, SWE-Bench, licensing, and context to pick the right one for your workload.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "评测",
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "DeepSeek V4 Pro: How We Validated It for Production",
+      "date": "2026-04-27",
+      "url": "https://fireworks.ai/blog/deepseek-v4-pro-production-validation",
+      "summary": "DeepSeek V4 Pro is live on Fireworks after validation caught a reasoning trace bug in day-0 endpoints. Run three checks to verify your own V4 endpoint.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Claude Code Pricing: Plans, API Costs, and Ways to Save",
+      "date": "2026-04-23",
+      "url": "https://fireworks.ai/blog/claude-code-pricing",
+      "summary": "Compare Claude Code Pro, Max, Team, Enterprise, and API costs, see what drives spend, and route Claude Code to lower-cost models with FireConnect.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Fireworks Training Preview: Fine-Tune Frontier Models",
+      "date": "2026-04-06",
+      "url": "https://fireworks.ai/blog/fireworks-training-preview-fine-tuning",
+      "summary": "Train open models with SFT, DPO, or RL, from Qwen3 8B to 1T-parameter Kimi K2.5. Compare Training Agent, Managed Training, and the Training API.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "模型发布",
+        "大模型研究",
+        "Agentic RL"
+      ]
+    },
+    {
+      "title": "Fine-Tuning Bottlenecks: Integration and Iteration Speed",
+      "date": "2026-03-28",
+      "url": "https://fireworks.ai/blog/llm-fine-tuning-bottlenecks",
+      "summary": "Integration friction and slow iteration stall LLM fine-tuning more than algorithms do. Learn when to use SFT, RFT, or DPO, and how teams ship faster.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Frontier RL Is Cheaper Than You Think",
+      "date": "2026-03-23",
+      "url": "https://fireworks.ai/blog/frontier-rl-delta-weight-updates",
+      "summary": "Cross-region RL changes the economics of frontier training: compact checkpoint deltas, hot-load updates, and bounded staleness let rollout fleets use distributed capacity without relying on a single mega cluster.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Training-Inference Parity in MoE Models: Where Numerics Drift",
+      "date": "2026-03-10",
+      "url": "https://fireworks.ai/research/moe-training-inference-parity",
+      "summary": "A Fireworks blog draft on MoE training-inference parity across Kimi K2.5 and Qwen3.5-MoE, including fused all-reduce kernels, RMSNorm reduction trees, and image-token drift.",
+      "source": "Research",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Fireworks on Microsoft Foundry: Open Models in Azure",
+      "date": "2026-03-08",
+      "url": "https://fireworks.ai/blog/fireworks-microsoft-foundry",
+      "summary": "Run DeepSeek, Kimi, GLM, and other open models in Microsoft Foundry on Fireworks inference, billed through your Azure account. Compare deployment modes.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Inference Providers vs. API Routers: Who Runs Your Tokens?",
+      "date": "2026-03-06",
+      "url": "https://fireworks.ai/blog/inference-providers-vs-api-routers",
+      "summary": "Inference providers serve models on their own compute. API routers forward your requests upstream. Compare latency, data control, and when to use each.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Best LLM API Providers in 2026: 8 Options Compared",
+      "date": "2026-03-04",
+      "url": "https://fireworks.ai/blog/best-llm-api-providers",
+      "summary": "Compare 8 LLM API providers on pricing, speed, model catalogs, and fine-tuning support, then pick the right fit for your production workload.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Best LLMs for Coding in 2026: Benchmarks and Pricing",
+      "date": "2026-03-02",
+      "url": "https://fireworks.ai/blog/best-coding-llms",
+      "summary": "Compare 11 coding LLMs, including GPT-5.5, Claude Opus 4.7, Kimi K2.6, and DeepSeek V4-Pro, on Coding Index scores, context, price, and license.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布",
+        "评测",
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "DeepSeek Models Compared: V3.2, V3.1, R1, and Distills",
+      "date": "2026-02-27",
+      "url": "https://fireworks.ai/blog/deepseek-models",
+      "summary": "Pick the right DeepSeek model for production: V3.2, V3.1, R1-0528, or R1 distills, with tool calling limits, licensing, self-hosting, and Fireworks deployment.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Kimi K2.5 Benchmarks and Production Quality Lessons",
+      "date": "2026-02-03",
+      "url": "https://fireworks.ai/research/kimi-k2-5-benchmarks-production-quality",
+      "summary": "Fireworks matched the official Kimi API on KVV benchmarks for Kimi K2.5. See the scores and four production issues we found in tool calling and serving.",
+      "source": "Research",
+      "topics": [
+        "Agent",
+        "评测",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "How to Run OpenClaw With Kimi K2.5 for Private Agents",
+      "date": "2026-01-30",
+      "url": "https://fireworks.ai/blog/openclaw-kimi-k2-5-setup",
+      "summary": "Point your OpenClaw agent at Kimi K2.5 on Fireworks with one setup script. Zero data retention by default and an OpenAI-compatible API. Get your API key.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Open Model Inference Speed: Artificial Analysis Benchmarks",
+      "date": "2026-01-27",
+      "url": "https://fireworks.ai/blog/open-model-inference-speed-benchmarks",
+      "summary": "See Artificial Analysis speed results for Kimi K2.5, DeepSeek V3.2, GLM 4.7, and GPT-OSS 120B on Fireworks, and how speculative decoding cuts latency.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "评测",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Kimi K2.5 API: Benchmarks, Speed, and Full-Parameter RFT",
+      "date": "2026-01-26",
+      "url": "https://fireworks.ai/blog/kimi-k2-5-benchmarks-api",
+      "summary": "Run Kimi K2.5 on Fireworks with Day-0 support at up to 200 tokens/s, plus a private preview of full-parameter RL tuning for agentic and vibe coding work.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "评测",
+        "Agentic RL"
+      ]
+    },
+    {
+      "title": "Turn Production Logs Into LLM Evaluation Datasets",
+      "date": "2026-01-23",
+      "url": "https://fireworks.ai/blog/production-logs-evaluation-datasets",
+      "summary": "Cluster production LLM traces with embeddings, UMAP, and HDBSCAN, then sample each cluster to build a representative eval dataset with Eval Protocol and Lilac.",
+      "source": "Blog",
+      "topics": [
+        "评测",
+        "上下文与记忆",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "DPO as Reinforcement Learning: GRPO With Two Rollouts",
+      "date": "2025-12-31",
+      "url": "https://fireworks.ai/blog/dpo-reinforcement-learning-pipeline",
+      "summary": "See how DPO approximates GRPO with two rollouts, then build a continuous off-policy RL pipeline from user preference data with Fireworks DPO fine-tuning.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Self-Improving Agents With Eval Protocol and GEPA",
+      "date": "2025-12-17",
+      "url": "https://fireworks.ai/blog/self-improving-agents-eval-protocol",
+      "summary": "Use Eval Protocol and GEPA to turn agent eval failures into prompt fixes: Text2SQL test accuracy rose from 26.7% to 43.3%, then 51.6% with RFT.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "RSI 与自改进",
+        "评测"
+      ]
+    },
+    {
+      "title": "NVIDIA Nemotron 3 Nano: 30B MoE Model for AI Agents",
+      "date": "2025-12-15",
+      "url": "https://fireworks.ai/blog/nvidia-nemotron-3-nano",
+      "summary": "Run NVIDIA Nemotron 3 Nano on Fireworks: a hybrid MoE reasoning model with 30B parameters, 3B active, and 1M context. See how it works and how to deploy it.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布",
+        "上下文与记忆",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Multi-Turn RL Best Practices for LLM Agents",
+      "date": "2025-12-10",
+      "url": "https://fireworks.ai/blog/multi-turn-rl-best-practices",
+      "summary": "Learn how to train tool-using LLM agents with multi-turn RL: reward design, environment stability, base model choice, and why RL beats SFT alone.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "大模型研究",
+        "Agentic RL"
+      ]
+    },
+    {
+      "title": "Fine-Tune an LLM Classifier with Calibrated Probabilities",
+      "date": "2025-12-04",
+      "url": "https://fireworks.ai/blog/fine-tune-llm-classifier",
+      "summary": "Map class labels to tokens, fine-tune with LoRA, and read calibrated class probabilities from logprobs. Our Qwen3-4B test on AG News cost about $2.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "NVIDIA Nemotron Nano 2: 9B and 12B Reasoning Models",
+      "date": "2025-12-02",
+      "url": "https://fireworks.ai/blog/nvidia-nemotron-nano-2-reasoning",
+      "summary": "Deploy NVIDIA Nemotron Nano 2 9B and 12B on Fireworks. See how the hybrid Mamba-Transformer design handles 128K context and scores 62% on GPQA Diamond.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "AWS Strategic Collaboration Agreement and GenAI Competency",
+      "date": "2025-11-24",
+      "url": "https://fireworks.ai/blog/fireworks-aws-partnership",
+      "summary": "Fireworks signed a Strategic Collaboration Agreement with AWS and earned AWS Generative AI Competency. AI-native startups can get funded POCs.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Eval Protocol: Open-Source RL for Production Agents",
+      "date": "2025-11-20",
+      "url": "https://fireworks.ai/blog/eval-protocol-reinforcement-learning-agents",
+      "summary": "Score your agent's traces with any reward function, then train with TRL, Tinker, Unsloth, or Fireworks RFT. Your agent code stays put. See how.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "评测",
+        "Agentic RL"
+      ]
+    },
+    {
+      "title": "ISO 27001, ISO 27701 and ISO 42001 Certification",
+      "date": "2025-11-19",
+      "url": "https://fireworks.ai/blog/iso-27001-27701-42001-certification",
+      "summary": "Fireworks holds ISO 27001, ISO 27701 and ISO 42001 certifications for security, privacy and AI governance. Review the certificates in the Trust Center.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "State of Agent Environments: 7 Types Ranked by Usage",
+      "date": "2025-11-19",
+      "url": "https://fireworks.ai/blog/agent-environments-tokens-per-day",
+      "summary": "LLM APIs process an estimated 50 trillion tokens a day. See how that usage spreads across seven agent environments, with coding agents leading at 40–50%.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Fireworks RFT: Reinforcement Fine-Tuning for AI Agents",
+      "date": "2025-11-10",
+      "url": "https://fireworks.ai/blog/fireworks-rft-reinforcement-fine-tuning",
+      "summary": "Train open models like DeepSeek V3 and Kimi K2 with managed reinforcement learning. See how Genspark and Vercel beat closed models, then start training.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "Agentic RL"
+      ]
+    },
+    {
+      "title": "NVIDIA Nemotron Nano 2 VL for Document and Video AI",
+      "date": "2025-10-27",
+      "url": "https://fireworks.ai/blog/nvidia-nemotron-nano-2-vl",
+      "summary": "Run NVIDIA Nemotron Nano 2 VL, a 12B open vision language model, on Fireworks. See how it scored 90.8% in our invoice extraction test and start building.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Deployment Shapes: Preconfigured On-Demand LLM Deployments",
+      "date": "2025-10-23",
+      "url": "https://fireworks.ai/blog/on-demand-deployment-shapes",
+      "summary": "Choose a Fast, Throughput, or Minimal deployment shape to launch an on-demand LLM deployment tuned for latency, cost per token at scale, or low-cost testing.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Fireworks AMD Partnership: Optimizing AMD Instinct GPUs",
+      "date": "2025-10-20",
+      "url": "https://fireworks.ai/blog/fireworks-amd-instinct-gpu-partnership",
+      "summary": "Fireworks and AMD signed a multi-year deal to tune the Fireworks stack for AMD Instinct MI325X and MI355X GPUs, so you get faster, lower-cost inference.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "LLM Judge Evals for Ollama Models with Eval Protocol",
+      "date": "2025-10-15",
+      "url": "https://fireworks.ai/blog/llm-judge-eval-ollama-local-models",
+      "summary": "Use Eval Protocol and an LLM judge to compare local Ollama models with OpenAI models, changing only the model backend. Includes two runnable examples.",
+      "source": "Blog",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Embeddings and Reranking API: Qwen3 Models for RAG",
+      "date": "2025-10-09",
+      "url": "https://fireworks.ai/blog/embeddings-reranking-api",
+      "summary": "Run Qwen3 Embedding 8B and Qwen3 Reranker 8B on serverless through the /v1/embeddings and /v1/rerank endpoints. Build your RAG pipeline on open models.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "LLM Fine-Tuning Guide: Methods, Best Practices & Pitfalls",
+      "date": "2025-10-06",
+      "url": "https://fireworks.ai/blog/llm-fine-tuning",
+      "summary": "Learn when to fine-tune an LLM, how to choose between SFT, DPO, and RL, and best practices for data curation, LoRA, evaluation, and deployment.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "预训练与数据",
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Deploy AI Agents on AWS AgentCore With Fireworks Inference",
+      "date": "2025-10-02",
+      "url": "https://fireworks.ai/blog/aws-agentcore-ai-agents",
+      "summary": "Build AI agents with open models like Kimi K2 and Qwen 3 Coder on Fireworks, then deploy to AWS AgentCore Runtime. See the code agent example and setup guide.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Fireworks for Startups Program: Credits and AI Engineers",
+      "date": "2025-10-01",
+      "url": "https://fireworks.ai/blog/fireworks-startup-program-credits",
+      "summary": "Fireworks for Startups gives you build credits, higher rate limit options, direct access to applied AI engineers, and meetups. See what's included and apply.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Rank LLMs With Production Traces and an LLM Judge",
+      "date": "2025-09-22",
+      "url": "https://fireworks.ai/blog/rank-llms-production-traces",
+      "summary": "Build a model leaderboard from your production traces with Eval Protocol and an LLM judge. No labels needed, and the rankings track Tau Bench Airline results.",
+      "source": "Blog",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Embeddings vs. Reranking in RAG: Two-Stage Retrieval",
+      "date": "2025-09-12",
+      "url": "https://fireworks.ai/blog/embeddings-vs-reranking-rag-retrieval",
+      "summary": "Learn how embedding models recall candidates and cross-encoder rerankers score query-document pairs for precision in RAG, with examples from four industries.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "DeepSeek V3.1 API: Hybrid Thinking Mode and Example Code",
+      "date": "2025-08-26",
+      "url": "https://fireworks.ai/blog/deepseek-v3-1-api-thinking-mode",
+      "summary": "Run DeepSeek V3.1 on Fireworks and toggle thinking mode per request with reasoning_effort. See gains over V3 and a working Python API call.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Eval-Driven Development With Claude Code and Eval Protocol",
+      "date": "2025-08-25",
+      "url": "https://fireworks.ai/blog/claude-code-eval-driven-development",
+      "summary": "Write your first LLM evals in Claude Code with Eval Protocol MCP servers, then grow 4 test cases into a 32-test suite that catches agent regressions.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "AI Benchmark Scores Mislead: How We Fixed Our LLM Judge",
+      "date": "2025-08-15",
+      "url": "https://fireworks.ai/blog/ai-benchmark-llm-judge-evaluation",
+      "summary": "Our LLM judge gave a flawed SVG 93%. See how Eval Protocol, a human-preference rubric, and a 30/70 combined score got it to a realistic 66%.",
+      "source": "Blog",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Test-Driven AI Agent Development with Eval Protocol",
+      "date": "2025-08-14",
+      "url": "https://fireworks.ai/blog/test-driven-ai-agent-development",
+      "summary": "Build a reliable AI agent test-first: write pytest evals with Eval Protocol and Cursor, score MCP tool calls, and add red-team safety checks.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "对齐与安全",
+        "评测"
+      ]
+    },
+    {
+      "title": "gpt-oss on Fireworks: Tool Calling Fixes and Benchmarks",
+      "date": "2025-08-12",
+      "url": "https://fireworks.ai/blog/gpt-oss-tool-calling-fireworks",
+      "summary": "How Fireworks fixed gpt-oss tool calling bugs, upstreamed a tokenizer fix, and measured benchmark scores above OpenAI's reported results.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布",
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "OpenAI gpt-oss-120b and gpt-oss-20b Benchmarks",
+      "date": "2025-08-05",
+      "url": "https://fireworks.ai/blog/openai-gpt-oss-benchmarks",
+      "summary": "gpt-oss-120b approaches o4-mini accuracy on OpenAI's evals. Compare both models' benchmarks, Harmony format, and reasoning levels, then run them on Fireworks.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "评测"
+      ]
+    },
+    {
+      "title": "Eval Protocol: Open-Source LLM Evals as Unit Tests",
+      "date": "2025-08-04",
+      "url": "https://fireworks.ai/blog/eval-protocol-llm-evaluation",
+      "summary": "Eval Protocol is an open-source SDK that runs LLM evals like unit tests in CI/CD, so you can swap models and catch regressions before merge.",
+      "source": "Blog",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Kimi K2 Architecture: MoE Design, Benchmarks & Use Cases",
+      "date": "2025-08-01",
+      "url": "https://fireworks.ai/blog/kimi-k2-architecture-benchmarks",
+      "summary": "Kimi K2 activates 8 of 384 experts per token and scores 65.8% on SWE-Bench Verified. See its MoE design, variants, and how to run it on Fireworks.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "评测",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Qwen3 Instruct vs Thinking vs Coder: Which Model to Use",
+      "date": "2025-08-01",
+      "url": "https://fireworks.ai/blog/qwen3-instruct-vs-thinking-vs-coder",
+      "summary": "See when to use Qwen3 Instruct, Thinking, or Coder, with architecture, context window, and benchmark differences plus runnable examples on Fireworks.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "评测",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Batch API: Run Async Batch Inference at 50% Lower Cost",
+      "date": "2025-07-31",
+      "url": "https://fireworks.ai/blog/batch-inference-api",
+      "summary": "Run large async LLM jobs on 1,000+ models with the Fireworks Batch API. Upload a JSONL dataset and get results within 24 hours at half the serverless price.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Real-World LLM Benchmarks: Best Open-Source Model by Task",
+      "date": "2025-07-30",
+      "url": "https://fireworks.ai/research/real-world-llm-benchmarks-open-source-models",
+      "summary": "We benchmarked Qwen3, Kimi K2, and closed models on production tasks: classification, e-commerce tool calling, and multi-step agents. See which model fits.",
+      "source": "Research",
+      "topics": [
+        "Agent",
+        "模型发布",
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Vision-Language Model (VLM) Fine-Tuning for Your Domain",
+      "date": "2025-07-29",
+      "url": "https://fireworks.ai/blog/vlm-fine-tuning",
+      "summary": "Fine-tune Qwen 2.5 VL models on your own images and text with supervised fine-tuning, then deploy them on the same Fireworks platform for production.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "QK-Clip in Kimi K2: Why MLA Breaks QK-Norm at Inference",
+      "date": "2025-07-22",
+      "url": "https://fireworks.ai/research/kimi-k2-qk-clip-mla",
+      "summary": "MLA caches a latent Key that blocks QK-Norm at decode time. See how Kimi K2's QK-Clip rescales query and key weights in training to stop logit explosions.",
+      "source": "Research",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "VibeRL: An AI Agent That Automates RL Fine-Tuning",
+      "date": "2025-07-22",
+      "url": "https://fireworks.ai/research/viberl-ai-agent-reinforcement-fine-tuning",
+      "summary": "VibeRL, an experimental AI agent, runs RL fine-tuning from a dataset and a prompt. See how it lifted Qwen2.5-3B GSM8K accuracy from 52% to 85%.",
+      "source": "Research",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "模型发布",
+        "Agentic RL"
+      ]
+    },
+    {
+      "title": "Amazon SageMaker Deployment With Fireworks BYOC",
+      "date": "2025-07-15",
+      "url": "https://fireworks.ai/blog/amazon-sagemaker-byoc-deployment",
+      "summary": "Train models in Amazon SageMaker, then serve them on Fireworks inside your own AWS environment, with CloudWatch monitoring and AWS Marketplace billing.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "MuonClip: How QK-Clip Stops Attention Score Explosions",
+      "date": "2025-07-15",
+      "url": "https://fireworks.ai/research/muonclip-attention-score-explosions",
+      "summary": "See how MuonClip uses qk-clip to rescale query and key weights after each Muon step, keeping Kimi K2 pretraining stable. Try the interactive visualization.",
+      "source": "Research",
+      "topics": [
+        "预训练与数据",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "What Is Function Calling in LLMs? The Bridge to Agentic AI",
+      "date": "2025-07-11",
+      "url": "https://fireworks.ai/blog/llm-function-calling",
+      "summary": "Learn how function calling lets LLMs return structured JSON calls to external tools and APIs, and how MCP extends it into multi-step agentic AI workflows.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Model-as-a-Judge Rewards for Reinforcement Fine-Tuning",
+      "date": "2025-07-10",
+      "url": "https://fireworks.ai/blog/model-as-judge-reinforcement-fine-tuning",
+      "summary": "Fine-tune Qwen2.5 32B with RFT and a Qwen3 235B judge giving pairwise rewards. Our run hit a 93.8% win rate vs. base on Arena Hard creative writing. See how.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "模型发布",
+        "评测"
+      ]
+    },
+    {
+      "title": "FLUX.1 Kontext Pro vs Max: Image Editing Models",
+      "date": "2025-07-09",
+      "url": "https://fireworks.ai/blog/flux-1-kontext-pro-max",
+      "summary": "Compare FLUX.1 Kontext Pro and Max for in-context image editing, character consistency, local edits, and style references, then try both on Fireworks.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Responses API With MCP: Connect Open Models to Your Tools",
+      "date": "2025-06-22",
+      "url": "https://fireworks.ai/blog/responses-api-mcp",
+      "summary": "Connect open models on Fireworks to your tools via MCP using the OpenAI-compatible Responses API, with server-side tool calls and stored conversation state.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Virtual Cloud: Run AI Workloads at Global Scale",
+      "date": "2025-06-16",
+      "url": "https://fireworks.ai/blog/fireworks-virtual-cloud",
+      "summary": "Fireworks Virtual Cloud schedules your AI workloads across regions and clouds, recovers from GPU failures automatically, and supports BYOC. See how it works.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "3D FireOptimizer: Automated LLM Serving Optimization",
+      "date": "2025-06-14",
+      "url": "https://fireworks.ai/blog/3d-fireoptimizer-llm-serving",
+      "summary": "3D FireOptimizer searches thousands of LLM serving configurations across hardware, quantization, and speculation to hit your quality, latency, and cost targets.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Supervised Fine Tuning V2: Faster SFT on More Models",
+      "date": "2025-06-13",
+      "url": "https://fireworks.ai/blog/supervised-fine-tuning-v2",
+      "summary": "Supervised Fine Tuning V2 trains 2x faster than V1, supports Qwen, Llama, and DeepSeek models, and adds quantization-aware training. See what's new.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Vision Language Models: Llama 4, InternVL3, Caching, LoRA",
+      "date": "2025-06-12",
+      "url": "https://fireworks.ai/blog/vision-language-model-updates",
+      "summary": "Run Llama 4 Scout and Maverick, InternVL3, and RolmOCR on Fireworks. Prompt caching on text and images cuts time to first token by up to 80%.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "模型发布",
+        "上下文与记忆",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Build SDK and Experimentation Platform for AI Agents",
+      "date": "2025-06-11",
+      "url": "https://fireworks.ai/blog/build-sdk-experimentation-platform",
+      "summary": "Run fine-tuning and eval experiments in Python with the Build SDK (Beta) and Experimentation Platform (GA). See code for deployments, LoRA, and setup.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "评测"
+      ]
+    },
+    {
+      "title": "Reinforcement Fine-Tuning (RFT) for Open Models",
+      "date": "2025-06-09",
+      "url": "https://fireworks.ai/blog/reinforcement-fine-tuning",
+      "summary": "Train open models with RFT: write a Python evaluator that scores outputs. See how Vercel matched closed-model quality while running 10–40x faster.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "FireAttention V4: FP4 LLM Inference on NVIDIA B200",
+      "date": "2025-05-28",
+      "url": "https://fireworks.ai/blog/fireattention-v4-fp4-inference-b200",
+      "summary": "FireAttention V4 serves DeepSeek V3 at over 250 tokens/sec on NVIDIA B200 GPUs using NVFP4. See the benchmark setup and how QAT recovers FP4 accuracy.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "评测",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How to Build an Open-Source AI Browser Agent",
+      "date": "2025-05-21",
+      "url": "https://fireworks.ai/blog/open-source-browser-agent",
+      "summary": "Build an AI browser agent that reads the DOM and screenshots, then clicks, types, and recovers from errors with JSON mode on Fireworks. Get the code.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Agentic AI Systems: Design Patterns and How to Build Them",
+      "date": "2025-05-19",
+      "url": "https://fireworks.ai/blog/agentic-ai-systems",
+      "summary": "See how agentic AI systems use reflection, tool use, planning, and multi-agent design, plus an agent loop and seven steps to move agents into production.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "LoRA Fine-Tuning Tutorial: SFT From Dataset to Deployment",
+      "date": "2025-05-12",
+      "url": "https://fireworks.ai/blog/lora-supervised-fine-tuning-tutorial",
+      "summary": "Fine-tune an open model with LoRA on Fireworks: format a JSONL dataset, launch an SFT job in the UI or firectl, then deploy the adapter.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Qwen 3 API: Hybrid Thinking Mode and Tool Calling",
+      "date": "2025-05-06",
+      "url": "https://fireworks.ai/blog/qwen-3-thinking-mode-tool-calling",
+      "summary": "Run Qwen3 235B-A22B on Fireworks with reasoning and tool calls in one request. Turn thinking off per call with reasoning_effort. Try the OpenAI-compatible API.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Llama 4 Maverick API: Fast Inference and Function Calling",
+      "date": "2025-04-28",
+      "url": "https://fireworks.ai/blog/llama-4-maverick-api",
+      "summary": "Run Meta's Llama 4 Maverick on Fireworks at 145 tokens/sec, with a 1M-token context, FP8 tuning, and OpenAI-compatible function calling. See how it works.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "模型发布",
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Build Enterprise RAG on MongoDB Atlas Vector Search",
+      "date": "2025-04-09",
+      "url": "https://fireworks.ai/blog/enterprise-rag-mongodb-atlas",
+      "summary": "Build an enterprise RAG pipeline that indexes PDFs, DOCX files, and audio in MongoDB Atlas and answers questions with cited sources on Fireworks.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "DeepSeek R1 Deployment Tiers With Zero Data Retention",
+      "date": "2025-03-18",
+      "url": "https://fireworks.ai/blog/deepseek-r1-deployment-options",
+      "summary": "Compare 3 DeepSeek R1 tiers on Fireworks: up to 130 tokens/sec on Enterprise, 90 on Serverless, or Basic at standard pricing. Zero data retention by default.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Deploy NVIDIA NIM Microservices and Llama Nemotron Models",
+      "date": "2025-03-18",
+      "url": "https://fireworks.ai/blog/nvidia-nim-fireworks-deployment",
+      "summary": "Load NVIDIA NIM models, including Llama Nemotron, as containers in Fireworks GPU clusters and chain them with DeepSeek R1 in Compound AI workflows.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "DeepSeek Fine-Tuning: V3 and R1 With FP8 QAT",
+      "date": "2025-03-12",
+      "url": "https://fireworks.ai/blog/deepseek-fine-tuning",
+      "summary": "Fine-tune DeepSeek V3 and R1 with quantization-aware training to cut accuracy loss under FP8 serving, then deploy with live merge on a dedicated deployment.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "DeepSeek V3 Function Calling on the Fireworks API",
+      "date": "2025-02-14",
+      "url": "https://fireworks.ai/blog/deepseek-v3-function-calling",
+      "summary": "Call external tools from DeepSeek V3 on Fireworks, with Python examples for streaming and non-streaming requests and the known multi-turn limits.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "DeepSeek V3 and R1 Architecture: MoE and FP8 Training",
+      "date": "2025-02-07",
+      "url": "https://fireworks.ai/research/deepseek-v3-r1-architecture",
+      "summary": "How DeepSeek V3 and R1 run a 671B-parameter MoE with 37B active and train in FP8. See the expert routing and quantization choices that cut compute.",
+      "source": "Research",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Give DeepSeek R1 Vision With Document Inlining",
+      "date": "2025-02-05",
+      "url": "https://fireworks.ai/blog/deepseek-r1-vision-document-inlining",
+      "summary": "Append #transform=inline to a PDF or image URL and DeepSeek R1 on Fireworks reasons over its contents. Get the Python code and the R1 paper benchmark demo.",
+      "source": "Blog",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "Constrained Generation for Reasoning Models With JSON Mode",
+      "date": "2025-02-01",
+      "url": "https://fireworks.ai/blog/constrained-generation-reasoning-models",
+      "summary": "Use constrained decoding to get schema-valid JSON from DeepSeek R1 while keeping its reasoning intact. See three Python examples on the Fireworks API.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "大模型研究",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "DeepSeek R1 Distillation: Synthetic vs. Human CoT Data",
+      "date": "2025-01-31",
+      "url": "https://fireworks.ai/research/deepseek-r1-distillation",
+      "summary": "Distill DeepSeek R1 reasoning into Llama 3.1 8B: on GSM8K, synthetic R1 chains of thought hit 0.87 accuracy vs. 0.68 for human-expert CoT. See the method.",
+      "source": "Research",
+      "topics": [
+        "后训练与 RL",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Mistral Small 3: 24B Open-Weight Model for Low-Latency AI",
+      "date": "2025-01-30",
+      "url": "https://fireworks.ai/blog/mistral-small-3",
+      "summary": "Mistral Small 3 runs on Fireworks serverless and on-demand: a 24B Apache 2.0 model with a 32K context window and 150 TPS generation. Try it in the playground.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "上下文与记忆",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "RLVR: Reinforcement Learning with Verifiable Rewards",
+      "date": "2025-01-27",
+      "url": "https://fireworks.ai/research/reinforcement-learning-verifiable-rewards-rlvr",
+      "summary": "Use RLVR and GRPO to fine-tune LLMs with rule-based rewards and few labels. Our tests lifted function-picking accuracy from 75% to 99%.",
+      "source": "Research",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "DeepSeek-R1 Overview: Features, Parameters, and Training",
+      "date": "2025-01-24",
+      "url": "https://fireworks.ai/blog/deepseek-r1-overview",
+      "summary": "DeepSeek-R1 explained: a 671B-parameter MoE with 37B active, its RL training stages, distilled variants, MIT license, and how to try it on Fireworks.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "DeepSeek V3 Vision With Document Inlining",
+      "date": "2024-12-18",
+      "url": "https://fireworks.ai/blog/deepseek-v3-vision-document-inlining",
+      "summary": "See how Document Inlining let text-only DeepSeek V3 read images and PDFs on Fireworks by adding #transform=inline to a file URL.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Fast Whisper Speech-to-Text API: 1 Hour in 4 Seconds",
+      "date": "2024-12-09",
+      "url": "https://fireworks.ai/blog/fast-whisper-transcription-api",
+      "summary": "Transcribe 1 hour of audio in 4 seconds with Whisper v3-large on Fireworks, plus built-in translation, word-level alignment, and voice activity detection.",
+      "source": "Blog",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Fireworks f1: Compound AI Model for Complex Reasoning",
+      "date": "2024-11-15",
+      "url": "https://fireworks.ai/blog/f1-compound-ai-reasoning-model",
+      "summary": "f1 interweaves multiple open models at the inference layer to solve complex math, coding, and logic problems. See worked examples and try f1 and f1-mini.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "FLUX.1 [schnell] and [dev] Image Generation API",
+      "date": "2024-10-22",
+      "url": "https://fireworks.ai/blog/flux-1-schnell-dev-image-generation",
+      "summary": "Generate images with FLUX.1 [schnell] and FLUX.1 [dev] on Fireworks serverless, or customize them on-demand with LoRA adapters and ControlNet.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "FireAttention V3: AMD MI300 GPU Inference Benchmarks",
+      "date": "2024-10-15",
+      "url": "https://fireworks.ai/research/fireattention-v3-amd-mi300-inference",
+      "summary": "FireAttention V3 serves Llama 3.1 8B and 70B on 8 AMD MI300 GPUs at up to 1.8x the average RPS of tested baselines. See the benchmarks and ROCm porting lessons.",
+      "source": "Research",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "评测",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Enterprise Multimodal Models: Healthcare and E-Commerce",
+      "date": "2024-09-25",
+      "url": "https://fireworks.ai/blog/enterprise-multimodal-model-use-cases",
+      "summary": "Healthcare and insurance teams process records at 100x lower cost than GPT-4o, and AlliumAI structures product catalogs with multimodal models on Fireworks.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Llama 3.2 Vision and Text Models: Run and Fine-Tune",
+      "date": "2024-09-25",
+      "url": "https://fireworks.ai/blog/llama-3-2-vision-fine-tuning-inference",
+      "summary": "Run Llama 3.2 1B, 3B, 11B Vision, and 90B Vision on Fireworks serverless or on-demand, and fine-tune the 1B and 3B text models. See pricing and code.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "推理工程",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Multi-LoRA Serving: Fine-Tuned LoRAs on One Base Model",
+      "date": "2024-09-18",
+      "url": "https://fireworks.ai/blog/multi-lora-serving",
+      "summary": "Serve many fine-tuned LoRA adapters from one base model deployment with Multi-LoRA. See how cross-model batching and dynamic loading keep GPU costs down.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "FireOptimizer: Speculative Decoding Tuned to Your Workload",
+      "date": "2024-08-30",
+      "url": "https://fireworks.ai/blog/fireoptimizer-adaptive-speculative-decoding",
+      "summary": "FireOptimizer trains a draft model on your own traffic, so adaptive speculative execution cuts inference latency up to 3x compared with a generic draft model.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Function Calling Flight Search with SerpApi and FastAPI",
+      "date": "2024-08-29",
+      "url": "https://fireworks.ai/blog/function-calling-flight-search-serpapi-fastapi",
+      "summary": "Use Firefunction-v2 function calling to turn chat prompts into live SerpApi Google Flights searches, with a FastAPI backend and a Next.js chat UI.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Build a RAG App With Astro, FastAPI and SurrealDB",
+      "date": "2024-08-14",
+      "url": "https://fireworks.ai/blog/rag-app-astro-fastapi-surrealdb",
+      "summary": "Build a RAG chatbot with a FastAPI backend, SurrealDB vector search and Fireworks embeddings, then add an Astro and Tailwind CSS chat UI. Follow the steps.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Measuring LLM Quantization Quality With KL Divergence",
+      "date": "2024-08-01",
+      "url": "https://fireworks.ai/research/llm-quantization-quality-kl-divergence",
+      "summary": "See how Fireworks measures quantization quality with KL divergence and token rejection rates, and why MMLU-style benchmarks are too noisy for the job.",
+      "source": "Research",
+      "topics": [
+        "评测",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Llama 3.1 405B API: Serverless Inference Endpoints",
+      "date": "2024-07-23",
+      "url": "https://fireworks.ai/blog/llama-3-1-405b-api",
+      "summary": "Run Llama 3.1 405B, 70B, and 8B Instruct on Fireworks serverless inference, with 128K context and tool calling. Get an API key and call it from Python.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "模型发布",
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "FireAttention V2: 12x Faster Long-Context LLM Inference",
+      "date": "2024-06-20",
+      "url": "https://fireworks.ai/research/fireattention-v2-long-context-inference",
+      "summary": "FireAttention V2 cuts long-context LLM latency up to 12x vs. vLLM 0.5.0 on H100 GPUs. See the 8K–32K context benchmarks for Qwen2 72B and Mixtral 8x7B.",
+      "source": "Research",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "评测",
+        "上下文与记忆",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Firefunction-v2: Open-Weights Function Calling Model",
+      "date": "2024-06-17",
+      "url": "https://fireworks.ai/blog/firefunction-v2-function-calling-model",
+      "summary": "Firefunction-v2 is an open-weights function calling model built on Llama 3 70B. It scores 0.81 vs. GPT-4o's 0.80 at ~180 tokens/sec. See the benchmarks.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布",
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Custom Model Import and H100s for On-Demand Deployments",
+      "date": "2024-06-03",
+      "url": "https://fireworks.ai/blog/custom-model-import-h100-on-demand-deployments",
+      "summary": "Import Hugging Face models, run them on H100s, and autoscale to zero with Fireworks on-demand deployments. See latency benchmarks against vLLM.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "评测",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "On-Demand GPU Deployments vs Serverless and Reserved",
+      "date": "2024-06-03",
+      "url": "https://fireworks.ai/blog/on-demand-gpu-deployments-vs-serverless",
+      "summary": "Learn when on-demand GPU deployments beat serverless per-token pricing on Fireworks, with H100 latency and cost benchmarks against vLLM.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "评测",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "LLM Code Generation: Copilots, Open Models and Challenges",
+      "date": "2024-05-08",
+      "url": "https://fireworks.ai/blog/llm-code-generation-copilots",
+      "summary": "Learn how LLMs generate code, how copilots differ from standalone code generators, and how to plan for latency, cost, and long-prompt challenges.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Playing Doom With an LLM: Fine-Tuning Mistral-7B",
+      "date": "2024-05-06",
+      "url": "https://fireworks.ai/blog/llm-play-doom-fine-tune-mistral",
+      "summary": "See how a hackathon team turned Doom frames into ASCII grids, then fine-tuned Mistral-7B on Fireworks to win first place in the fine-tuning track.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Llama 3 8B and 70B: Serverless Inference and API Access",
+      "date": "2024-04-18",
+      "url": "https://fireworks.ai/blog/llama-3-serverless-inference",
+      "summary": "Run Meta's Llama 3 8B and 70B Instruct models with 8K context on Fireworks serverless inference, then make your first API call in Python.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Stable Diffusion 3 API: Generate Images With Python",
+      "date": "2024-04-17",
+      "url": "https://fireworks.ai/blog/stable-diffusion-3-api-python",
+      "summary": "Call the Stable Diffusion 3 API from Python: authenticate, send a text prompt, and tune aspect ratio, seed, and output format, with working code samples.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "RAG with MongoDB Atlas Vector Search: Python Tutorial",
+      "date": "2024-03-21",
+      "url": "https://fireworks.ai/blog/rag-mongodb-atlas-vector-search",
+      "summary": "Build a movie recommendation RAG app with MongoDB Atlas Vector Search and the Fireworks embeddings API, then cut storage cost with smaller embeddings.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "LoRA Fine-Tuning Service Launch: Mixtral and 9 More Models",
+      "date": "2024-03-08",
+      "url": "https://fireworks.ai/blog/lora-fine-tuning-service-launch",
+      "summary": "Fireworks launched LoRA fine-tuning in March 2024 for 10 models, including Mixtral. See the launch pricing, Firectl workflow, and how to deploy tuned models.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Dedicated Deployments, Faster Models, Postpaid Billing",
+      "date": "2024-03-01",
+      "url": "https://fireworks.ai/blog/dedicated-deployments-postpaid-billing-update",
+      "summary": "Dedicated deployments on private GPUs, Mixtral at up to 300 tokens/sec, one flat token price, and postpaid billing with spend limits. See the March 2024 update.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "FireFunction-v1: Open-Weights Function Calling Model",
+      "date": "2024-02-20",
+      "url": "https://fireworks.ai/blog/firefunction-v1-function-calling-model",
+      "summary": "FireFunction-v1 matches GPT-4 accuracy on Nexus OTX (87.88%) at 0.4–0.6s latency. Open weights on Mixtral 8x7B, with tool_choice \"any\" to force calls.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Structured Output for LLMs: JSON Mode and Grammar Mode",
+      "date": "2024-02-20",
+      "url": "https://fireworks.ai/blog/llm-structured-output-json-grammar-mode",
+      "summary": "Learn why LLMs need structured output and how Fireworks JSON mode and grammar mode constrain responses to your JSON schema or BNF grammar. See code examples.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "FireLLaVA: Commercially Permissive Open Source LLaVA Model",
+      "date": "2024-01-18",
+      "url": "https://fireworks.ai/blog/firellava-commercial-open-source-llava-model",
+      "summary": "FireLLaVA is a 13B vision-language model under the Llama 2 Community License, trained on OSS-generated data. Download the weights or call it on Fireworks.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "FP8 LLM Quantization: FireAttention Is 4x Faster Than vLLM",
+      "date": "2024-01-08",
+      "url": "https://fireworks.ai/research/fireattention-fp8-llm-quantization",
+      "summary": "FireAttention serves Mixtral in FP8 on 8 H100s, halving model size for 2x the requests/sec of FP16 with minimal MMLU loss. See the full benchmarks.",
+      "source": "Research",
+      "topics": [
+        "推理工程",
+        "评测",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Function Calling Model and API: Near GPT-4 Accuracy",
+      "date": "2023-12-20",
+      "url": "https://fireworks.ai/blog/function-calling-model-api",
+      "summary": "Fireworks' fine-tuned CodeLlama-34B function calling model nears GPT-4 accuracy on single- and multi-turn evals. See the open eval datasets and API code.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "模型发布",
+        "评测"
+      ]
+    },
+    {
+      "title": "Mixtral 8x7B: Up to 175 Tokens/s, Live Before Release",
+      "date": "2023-12-14",
+      "url": "https://fireworks.ai/blog/mixtral-8x7b-moe-inference",
+      "summary": "Fireworks had working Mixtral 8x7B inference code 4 hours after the checkpoint torrent dropped. Try it in the playground or call the OpenAI-compatible API.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "LLM Inference Benchmarking: Latency, Throughput, and Cost",
+      "date": "2023-11-03",
+      "url": "https://fireworks.ai/blog/llm-inference-benchmarking-latency-throughput",
+      "summary": "Learn how sequence length, model size, and GPU setup shift LLM latency and throughput, and how to match a deployment configuration to your use case.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "评测",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "SDXL and SSD-1B Image-to-Image and ControlNet API",
+      "date": "2023-11-02",
+      "url": "https://fireworks.ai/blog/sdxl-ssd-1b-image-to-image-controlnet",
+      "summary": "Fireworks adds Segmind's SSD-1B next to SDXL. Run image-to-image or ControlNet on either model at nine native resolutions, with PNG or JPEG output.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Fast LLM Inference for Code Completion: Sourcegraph Cody",
+      "date": "2023-10-11",
+      "url": "https://fireworks.ai/blog/fast-llm-inference-code-completion",
+      "summary": "Sourcegraph's Cody doubled its completion acceptance rate to 30% and cut single-line latency to 1.1s with StarCoder on Fireworks. See the benchmarks.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "评测",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "LangChain Playground: Test Fireworks Open-Source Models",
+      "date": "2023-10-02",
+      "url": "https://fireworks.ai/blog/langchain-playground-fireworks-models",
+      "summary": "Test prompts on Mistral 7B Instruct, Llama 2, and Code Llama in the LangSmith Playground via Fireworks, free when signed in. Follow the setup steps.",
+      "source": "Blog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Code Llama Infilling: Generate Missing Code via API",
+      "date": "2023-09-12",
+      "url": "https://fireworks.ai/blog/code-llama-infilling-api",
+      "summary": "Pass a prefix and suffix to the Fireworks API and Code Llama fills in the missing code. See the prompt format pitfalls and two working examples.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "CUDA Graphs in PyTorch: Cut CPU Overhead for LLM Inference",
+      "date": "2023-08-29",
+      "url": "https://fireworks.ai/research/cuda-graphs-pytorch-llm-inference",
+      "summary": "Learn how CUDA graphs remove CPU overhead in PyTorch, with a Llama 2 7B example that runs 2.3x faster at batch size 1 on an A100 GPU.",
+      "source": "Research",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Fast LLM Inference and LoRA Model Serving Platform",
+      "date": "2023-08-17",
+      "url": "https://fireworks.ai/blog/fast-llm-inference-platform",
+      "summary": "See how the Fireworks GenAI Platform serves open LLMs with 2–3x lower latency than vLLM, an OpenAI-compatible API, and low-cost LoRA model serving.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Multi-Query Attention (MQA): Faster LLM Inference",
+      "date": "2023-07-12",
+      "url": "https://fireworks.ai/research/multi-query-attention-llm-inference",
+      "summary": "How multi-query attention shrinks the KV cache and memory traffic, with Fireworks benchmarks showing up to 11x throughput and 30% lower latency.",
+      "source": "Research",
+      "topics": [
+        "推理工程",
+        "评测",
+        "上下文与记忆",
+        "AI Infra",
+        "大模型研究"
+      ]
+    }
+  ]
+}

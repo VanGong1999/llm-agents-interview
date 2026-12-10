@@ -1,0 +1,61 @@
+{
+  "https://x.com/_philschmid/status/2130539342699667668": {
+    "title": "删掉 90% Agent Harness 后发生了什么",
+    "source": "Philipp Schmid",
+    "date": "2026-12-09",
+    "reason": "用一个只保留 Bash 工具的实例讨论模型变强后，哪些脚手架可以移除。",
+    "tags": ["Agent", "Harness"],
+    "practice": true,
+    "featured": true
+  },
+  "https://x.com/suraj_sharma14/status/2130626046584295546": {
+    "title": "12 个推理工程练习项目",
+    "source": "Suraj Sharma",
+    "date": "2026-12-09",
+    "reason": "把推理工程拆成可动手练习的项目，从 CUDA kernel 性能基准、显存带宽和 Nsight 分析开始。",
+    "tags": ["Infra", "Serving"],
+    "practice": true
+  },
+  "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/": {
+    "title": "Google AI Ultra 支持在第三方编程 Agent 中使用",
+    "source": "Google",
+    "date": "2026-12-09",
+    "reason": "确认哪些编程工具可以连接已有的 Google AI Ultra 订阅，适合正在比较接入方式的开发者。",
+    "tags": ["Agent"]
+  },
+  "https://modal.com/blog/reprogramming-rubin": {
+    "reason": "用 Rubin 上的内核实测拆解 die-local 读取和硬件校验拷贝对吞吐、功耗与延迟的影响。",
+    "tags": ["Infra", "Serving"],
+    "featured": true
+  },
+  "https://huggingface.co/blog/recall-eval": {
+    "reason": "用编码 Agent 和聊天记录构建跨会话记忆评测，适合对比记忆检索方案。",
+    "tags": ["Agent", "评测", "上下文与记忆"],
+    "featured": true
+  },
+  "https://www.langchain.com/blog/building-persistent-agents": {
+    "reason": "从设计、观测和治理三个角度拆解长驻 Agent 的 Harness、运行时和评测。",
+    "tags": ["Agent", "Harness", "评测"]
+  },
+  "https://pub.sakana.ai/autosim/": {
+    "title": "AutoSim: Agents that write simulators from data",
+    "source": "Sakana AI",
+    "date": "2026-12-09",
+    "reason": "公开候选程序的迭代记录与留出数据评测，可对照 Agent 如何把观测数据变成可审计的模拟代码。",
+    "tags": ["Agent", "评测"]
+  },
+  "https://github.com/MiniMax-AI/minimax-code/blob/main/docs/MiniMax_Code_Technical_Report.pdf": {
+    "title": "MiniMax Code 技术报告",
+    "source": "MiniMax",
+    "date": "2026-12-08",
+    "reason": "从报告原文看 Coding Agent Harness 如何衡量 token 消耗、人类注意力成本与工作流复用。",
+    "tags": ["Agent", "Harness"]
+  },
+  "https://vllm.ai/blog/2026-12-09-vllm-nvidia-nim-open-model-inference": {
+    "title": "How vLLM and NVIDIA NIM Accelerate Open Model Inference",
+    "source": "vLLM",
+    "date": "2026-12-09",
+    "reason": "了解 vLLM 在 NVIDIA NIM 中的推理部署和优化，以及评估开放模型服务性能的指标。",
+    "tags": ["Infra", "Serving"]
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "excluded": [
+    {
+      "title": "Factory Expands to Japan with KDDI, Sakana AI, and Ashisuto AI TERASU",
+      "date": "2026-11-30",
+      "url": "https://factory.com/news/factory-japan",
+      "summary": "Factory, the leader in autonomous software engineering, announced its expansion into Japan, opening a Tokyo office with...",
+      "source": "News"
+    },
+    {
+      "title": "Factory Acquires Typedef: Bringing Data Context to the Software Factory",
+      "date": "2026-10-30",
+      "url": "https://factory.com/news/typedef",
+      "summary": "Today we’re excited to announce that Typedef is joining Factory to bring deeper data context to autonomous software eng...",
+      "source": "News"
+    },
+    {
+      "title": "Factory Acquires Mentlio: Building Intelligent Token Allocation for the Software Factory",
+      "date": "2026-10-09",
+      "url": "https://factory.com/news/mentlio",
+      "summary": "Today we’re excited to announce that Mentlio (YC S26) is joining Factory to continue building the intelligent, efficien...",
+      "source": "News"
+    },
+    {
+      "title": "Factory joins the OpenAI marketplace",
+      "date": "2026-09-29",
+      "url": "https://factory.com/news/openai-b2b-marketplace",
+      "summary": "SAN FRANCISCO, September 29, 2026 - Factory is a launch partner for the OpenAI marketplace, which OpenAI announced toda...",
+      "source": "News"
+    },
+    {
+      "title": "How to test Content Security Policy changes",
+      "date": "2026-09-29",
+      "url": "https://factory.com/articles/content-security-policy-testing-coding-agents",
+      "summary": "Content Security Policy testing confirms that a page loads approved resources and the browser blocks the rest. Learn how to test directives, nonces, and report-only rollout on agent-written web changes, and how Factory security review and Automated QA check them.",
+      "source": "Articles"
+    },
+    {
+      "title": "Factory raises $200M at $5B valuation",
+      "date": "2026-09-15",
+      "url": "https://factory.com/news/5-billion-valuation",
+      "summary": "Factory has raised $200M at a $5B valuation to scale self-improving software development in the enterprise. This financ...",
+      "source": "News"
+    },
+    {
+      "title": "The Software Factory: Enabled by Partners",
+      "date": "2026-08-19",
+      "url": "https://factory.com/news/factory-partner-network",
+      "summary": "We are entering the “industrial revolution” of software engineering. Models now write high-quality code, but enterprise...",
+      "source": "News"
+    },
+    {
+      "title": "Factory joins the Open Secure AI Alliance",
+      "date": "2026-07-28",
+      "url": "https://factory.com/news/open-secure-ai-alliance",
+      "summary": "Building security in the open Factory is joining the Open Secure AI Alliance with NVIDIA and other members to help buil...",
+      "source": "News"
+    },
+    {
+      "title": "Factory Expands to Sydney",
+      "date": "2026-06-10",
+      "url": "https://factory.com/news/factory-sydney",
+      "summary": "Factory is expanding to Sydney to support our growing customer base across Australia and the broader Asia-Pacific regio...",
+      "source": "News"
+    },
+    {
+      "title": "Factory Appoints Marcello Gallo as Chief Revenue Officer",
+      "date": "2026-06-08",
+      "url": "https://factory.com/news/marcello-gallo-cro",
+      "summary": "SAN FRANCISCO, June 8, 2026 – Factory, the company behind enterprise AI coding agents known as Droids, today announced t...",
+      "source": "News"
+    },
+    {
+      "title": "Factory acquires Lumetric",
+      "date": "2026-05-15",
+      "url": "https://factory.com/news/lumetric",
+      "summary": "We are excited to announce that Factory has acquired Lumetric, a YC W24 team building model-agnostic AI systems for hig...",
+      "source": "News"
+    },
+    {
+      "title": "Factory raises $150M Series C",
+      "date": "2026-04-16",
+      "url": "https://factory.com/news/series-c",
+      "summary": "Update: Factory has raised a new $200M round at $5B valuation. Learn more: Factory raises $200M at $5B valuation We ar...",
+      "source": "News"
+    },
+    {
+      "title": "Factory Expands to London",
+      "date": "2026-03-02",
+      "url": "https://factory.com/news/factory-london",
+      "summary": "Opening on March 9th, Factory London will be the hub from which we serve our European customers. The United Kingdom is ...",
+      "source": "News"
+    },
+    {
+      "title": "Factory Expands to New York City",
+      "date": "2026-01-19",
+      "url": "https://factory.com/news/factory-new-york",
+      "summary": "Factory is expanding its footprint with the opening of a New York City office this January to support our rapidly growi...",
+      "source": "News"
+    },
+    {
+      "title": "Welcome Chris Degnan",
+      "date": "2025-11-06",
+      "url": "https://factory.com/news/degnan",
+      "summary": "Welcome Chris Degnan We are excited to share that Chris Degnan is joining Factory as an advisor. Chris brings with him ...",
+      "source": "News"
+    },
+    {
+      "title": "AWS and Factory Announce Strategic Partnership",
+      "date": "2025-10-27",
+      "url": "https://factory.com/news/blog-post-2025-10-27",
+      "summary": "We're excited to announce our partnership with Amazon Web Services (AWS) and the availability of Factory on the AWS Mar...",
+      "source": "News"
+    },
+    {
+      "title": "Factory Raises $50M Series B",
+      "date": "2025-09-25",
+      "url": "https://factory.com/news/series-b",
+      "summary": "Factory Raises $50M Series B We have raised $50M for our Series B at a valuation of $300M. The round was led by NEA, Se...",
+      "source": "News"
+    },
+    {
+      "title": "Building AI for Safe and Responsible Autonomy: Our Readiness Policy",
+      "date": "2025-03-04",
+      "url": "https://factory.com/news/safe-autonomy-readiness-policy",
+      "summary": "Our mission at Factory is to bring autonomy to software engineering in a way that prioritizes safety, responsibility, an...",
+      "source": "News"
+    },
+    {
+      "title": "Factory Raises $15M Series A from Sequoia",
+      "date": "2024-06-18",
+      "url": "https://factory.com/news/series-a-announcement",
+      "summary": "We are excited to announce our $15M Series A led by Sequoia Capital, with participation from Lux Capital and Mantis VC. ...",
+      "source": "News"
+    }
+  ],
+  "ignored": [],
+  "aliases": {}
+}

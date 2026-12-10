@@ -1,0 +1,273 @@
+{
+  "id": "xai",
+  "fetchedAt": "2026-12-10",
+  "posts": [
+    {
+      "title": "Introducing Grok 4.7",
+      "date": "2026-09-21",
+      "url": "https://spacexsi.com/news/grok-4-7",
+      "summary": "SpaceXSI's most powerful model for coding and knowledge work. Twice as fast, at half the price of comparable models.",
+      "source": "News",
+      "topics": [
+        "Agent",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Biosecurity at the frontier",
+      "date": "2026-09-01",
+      "url": "https://spacexsi.com/news/biosafety-at-the-frontier",
+      "summary": "LatchBio evaluated Grok's performance on biosecurity monitoring and adversarial biological tasks. They found that Grok 4.6 detects and refuses dangerous queries more reliably than any other frontier system.",
+      "source": "News",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Grok 4.6 on Microsoft Foundry",
+      "date": "2026-08-26",
+      "url": "https://spacexsi.com/news/grok-4-6-microsoft-foundry",
+      "summary": "Grok 4.6 is now available via Microsoft Foundry.",
+      "source": "News",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Grok 4.6 on Gemini Enterprise Agent Platform",
+      "date": "2026-08-21",
+      "url": "https://spacexsi.com/news/grok-4-6-vertex-ai",
+      "summary": "Grok 4.6 is now available via Gemini Enterprise Agent Platform.",
+      "source": "News",
+      "topics": [
+        "Agent",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Grok 4.6 on Amazon Bedrock",
+      "date": "2026-08-19",
+      "url": "https://spacexsi.com/news/grok-4-6-amazon-bedrock",
+      "summary": "Grok 4.6 is now available via Amazon Bedrock.",
+      "source": "News",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Grok 4.6 in GitHub Copilot",
+      "date": "2026-08-14",
+      "url": "https://spacexsi.com/news/grok-4-6-github-copilot",
+      "summary": "Grok 4.6, our latest coding model, is now available in GitHub Copilot.",
+      "source": "News",
+      "topics": [
+        "Agent",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Introducing Grok 4.6",
+      "date": "2026-08-12",
+      "url": "https://spacexsi.com/news/grok-4-6",
+      "summary": "Grok 4.6 builds on Grok 4.5 with a particular focus on long-running agents and more ambitious interactive and visual work.",
+      "source": "News",
+      "topics": [
+        "Agent",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Introducing Grok Voice 2.0",
+      "date": "2026-07-29",
+      "url": "https://spacexsi.com/news/grok-voice-think-fast-2",
+      "summary": "Introducing our most capable speech-to-speech voice model.",
+      "source": "News",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Grok 4.5 in GitHub Copilot",
+      "date": "2026-07-28",
+      "url": "https://spacexsi.com/news/grok-github-copilot",
+      "summary": "Grok 4.5, our smartest coding model, is now available in GitHub Copilot.",
+      "source": "News",
+      "topics": [
+        "Agent",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Introducing Grok 4.5",
+      "date": "2026-07-16",
+      "url": "https://spacexsi.com/news/grok-4-5",
+      "summary": "Grok 4.5 is SpaceXSI's smartest model built for coding, agentic tasks, and knowledge work.",
+      "source": "News",
+      "topics": [
+        "Agent",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Grok on Databricks",
+      "date": "2026-06-18",
+      "url": "https://spacexsi.com/news/grok-databricks",
+      "summary": "Grok models are now available on Databricks Agent Bricks.",
+      "source": "News",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "New Compute Partnership with Anthropic",
+      "date": "2026-05-06",
+      "url": "https://spacexsi.com/news/anthropic-compute-partnership",
+      "summary": "SpaceXSI has signed an agreement with Anthropic to provide access to Colossus 1.",
+      "source": "News",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Grok Voice 1.0",
+      "date": "2026-04-23",
+      "url": "https://spacexsi.com/news/grok-voice-think-fast-1",
+      "summary": "Our most capable voice agent is now available via API.",
+      "source": "News",
+      "topics": [
+        "Agent",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Grok 4.1 Fast and Agent Tools API",
+      "date": "2025-11-19",
+      "url": "https://spacexsi.com/news/grok-4-1-fast",
+      "summary": "Bringing the next generation of tool-calling agents to the xAI API",
+      "source": "News",
+      "topics": [
+        "Agent",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Grok 4.1",
+      "date": "2025-11-17",
+      "url": "https://spacexsi.com/news/grok-4-1",
+      "summary": "Grok 4.1 is now available to all users on grok.com, 𝕏, and the iOS and Android apps. It is rolling out immediately in Auto mode and can be selected explicitly as “Grok 4.1” in the model picker.",
+      "source": "News",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Grok 4 Fast",
+      "date": "2025-09-19",
+      "url": "https://spacexsi.com/news/grok-4-fast",
+      "summary": "Pushing the Frontier of Cost-Efficient Intelligence",
+      "source": "News",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Grok Code Fast 1",
+      "date": "2025-08-28",
+      "url": "https://spacexsi.com/news/grok-code-fast-1",
+      "summary": "We're thrilled to introduce grok-code-fast-1, a speedy and economical reasoning model that excels at agentic coding.",
+      "source": "News",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Grok 4",
+      "date": "2025-07-09",
+      "url": "https://spacexsi.com/news/grok-4",
+      "summary": "Grok 4 is the most intelligent model in the world. It includes native tool use and real-time search integration, and is available now to SuperGrok and Premium+ subscribers, as well as through the xAI API. We are also introducing a new SuperGrok Heavy tier with access to Grok 4 Heavy - the most powerful version of Grok…",
+      "source": "News",
+      "topics": [
+        "Agent",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Grok 3 Beta — The Age of Reasoning Agents",
+      "date": "2025-02-19",
+      "url": "https://spacexsi.com/news/grok-3",
+      "summary": "We are thrilled to unveil an early preview of Grok 3, our most advanced model yet, blending superior reasoning with extensive pretraining knowledge.",
+      "source": "News",
+      "topics": [
+        "Agent",
+        "预训练与数据",
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "API Public Beta",
+      "date": "2024-11-04",
+      "url": "https://spacexsi.com/news/api",
+      "summary": "Starting today, developers can build on our Grok foundation models using our newly released API. We will run a public beta program until the end of 2024 during which everyone will get $25 of free API credits per month.",
+      "source": "News",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Grok-2 Beta Release",
+      "date": "2024-08-13",
+      "url": "https://spacexsi.com/news/grok-2",
+      "summary": "We announce our new Grok-2 and Grok-2 mini models.",
+      "source": "News",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Grok-1.5 Vision Preview",
+      "date": "2024-04-12",
+      "url": "https://spacexsi.com/news/grok-1.5v",
+      "summary": "Connecting the digital and physical worlds with our first multimodal model.",
+      "source": "News",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Announcing Grok-1.5",
+      "date": "2024-03-28",
+      "url": "https://spacexsi.com/news/grok-1.5",
+      "summary": "Grok-1.5 comes with improved reasoning capabilities and a context length of 128,000 tokens. Available on 𝕏 soon.",
+      "source": "News",
+      "topics": [
+        "模型发布",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Open Release of Grok-1",
+      "date": "2024-03-17",
+      "url": "https://spacexsi.com/news/grok-os",
+      "summary": "We are releasing the weights and architecture of our 314 billion parameter Mixture-of-Experts model Grok-1.",
+      "source": "News",
+      "topics": [
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Announcing PromptIDE",
+      "date": "2023-11-06",
+      "url": "https://spacexsi.com/news/prompt-ide",
+      "summary": "Integrated development environment for prompt engineering and interpretability research.",
+      "source": "News",
+      "topics": [
+        "可解释性",
+        "上下文与记忆"
+      ]
+    }
+  ]
+}

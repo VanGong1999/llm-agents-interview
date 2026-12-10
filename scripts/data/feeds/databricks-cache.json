@@ -1,0 +1,115 @@
+{
+  "excluded": [
+    {
+      "title": "Running real-time analytics directly on Postgres storage",
+      "date": "2026-12-09",
+      "url": "https://www.databricks.com/blog/running-real-time-analytics-directly-postgres-storage",
+      "summary": "Lakehouse//RT now reads Lakebase Postgres storage directly, so you can run real-time analytics on live application data without a pipeline, without a second copy, and without adding load to the database your application runs on.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Spark is now the best engine for batch and real-time processing",
+      "date": "2026-12-09",
+      "url": "https://www.databricks.com/blog/spark-now-best-engine-batch-and-real-time-processing",
+      "summary": "Spark 4.3 Real-Time Mode hits ~6 ms median and ~30 ms P99, matching Flink on stateless pipelines, and now runs stateful queries. See the benchmarks.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Fair and adaptive admission control for multi-tenant systems",
+      "date": "2026-12-04",
+      "url": "https://www.databricks.com/blog/fair-and-adaptive-admission-control-multi-tenant-systems",
+      "summary": "Learn how Databricks built Adaptive Admission Control to protect multi-tenant services from overload, ensure tenant fairness, and improve overall platform availability.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Build end-to-end ML workflows with Genie Code",
+      "date": "2026-12-03",
+      "url": "https://www.databricks.com/blog/build-end-end-ml-workflows-genie-code",
+      "summary": "Production ML requires more than model training. Teams must also manage features, deployment, automation and monitoring.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Incremental rewind with Spark Declarative Pipelines",
+      "date": "2026-12-02",
+      "url": "https://www.databricks.com/blog/incremental-rewind-spark-declarative-pipelines",
+      "summary": "This blog covers the technical details of rewind, a new feature we’ve built to improve incident response and data restore operations for Databricks workloads using declarative pipelines.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Securing Coding Agents with OpenShell and Databricks Lakewatch",
+      "date": "2026-12-01",
+      "url": "https://www.databricks.com/blog/securing-coding-agents-with-openshell-and-databricks-lakewatch",
+      "summary": "Explore how OpenShell and Databricks Lakewatch bring local agent controls and security investigation to coding workflows.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Rethinking read replicas for the lakebase architecture",
+      "date": "2026-11-26",
+      "url": "https://www.databricks.com/blog/rethinking-read-replicas-lakebase-architecture",
+      "summary": "In a traditional Postgres deployment, every read replica is a full clone of the primary, with its own instance and storage. That makes replicas slow to create, expensive to keep, and hard to use for scaling reads.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Announcing General Availability of native Lakebase Postgres sink for Spark Structured Streaming",
+      "date": "2026-11-23",
+      "url": "https://www.databricks.com/blog/announcing-general-availability-native-lakebase-postgres-sink-spark-structured-streaming",
+      "summary": "Announcing General Availability of the native Lakebase sink for Apache Spark™ Structured Streaming: stream computed results directly into Lakebase with a single writeStream call, replacing custom foreach writers.",
+      "source": "Engineering"
+    },
+    {
+      "title": "PostgreSQL 19 is available on Lakebase",
+      "date": "2026-11-19",
+      "url": "https://www.databricks.com/blog/postgresql-19-available-lakebase",
+      "summary": "PostgreSQL 19 is available on Lakebase the same day the community released it. To try it, create a new Lakebase project and select PostgreSQL 19.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Why PostgreSQL 19 shipped late",
+      "date": "2026-11-19",
+      "url": "https://www.databricks.com/blog/why-postgresql-19-shipped-late",
+      "summary": "PostgreSQL 19 shipped about a month after the usual September to October window for major PostgreSQL releases. The delay came from the project's focus on quality.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Big Book of MLOps Updated for Generative AI",
+      "date": "2023-10-30",
+      "url": "https://www.databricks.com/blog/big-book-mlops-updated-generative-ai",
+      "summary": "We are excited to announce a new version of the Big Book of Machine Learning Operations (MLOps) covering new product updates and Generative AI requirements.",
+      "source": "AI 工程档案"
+    },
+    {
+      "title": "How Edmunds builds a blueprint for generative AI",
+      "date": "2023-09-20",
+      "url": "https://www.databricks.com/blog/how-edmunds-builds-blueprint-generative-ai",
+      "summary": "This blog post is in collaboration with Greg Rokita, AVP of Technology at Edmunds.",
+      "source": "AI 工程档案"
+    },
+    {
+      "title": "Getting started with generative AI in healthcare and life sciences",
+      "date": "2023-08-29",
+      "url": "https://www.databricks.com/blog/getting-started-generative-ai-healthcare-and-life-sciences",
+      "summary": "ChatGPT has influenced every industry to reexamine their AI strategies. LLMs have elevated AI to a strategic initiative healthcare leaders can no longer ignore.",
+      "source": "AI 工程档案"
+    },
+    {
+      "title": "Generative AI is Everything Everywhere, All at Once",
+      "date": "2023-06-07",
+      "url": "https://www.databricks.com/blog/generative-ai-everything-everywhere-all-once",
+      "summary": "Uncover the potential of generative AI with Databricks, exploring its applications and impact across various industries.",
+      "source": "AI 工程档案"
+    },
+    {
+      "title": "Accelerate your model development with the new MLflow Experiments UI",
+      "date": "2023-02-17",
+      "url": "https://www.databricks.com/blog/accelerate-your-model-development-new-mlflow-experiments-ui",
+      "summary": "With the new and improved MLflow Experiments UI, it’s never been easier to develop high-quality models at scale and effortlessly identify the optimal models for production.",
+      "source": "AI 工程档案"
+    }
+  ],
+  "ignored": [],
+  "aliases": {},
+  "archives": [
+    "https://www.databricks.com/blog-legacy-assets/sitemap/sitemap-0.xml",
+    "https://www.databricks.com/blog/category/engineering"
+  ]
+}

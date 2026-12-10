@@ -1,0 +1,36 @@
+{
+  "id": "yangsong",
+  "fetchedAt": "2026-12-10",
+  "posts": [
+    {
+      "title": "Generative Modeling by Estimating Gradients of the Data Distribution",
+      "date": "2021-05-05",
+      "url": "https://yang-song.net/blog/2021/score/",
+      "summary": "This blog post focuses on a promising new direction for generative modeling. We can learn score functions (gradients of log probability density functions) on a large number of noise-perturbed data distributions, then generate samples with Langevin-type sampling. The resulting generative models, often called…",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Sliced Score Matching: A Scalable Approach to Density and Score Estimation",
+      "date": "2019-07-20",
+      "url": "https://yang-song.net/blog/2019/ssm/",
+      "summary": "An overview for our UAI 2019 paper on Sliced Score Matching. We show how to use random projections to scale up score matching—a classic method to learn unnormalized probabilisic models—to high-dimensional data. Theoretically, sliced score matching produces a consistent and asymptotic normal estimator under some…",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Accelerating Natural Gradient with Higher-Order Invariance",
+      "date": "2018-09-04",
+      "url": "https://yang-song.net/blog/2018/geo/",
+      "summary": "An overview for our ICML 2018 paper, Accelerating Natural Gradient with Higher-Order Invariance. Natural gradient update loses its invariance due to the finite step size. In this paper, we study the invariance of natural gradient from the perspective of Riemannian geometry, and propose several new update rules to…",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    }
+  ]
+}

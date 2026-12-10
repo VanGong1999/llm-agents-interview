@@ -1,0 +1,933 @@
+{
+  "id": "cognition",
+  "fetchedAt": "2026-12-10",
+  "posts": [
+    {
+      "title": "Cognition at $78B: Building and Securing the World’s Software",
+      "date": "2026-12-03",
+      "url": "https://cognition.com/blog/cognition-at-78b",
+      "summary": "Cognition has raised over $3 billion at a $78 billion valuation, led by Founders Fund, General Catalyst, Lightspeed, Khosla Ventures, and Avenir.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Introducing SWE-2.1",
+      "date": "2026-11-24",
+      "url": "https://cognition.com/blog/swe-2-1",
+      "summary": "We’re releasing SWE-2.1, a major upgrade over SWE-2. Like its predecessor, it is trained with pure reinforcement learning on Kimi K3.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Introducing SWE-2 Flash",
+      "date": "2026-11-04",
+      "url": "https://cognition.com/blog/swe-2-flash",
+      "summary": "We’re introducing SWE-2 Flash, a fully American coding model that sets a new bar for intelligence at low cost and high speed.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "A Practical Guide to Security in November 2026",
+      "date": "2026-11-03",
+      "url": "https://cognition.com/blog/practical-guide-to-security-november-2026",
+      "summary": "The security best practices we’ve known about for years still work. Here’s a recap of recent incidents and a practical guide you can use to step up your…",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Corridor is Joining Cognition",
+      "date": "2026-10-28",
+      "url": "https://cognition.com/blog/corridor-joining-cognition",
+      "summary": "Corridor is joining Cognition, where we’ll be taking Devin Security to the next level.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "FrontierCode 2.0",
+      "date": "2026-10-27",
+      "url": "https://cognition.com/blog/frontier-code-2.0",
+      "summary": "FrontierCode 2.0 is a new generation of our FrontierCode benchmark: more diverse, challenging tasks from more repositories, graded by open-source…",
+      "source": "Blog",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "Devin Security: Find and fix your most dangerous vulnerabilities",
+      "date": "2026-10-26",
+      "url": "https://cognition.com/blog/devin-security",
+      "summary": "A major upgrade to Devin Security, with deep scans powered by frontier cyber models, and hundreds of millions of dollars in Devin credits to help…",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Building in London",
+      "date": "2026-10-22",
+      "url": "https://cognition.com/blog/building-in-london",
+      "summary": "With our UK team expanding by more than 200% in six months, we’ve opened a new office at The Gilbert in Finsbury Square and brought in senior leaders to…",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "National Design Studio and Cognition Launch the American Forge Residency",
+      "date": "2026-10-16",
+      "url": "https://cognition.com/blog/american-forge-fellowship",
+      "summary": "National Design Studio and Cognition are looking for engineers to help modernize America’s federal software infrastructure.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Cognition Crosses $1B in Annualized Revenue Run Rate",
+      "date": "2026-09-25",
+      "url": "https://cognition.com/blog/1b-run-rate",
+      "summary": "A milestone that belongs to our customers.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Building the Future of Software Engineering in Latin America",
+      "date": "2026-09-22",
+      "url": "https://cognition.com/blog/devin-comes-to-sao-paulo",
+      "summary": "Cognition is expanding into Latin America, starting in São Paulo, building on years of work with the region’s largest banks, consumer leaders, and…",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Cognition and AWS team up to help ambitious teams ship more, faster",
+      "date": "2026-09-15",
+      "url": "https://cognition.com/blog/aws-sca",
+      "summary": "Cognition and AWS have entered a multi-year Strategic Collaboration Agreement to help enterprises deploy autonomous engineers in production, move legacy…",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Introducing Fusion in Devin Desktop & CLI",
+      "date": "2026-09-11",
+      "url": "https://cognition.com/blog/local-fusion",
+      "summary": "Fusion is the most efficient frontier harness for Opus, Fable and Astra, up to 39% more efficient compared to other model harnesses across major coding…",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Introducing SWE-2: Pushing the Pareto Frontier",
+      "date": "2026-09-10",
+      "url": "https://cognition.com/blog/swe-2",
+      "summary": "Today we’re introducing SWE-2, our most advanced coding model yet. SWE-2 delivers highly competitive agentic coding performance across multiple effort…",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Factoring RSA-260",
+      "date": "2026-09-09",
+      "url": "https://cognition.com/blog/factoring-rsa-260",
+      "summary": "How Devin and a Cognition researcher built the world’s highest-performance GPU lattice siever, to make factoring numbers 10x cheaper than the previous…",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "LTM Partners with Cognition To Reduce Cyber Risk in Financial Services",
+      "date": "2026-07-28",
+      "url": "https://cognition.com/blog/ltm-cognition-partnership",
+      "summary": "LTM has partnered with Cognition to deploy Devin, the AI software engineer, across its global client base and cybersecurity practice serving over 260…",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "对齐与安全",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Cognition Signs MOU with U.S. Department of Energy to Join The Genesis Mission",
+      "date": "2026-07-22",
+      "url": "https://cognition.com/blog/cognition-doe-genesis-mission",
+      "summary": "Cognition has signed a memorandum of understanding with the U.S. Department of Energy to join the Genesis Mission, a national initiative described as…",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "One Year of Building Together",
+      "date": "2026-07-14",
+      "url": "https://cognition.com/blog/one-year-of-building-together",
+      "summary": "One year ago, Cognition and Windsurf came together over the craziest 72 hours of our lives. Here’s what we’ve built together since.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Devin is Now FedRAMP High In-Process, Unlocking Autonomous AI Engineering for Federal Agencies",
+      "date": "2026-07-13",
+      "url": "https://cognition.com/blog/devin-fedramp-high-in-process",
+      "summary": "Cognition’s entire platform is now FedRAMP Class D (High) In-Process and listed on the FedRAMP Marketplace, giving engineering teams working in federal…",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Making Fable Cheaper Than Opus",
+      "date": "2026-07-13",
+      "url": "https://cognition.com/blog/making-fable-cheaper-than-opus",
+      "summary": "Fable 5 costs twice as much per token as Opus 4.8. But when we ran both models on FrontierCode 1.1 using our new Fusion architecture, Fable cost less —…",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Measuring the Trustworthiness of Open-Source-Derived Models",
+      "date": "2026-07-08",
+      "url": "https://cognition.com/blog/measuring-open-source-model-trustworthiness",
+      "summary": "We built an evaluation suite to assess model trustworthiness. Our results indicate that models developed from open-source models can be trusted, provided…",
+      "source": "Blog",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "SWE-1.7: Frontier Intelligence at a Fraction of the Cost",
+      "date": "2026-07-08",
+      "url": "https://cognition.com/blog/swe-1-7",
+      "summary": "Today, we’re launching SWE-1.7, the most capable model we’ve trained so far. It reaches frontier-level intelligence at a much lower cost, advancing the…",
+      "source": "Blog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "FrontierCode 1.1",
+      "date": "2026-07-07",
+      "url": "https://cognition.com/blog/frontier-code-1.1",
+      "summary": "FrontierCode 1.1 refines our methodology to distinguish legitimate internet use from unfair use.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Introducing the Devin Security Vulnerability Remediation Program",
+      "date": "2026-07-02",
+      "url": "https://cognition.com/blog/devin-security-vulnerability-remediation-program",
+      "summary": "The Devin Security Vulnerability Remediation Program helps organizations clear their vulnerability backlog and set up continuous remediation.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Introducing Devin Security Swarm",
+      "date": "2026-07-01",
+      "url": "https://cognition.com/blog/introducing-devin-security-swarm",
+      "summary": "Devin Security Swarm finds vulnerabilities across the codebase, validates exploitability at runtime, and ships remediation PRs.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Devin Fusion",
+      "date": "2026-06-29",
+      "url": "https://cognition.com/blog/devin-fusion",
+      "summary": "Introducing Devin Fusion: a hybrid-model harness that keeps frontier-level coding intelligence while cutting costs with sidekick agents and dynamic…",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Introducing FrontierCode",
+      "date": "2026-06-08",
+      "url": "https://cognition.com/blog/frontier-code",
+      "summary": "Today’s coding benchmarks have established that models can write correct code, but the question we should really be asking is: can models actually write…",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布",
+        "评测"
+      ]
+    },
+    {
+      "title": "AI should earn its keep: Introducing the AI Productivity Guarantee",
+      "date": "2026-06-04",
+      "url": "https://cognition.com/blog/ai-guarantee",
+      "summary": "Introducing the AI Productivity Guarantee for enterprise customers. If Devin delivers less engineering value than you’re paying for, Cognition will fund…",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Estimating the Productivity of an Autonomous AI Software Engineer",
+      "date": "2026-06-04",
+      "url": "https://cognition.com/blog/ai-productivity",
+      "summary": "Engineering leaders want to know how much value AI is actually providing. We built a system that measures the number of human-equivalent hours of Devin's…",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Introducing Devin Desktop",
+      "date": "2026-06-02",
+      "url": "https://cognition.com/blog/introducing-devin-desktop",
+      "summary": "The next generation of Windsurf, built around Devin Cloud, the Agent Command Center, and a full IDE for when you need to jump into the code.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Verifying Agentic Development at Scale",
+      "date": "2026-05-29",
+      "url": "https://cognition.com/blog/testing-development",
+      "summary": "What we’ve learned building end-to-end testing capabilities in Devin’s virtual machine",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "More Devins in More Places",
+      "date": "2026-05-27",
+      "url": "https://cognition.com/blog/series-d",
+      "summary": "Cognition has raised over $1B at a $26B valuation, led by Lux Capital, General Catalyst, and 8VC.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Devin is Getting a Windows PC",
+      "date": "2026-05-21",
+      "url": "https://cognition.com/blog/devin-is-getting-a-windows-pc",
+      "summary": "Devin now builds, runs, and tests natively in Windows VMs, bringing the full power of autonomous AI engineering to the world's most mature developer…",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Introducing Auto-Triage",
+      "date": "2026-05-18",
+      "url": "https://cognition.com/blog/auto-triage",
+      "summary": "Devin can monitor for bugs, alerts, and incidents. When something breaks, Devin responds immediately, investigates with your tools, connects related…",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Devin now supports Android emulators",
+      "date": "2026-05-13",
+      "url": "https://cognition.com/blog/android-emulator",
+      "summary": "Devin can now spin up an Android Virtual Device (AVD), enabling autonomous development for Android applications.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How to Automate Failure Triages and 10x Test Generation: What We've Learned Deploying AI Across HIL/SIL Workflows",
+      "date": "2026-05-11",
+      "url": "https://cognition.com/blog/how-to-automate-failure-triages-and-10x-test-generation-what-weve-learned-deploying-ai-across-hilsil-workflows",
+      "summary": "Requirements and ticket volumes keep growing while engineering capacity hasn't kept up. Through deployments with RV Tech and Mercedes, we share how AI is…",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Devin heads east: Cognition opens its Singapore APAC headquarters",
+      "date": "2026-04-30",
+      "url": "https://cognition.com/blog/singapore",
+      "summary": "Cognition is expanding its APAC presence from Singapore, where enterprise demand, developer talent, and national AI adoption are converging. With Richard…",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Devin CLI: Start Local, Hand Off to the Cloud",
+      "date": "2026-04-27",
+      "url": "https://cognition.com/blog/devin-for-terminal",
+      "summary": "Start a Devin session in your terminal. When the work outgrows your laptop, hand the same session off to the cloud and keep going.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "What We Learned Building Cloud Agents",
+      "date": "2026-04-23",
+      "url": "https://cognition.com/blog/what-we-learned-building-cloud-agents",
+      "summary": "Building cloud agents is difficult. We share some learnings from building Devin.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Multi-Agents: What's Actually Working",
+      "date": "2026-04-22",
+      "url": "https://cognition.com/blog/multi-agents-working",
+      "summary": "10 months ago I argued against building multi-agent systems. Today, a narrower class works, where agents contribute intelligence while writes stay…",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Devin in Windsurf",
+      "date": "2026-04-15",
+      "url": "https://cognition.com/blog/devin-in-windsurf",
+      "summary": "Local agents make you faster. Cloud agents do the work while you're not there.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Introducing SWE-Check: 10x Faster Bug Detection",
+      "date": "2026-04-14",
+      "url": "https://cognition.com/blog/swe-check-10x-faster",
+      "summary": "Smaller specialized models can match or beat frontier generalists on the tasks they're trained for. Working with Applied Compute, we RL-trained SWE-check…",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "New self-serve plans for Devin",
+      "date": "2026-04-14",
+      "url": "https://cognition.com/blog/new-self-serve-plans-for-devin",
+      "summary": "We’re retiring the old Core and Team plans and introducing a new lineup: Free, Pro, Max, Teams, and Enterprise. We’re also beginning to charge for…",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Launching in Japan with Takumi Masai",
+      "date": "2026-04-09",
+      "url": "https://cognition.com/blog/launching-in-japan",
+      "summary": "Today we're launching Cognition Japan, our first expansion into Asia, to partner with Japanese enterprises ready to transform how software gets built.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How Devin Is Modernizing COBOL at Fortune 500 Companies",
+      "date": "2026-04-08",
+      "url": "https://cognition.com/blog/how-devin-is-modernizing-cobol-at-fortune-500-companies",
+      "summary": "We wrote up why COBOL is so hard for agents, what it takes to get it right, and where Devin is delivering today.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Introducing SWE 1.6: Improving Model UX",
+      "date": "2026-04-07",
+      "url": "https://cognition.com/blog/swe-1-6",
+      "summary": "We're releasing SWE-1.6, our latest model optimized for both intelligence and model UX.",
+      "source": "Blog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Devin can now Schedule Devins",
+      "date": "2026-03-20",
+      "url": "https://cognition.com/blog/devin-can-now-schedule-devins",
+      "summary": "Devin can now schedule its own recurring sessions. Run a task once, and if it goes well, tell Devin to keep doing it. It maintains state between runs, so…",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Devin can now Manage Devins",
+      "date": "2026-03-19",
+      "url": "https://cognition.com/blog/devin-can-now-manage-devins",
+      "summary": "Devin can now break down large tasks and delegate them to a team of managed Devins, with each running in its own isolated VM in parallel.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "An Early Preview of SWE-1.6 and Research Update",
+      "date": "2026-03-01",
+      "url": "https://cognition.com/blog/swe-1-6-preview",
+      "summary": "We are sharing an early preview of our ongoing SWE-1.6 training run.",
+      "source": "Blog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "How Cognition Uses Devin to Build Devin",
+      "date": "2026-02-27",
+      "url": "https://cognition.com/blog/how-cognition-uses-devin-to-build-devin",
+      "summary": "Devin is a cloud agent platform for engineering teams. You work with it like a teammate — give it tasks, review its PRs, and let it handle your backlog…",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Introducing Devin 2.2",
+      "date": "2026-02-24",
+      "url": "https://cognition.com/blog/introducing-devin-2-2",
+      "summary": "Today we’re releasing Devin 2.2, the most important update to Devin since launch.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Closing the Agent Loop: Devin Autofixes Review Comments",
+      "date": "2026-02-10",
+      "url": "https://cognition.com/blog/closing-the-agent-loop-devin-autofixes-review-comments",
+      "summary": "We built a feature that massively increased our internal token spend on Devin. But our PRs are now much more free of bugs and we can't go back.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Cognizant partners with Cognition to scale Devin across its engineering organization and global clients",
+      "date": "2026-01-28",
+      "url": "https://cognition.com/blog/cognizant-cognition",
+      "summary": "Cognizant has partnered with Cognition to deploy Devin and Devin Desktop across its engineering teams and customer base.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Devin crosses the pond: Cognition opens its London office",
+      "date": "2026-01-28",
+      "url": "https://cognition.com/blog/cognition-london",
+      "summary": "Cognition expands to Europe and opens a London office.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Devin Review: AI to Stop Slop",
+      "date": "2026-01-21",
+      "url": "https://cognition.com/blog/devin-review",
+      "summary": "As code generation gets easier, code review is the new bottleneck. That's why we're launching a new way to quickly review and understand complex PRs in…",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Devin's 2025 Performance Review: Learnings From 18 Months of Agents At Work",
+      "date": "2025-11-14",
+      "url": "https://cognition.com/blog/devin-annual-performance-review-2025",
+      "summary": "Eighteen months since launch, Devin’s gone from tackling small projects, to deeply embedding in engineering teams at thousands of companies, including…",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Windsurf Codemaps: Understand Code, Before You Vibe It",
+      "date": "2025-11-04",
+      "url": "https://cognition.com/blog/codemaps",
+      "summary": "Codemaps is meant to offer a shared understanding of a system between humans and AI, enabling your AI to teach you about the code you are looking at…",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Introducing SWE-1.5: Our Fast Agent Model",
+      "date": "2025-10-29",
+      "url": "https://cognition.com/blog/swe-1-5",
+      "summary": "Today we’re releasing SWE-1.5, the latest in our family of models optimized for software engineering. It is a frontier-size model with hundreds of…",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Automating .NET Framework → .NET Core with Devin",
+      "date": "2025-10-28",
+      "url": "https://cognition.com/blog/dotnet-migration-with-devin",
+      "summary": "Engineering teams dread migrating from .NET Framework to .NET Core. However, autonomous coding agents are rapidly changing the previously known timelines…",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Introducing SWE-grep and SWE-grep-mini: RL for Multi-Turn, Fast Context Retrieval",
+      "date": "2025-10-16",
+      "url": "https://cognition.com/blog/swe-grep",
+      "summary": "We trained SWE-grep and SWE-grep-mini, fast agentic models specialized in highly parallel context retrieval. They match the retrieval capabilities of…",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "模型发布",
+        "上下文与记忆",
+        "Agentic RL"
+      ]
+    },
+    {
+      "title": "Announcing Devin Agent Preview with Sonnet 4.5",
+      "date": "2025-09-29",
+      "url": "https://cognition.com/blog/devin-agent-preview-sonnet-4-5",
+      "summary": "Today we're releasing Claude Sonnet 4.5 in Devin, alongside our new Devin Agent Preview that's over 2x faster and 12% better on our Jr. Developer Evals.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布",
+        "评测"
+      ]
+    },
+    {
+      "title": "Rebuilding Devin for Claude Sonnet 4.5: Lessons and Challenges",
+      "date": "2025-09-29",
+      "url": "https://cognition.com/blog/devin-sonnet-4-5-lessons-and-challenges",
+      "summary": "We rebuilt Devin for Claude Sonnet 4.5. The new version is 2x faster, 12% better on our Junior Developer Evals, and it's available now in Agent Preview…",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布",
+        "评测"
+      ]
+    },
+    {
+      "title": "Funding, growth, and the next frontier of AI coding agents",
+      "date": "2025-09-08",
+      "url": "https://cognition.com/blog/funding-growth-and-the-next-frontier-of-ai-coding-agents",
+      "summary": "Cognition has raised over $400M at a $10.2B post-money valuation led by Founders Fund. Other existing investors are similarly doubling down including Lux…",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Build Your Own AI Data Analyst",
+      "date": "2025-08-28",
+      "url": "https://cognition.com/blog/ai-data-analyst",
+      "summary": "Our #analytics Slack channel looks completely different than it did a year ago. Like most companies, we used to struggle with analytics. Even seemingly…",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Enterprise Guide: Migrating from Jenkins to GitHub Actions at Scale",
+      "date": "2025-08-05",
+      "url": "https://cognition.com/blog/from-jenkins-to-github-actions",
+      "summary": "How modern DevOps teams are replacing legacy CI/CD pipelines and accelerating transformation using AI automation.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Devin's MCP Marketplace",
+      "date": "2025-07-22",
+      "url": "https://cognition.com/blog/mcp-marketplace",
+      "summary": "You can now connect your favorite MCP servers to Devin.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Coding Agents 101: The Art of Actually Getting Things Done",
+      "date": "2025-06-27",
+      "url": "https://cognition.com/blog/coding-agents-101-the-art-of-actually-getting-things-done",
+      "summary": "The year is 2025. Coding agents aren't magic, but they're about the closest thing we have. We've noticed some engineers, in particular at the…",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Blockdiff: How we built our own file format for VM disk snapshots",
+      "date": "2025-06-23",
+      "url": "https://cognition.com/blog/blockdiff",
+      "summary": "How we built blockdiff, an open-source tool for rapid block-level diffs and snapshots of VM disks.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Don’t Build Multi-Agents",
+      "date": "2025-06-12",
+      "url": "https://cognition.com/blog/dont-build-multi-agents",
+      "summary": "Frameworks for LLM Agents have been surprisingly disappointing. I want to offer some principles for building agents based on our own trial & error, and…",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The DeepWiki MCP Server",
+      "date": "2025-05-22",
+      "url": "https://cognition.com/blog/deepwiki-mcp-server",
+      "summary": "The DeepWiki MCP server is here. Get codebase context and answers about any public GitHub repository in seconds.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "The Devin Open Source Initiative is Back",
+      "date": "2025-05-19",
+      "url": "https://cognition.com/blog/open-source-initiative-is-back",
+      "summary": "Open source code maintainers can now apply for free Devin ACUs.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Devin 2.1",
+      "date": "2025-05-15",
+      "url": "https://cognition.com/blog/devin-2-1",
+      "summary": "We’re announcing some major changes in Devin 2.1. Devin now reports its confidence that it can complete tasks using 🟢 🟡 🔴 and is more likely to succeed…",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Kevin-32B: Multi-Turn RL for Writing CUDA Kernels",
+      "date": "2025-05-06",
+      "url": "https://cognition.com/blog/kevin-32b",
+      "summary": "We explore reinforcement learning in a multi-turn setting, using intermediate feedback from the environment, and masking model thoughts to avoid exploding…",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "DeepWiki: AI docs for any repo",
+      "date": "2025-05-05",
+      "url": "https://cognition.com/blog/deepwiki",
+      "summary": "Turn any public GitHub repo into up-to-date documentation you can talk to, for free.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Devin 2.0",
+      "date": "2025-04-03",
+      "url": "https://cognition.com/blog/devin-2",
+      "summary": "Introducing an agent-native IDE experience and a new Core plan starting at $20.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Devin February '25 Product Update",
+      "date": "2025-02-26",
+      "url": "https://cognition.com/blog/devin-february-25-product-update",
+      "summary": "Devin is better at testing UI changes locally, can do batch (parallel) edits, and proactively gives you feedback on suboptimal prompts! We've also added…",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Linktree expands social media platform coverage and ships new features with Devin",
+      "date": "2025-02-13",
+      "url": "https://cognition.com/blog/linktree",
+      "summary": "How Linktree ships new prototypes and support for new social media platforms with Devin, while skipping the lengthy prioritization process.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Devin 101: Automatic PR Reviews with the Devin API",
+      "date": "2025-01-21",
+      "url": "https://cognition.com/blog/devin-101-automatic-pr-reviews-with-the-devin-api",
+      "summary": "How to set up a Github Actions workflow that uses the Devin API to review PRs",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Devin January '25 Product Update",
+      "date": "2025-01-16",
+      "url": "https://cognition.com/blog/jan-25-product-update",
+      "summary": "Introducing Devin 1.2! We’ve made major improvements to Devin’s ability to reason in context in a repository. We’ve also introduced voice messages to…",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Devin December '24 Product Update (Part 2)",
+      "date": "2024-12-23",
+      "url": "https://cognition.com/blog/dec-24-product-update-2",
+      "summary": "Over the last 2-3 weeks, we've made Devin faster, more cost-efficient, and more customizable. Issues that caused Devin to crash or get stuck have been…",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Announcing The Devin Open Source Initiative",
+      "date": "2024-12-12",
+      "url": "https://cognition.com/blog/cognition-open-source-initiative",
+      "summary": "OSS contributions Devin has already helped to make, and more about our Open Source Initiative.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Devin is now generally available",
+      "date": "2024-12-10",
+      "url": "https://cognition.com/blog/devin-generally-available",
+      "summary": "The work Devin has been doing and how your team can start using Devin today.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Devin December '24 Product Update",
+      "date": "2024-12-03",
+      "url": "https://cognition.com/blog/dec-24-product-update",
+      "summary": "Work with Devin just as you would with human teammates, via Slack threads and PR review comments. Or, try handing Devin async tasks directly from your…",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "A review of OpenAI’s o1 and how we evaluate coding agents",
+      "date": "2024-09-12",
+      "url": "https://cognition.com/blog/evaluating-coding-agents",
+      "summary": "Testing OpenAI’s newest o1 series of models with Devin for autonomous coding tasks",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "评测"
+      ]
+    },
+    {
+      "title": "Devin September '24 Product Update",
+      "date": "2024-09-05",
+      "url": "https://cognition.com/blog/sept-24-product-update",
+      "summary": "Devin is now faster, more accurate with code edits, more reliable at following your instructions, and better at independent decision making. We’ve also…",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Using Devin to Recover from the CrowdStrike Outage",
+      "date": "2024-07-20",
+      "url": "https://cognition.com/blog/devin-crowdstrike-outage",
+      "summary": "A lot of businesses and critical systems were affected by the CrowdStrike outage yesterday, and we wanted to explore how Devin can help.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Devin June '24 Product Update",
+      "date": "2024-06-05",
+      "url": "https://cognition.com/blog/june-24-product-update",
+      "summary": "We’ve been working closely with a diverse range of companies and developers to make Devin a more collaborative, knowledgeable, and productive teammate…",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "SWE-bench technical report",
+      "date": "2024-03-15",
+      "url": "https://cognition.com/blog/swe-bench-technical-report",
+      "summary": "One of our goals at Cognition is to enable Devin, an AI agent specializing in software development, to contribute code successfully to large, complex…",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "评测"
+      ]
+    },
+    {
+      "title": "Introducing Devin, the first AI software engineer",
+      "date": "2024-03-12",
+      "url": "https://cognition.com/blog/introducing-devin",
+      "summary": "Setting a new state of the art on the SWE-bench coding benchmark. Meet Devin, the world’s first fully autonomous AI software engineer.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "评测"
+      ]
+    }
+  ]
+}

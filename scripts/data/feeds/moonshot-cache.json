@@ -1,0 +1,17 @@
+{
+  "excluded": [],
+  "ignored": [
+    "https://www.kimi.com/en/blog/agent-swarm",
+    "https://www.kimi.com/en/blog/kimi-k2",
+    "https://www.kimi.com/en/blog/kimi-k2-5",
+    "https://www.kimi.com/en/blog/kimi-k2-6",
+    "https://www.kimi.com/en/blog/kimi-k2-thinking",
+    "https://www.kimi.com/en/blog/kimi-vendor-verifier",
+    "https://www.kimi.com/en/blog/perception-bench",
+    "https://www.kimi.com/en/blog/worldvqa"
+  ],
+  "aliases": {},
+  "archives": [
+    "https://www.kimi.com/en/blog/"
+  ]
+}

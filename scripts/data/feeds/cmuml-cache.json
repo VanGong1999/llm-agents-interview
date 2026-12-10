@@ -1,0 +1,394 @@
+{
+  "excluded": [
+    {
+      "title": "Introducing ARFBench: A time series question-answering benchmark based on real incidents",
+      "date": "2026-04-27",
+      "url": "https://blog.ml.cmu.edu/2026/04/27/arfbench/",
+      "summary": "More than a trillion dollars are lost every year due to system failures. To resolve them, engineers must troubleshoot outages quickly. An important task in incident response involves analyzing observability metrics, or time series data that snapshot the health of software systems. For example, an engineer for a service…",
+      "source": "ML Blog"
+    },
+    {
+      "title": "Carnegie Mellon at ICLR 2026",
+      "date": "2026-04-20",
+      "url": "https://blog.ml.cmu.edu/2026/04/20/carnegie-mellon-at-iclr-2026/",
+      "summary": "CMU researchers are presenting 194 papers at the Fourteenth International Conference on Learning Representations (ICLR 2026), held from April 23rd-April 27th at the Riocentro Convention and Event Center in Rio de Janeiro, Brazil. Here is a quick overview of the areas our researchers are working on: Here are our most…",
+      "source": "ML Blog"
+    },
+    {
+      "title": "Carnegie Mellon University at EMNLP 2025",
+      "date": "2025-11-08",
+      "url": "https://blog.ml.cmu.edu/2025/11/08/carnegie-mellon-university-at-emnlp-2025/",
+      "summary": "CMU researchers are presenting 50 papers at the Thirtieth Conference on Empirical Methods in Natural Language Processing (EMNLP 2025), held from November 4 – 9 in Suzhou, China. This includes 27 papers in the main conference, 19 papers in the Findings track, 2 system demonstrations papers, and 2 industry track papers.…",
+      "source": "ML Blog"
+    },
+    {
+      "title": "Carnegie Mellon University at ICML 2025",
+      "date": "2025-07-08",
+      "url": "https://blog.ml.cmu.edu/2025/07/08/carnegie-mellon-university-at-icml-2025/",
+      "summary": "CMU researchers are presenting 127 papers at the Forty-Second International Conference on Machine Learning (ICML 2025), held from July 13th-19th at the Vancouver Convention Center. Here is a quick overview of the areas our researchers are working on: Here are our most frequent collaborator institutions: Table of…",
+      "source": "ML Blog"
+    },
+    {
+      "title": "Carnegie Mellon University at ICLR 2025",
+      "date": "2025-04-23",
+      "url": "https://blog.ml.cmu.edu/2025/04/23/carnegie-mellon-university-at-iclr-2025/",
+      "summary": "CMU researchers are presenting 143 papers at the Thirteenth International Conference on Learning Representations (ICLR 2025), held from April 24 – 28 at the Singapore EXPO. Here is a quick overview of the areas our researchers are working on: And here are our most frequent collaborator institutions: Table of Contents…",
+      "source": "ML Blog"
+    },
+    {
+      "title": "Carnegie Mellon University at NeurIPS 2024",
+      "date": "2024-12-02",
+      "url": "https://blog.ml.cmu.edu/2024/12/02/carnegie-mellon-university-at-neurips-2024/",
+      "summary": "Carnegie Mellon University is proud to present 194 papers at the 38th conference on Neural Information Processing Systems (NeurIPS 2024), held from December 10-15 at the Vancouver Convention Center. Here is a quick overview of the areas our researchers are working on: Here are some of our top collaborator institutions:…",
+      "source": "ML Blog"
+    },
+    {
+      "title": "How to Regularize Your Regression",
+      "date": "2024-04-12",
+      "url": "https://blog.ml.cmu.edu/2024/04/12/how-to-regularize-your-regression/",
+      "summary": "A series of regression instances in a pharmaceutical application. Can we learn how to set the regularization parameter \\(\\lambda\\) from similar domain-specific data? Overview. Perhaps the simplest relation between a real dependent variable \\(y\\) and a vector of features \\(X\\) is a linear model \\(y = \\beta X\\). Given…",
+      "source": "ML Blog"
+    },
+    {
+      "title": "On Noisy Evaluation in Federated Hyperparameter Tuning",
+      "date": "2023-12-29",
+      "url": "https://blog.ml.cmu.edu/2023/12/29/on-noisy-evaluation-in-federated-hyperparameter-tuning/",
+      "summary": "Evaluating models in federated networks is challenging due to factors such as client subsampling, data heterogeneity, and privacy. These factors introduce noise that can affect hyperparameter tuning algorithms and lead to suboptimal model selection. Hyperparameter tuning is critical to the success of cross-device…",
+      "source": "ML Blog"
+    },
+    {
+      "title": "Peer Reviews of Peer Reviews: A Randomized Controlled Trial and Other Experiments",
+      "date": "2023-12-01",
+      "url": "https://blog.ml.cmu.edu/2023/12/01/peer-reviews-of-peer-reviews-a-randomized-controlled-trial-and-other-experiments/",
+      "summary": "Alexander Goldberg, Ivan Stelmakh, Kyunghyun Cho, Alice Oh, Alekh Agarwal, Danielle Belgrave, and Nihar Shah Is it possible to reliably evaluate the quality of peer reviews? We study peer reviewing of peer reviews driven by two primary motivations: (i) Incentivizing reviewers to provide high-quality reviews is an…",
+      "source": "ML Blog"
+    },
+    {
+      "title": "Test-time Adaptation with Slot-Centric Models",
+      "date": "2023-09-15",
+      "url": "https://blog.ml.cmu.edu/2023/09/15/test-time-adaptation-with-slot-centric-models/",
+      "summary": "TLDR: Current SOTA methods for scene understanding, though impressive, often fail to decompose out-of-distribution scenes. In our ICML paper, Slot-TTA (http://slot-tta.github.io) we find that optimizing per test sample over reconstruction loss improves scene decomposition accuracy. Problem Statement: In machine…",
+      "source": "ML Blog"
+    },
+    {
+      "title": "Navigating to Objects in the Real World",
+      "date": "2023-06-30",
+      "url": "https://blog.ml.cmu.edu/2023/06/30/navigating-to-objects-in-the-real-world/",
+      "summary": "Empirical study: We evaluated three approaches for robots to navigate to objects in six visually diverse homes. TLDR: Semantic navigation is necessary to deploy mobile robots in uncontrolled environments like our homes, schools, and hospitals. Many learning-based approaches have been proposed in response to the lack of…",
+      "source": "ML Blog"
+    },
+    {
+      "title": "On Privacy and Personalization in Federated Learning: A Retrospective on the US/UK PETs Challenge",
+      "date": "2023-05-12",
+      "url": "https://blog.ml.cmu.edu/2023/05/12/on-privacy-and-personalization-in-federated-learning-a-retrospective-on-the-us-uk-pets-challenge/",
+      "summary": "TL;DR: We study the use of differential privacy in personalized, cross-silo federated learning (NeurIPS’22), explain how these insights led us to develop a 1st place solution in the US/UK Privacy-Enhancing Technologies (PETs) Prize Challenge, and share challenges and lessons learned along the way. If you are feeling…",
+      "source": "ML Blog"
+    },
+    {
+      "title": "TIDEE: An Embodied Agent that Tidies Up Novel Rooms using Commonsense Priors",
+      "date": "2023-04-14",
+      "url": "https://blog.ml.cmu.edu/2023/04/14/tidee-an-embodied-agent-that-tidies-up-novel-rooms-using-commonsense-priors/",
+      "summary": "Example of embodied commonsense reasoning. A robot proactively identifies a remote on the floor and knows it is out of place without instruction. Then, the robot figures out where to place it in the scene and manipulates it there. For robots to operate effectively in the world, they should be more than explicit…",
+      "source": "ML Blog"
+    },
+    {
+      "title": "Long-term Dynamics of Fairness Intervention in Connection Recommender Systems",
+      "date": "2022-09-02",
+      "url": "https://blog.ml.cmu.edu/2022/09/02/long-term-dynamics-of-fairness-intervention-in-connection-recommender-systems/",
+      "summary": "Figure 1: Modeled recommendation cycle. We demonstrate how enforcing group-fairness in every recommendation slate separately does not necessarily promote equity in second order variables of interest like network size. Connection recommendation is at the heart of user experience in many online social networks. Given a…",
+      "source": "ML Blog"
+    },
+    {
+      "title": "auton-survival: An Open-Source Package for Regression, Counterfactual Estimation, Evaluation and Phenotyping Censored Time-to-Event Data",
+      "date": "2022-08-05",
+      "url": "https://blog.ml.cmu.edu/2022/08/05/auton-survival-an-open-source-package-for-regression-counterfactual-estimation-evaluation-and-phenotyping-censored-time-to-event-data/",
+      "summary": "Real-world decision-making often requires reasoning about when an event will occur. The overarching goal of such reasoning is to help aid decision-making for optimal triage and subsequent intervention. Such problems involving estimation of Times-to-an-Event frequently arise across multiple application areas, including,…",
+      "source": "ML Blog"
+    },
+    {
+      "title": "Two Experiments in Peer Review: Posting Preprints and Citation Bias",
+      "date": "2022-04-01",
+      "url": "https://blog.ml.cmu.edu/2022/04/01/peer_review_experiments_2022/",
+      "summary": "There is increasing interest in computer science and elsewhere to understand and improve peer review (see here for an overview). With this motivation, we conducted two experiments regarding peer review which we summarize in this blog post.",
+      "source": "ML Blog"
+    },
+    {
+      "title": "Assessing Generalization of SGD via Disagreement",
+      "date": "2022-03-04",
+      "url": "https://blog.ml.cmu.edu/2022/03/04/assessing-generalization-of-sgd-via-disagreement/",
+      "summary": "Imagine training a deep network twice with two different random seeds on the same data, and then measuring the rate at which they disagree on unlabeled test points. Naively, they can disagree with one another with probability anywhere between zero and twice the error rate. But surprisingly, in practice, we observe that…",
+      "source": "ML Blog"
+    },
+    {
+      "title": "Why Spectral Normalization Stabilizes GANs: Analysis and Improvements",
+      "date": "2022-01-21",
+      "url": "https://blog.ml.cmu.edu/2022/01/21/why-spectral-normalization-stabilizes-gans-analysis-and-improvements/",
+      "summary": "Figure 1: Training instability is one of the biggest challenges in training GANs. Despite the existence of successful heuristics like Spectral Normalization (SN) for improving stability, it is poorly-understood why they work. In our research, we theoretically explain why SN stabilizes GAN training. Using these…",
+      "source": "ML Blog"
+    },
+    {
+      "title": "An Energy-based Perspective on Learning Observation Models",
+      "date": "2021-12-17",
+      "url": "https://blog.ml.cmu.edu/2021/12/17/learning-observation-models/",
+      "summary": "Robots perceive the rich world around them through the lens of their sensors. Each sensor observation is a tiny window into the world that provides only a partial, simplified view of reality. To complete their tasks, robots combine multiple readings from sensors into an internal task-specific representation of the…",
+      "source": "ML Blog"
+    },
+    {
+      "title": "Understanding User Interfaces with Screen Parsing",
+      "date": "2021-12-10",
+      "url": "https://blog.ml.cmu.edu/2021/12/10/understanding-user-interfaces-with-screen-parsing/",
+      "summary": "This blog post summarizes our paper Screen Parsing: Towards Reverse Engineering of UI Models from Screenshots, which was published in the proceedings of UIST 2021. [This blog post was cross-posted in the ACM UIST 2021 Blog on 10/22/2021.] The Benefits of Machines that Understand User Interfaces Machines that understand…",
+      "source": "ML Blog"
+    },
+    {
+      "title": "Carnegie Mellon University at NeurIPS 2021",
+      "date": "2021-12-06",
+      "url": "https://blog.ml.cmu.edu/2021/12/06/carnegie-mellon-university-at-neurips-2021/",
+      "summary": "Carnegie Mellon University is proud to present 92 papers in the main conference and 9 papers in the datasets and benchmarks track at the 35th Conference on Neural Information Processing Systems (NeurIPS 2021), which will be held virtually this week. Additionally, CMU faculty and students are co-organizing 6 workshops,…",
+      "source": "ML Blog"
+    },
+    {
+      "title": "PASS: Performance-Adaptive Sampling Strategy for Graph Convolutional Networks",
+      "date": "2021-12-03",
+      "url": "https://blog.ml.cmu.edu/2021/12/03/pass-performance-adaptive-sampling-strategy-for-graph-convolutional-networks/",
+      "summary": "On LinkedIn, people are commonly connected with members from the same field who are likely to share skills and/or job preferences. Graph Convolutional Networks (GCNs) leverage this feature of the LinkedIn network and make better job recommendations by aggregating information from a member’s connections. For instance,…",
+      "source": "ML Blog"
+    },
+    {
+      "title": "Safety Envelopes using Light Curtains with Probabilistic Guarantees",
+      "date": "2021-11-19",
+      "url": "https://blog.ml.cmu.edu/2021/11/19/active-safety-envelopes-using-light-curtains-with-probabilistic-guarantees/",
+      "summary": "The safety envelope (in green) is an imaginary surface that separates the robot from all obstacles in its environment. As long as the robot never intersects the safety envelope, it is guaranteed to not collide with any obstacle. Our task is to estimate this envelope.",
+      "source": "ML Blog"
+    },
+    {
+      "title": "Analyzing and Improving the Optimization Landscape of Noise-Contrastive Estimation",
+      "date": "2021-11-05",
+      "url": "https://blog.ml.cmu.edu/2021/11/05/analyzing-and-improving-the-optimization-landscape-of-noise-contrastive-estimation/",
+      "summary": "Example of an extremely flat loss landscape on Gaussian mean estimation: starting from the noise Q (orange), the NCE loss (blue) flattens out quickly before reaching the ground truth distribution P* (green). Introduction Density estimation is the task of estimating the probability density function (pdf) of an unknown…",
+      "source": "ML Blog"
+    },
+    {
+      "title": "Compression, Transduction, and Creation: A Unified Framework for Evaluating Natural Language Generation",
+      "date": "2021-10-29",
+      "url": "https://blog.ml.cmu.edu/2021/10/29/compression-transduction-and-creation-a-unified-framework-for-evaluating-natural-language-generation/",
+      "summary": "Our framework classifies language generation tasks into compression, transduction, and creation (left), and unifies the evaluation (middle) of key quality aspects with the common operation of information alignment (right).",
+      "source": "ML Blog"
+    },
+    {
+      "title": "When Curation Becomes Creation: Algorithms, microcontent, and the vanishing distinction between platforms and creators",
+      "date": "2021-10-01",
+      "url": "https://blog.ml.cmu.edu/2021/10/01/when-curation-becomes-creation-algorithms-microcontent-and-the-vanishing-distinction-between-platforms-and-creators/",
+      "summary": "[This blog post was cross-posted in the Approximately Correct Blog on 7/2/2021.] To appear in Communications of the ACM (CACM) and available on acm.org. Ever since social activity on the Internet began migrating from the wilds of the open web to the walled gardens erected by so-called platforms (think Myspace,…",
+      "source": "ML Blog"
+    },
+    {
+      "title": "The Limitations of Limited Context for Constituency Parsing",
+      "date": "2021-09-17",
+      "url": "https://blog.ml.cmu.edu/2021/09/17/the-limitations-of-limited-context-for-constituency-parsing/",
+      "summary": "Compare the above two sentences “I drink coffee with milk” and “I drink coffee with friends”. They only differ at their very last words, but their parses differ at earlier places, too. Now imagine you read sentences like these. How well can you parse such sentences without going back and forth? This might be a daunting…",
+      "source": "ML Blog"
+    },
+    {
+      "title": "A Unifying, Game-Theoretic Framework for Imitation Learning",
+      "date": "2021-07-30",
+      "url": "https://blog.ml.cmu.edu/2021/07/30/a-unifying-game-theoretic-framework-for-imitation-learning/",
+      "summary": "Imitation learning (IL) is the problem of finding a policy that is as close as possible to an expert’s policy. IL algorithms can be grouped broadly into (a) online, (b) offline, and (c) interactive methods. By taking a game-theoretic perspective we are able to provide, for each setting, performance bounds for learned…",
+      "source": "ML Blog"
+    },
+    {
+      "title": "Document Grounded Generation",
+      "date": "2021-06-25",
+      "url": "https://blog.ml.cmu.edu/2021/06/25/document-grounded-generation/",
+      "summary": "Document Grounded Generation – An example of a conversation that is grounded in the given document (text in green shows information from the document that was used to generate the response).",
+      "source": "ML Blog"
+    },
+    {
+      "title": "See, Hear, Explore: Curiosity via Audio-Visual Association",
+      "date": "2021-06-11",
+      "url": "https://blog.ml.cmu.edu/2021/06/11/see-hear-explore-curiosity-via-audio-visual-association/",
+      "summary": "See, Hear, Explore: We propose a formulation of curiosity that encourages the agent to explore novel associations between modalities, such as audio and vision. In Habitat, the photorealistic navigation simulator shown above, our method allows for more efficient exploration than baselines. Many successes in…",
+      "source": "ML Blog"
+    },
+    {
+      "title": "Decentralized Multi-Robot Active Search",
+      "date": "2021-06-04",
+      "url": "https://blog.ml.cmu.edu/2021/06/04/decentralized-multi-robot-active-search/",
+      "summary": "Active Search (Active Sensing) in robotics refers to the problem of searching for objects of interest in an unknown environment by making data-collection decisions. Active Search has many applications including the search and rescue of human survivors following disasters, detecting gas leaks or locating and preventing…",
+      "source": "ML Blog"
+    },
+    {
+      "title": "A Learning Theoretic Perspective on Local Explainability",
+      "date": "2021-04-23",
+      "url": "https://blog.ml.cmu.edu/2021/04/23/a-learning-theoretic-perspective-on-local-explainability/",
+      "summary": "A formal relationship between interpretability and complexity. Going from left to right, we consider increasingly complex functions. As the complexity increases, local linear explanations can approximate the function only in smaller and smaller neighborhoods. These neighborhoods, in other words, need to become more and…",
+      "source": "ML Blog"
+    },
+    {
+      "title": "Counterfactual predictions under runtime confounding",
+      "date": "2021-04-16",
+      "url": "https://blog.ml.cmu.edu/2021/04/16/counterfactual-predictions-under-runtime-confounding/",
+      "summary": "Due to feasibility or ethical requirements, a prediction model may only access a subset of the confounding factors that affect both the decision and outcome. We propose a procedure for learning valid counterfactual predictions in this setting.",
+      "source": "ML Blog"
+    },
+    {
+      "title": "Tilted Empirical Risk Minimization",
+      "date": "2021-04-02",
+      "url": "https://blog.ml.cmu.edu/2021/04/02/term/",
+      "summary": "In this post, we describe a simple extension to empirical risk minimization—tilted ERM (TERM), which can be used for enforcing fairness between subgroups, mitigating the effect of outliers, and handling class imbalance, all in a unified framework.",
+      "source": "ML Blog"
+    },
+    {
+      "title": "Carnegie Mellon University at the Conference on Fairness, Accountability, and Transparency (ACM FAccT 2021)",
+      "date": "2021-03-05",
+      "url": "https://blog.ml.cmu.edu/2021/03/05/carnegie-mellon-university-at-the-conference-on-fairness-accountability-and-transparency-acm-facct-2021/",
+      "summary": "This week researchers from all across computer science, social sciences and humanities are gathering for the flagship conference of the emerging field of Fairness, Accountability and Transparency in algorithmic systems: FAccT. FAccT (previously FAT*) is dedicated to the inherent risks that come with the increasing…",
+      "source": "ML Blog"
+    },
+    {
+      "title": "An Inferential Perspective on Federated Learning",
+      "date": "2021-02-19",
+      "url": "https://blog.ml.cmu.edu/2021/02/19/an-inferential-perspective-on-federated-learning/",
+      "summary": "TL;DR: motivated to better understand the fundamental tradeoffs in federated learning, we present a probabilistic perspective that generalizes and improves upon federated optimization and enables a new class of efficient federated learning algorithms.",
+      "source": "ML Blog"
+    },
+    {
+      "title": "Representational Aspects of Depth and Conditioning in Normalizing Flows",
+      "date": "2020-12-18",
+      "url": "https://blog.ml.cmu.edu/2020/12/18/representational-aspects-of-depth-and-conditioning-in-normalizing-flows/",
+      "summary": "Top and Bottom Right: RealNVP [3] uses checkerboard and channel-wise partitioning schemes in order to factor out parameters and ensure that there aren’t redundant partitions from previous layers. GLOW [4] uses an invertible 1×1 convolution which allows the partitioned to be ‘learned’ by a linear layer. We show that…",
+      "source": "ML Blog"
+    },
+    {
+      "title": "Carnegie Mellon University at NeurIPS 2020",
+      "date": "2020-12-04",
+      "url": "https://blog.ml.cmu.edu/2020/12/04/carnegie-mellon-university-at-neurips-2020/",
+      "summary": "Carnegie Mellon University is proud to present 88 papers at the 34th Conference on Neural Information Processing Systems (NeurIPS 2020), which will be held virtually this week. Our faculty and researchers are also giving invited talks at 7 workshops and are involved in organizing 14 workshops at the conference. Here is…",
+      "source": "ML Blog"
+    },
+    {
+      "title": "FACT Diagnostic: How to Better Understand Trade-offs Involving Group Fairness",
+      "date": "2020-10-12",
+      "url": "https://blog.ml.cmu.edu/2020/10/12/fact-diagnostic-how-to-better-understand-trade-offs-involving-group-fairness/",
+      "summary": "The FACT diagnostic is a general framework that allows easier and flexible analyses of trade-offs between group fairness and predictive performance (type-1 trade-off), or among different types of group fairness definitions (type-2 trade-off)",
+      "source": "ML Blog"
+    },
+    {
+      "title": "1 – The Importance of Domain Knowledge",
+      "date": "2020-08-31",
+      "url": "https://blog.ml.cmu.edu/2020/08/31/1-domain-knowledge/",
+      "summary": "Data science is often depicted as a field that lies at the intersection of computer science, mathematics/statistics, and domain-specific expertise. Why is domain knowledge important in data science? In this blog post, we will show the value of domain knowledge in data analysis from multiple perspectives.",
+      "source": "ML Blog"
+    },
+    {
+      "title": "2 – Data Exploration",
+      "date": "2020-08-31",
+      "url": "https://blog.ml.cmu.edu/2020/08/31/2-data-exploration/",
+      "summary": "Data exploration, also known as exploratory data analysis (EDA), is a process where users look at and understand their data with statistical and visualization methods. This step helps identifying patterns and problems in the dataset, as well as deciding which model or algorithm to use in subsequent steps.",
+      "source": "ML Blog"
+    },
+    {
+      "title": "3 – Baselines",
+      "date": "2020-08-31",
+      "url": "https://blog.ml.cmu.edu/2020/08/31/3-baselines/",
+      "summary": "In this article, we will discuss what a baseline is and where it fits in our data analysis projects. We will see that there are two different types of baselines, one which refers to a simple model, and another which refers to the best model from previous works. A baseline guides our selection of more complex models and…",
+      "source": "ML Blog"
+    },
+    {
+      "title": "5 – Reproducibility",
+      "date": "2020-08-31",
+      "url": "https://blog.ml.cmu.edu/2020/08/31/5-reproducibility/",
+      "summary": "Reproducing a study is a common practice for most researchers as this can help confirm research findings, get inspiration from others’ work, and avoid reinventing the wheel. According to the U.S. National Science Foundation (NSF) subcommittee on replicability in science, “reproducibility refers to the ability of a…",
+      "source": "ML Blog"
+    },
+    {
+      "title": "In defense of weight-sharing for neural architecture search: an optimization perspective",
+      "date": "2020-07-17",
+      "url": "https://blog.ml.cmu.edu/2020/07/17/in-defense-of-weight-sharing-for-nas/",
+      "summary": "Neural architecture search (NAS) — selecting which neural model to use for your learning problem — is a promising but computationally expensive direction for automating and democratizing machine learning. The weight-sharing method, whose initial success at dramatically accelerating NAS surprised many in the field, has…",
+      "source": "ML Blog"
+    },
+    {
+      "title": "Carnegie Mellon University at ICML 2020",
+      "date": "2020-07-13",
+      "url": "https://blog.ml.cmu.edu/2020/07/13/carnegie-mellon-university-at-icml-2020/",
+      "summary": "Carnegie Mellon University is proud to present 44 papers at the 37th International Conference on Machine Learning (ICML 2020), which will be held virtually this week. CMU is also involved in organizing 5 workshops at the conference, and our faculty and researchers are giving invited talks at 6 workshops. Here is a…",
+      "source": "ML Blog"
+    },
+    {
+      "title": "CATER: A diagnostic dataset for Compositional Actions and Temporal Reasoning",
+      "date": "2020-07-03",
+      "url": "https://blog.ml.cmu.edu/2020/07/03/cater/",
+      "summary": "Introducing CATER: A diagnostic dataset for video understanding that, by design, requires temporal reasoning to be solved. While deep features have revolutionized static image analysis, deep video descriptors have struggled to outperform classic hand-crafted descriptors. Though recent works have shown improvements by…",
+      "source": "ML Blog"
+    },
+    {
+      "title": "Understanding the Prevalence of SARS-CoV-2 with Limited Diagnostic Testing Capacity",
+      "date": "2020-06-12",
+      "url": "https://blog.ml.cmu.edu/2020/06/12/understanding-the-prevalence-of-sars-cov-2-with-limited-diagnostic-testing-capacity/",
+      "summary": "The work presented in this post is not peer reviewed. It should not be taken as clinical advice nor be reported as established information without consulting medical experts. During a disease outbreak, incidence (the rate of new cases) and prevalence (the fraction of the population currently infected) must be monitored…",
+      "source": "ML Blog"
+    },
+    {
+      "title": "Differentiable Reasoning over Text",
+      "date": "2020-05-15",
+      "url": "https://blog.ml.cmu.edu/2020/05/15/differentiable-reasoning-over-text/",
+      "summary": "We all rely on search engines to navigate the massive amount of online information published every day. Modern search engines not only retrieve a list of pages relevant to a query but often try to directly answer our questions by analyzing the content of those pages. One area they currently struggle at, however, is…",
+      "source": "ML Blog"
+    },
+    {
+      "title": "Learning DAGs with Continuous Optimization",
+      "date": "2020-04-10",
+      "url": "https://blog.ml.cmu.edu/2020/04/10/learning-dags-with-continuous-optimization/",
+      "summary": "Can we build a bridge between the left and right hand side? As datasets continually increase in size and complexity, our ability to uncover meaningful insights from unstructured and unlabeled data is crucial. At the same time, a premium has been placed on delivering simple, human-interpretable, and trustworthy…",
+      "source": "ML Blog"
+    },
+    {
+      "title": "Questions to Ask a Prospective Ph.D. Advisor on Visit Day, With Thorough and Forthright Explanations",
+      "date": "2020-03-02",
+      "url": "https://blog.ml.cmu.edu/2020/03/02/questions-to-ask-a-prospective-ph-d-advisor-on-visit-day-with-thorough-and-forthright-explanations/",
+      "summary": "These are my (@andrewkuznet) opinions, formed by being a SCS PhD student at Carnegie Mellon University in the US. This post is meant as a followup to a poster I made in 2019 with the help of many people. Following the trend, this guide was also created collaboratively. Every PhD, advisor, and situation is different,…",
+      "source": "ML Blog"
+    },
+    {
+      "title": "Path Length Bounds for Gradient Descent",
+      "date": "2019-10-25",
+      "url": "https://blog.ml.cmu.edu/2019/10/25/path-length-bounds-for-gradient-descent/",
+      "summary": "In today’s post, we will discuss an interesting property concerning the trajectory of gradient descent iterates, namely the length of the Gradient Descent curve. Let us assume we want to minimize the function shown in Figure 1 starting from a point \\(A\\). We deploy gradient descent (GD) to this end, and converge to the…",
+      "source": "ML Blog"
+    },
+    {
+      "title": "On Learning Invariant Representations for Domain Adaptation",
+      "date": "2019-09-13",
+      "url": "https://blog.ml.cmu.edu/2019/09/13/on-learning-invariant-representations-for-domain-adaptation/",
+      "summary": "One of the backbone assumptions underpinning the generalization theory of supervised learning algorithms is that the test distribution should be the same as the training distribution. However in many real-world applications it is usually time-consuming or even infeasible to collect labeled data from all the possible…",
+      "source": "ML Blog"
+    },
+    {
+      "title": "Carnegie Mellon University, Accepted Papers at NeurIPS 2019",
+      "date": "2019-09-06",
+      "url": "https://blog.ml.cmu.edu/2019/09/06/carnegie-mellon-university-accepted-papers-at-neurips-2019/",
+      "summary": "We are proud to present the following papers at the 33rd Conference on Neural Information Processing Systems (NeurIPS) in Vancouver, Canada. Check back for an update with poster numbers and links once the camera-ready papers become available. If you are",
+      "source": "ML Blog"
+    },
+    {
+      "title": "Regret Circuits: Composability of Regret Minimizers",
+      "date": "2019-08-02",
+      "url": "https://blog.ml.cmu.edu/2019/08/02/regret-circuits-composability-of-regret-minimizers/",
+      "summary": "Automated decision-making is one of the core objectives of artificial intelligence. Not surprisingly, over the past few years, entire new research fields have emerged to tackle that task. This blog post is concerned with regret minimization, one of the central tools in online learning. Regret minimization models the…",
+      "source": "ML Blog"
+    },
+    {
+      "title": "Your 2 is My 1, Your 3 is My 9: Handling Crazy Miscalibrations in Ratings from People",
+      "date": "2019-05-04",
+      "url": "https://blog.ml.cmu.edu/2019/05/04/your-2-is-my-1-your-3-is-my-9-handling-crazy-miscalibrations-in-ratings-from-people/",
+      "summary": "Consider the following problem: we are given a set of items, and the goal is to pick the “best” ones from them. This problem appears very often in real life — for example, selecting papers in conference peer review, judging the winners of a diving competition, picking city construction proposals to allocate funds, etc.…",
+      "source": "ML Blog"
+    }
+  ],
+  "ignored": [],
+  "aliases": {},
+  "archives": [
+    "https://blog.ml.cmu.edu/wp-json/wp/v2/posts"
+  ]
+}

@@ -1,22 +1,25 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import { articles } from '../data/content';
+import { documents } from '../data/documents';
+const insightCount = articles.filter(article => article.insight).length;
 ---
 <Layout title="关于本站">
   <div class="page-intro">
     <div class="eyebrow"><span class="dash-led"></span> ABOUT / 关于工程切片</div>
     <h1>让理解，成为下一次构建的起点。</h1>
-    <p>一个持续生长、可以追溯依据的 AI 工程知识库 —— 以高密度工程地图呈现。</p>
+    <p>一个持续更新、可以追溯原文的 AI 工程知识库。</p>
   </div>
   <article class="about-content">
     <h2>这里保存什么</h2>
     <p>资料库保存速览与详细内容；工程精华保存可以用于决策的方法、条件、权衡和验证方式。主题与学习路径把它们连接起来。</p>
     <h2>当前内容状态</h2>
-    <p>当前接入 13 个真实资料集、171 篇原始 Markdown，来自公开课程讲义、视频笔记与公众号文章，每篇都记录作者、发布日期和原文链接，可回到出处核对。工程精华尚未提取，资料集页面目前只展示原文与来源。</p>
+    <p>当前接入 {articles.length} 个资料集、{documents.length} 篇原始 Markdown，来自公开课程讲义、视频笔记与公众号文章。{insightCount ? `已整理 ${insightCount} 条可回溯原文的工程精华。` : '工程精华尚未提取。'}</p>
     <h2>后续的来源原则</h2>
     <p>真实材料应记录作者、原始链接、发布日期与定位信息。来源观点、编辑归纳和待验证假设分别标注。没有时间戳时使用段落定位，不推测时间点。</p>
     <h2>你的阅读记录</h2>
     <p>收藏、主题偏好与已读记录只存储在当前浏览器。你可以在资料库底部导出、导入这些记录。清除浏览器数据将移除本机记录。</p>
     <h2>技术与发布</h2>
-    <p>网站使用 Astro 生成静态页面，首页以 force-graph 呈现知识关系图，全文搜索由 Pagefind 构建。页面、图解、主题筛选在浏览器运行，源码附带 GitHub Pages 自动部署配置。</p>
+    <p>网站使用 Astro 生成静态页面，首页展示 GitHub 提交与已收录的资料，全文搜索由 Pagefind 构建。源码附带 GitHub Pages 自动部署配置。</p>
   </article>
 </Layout>

@@ -1,0 +1,48 @@
+{
+  "excluded": [
+    {
+      "title": "Fireworks Series D: $1.5B Raised at $17.5B Valuation",
+      "date": "2026-07-15",
+      "url": "https://fireworks.ai/blog/fireworks-series-d-funding",
+      "summary": "Fireworks raised $1.505 billion at a $17.5 billion valuation, led by Atreides Management, Index Ventures, and TCV, and passed $1 billion in annualized revenue.",
+      "source": "Blog"
+    },
+    {
+      "title": "Hathora Acquisition Brings Real-Time Orchestration",
+      "date": "2026-03-08",
+      "url": "https://fireworks.ai/blog/fireworks-hathora-acquisition",
+      "summary": "Fireworks acquired Hathora, whose team built container orchestration across 14 regions and four clouds. See how it brings faster routing to your AI apps.",
+      "source": "Blog"
+    },
+    {
+      "title": "Fireworks AI Series C: $250M Raised at a $4B Valuation",
+      "date": "2025-10-28",
+      "url": "https://fireworks.ai/blog/fireworks-ai-series-c-funding",
+      "summary": "Fireworks raised a $250M Series C at a $4B valuation, co-led by Lightspeed Venture Partners, Index Ventures, and Evantic. See what it funds next.",
+      "source": "Blog"
+    },
+    {
+      "title": "Fireworks DevDay 2025 Recap: Launches and Fireside Chats",
+      "date": "2025-05-29",
+      "url": "https://fireworks.ai/blog/fireworks-ai-dev-day-2025-recap",
+      "summary": "At our first DevDay in San Francisco, we launched Reinforcement Fine-Tuning, the Build SDK, the Voice Agent Platform and B200 FP4 inference. See what's new.",
+      "source": "Blog"
+    },
+    {
+      "title": "Triple Hackathon Winner: ProoferX, KinConnect, and LazyPMs",
+      "date": "2024-10-14",
+      "url": "https://fireworks.ai/blog/triple-hackathon-winner-prooferx",
+      "summary": "Nehil Jain placed in three straight hackathons on Fireworks. See how ProoferX uses Llama 3.2, E2B sandboxes, and structured outputs to test docs code.",
+      "source": "Blog"
+    },
+    {
+      "title": "Series B: $52M Led by Sequoia for Compound AI Systems",
+      "date": "2024-07-11",
+      "url": "https://fireworks.ai/blog/fireworks-series-b-funding-sequoia",
+      "summary": "Fireworks raised a $52M Series B led by Sequoia at a $552M valuation, with NVIDIA, AMD, and MongoDB Ventures joining, to build compound AI systems.",
+      "source": "Blog"
+    }
+  ],
+  "ignored": [],
+  "aliases": {}
+}

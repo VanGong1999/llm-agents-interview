@@ -1,0 +1,167 @@
+{
+  "excluded": [
+    {
+      "title": "Series F (Building the digital front door)",
+      "date": "2026-11-23",
+      "url": "https://sierra.ai/blog/series-f-30b",
+      "summary": "We’re raising $1.75 billion at a valuation of $30 billion, led by Greenoaks and Lightspeed Venture Partners. It’s especially exciting that all our previous lead investors — Benchmark, Sequoia, Greenoaks, GV, and Tiger Global — are doubling down on Sierra.",
+      "source": "Blog"
+    },
+    {
+      "title": "How retailers can turn interactions into lasting customer relationships",
+      "date": "2026-11-20",
+      "url": "https://sierra.ai/blog/shopping-agents",
+      "summary": "Retailers were the earliest of early adopters of conversational AI, and they started with customer service:. Over the last year, that ambition has grown quickly, from reactive support to proactive discovery that helps shoppers find what they love.",
+      "source": "Blog"
+    },
+    {
+      "title": "Sierra acquires Anon",
+      "date": "2026-11-05",
+      "url": "https://sierra.ai/blog/sierra-acquires-anon",
+      "summary": "We’re excited to share that Anon is joining Sierra.",
+      "source": "Blog"
+    },
+    {
+      "title": "Kyle Randolph joins Sierra as Chief Information Security Officer",
+      "date": "2026-11-02",
+      "url": "https://sierra.ai/blog/kyle-randolph-joins-sierra-as-ciso",
+      "summary": "We’re very excited to welcome our Chief Information Security Officer, Kyle Randolph.",
+      "source": "Blog"
+    },
+    {
+      "title": "Our customers’ ambition is accelerating our growth",
+      "date": "2026-10-30",
+      "url": "https://sierra.ai/blog/our-customers-ambition-is-accelerating-our-growth",
+      "summary": "We launched Sierra just over two and a half years ago. This week, we hit $400M+ in ARR, adding $150M+ in ARR in Q3 alone. That’s more ARR in one quarter than we generated all of last year.",
+      "source": "Blog"
+    },
+    {
+      "title": "Dr. Mitesh Patel joins Sierra as Head of Clinical",
+      "date": "2026-10-29",
+      "url": "https://sierra.ai/blog/dr-mitesh-patel-joins-sierra-as-head-of-clinical",
+      "summary": "We are excited to announce that Dr. Mitesh Patel is joining Sierra as our Head of Clinical.",
+      "source": "Blog"
+    },
+    {
+      "title": "Sierra Summit 2026: Bring us your hardest problems",
+      "date": "2026-10-06",
+      "url": "https://sierra.ai/blog/summit-recap-2026",
+      "summary": "Sierra Summit 2026 recap: new models, Tandem Voice, the Personal Agent Protocol, and a reimagined Ghostwriter to help companies grow their business with AI.",
+      "source": "Blog"
+    },
+    {
+      "title": "The Sierra partner ecosystem",
+      "date": "2026-10-06",
+      "url": "https://sierra.ai/blog/the-sierra-partner-ecosystem",
+      "summary": "Today we’re introducing Sierra’s partner ecosystem: the technology platforms, marketplaces, and service partners bringing Sierra to more businesses worldwide.",
+      "source": "Blog"
+    },
+    {
+      "title": "Sierra joins the OpenAI Marketplace",
+      "date": "2026-09-29",
+      "url": "https://sierra.ai/blog/sierra-joins-the-openai-marketplace",
+      "summary": "We’re excited to be a launch partner in OpenAI’s new marketplace. Now, eligible customers can build agents with Sierra using their OpenAI commitments.",
+      "source": "Blog"
+    },
+    {
+      "title": "Julia Brau Donnelly joins Sierra as Chief Financial Officer",
+      "date": "2026-08-31",
+      "url": "https://sierra.ai/blog/julia-brau-donnelly-joins-sierra",
+      "summary": "We are excited to announce that Julia Brau Donnelly will be joining Sierra as our Chief Financial Officer.",
+      "source": "Blog"
+    },
+    {
+      "title": "Announcing our partnership with SoftBank Corp.",
+      "date": "2026-07-14",
+      "url": "https://sierra.ai/blog/announcing-our-partnership-with-softbank-corp",
+      "summary": "We are excited to announce our partnership with SoftBank Corp., a leading Japan-based telecommunications and IT operator.",
+      "source": "Blog"
+    },
+    {
+      "title": "Takeaways from our Ghostwriter Hackathon",
+      "date": "2026-07-01",
+      "url": "https://sierra.ai/blog/takeaways-from-our-ghostwriter-hackathon",
+      "summary": "Last week, we hosted our first Ghostwriter Hackathon with 30 builders from 17 of the world’s largest companies. Here’s what we learned about who builds best in the age of AI.",
+      "source": "Blog"
+    },
+    {
+      "title": "Certified FedRAMP® High",
+      "date": "2026-06-10",
+      "url": "https://sierra.ai/blog/certified-fedramp-high",
+      "summary": "We’re excited to share that Sierra has been certified FedRAMP® High — the standard for cloud companies working with U.S. federal agencies.",
+      "source": "Blog"
+    },
+    {
+      "title": "Better customer experiences. Built on Sierra",
+      "date": "2026-05-04",
+      "url": "https://sierra.ai/blog/better-customer-experiences-built-on-sierra",
+      "summary": "We’re raising $950 million from new and existing investors, at a valuation of over $15 billion. We have never had such conviction in the opportunity for Sierra and our customers.",
+      "source": "Blog"
+    },
+    {
+      "title": "Sierra acquires Fragment in France",
+      "date": "2026-04-23",
+      "url": "https://sierra.ai/blog/sierra-acquires-fragment-in-france",
+      "summary": "We are excited to announce the acquisition of Paris-based Fragment, which helps businesses scale their operations using AI, freeing up employees to focus on higher value work.",
+      "source": "Blog"
+    },
+    {
+      "title": "Eric Eyken-Sluyters joins Sierra as President of Field Operations",
+      "date": "2026-04-01",
+      "url": "https://sierra.ai/blog/eric-eyken-sluyters-joins-sierra",
+      "summary": "We are excited to announce that Eric Eyken-Sluyters will be joining Sierra to lead our global Sales, Sales Engineering, and Partnerships teams.",
+      "source": "Blog"
+    },
+    {
+      "title": "Sierra acquires Opera Tech in Japan",
+      "date": "2026-03-27",
+      "url": "https://sierra.ai/blog/sierra-acquires-opera-tech-in-japan",
+      "summary": "Today, we’re announcing that Sierra has acquired Opera Tech, a Tokyo-based enterprise AI startup.",
+      "source": "Blog"
+    },
+    {
+      "title": "Meet Live Assist: AI superpowers for customer care teams",
+      "date": "2025-11-05",
+      "url": "https://sierra.ai/blog/live-assist",
+      "summary": "Give every customer care agent AI superpowers — with real-time guidance, instant answers, and seamless consistency across every interaction.",
+      "source": "Blog"
+    },
+    {
+      "title": "Inventing the future of applied AI: Inside Sierra University",
+      "date": "2025-11-03",
+      "url": "https://sierra.ai/blog/sierra-university",
+      "summary": "Sierra University teaches teams to design, build, and deploy production-ready AI agents—turning applied AI into a shared craft across industries.",
+      "source": "Blog"
+    },
+    {
+      "title": "Introducing Sierra Summit 2025: the future of AI-powered customer experiences",
+      "date": "2025-10-14",
+      "url": "https://sierra.ai/blog/introducing-sierra-summit-2025",
+      "summary": "Big things are coming at Sierra Summit 2025 — our first customer conference — where we’ll reveal new AI innovations and hear from leaders shaping how businesses grow through better, more human customer experiences. Request your spot today.",
+      "source": "Blog"
+    },
+    {
+      "title": "Voice Sims: testing real conversations before real customers",
+      "date": "2025-09-11",
+      "url": "https://sierra.ai/blog/voice-sims-test-agents-in-real-world-conditions-before-they-talk-to-your-customers",
+      "summary": "Sierra’s Voice Sims is a pioneering feature that tests voice agents in real world conditions before they talk to a single customer.",
+      "source": "Blog"
+    },
+    {
+      "title": "Sierra expands to New York",
+      "date": "2025-05-07",
+      "url": "https://sierra.ai/blog/sierra-expands-to-new-york",
+      "summary": "Sierra expands to New York",
+      "source": "Blog"
+    },
+    {
+      "title": "Sierra acquires Receptive AI",
+      "date": "2025-03-26",
+      "url": "https://sierra.ai/blog/sierra-acquires-receptive-ai",
+      "summary": "Sierra acquires Receptive AI",
+      "source": "Blog"
+    }
+  ],
+  "ignored": [],
+  "aliases": {}
+}

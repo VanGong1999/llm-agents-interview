@@ -4,25 +4,29 @@ import '../styles/taxonomy.css';
 import '../styles/collection.css';
 import '../styles/documents.css';
 import '../styles/navigation.css';
+import '../styles/feeds.css';
 import { articles, topics } from '../data/content';
+import feedIndex from '../data/feeds/index.json';
 import { url } from '../lib/urls';
 
 const {
   title = '工程切片',
   active = 'home',
   description = '从真实材料中，提炼可落地的 AI 工程经验。',
-  wide = false,
-  dashboard = false
+  wide = false
 } = Astro.props;
 
 const insightCount = articles.filter((a) => a.insight).length;
 const docTotal = articles.reduce((sum, a) => sum + (a.sourceCount || 0), 0);
 const nav = [
-  ['home', '', '地图', '◈'],
+  ['home', '', '首页', '◈'],
   ['library', 'library/', '资料库', '▤'],
   ['topics', 'topics/', '主题', '⊞'],
-  ['insights', 'insights/', '精华', '✧']
+  ['insights', 'insights/', '精华', '✧'],
+  ['feeds', 'feeds/', '官方博客与研究员', '◉', '博客'],
+  ['grokbot', 'grokbot/', 'grokbot 操作台', '⌁', '操作台']
 ];
+const feedCount = feedIndex.companies.filter((c) => c.count).length;
 ---
 <!doctype html>
 <html lang="zh-CN" data-glow="full">
@@ -43,51 +47,51 @@ const nav = [
     } catch {}
   </script>
 </head>
-<body data-base={url('')} class:list={[{ 'is-dashboard': dashboard }]}>
+<body data-base={url('')}>
   <a class="skip-link" href="#main">跳至内容</a>
   <div class="shell">
     <header class="topbar" data-pagefind-ignore>
       <div class="topbar-brand">
-        <a href={url()}>
+        <a href={url()} aria-label="工程切片首页">
           <span class="brand-icon">切</span>
           <strong>工程切片<span class="brand-dot">.</span></strong>
         </a>
       </div>
       <nav class="top-nav" aria-label="主导航">
         {
-          nav.map(([id, path, name, icon]) => (
+          nav.map(([id, path, name, icon, shortName]) => (
             <a
               class:list={['top-nav-link', { selected: active === id }]}
               href={url(path)}
               aria-current={active === id ? 'page' : undefined}
+              aria-label={shortName ? name : undefined}
             >
               <span>{icon}</span>
-              {name}
+              {shortName ? <><span class="top-nav-full">{name}</span><span class="top-nav-short">{shortName}</span></> : name}
               {id === 'library' && <small>{articles.length}</small>}
               {id === 'insights' && <small>{insightCount}</small>}
+              {id === 'feeds' && <small>{feedCount}</small>}
             </a>
           ))
         }
       </nav>
-      <div class="top-kpis" aria-label="全局状态">
+      {active !== 'home' && <div class="top-kpis" aria-label="知识库统计">
         <span><b data-kpi-collections>{articles.length}</b> SETS</span>
         <span><b>{topics.length}</b> TOPICS</span>
         <span><b>{docTotal}</b> DOCS</span>
-        <span class="top-kpi-live"><i class="status-dot"></i> LIVE</span>
-      </div>
+      </div>}
       <div class="top-actions">
-        <button data-search-open class="top-search">⌕ 搜索 <kbd>⌘ K</kbd></button>
+        <button data-search-open class="top-search" aria-label="搜索"><span class="top-search-symbol" aria-hidden="true">⌕</span> 搜索 <kbd>⌘ K</kbd></button>
         <a href={url('about/')}>关于</a>
         <span class="divider"></span>
         <button data-glow-toggle aria-label="切换阅读降辉" title="阅读降辉">◇</button>
       </div>
     </header>
-    <main id="main" class:list={['main', { wide, dashboard: dashboard }]} data-pagefind-body>
+    <main id="main" class:list={['main', { wide }]} data-pagefind-body>
       <slot />
     </main>
     <footer class="site-footer" data-pagefind-ignore>
-      <span>工程切片 <b>/</b> ENGINEERING NOTES · OPS</span>
-      <span>MAP · METRICS · MEMORY</span>
+      <span>工程切片 <b>/</b> ENGINEERING NOTES</span>
       <a href={url('about/')}>内容与来源说明 ↗</a>
     </footer>
   </div>

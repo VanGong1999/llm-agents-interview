@@ -1,0 +1,20 @@
+{
+  "excluded": [
+    {
+      "title": "Law",
+      "date": "2020-09-06",
+      "url": "http://ysymyth.github.io/Law/",
+      "summary": "一直想写的一个主题拖了很久：法律。",
+      "source": "Blog"
+    },
+    {
+      "title": "Back",
+      "date": "2020-05-16",
+      "url": "http://ysymyth.github.io/Back/",
+      "summary": "今天一系列特定的环境刺激，变得很怀旧，把这个地方重新捡起来了。",
+      "source": "Blog"
+    }
+  ],
+  "ignored": [],
+  "aliases": {}
+}

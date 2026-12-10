@@ -1,0 +1,642 @@
+{
+  "id": "bair",
+  "fetchedAt": "2026-12-10",
+  "posts": [
+    {
+      "title": "Fantastic ML Discoveries and Where to Find Them",
+      "date": "2026-12-05",
+      "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
+      "summary": "Large language models now make superhuman progress in fields where progress can be verified reliably, settling open problems in mathematics and theoretical computer science. In empirical machine learning, they have made no comparable breakthrough. The gap does not come from a lack of interest, since frontier labs track…",
+      "source": "BAIR Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "BAIR at NeurIPS 2026",
+      "date": "2026-12-04",
+      "url": "https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/",
+      "summary": "--> The Conference on Neural Information Processing Systems (NeurIPS) takes place December 6–12, 2026, in Sydney, Australia, with satellite sites in Atlanta and Paris running December 9–13. BAIR faculty, postdocs and students will be presenting research at various sessions, including five oral presentations and 12…",
+      "source": "BAIR Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+      "date": "2026-12-03",
+      "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
+      "summary": "FrontierCS 2 is a benchmark of 48 open-ended research and development tasks in 13 areas of computer science, among them ML systems, HPC, databases, cryptography and robotics. Each task is built from a published paper: we delete the paper’s key contribution from its repository and ask an agent to write it back. The…",
+      "source": "BAIR Blog",
+      "topics": [
+        "Agent",
+        "评测"
+      ]
+    },
+    {
+      "title": "From CUDA to MLX: How K-Search Brings Decades of Kernel Expertise to Apple Silicon",
+      "date": "2026-07-29",
+      "url": "https://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search/",
+      "summary": "Figure 1: CUDA-to-MLX optimization translation map. CUDA optimization knowledge can be translated into architecture-native MLX strategies rather than copied instruction-for-instruction. We face a new epoch in computing. Hardware is changing rapidly — not just faster GPUs, but a growing range of chips from different…",
+      "source": "BAIR Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Teaching LLMs to Update Beliefs for Efficient Long-Horizon Interaction",
+      "date": "2026-07-26",
+      "url": "https://bair.berkeley.edu/blog/2026/07/26/abbel/",
+      "summary": "--> .abbel-fig { display: block; text-align: center; margin: 2.4em 0; line-height: 1.4; max-width: 100%; } .abbel-fig img { display: block; margin: 0.65em auto 0; height: auto; max-width: 100%; } /* Image sizes; captions use a narrower measure below */ .abbel-fig--wide img { width: 100%; max-width: 100%; }…",
+      "source": "BAIR Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Intelligence is Free, Now What? Data Systems for, of, and by Agents",
+      "date": "2026-07-07",
+      "url": "https://bair.berkeley.edu/blog/2026/07/07/intelligence-is-free-now-what/",
+      "summary": "... government of the people, by the people, for the people ... — Abraham Lincoln, Gettysburg Address (1863) The cost of AI is dropping rapidly. GPT-4-class capabilities cost roughly $30 per million tokens in early 2023; today the same runs under $1 , and some providers are pushing costs below $0.10 . Across…",
+      "source": "BAIR Blog",
+      "topics": [
+        "Agent",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "2026 BAIR Graduate Showcase",
+      "date": "2026-07-01",
+      "url": "https://bair.berkeley.edu/blog/2026/07/01/grads-2026/",
+      "summary": "Congratulations to the Berkeley Artificial Intelligence Research (BAIR) Lab class of 2026! This year, BAIR celebrates another remarkable group of Ph.D. graduates whose curiosity, creativity, and perseverance have pushed the frontiers of artificial intelligence and machine learning. Their work spans the breadth of…",
+      "source": "BAIR Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Adaptive Parallel Reasoning: The Next Paradigm in Efficient Inference Scaling",
+      "date": "2026-05-08",
+      "url": "https://bair.berkeley.edu/blog/2026/05/08/adaptive-parallel-reasoning/",
+      "summary": ".apr-fig { text-align: center; margin: 1.35em 0; line-height: 1.4; } .apr-fig--wide img { display: inline-block; width: 100%; max-width: 100%; height: auto; vertical-align: middle; } .apr-fig--wide-0-8 { max-width: 80%; margin-left: auto; margin-right: auto; } .apr-fig--tall img { display: inline-block; max-height:…",
+      "source": "BAIR Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Defending against Prompt Injection with Structured Queries (StruQ) and Preference Optimization (SecAlign)",
+      "date": "2025-04-11",
+      "url": "https://bair.berkeley.edu/blog/2025/04/11/prompt-injection-defense/",
+      "summary": "",
+      "source": "BAIR Blog",
+      "topics": [
+        "后训练与 RL",
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Scaling Up Reinforcement Learning for Traffic Smoothing: A 100-AV Highway Deployment",
+      "date": "2025-03-25",
+      "url": "https://bair.berkeley.edu/blog/2025/03/25/rl-av-smoothing/",
+      "summary": "",
+      "source": "BAIR Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Virtual Personas for Language Models via an Anthology of Backstories",
+      "date": "2024-11-12",
+      "url": "https://bair.berkeley.edu/blog/2024/11/12/virutal-persona-llm/",
+      "summary": "",
+      "source": "BAIR Blog",
+      "topics": [
+        "对齐与安全",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Linguistic Bias in ChatGPT: Language Models Reinforce Dialect Discrimination",
+      "date": "2024-09-20",
+      "url": "https://bair.berkeley.edu/blog/2024/09/20/linguistic-bias/",
+      "summary": "",
+      "source": "BAIR Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The Shift from Models to Compound AI Systems",
+      "date": "2024-02-18",
+      "url": "https://bair.berkeley.edu/blog/2024/02/18/compound-ai-systems/",
+      "summary": "",
+      "source": "BAIR Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Asymmetric Certified Robustness via Feature-Convex Neural Networks",
+      "date": "2023-11-14",
+      "url": "https://bair.berkeley.edu/blog/2023/11/14/fcnn/",
+      "summary": "",
+      "source": "BAIR Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Ghostbuster: Detecting Text Ghostwritten by Large Language Models",
+      "date": "2023-11-14",
+      "url": "https://bair.berkeley.edu/blog/2023/11/14/ghostbuster/",
+      "summary": "",
+      "source": "BAIR Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Rethinking the Role of PPO in RLHF",
+      "date": "2023-10-16",
+      "url": "https://bair.berkeley.edu/blog/2023/10/16/p3o/",
+      "summary": "",
+      "source": "BAIR Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Training Diffusion Models with <br> Reinforcement Learning",
+      "date": "2023-07-14",
+      "url": "https://bair.berkeley.edu/blog/2023/07/14/ddpo/",
+      "summary": "",
+      "source": "BAIR Blog",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "GPT-4 + Stable-Diffusion = ?: Enhancing Prompt Understanding of Text-to-Image Diffusion Models with Large Language Models",
+      "date": "2023-05-23",
+      "url": "https://bair.berkeley.edu/blog/2023/05/23/lmd/",
+      "summary": "",
+      "source": "BAIR Blog",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Fully Autonomous Real-World Reinforcement Learning with Applications to Mobile Manipulation",
+      "date": "2023-01-20",
+      "url": "https://bair.berkeley.edu/blog/2023/01/20/relmm/",
+      "summary": "",
+      "source": "BAIR Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Designing Societally Beneficial Reinforcement Learning Systems",
+      "date": "2022-04-29",
+      "url": "https://bair.berkeley.edu/blog/2022/04/29/reward-reports/",
+      "summary": "Designing Societally Beneficial Reinforcement Learning Systems",
+      "source": "BAIR Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Should I Use Offline RL or Imitation Learning?",
+      "date": "2022-04-25",
+      "url": "https://bair.berkeley.edu/blog/2022/04/25/rl-or-bc/",
+      "summary": "When should you use offline RL?",
+      "source": "BAIR Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Offline RL Made Easier: No TD Learning, Advantage Reweighting, or Transformers",
+      "date": "2022-04-20",
+      "url": "https://bair.berkeley.edu/blog/2022/04/20/rvs/",
+      "summary": "",
+      "source": "BAIR Blog",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Accelerating Ukraine Intelligence Analysis with Computer Vision on Synthetic Aperture Radar Imagery",
+      "date": "2022-03-21",
+      "url": "https://bair.berkeley.edu/blog/2022/03/21/ukraine-sar-maers/",
+      "summary": "",
+      "source": "BAIR Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Unsupervised Skill Discovery with Contrastive Intrinsic Control",
+      "date": "2022-02-23",
+      "url": "https://bair.berkeley.edu/blog/2022/02/23/cic/",
+      "summary": "Blog post about unsupervised skill discovery for reinforcement learning",
+      "source": "BAIR Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "The Unsupervised Reinforcement Learning Benchmark",
+      "date": "2021-12-15",
+      "url": "https://bair.berkeley.edu/blog/2021/12/15/unsupervised-rl/",
+      "summary": "",
+      "source": "BAIR Blog",
+      "topics": [
+        "后训练与 RL",
+        "评测"
+      ]
+    },
+    {
+      "title": "Maximum Entropy RL (Provably) Solves Some Robust RL Problems",
+      "date": "2021-03-09",
+      "url": "https://bair.berkeley.edu/blog/2021/03/09/maxent-robust-rl/",
+      "summary": "",
+      "source": "BAIR Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "The Ingredients of Real World Robotic Reinforcement Learning",
+      "date": "2020-04-27",
+      "url": "https://bair.berkeley.edu/blog/2020/04/27/ingredients/",
+      "summary": "Robots have been useful in environments that can be carefully controlled, suchas those commonly found in industrial settings (e.g. assembly lines). However,in unstructured settings like the home, w...",
+      "source": "BAIR Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "rlpyt: A Research Code Base for Deep Reinforcement Learning in PyTorch",
+      "date": "2019-09-24",
+      "url": "https://bair.berkeley.edu/blog/2019/09/24/rlpyt/",
+      "summary": "",
+      "source": "BAIR Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "A Deep Learning Approach to Data Compression",
+      "date": "2019-09-19",
+      "url": "https://bair.berkeley.edu/blog/2019/09/19/bit-swap/",
+      "summary": "",
+      "source": "BAIR Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Evaluating and Testing Unintended Memorization in Neural Networks",
+      "date": "2019-08-13",
+      "url": "https://bair.berkeley.edu/blog/2019/08/13/memorization/",
+      "summary": "",
+      "source": "BAIR Blog",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Learning to Learn with Probabilistic Task Embeddings",
+      "date": "2019-06-10",
+      "url": "https://bair.berkeley.edu/blog/2019/06/10/pearl/",
+      "summary": "",
+      "source": "BAIR Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "End-to-End Deep Reinforcement Learning <br> without Reward Engineering",
+      "date": "2019-05-28",
+      "url": "https://bair.berkeley.edu/blog/2019/05/28/end-to-end/",
+      "summary": "",
+      "source": "BAIR Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Model-Based Reinforcement Learning from Pixels with Structured Latent Variable Models",
+      "date": "2019-05-20",
+      "url": "https://bair.berkeley.edu/blog/2019/05/20/solar/",
+      "summary": "Imagine a robot trying to learn how to stack blocks and push objects usingvisual inputs from a camera feed. In order to minimize cost and safetyconcerns, we want our robot to learn these skills wit...",
+      "source": "BAIR Blog",
+      "topics": [
+        "Agent",
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Large-Scale Long-Tailed Recognition in an Open World",
+      "date": "2019-05-13",
+      "url": "https://bair.berkeley.edu/blog/2019/05/13/oltr/",
+      "summary": "Existing Computer Vision Setting v.s. Real-World ScenarioOne day, an ecologist came to us. He wanted to use modern computer visiontechniques to perform automatic animal identification in his wildli...",
+      "source": "BAIR Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Robots that Learn to Adapt",
+      "date": "2019-05-06",
+      "url": "https://bair.berkeley.edu/blog/2019/05/06/robot-adapt/",
+      "summary": "Figure 1: Our model-based meta reinforcement learning algorithm enables alegged robot to adapt online in the face of an unexpected systemmalfunction (note the broken front right leg).Humans have th...",
+      "source": "BAIR Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Assessing Generalization in Deep Reinforcement Learning",
+      "date": "2019-03-18",
+      "url": "https://bair.berkeley.edu/blog/2019/03/18/rl-generalization/",
+      "summary": "TL;DRWe present a benchmark for studying generalization in deep reinforcementlearning (RL). Systematic empirical evaluation shows that vanilla deep RLalgorithms generalize better than specialized d...",
+      "source": "BAIR Blog",
+      "topics": [
+        "后训练与 RL",
+        "评测"
+      ]
+    },
+    {
+      "title": "Soft Actor Critic—Deep Reinforcement Learning with Real-World Robots",
+      "date": "2018-12-14",
+      "url": "https://bair.berkeley.edu/blog/2018/12/14/sac/",
+      "summary": "We are announcing the release of our state-of-the-art off-policy model-freereinforcement learning algorithm, soft actor-critic (SAC). This algorithm hasbeen developed jointly at UC Berkeley and Goo...",
+      "source": "BAIR Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Scaling Multi-Agent Reinforcement Learning",
+      "date": "2018-12-12",
+      "url": "https://bair.berkeley.edu/blog/2018/12/12/rllib/",
+      "summary": "An earlier version of this post is on the RISELab blog. It is posted herewith the permission of the authors.We just rolled out general support for multi-agent reinforcement learning inRay RLlib 0.6...",
+      "source": "BAIR Blog",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "Agentic RL"
+      ]
+    },
+    {
+      "title": "Building Gene Expression Atlases with Deep Generative Models for Single-cell Transcriptomics",
+      "date": "2018-12-05",
+      "url": "https://bair.berkeley.edu/blog/2018/12/05/genes/",
+      "summary": "Figure: An artistic representation of single-cell RNA sequencing. Thestars in the sky represent cells in a heterogeneous tissue. The projection ofthe stars onto the river reveals relationships amon...",
+      "source": "BAIR Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Visual Model-Based Reinforcement Learning as a Path towards Generalist Robots",
+      "date": "2018-11-30",
+      "url": "https://bair.berkeley.edu/blog/2018/11/30/visual-rl/",
+      "summary": "With very little explicit supervision and feedback, humans are able to learn awide range of motor skills by simply interacting with and observing the worldthrough their senses. While there has been...",
+      "source": "BAIR Blog",
+      "topics": [
+        "Agent",
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "AdaSearch: A Successive Elimination Approach to Adaptive Search",
+      "date": "2018-11-14",
+      "url": "https://bair.berkeley.edu/blog/2018/11/14/adasearch/",
+      "summary": "In many tasks in machine learning, it is common to want to answer questionsgiven fixed, pre-collected datasets. In some applications, however, we are notgiven data a priori; instead, we must collec...",
+      "source": "BAIR Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Drilling Down on Depth Sensing and Deep Learning",
+      "date": "2018-10-23",
+      "url": "https://bair.berkeley.edu/blog/2018/10/23/depth-sensing/",
+      "summary": "Top left: image of a 3D cube. Top right: example depth image, with darker pointsrepresenting areas closer to the camera (source: Wikipedia). Next tworows: examples of depth and RGB image pairs for ...",
+      "source": "BAIR Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Visual Reinforcement Learning with Imagined Goals",
+      "date": "2018-09-06",
+      "url": "https://bair.berkeley.edu/blog/2018/09/06/rig/",
+      "summary": "We want to build agents that can accomplish arbitrary goals in unstructuredcomplex environments, such as a personal robot that can perform householdchores. A promising approach is to use deep reinf...",
+      "source": "BAIR Blog",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "对齐与安全",
+        "Agentic RL"
+      ]
+    },
+    {
+      "title": "Dexterous Manipulation with Reinforcement Learning: Efficient, General, and Low-Cost",
+      "date": "2018-08-31",
+      "url": "https://bair.berkeley.edu/blog/2018/08/31/dexterous-manip/",
+      "summary": "In this post, we demonstrate how deep reinforcement learning (deep RL) can beused to learn how to control dexterous hands for a variety of manipulationtasks. We discuss how such methods can learn t...",
+      "source": "BAIR Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "When Recurrent Models Don't Need to be Recurrent",
+      "date": "2018-08-06",
+      "url": "https://bair.berkeley.edu/blog/2018/08/06/recurrent/",
+      "summary": "An earlier version of this post was published on Off the ConvexPath. It is reposted here with theauthor’s permission.In the last few years, deep learning practitioners have proposed a litany ofdiff...",
+      "source": "BAIR Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Delayed Impact of Fair Machine Learning",
+      "date": "2018-05-17",
+      "url": "https://bair.berkeley.edu/blog/2018/05/17/delayed-impact/",
+      "summary": "Machine learning systems trained to minimize prediction error may often exhibitdiscriminatory behavior based on sensitive characteristics such as race andgender. One reason could be due to historic...",
+      "source": "BAIR Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "TDM: From Model-Free to Model-Based Deep Reinforcement Learning",
+      "date": "2018-04-26",
+      "url": "https://bair.berkeley.edu/blog/2018/04/26/tdm/",
+      "summary": "You’ve decided that you want to bike from your house by UC Berkeley to theGolden Gate Bridge. It’s a nice 20 mile ride, but there’s a problem: you’venever ridden a bike before! To make matters wors...",
+      "source": "BAIR Blog",
+      "topics": [
+        "后训练与 RL",
+        "可解释性"
+      ]
+    },
+    {
+      "title": "Shared Autonomy via Deep Reinforcement Learning",
+      "date": "2018-04-18",
+      "url": "https://bair.berkeley.edu/blog/2018/04/18/shared-autonomy/",
+      "summary": "A blind, autonomous pilot (left), suboptimal human pilot (center), and combined human-machine team (right) play the Lunar Lander game.Imagine a drone pilot remotely flying a quadrotor, using an onb...",
+      "source": "BAIR Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Towards a Virtual Stuntman",
+      "date": "2018-04-10",
+      "url": "https://bair.berkeley.edu/blog/2018/04/10/virtual-stuntman/",
+      "summary": "Simulated humanoid performing a variety of highly dynamic and acrobatic skills.Motion control problems have become standard benchmarks for reinforcementlearning, and deep RL methods have been shown...",
+      "source": "BAIR Blog",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "评测"
+      ]
+    },
+    {
+      "title": "Ray: A Distributed System for AI",
+      "date": "2018-01-09",
+      "url": "https://bair.berkeley.edu/blog/2018/01/09/ray/",
+      "summary": "As machine learning algorithms and techniques have advanced, more and more machine learning applications require multiple machines and must exploit parallelism.However, the infrastructure for doing...",
+      "source": "BAIR Blog",
+      "topics": [
+        "对齐与安全",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Physical Adversarial Examples Against Deep Neural Networks",
+      "date": "2017-12-30",
+      "url": "https://bair.berkeley.edu/blog/2017/12/30/yolo-attack/",
+      "summary": "This post is based on recent research by Ivan Evtimov, Kevin Eykholt, EarlenceFernandes, Tadayoshi Kohno, Bo Li, Atul Prakash, Amir Rahmati, Dawn Song, andFlorian Tramèr.Deep neural networks (DNNs)...",
+      "source": "BAIR Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Reverse Curriculum Generation for Reinforcement Learning Agents",
+      "date": "2017-12-20",
+      "url": "https://bair.berkeley.edu/blog/2017/12/20/reverse-curriculum/",
+      "summary": "Reinforcement Learning (RL) is a powerful technique capable of solving complex tasks such as locomotion, Atari games, racing games, and robotic manipulation tasks, all through training an agent to ...",
+      "source": "BAIR Blog",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "Agentic RL"
+      ]
+    },
+    {
+      "title": "Model-based Reinforcement Learning with Neural Network Dynamics",
+      "date": "2017-11-30",
+      "url": "https://bair.berkeley.edu/blog/2017/11/30/model-based-rl/",
+      "summary": "Fig 1. A learned neural network dynamics model enables a hexapod robot to learnto run and follow desired trajectories, using just 17 minutes of real-worldexperience.Enabling robots to act autonomou...",
+      "source": "BAIR Blog",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Learning Long Duration Sequential Task Structure From Demonstrations with Application in Surgical Robotics",
+      "date": "2017-10-17",
+      "url": "https://bair.berkeley.edu/blog/2017/10/17/lfd-surgical-robots/",
+      "summary": "Deep imitation learning and deep reinforcement learning have potential to learnrobot control policies that map high-dimensional sensor inputs to controls.While these approaches have been very succe...",
+      "source": "BAIR Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Learning Diverse Skills via Maximum Entropy Deep Reinforcement Learning",
+      "date": "2017-10-06",
+      "url": "https://bair.berkeley.edu/blog/2017/10/06/soft-q-learning/",
+      "summary": "Deep reinforcement learning (deep RL) has achieved success in many tasks, such as playing video games from raw pixels (Mnih et al., 2015), playing the game of Go (Silver et al., 2016), and simulate...",
+      "source": "BAIR Blog",
+      "topics": [
+        "Agent",
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Learning to Optimize with Reinforcement Learning",
+      "date": "2017-09-12",
+      "url": "https://bair.berkeley.edu/blog/2017/09/12/learning-to-optimize-with-rl/",
+      "summary": "Since we posted our paper on “Learning to Optimize” last year, the area of optimizer learning has received growing attention. In this article, we provide an introduction to this line of work and sh...",
+      "source": "BAIR Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "High Quality 3D Object Reconstruction from a Single Color Image",
+      "date": "2017-08-23",
+      "url": "https://bair.berkeley.edu/blog/2017/08/23/high-quality-3d-obj-reconstruction/",
+      "summary": "Digitally reconstructing 3D geometry from images is a core problem in computer vision. There are various applications, such as movie productions, content generation for video games, virtual and aug...",
+      "source": "BAIR Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Minibatch Metropolis-Hastings",
+      "date": "2017-08-02",
+      "url": "https://bair.berkeley.edu/blog/2017/08/02/minibatch-metropolis-hastings/",
+      "summary": "Over the last few years we have experienced an enormous data deluge, which hasplayed a key role in the surge of interest in AI. A partial list of some largedatasets: ImageNet, with over 14 million ...",
+      "source": "BAIR Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Learning to Learn",
+      "date": "2017-07-18",
+      "url": "https://bair.berkeley.edu/blog/2017/07/18/learning-to-learn/",
+      "summary": "A key aspect of intelligence is versatility – the capability of doing manydifferent things. Current AI systems excel at mastering a single skill, such asGo, Jeopardy, or even helicopter aerobatics....",
+      "source": "BAIR Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introducing the BAIR Blog",
+      "date": "2017-06-20",
+      "url": "https://bair.berkeley.edu/blog/2017/06/20/welcome/",
+      "summary": "Berkeley AI Research (BAIR) brings together researchers at UC Berkeley acrossthe areas of computer vision, machine learning, natural language processing,planning, and robotics, and each year we pub...",
+      "source": "BAIR Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Learning to Reason with Neural Module Networks",
+      "date": "2017-06-20",
+      "url": "https://bair.berkeley.edu/blog/2017/06/20/learning-to-reason-with-neural-module-networks/",
+      "summary": "(Joint work with Ronghang Hu, Marcus Rohrbach, Trevor Darrell, Dan Klein andKate Saenko.)Suppose we’re building a household robot, and want it to be able to answerquestions about its surroundings. ...",
+      "source": "BAIR Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    }
+  ]
+}

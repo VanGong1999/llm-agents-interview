@@ -1,0 +1,1919 @@
+{
+  "id": "factory",
+  "fetchedAt": "2026-12-10",
+  "posts": [
+    {
+      "title": "Building the Factory Enterprise Intelligence Index",
+      "date": "2026-12-08",
+      "url": "https://factory.com/news/factory-enterprise-intelligence-index",
+      "summary": "Introducing the Factory Enterprise Intelligence Index (FEII): 61 curated and vetted tasks across five suites, weighted t...",
+      "source": "News",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How to audit and migrate your systems to post-quantum cryptography with Factory",
+      "date": "2026-12-03",
+      "url": "https://factory.com/news/migrate-post-quantum",
+      "summary": "On 2 December 2026 the US government said that discoveries disclosed by American AI companies affect the security of som...",
+      "source": "News",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "自律型ソフトウェアエンジニアリングのFactory、日本での事業を本格始動",
+      "date": "2026-11-30",
+      "url": "https://factory.com/news/factory-japan-ja",
+      "summary": "KDDIが採用・Sakana AIと技術提携・アシストAIテラスと導入支援で協業 自律型ソフトウェアエンジニアリングのリーダーであるFactoryは本日、日本への進出を発表しました。加えて、KDDIの一部チームによるFactoryのDro...",
+      "source": "News",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Factory Expands Collaboration with Microsoft to Bring Autonomous Software Engineering to Enterprises",
+      "date": "2026-11-18",
+      "url": "https://factory.com/news/microsoft-collaboration",
+      "summary": "{/* cspell:ignore Daigle Grinberg MACC Matan */} Factory, a leader in autonomous software engineering, is expanding its ...",
+      "source": "News",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "C and C++ modernization with clang-tidy and Droids",
+      "date": "2026-11-14",
+      "url": "https://factory.com/articles/cpp-modernization-clang-tidy",
+      "summary": "C++ modernization starts with clang-tidy modernize checks and a compilation database. Coccinelle handles C API changes, c2rust produces a first unsafe Rust pass, and Droids fix the residue while compilers, sanitizers, and tests decide what ships.",
+      "source": "Articles",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "COBOL modernization with golden files and Droids",
+      "date": "2026-11-14",
+      "url": "https://factory.com/articles/cobol-modernization-deterministic",
+      "summary": "COBOL modernization works when every step is checked by something deterministic. Compile with GnuCOBOL, inventory with a real parser, capture golden files from batch inputs, and let Droids handle the residue that translation tools leave behind.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Deterministic code modernization with Factory",
+      "date": "2026-11-14",
+      "url": "https://factory.com/articles/deterministic-code-modernization",
+      "summary": "Deterministic code modernization pairs recipe and codemod tools with coding agents. The tool makes the repeatable edits, Droids fix what no recipe covers, and compilers, tests, and a clean re-run verify the result. How Factory runs that loop in every language.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Java modernization with OpenRewrite and Droids",
+      "date": "2026-11-14",
+      "url": "https://factory.com/articles/java-modernization-openrewrite",
+      "summary": "Java modernization with OpenRewrite works as a loop. Recipes make the mechanical changes, Droids repair what the recipes leave and write new ones, and the compiler, tests, and a clean dry run verify every step. How to set it up with Factory.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Modernizing .NET code with Roslyn and Droids",
+      "date": "2026-11-14",
+      "url": "https://factory.com/articles/dotnet-modernization-roslyn",
+      "summary": ".NET modernization with Roslyn pairs analyzers, code fixes, and dotnet format with Droids that handle what no code fix covers. How to move .NET Framework and older .NET code to .NET 10 with deterministic checks on every step, using Factory.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Modernizing Go code with go fix and Droids",
+      "date": "2026-11-14",
+      "url": "https://factory.com/articles/go-modernization-gofix",
+      "summary": "Go modernization with go fix starts from the rewritten modernizer suite in Go 1.26 and later. Droids handle major-version module upgrades, API changes no fixer covers, and new analyzers, while gofmt, go vet, and tests verify every step with Factory.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Modernizing JavaScript and TypeScript with codemods",
+      "date": "2026-11-14",
+      "url": "https://factory.com/articles/javascript-typescript-codemods",
+      "summary": "JavaScript and TypeScript modernization pairs framework codemods, jscodeshift, ESLint, and tsc with Droids. Tools make the mechanical changes, Droids fix the residue and write tested codemods, and a dry-run rerun proves nothing is left.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "PHP modernization with Rector, PHPStan, and Droids",
+      "date": "2026-11-14",
+      "url": "https://factory.com/articles/php-modernization-rector",
+      "summary": "PHP modernization works best when Rector performs the mechanical upgrade, PHPStan and the test suite gate every step, and Factory Droids handle the residue and write new Rector rules. A practical setup with hooks, skills, and Droid Exec.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Python modernization with Ruff, LibCST, and Droids",
+      "date": "2026-11-14",
+      "url": "https://factory.com/articles/python-modernization-codemods",
+      "summary": "Python modernization works best when Ruff, django-upgrade, and LibCST codemods make the mechanical changes and Droids handle the residue. A practical setup with hooks, tested codemods, type checking, and a rerun gate that must report zero changes.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Rails upgrades with RuboCop, dual boot, and Droids",
+      "date": "2026-11-14",
+      "url": "https://factory.com/articles/ruby-rails-upgrade-rubocop",
+      "summary": "A Ruby and Rails upgrade goes one minor version at a time. RuboCop, bin/rails app:update, dual boot, and Synvert handle the mechanical changes, deprecation warnings become the work list, and Factory Droids fix the residue under the same deterministic checks.",
+      "source": "Articles",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Launching Factory’s Cyber Defense Network",
+      "date": "2026-11-12",
+      "url": "https://factory.com/news/cyber-defense-network",
+      "summary": "{/* cspell:ignore Casco */} Today we're introducing the Cyber Defense Network, an ecosystem of leading cybersecurity com...",
+      "source": "News",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Introducing Factory CVE Remediation",
+      "date": "2026-11-10",
+      "url": "https://factory.com/news/security-factory",
+      "summary": "Frontier models are becoming exceptionally capable at finding vulnerabilities. The next opportunity lies in fixing them...",
+      "source": "News",
+      "topics": [
+        "模型发布",
+        "对齐与安全",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Extending the Factory Organization Model with User Groups",
+      "date": "2026-11-06",
+      "url": "https://factory.com/news/user-groups",
+      "summary": "In August we announced the Factory Organization Model, which enables enterprises to split a deployment into organization...",
+      "source": "News",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "HumanLayer is joining Factory",
+      "date": "2026-11-04",
+      "url": "https://factory.com/news/humanlayer",
+      "summary": "Today, HumanLayer is joining Factory to accelerate building autonomous, self-improving software for enterprises and dev...",
+      "source": "News",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Droid 1.0: Building a Frontier Harness",
+      "date": "2026-10-29",
+      "url": "https://factory.com/news/frontier-harness",
+      "summary": "Over the past year, we have worked with hundreds of thousands of developers across some of the largest enterprises in th...",
+      "source": "News",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "The Frontier of the Field: Factory Deployment",
+      "date": "2026-10-26",
+      "url": "https://factory.com/news/factory-deployment",
+      "summary": "Factory's mission is to bring autonomy to software engineering. Our platform turns the world's largest engineering organ...",
+      "source": "News",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Codex credits, API keys, and the Factory bill",
+      "date": "2026-10-23",
+      "url": "https://factory.com/articles/factory-codex-token-efficiency",
+      "summary": "One Codex bug fix priced with ChatGPT credits, an API key, and Fast or Ultrafast speed, then on Factory with BYOK or managed models. Worked arithmetic from published rates, plus Factory benchmark data.",
+      "source": "Articles",
+      "topics": [
+        "Agent",
+        "评测"
+      ]
+    },
+    {
+      "title": "CVE explained: what PHP2Shell tells security teams",
+      "date": "2026-10-23",
+      "url": "https://factory.com/articles/cve-explained",
+      "summary": "CVE explained through the PHP2Shell vulnerability. Learn what a CVE is, how CVSS, KEV, and EPSS help teams decide what to fix first, and how enterprises can shorten the time from a published CVE to a merged fix.",
+      "source": "Articles",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Pricing one Cursor agent run against Factory",
+      "date": "2026-10-23",
+      "url": "https://factory.com/articles/factory-cursor-token-efficiency",
+      "summary": "Cursor bills agent runs from a weekly pool, at API list price, or with a per-token rate on Teams BYOK. One agent run priced across those paths and Auto modes, compared with Factory model multipliers, BYOK, and Router data.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "What the PHP vulnerability means for enterprise",
+      "date": "2026-10-23",
+      "url": "https://factory.com/articles/php-vulnerability-enterprise",
+      "summary": "The PHP2Shell vulnerability lets attackers run code on unpatched PHP servers. Here is what enterprise teams should patch first, what to do about old PHP versions, and how to move from advisory to merged fix faster.",
+      "source": "Articles",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Factory and Databricks: Building Software Powered by Data",
+      "date": "2026-10-19",
+      "url": "https://factory.com/news/databricks-partnership",
+      "summary": "Today, Factory is announcing a partnership with Databricks so customers can use the data and models in the Databricks D...",
+      "source": "News",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Introducing OpenCompute",
+      "date": "2026-10-14",
+      "url": "https://factory.com/news/opencompute",
+      "summary": "{/* cspell:words OpenCompute Daytona */} In a world where agents can work while you sleep, how do we enable them to run...",
+      "source": "News",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Droids now have a fleet of sandboxes",
+      "date": "2026-10-12",
+      "url": "https://factory.com/news/droids-now-have-a-fleet-of-sandboxes",
+      "summary": "This week, we're shipping our vision for the best cloud agent experience. We're starting with the foundation of every c...",
+      "source": "News",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Factory Announces Connor Maloney as Head of Federal",
+      "date": "2026-10-08",
+      "url": "https://factory.com/news/connor-maloney-head-of-federal",
+      "summary": "SAN FRANCISCO, October 8, 2026 – Factory, the global leader in self-improving software development, announced today that...",
+      "source": "News",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Factory Analytics brings transparency to every session",
+      "date": "2026-10-02",
+      "url": "https://factory.com/news/factory-analytics-transparency",
+      "summary": "Factory is the only autonomous software engineering platform that provides engineering leaders with full transparency...",
+      "source": "News",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Factory vs Cognition for enterprise agent controls",
+      "date": "2026-10-01",
+      "url": "https://factory.com/articles/factory-vs-cognition-enterprise-controls",
+      "summary": "Compare Factory vs Cognition on administering Droid and Devin: user access, model policy, command permissions, automation ownership, and audit records.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Factory vs Devin: Droid workflows, privacy, and deployment",
+      "date": "2026-10-01",
+      "url": "https://factory.com/articles/droid-vs-devin-enterprise-workflows",
+      "summary": "Factory vs Devin compared. See how Droid vs Devin differ on delegated work, CI, model choice, data flows, retention, and private or airgapped deployment.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Automate the work that keeps coming back",
+      "date": "2026-09-30",
+      "url": "https://factory.com/news/automations",
+      "summary": "A lot of engineering work these days can feel reactive or repetitive: following up on pull requests, investigating CI fa...",
+      "source": "News",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Backup recovery tests for agent-generated services",
+      "date": "2026-09-29",
+      "url": "https://factory.com/articles/backup-recovery-testing-coding-agents",
+      "summary": "Backup recovery testing for coding agent changes verifies restore procedures, integrity, dependencies, and recovery objectives with reviewable evidence.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "CORS testing for agent-generated web services",
+      "date": "2026-09-29",
+      "url": "https://factory.com/articles/cors-testing-agent-generated-services",
+      "summary": "CORS testing checks which browser origins can read an API. Cover allowed origins, preflight, credentials, caching, and failures when an agent edits CORS rules.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How to run personal agents securely at work",
+      "date": "2026-09-29",
+      "url": "https://factory.com/articles/model-agnostic-openai-dots-alternative",
+      "summary": "Personal agents need identity, permissions, and audit at work. See how Factory runs delegated and automated agent work under organization controls.",
+      "source": "Articles",
+      "topics": [
+        "Agent",
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "OpenAI dots vs coding agents for engineering teams",
+      "date": "2026-09-29",
+      "url": "https://factory.com/articles/what-are-openai-dots",
+      "summary": "OpenAI dots are always-on personal agents. See how they work, how they differ from coding agents like Droid, and what engineering teams need at work.",
+      "source": "Articles",
+      "topics": [
+        "Agent",
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "OpenAI dots, Factory, and other agents compared",
+      "date": "2026-09-29",
+      "url": "https://factory.com/articles/openai-dots-vs-factory",
+      "summary": "Compare OpenAI dots, Factory, and personal agents like Claude Duet, Grok Bot, and Meta Muse on coding, cloud computers, background work, models, and approvals.",
+      "source": "Articles",
+      "topics": [
+        "Agent",
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Recursive self-improvement needs a better measure",
+      "date": "2026-09-29",
+      "url": "https://factory.com/articles/recursive-self-improvement-matan-interview",
+      "summary": "Matan Grinberg discusses recursive self-improvement and AI adoption with Sabrina Halper. Separate model improvement, engineering feedback, token spending, and useful outcomes.",
+      "source": "Articles",
+      "topics": [
+        "RSI 与自改进"
+      ]
+    },
+    {
+      "title": "Session cookie tests for coding agent changes",
+      "date": "2026-09-29",
+      "url": "https://factory.com/articles/session-cookie-testing-coding-agents",
+      "summary": "Session cookie testing for coding agent changes verifies scope, transport protections, expiration, rotation, and logout behavior across application routes.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Tenant isolation tests for coding agent changes",
+      "date": "2026-09-29",
+      "url": "https://factory.com/articles/tenant-isolation-testing-coding-agents",
+      "summary": "Tenant isolation testing for coding agent changes verifies authorization, storage boundaries, cache keys, and background jobs before shared services ship.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "The multi-agent architecture behind reliable missions",
+      "date": "2026-09-29",
+      "url": "https://factory.com/articles/multi-agent-architecture-missions",
+      "summary": "Luke Alvoeiro explains the multi-agent architecture behind Factory Missions. Explore planning, independent validation, structured handoffs, and selective parallelism.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "API rate limit tests for agent-generated services",
+      "date": "2026-09-28",
+      "url": "https://factory.com/articles/api-rate-limit-testing-coding-agents",
+      "summary": "API rate limit testing for coding agent changes verifies quotas, 429 responses, retry guidance, and recovery before a service reaches production.",
+      "source": "Articles",
+      "topics": [
+        "Agent",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "How to catch telemetry schema breaks in CI",
+      "date": "2026-09-28",
+      "url": "https://factory.com/articles/telemetry-schema-checks-coding-agents",
+      "summary": "Telemetry schema checks validate span, metric, and log attribute names, types, cardinality, and privacy before export. Learn how to version a local schema, test emitted telemetry, and have Factory code review flag instrumentation changes.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How to test file upload security in agent code",
+      "date": "2026-09-28",
+      "url": "https://factory.com/articles/file-upload-security-testing-coding-agents",
+      "summary": "File upload security testing checks every stage from receiving bytes to serving them again. Learn the type, size, storage, cleanup, and authorization tests to require on agent-written upload code, and how Factory security review checks them on each pull request.",
+      "source": "Articles",
+      "topics": [
+        "Agent",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "How to test for memory leaks in agent-written services",
+      "date": "2026-09-28",
+      "url": "https://factory.com/articles/memory-leak-testing-agent-generated-code",
+      "summary": "Memory leak testing runs the same workload in repeated batches and checks whether retained memory keeps growing after warm-up. Learn how to build the test, read heap snapshots, and give coding agents measurable acceptance criteria with Factory.",
+      "source": "Articles",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "How to test for SSRF in agent-written request code",
+      "date": "2026-09-28",
+      "url": "https://factory.com/articles/ssrf-testing-coding-agent-changes",
+      "summary": "SSRF testing checks that user-supplied URLs cannot reach internal or reserved addresses. Learn the redirect, DNS, and allowlist tests to run on agent-written request code, and how Factory security review flags SSRF risks in pull requests.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "What is the best harness for AI coding?",
+      "date": "2026-09-28",
+      "url": "https://factory.com/articles/terminal-bench-agent-comparison",
+      "summary": "Compare AI coding harnesses using task completion, model flexibility, verification, and cost, with dated Terminal-Bench results and Factory’s routing research.",
+      "source": "Articles",
+      "topics": [
+        "Agent",
+        "评测"
+      ]
+    },
+    {
+      "title": "Which AI coding agent is best for your team?",
+      "date": "2026-09-28",
+      "url": "https://factory.com/articles/best-coding-agent-for-your-team",
+      "summary": "Compare AI coding agents by completed work, workflow fit, model flexibility, and verification. Use dated benchmark evidence and current vendor documentation to define a fair trial.",
+      "source": "Articles",
+      "topics": [
+        "Agent",
+        "评测"
+      ]
+    },
+    {
+      "title": "Authorization tests for coding agent changes",
+      "date": "2026-09-27",
+      "url": "https://factory.com/articles/authorization-testing-coding-agent-changes",
+      "summary": "Authorization tests for coding agent changes require denied-path coverage, object-level cases, policy fixtures, and evidence at the enforcement point.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How to make queue consumers safe for duplicate delivery",
+      "date": "2026-09-27",
+      "url": "https://factory.com/articles/queue-consumer-safety-coding-agents",
+      "summary": "Queue consumer safety depends on idempotent side effects, a correct acknowledgment point, bounded retries, and dead-letter handling. Learn the failure-injection tests to require on agent-written consumers and how Factory Missions validate them.",
+      "source": "Articles",
+      "topics": [
+        "Agent",
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "How to test concurrent code for races and deadlocks",
+      "date": "2026-09-27",
+      "url": "https://factory.com/articles/concurrency-testing-coding-agent-changes",
+      "summary": "Concurrency testing combines race detectors, controlled execution orders, invariant checks, and stress runs. Learn how to scope a test around shared state, reproduce a race, and review agent-written concurrent code with Factory before merge.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How to test time zone and DST bugs in agent code",
+      "date": "2026-09-27",
+      "url": "https://factory.com/articles/time-zone-testing-agent-generated-code",
+      "summary": "Time zone testing should cover daylight saving transitions, ambiguous and missing local times, time zone database updates, and an injectable clock. Learn the test matrix to require on agent-written date code and how Factory runs it on each pull request.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How to test webhook signature verification in agent code",
+      "date": "2026-09-27",
+      "url": "https://factory.com/articles/webhook-verification-coding-agents",
+      "summary": "Webhook signature verification fails when code parses the body before checking the HMAC. Learn the raw-body, replay, and secret rotation tests to require on agent-written handlers, and how Factory security review checks them on every pull request.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How to keep Protobuf changes backward compatible",
+      "date": "2026-09-26",
+      "url": "https://factory.com/articles/protobuf-compatibility-coding-agents",
+      "summary": "Protobuf compatibility depends on field history, reserved numbers, generated clients, and mixed-version rollout. Learn which schema changes are safe, how to test old and new clients both ways, and how Factory review catches field reuse.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How to review database query plans in agent PRs",
+      "date": "2026-09-26",
+      "url": "https://factory.com/articles/database-query-plan-review-coding-agents",
+      "summary": "Database query plan review compares the old and new plan for the same query, parameters, and data shape before merge. Learn when to use EXPLAIN or EXPLAIN ANALYZE, how to spot estimate errors, and how Factory runs the comparison and reviews the diff.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How to test log redaction in agent-written code",
+      "date": "2026-09-26",
+      "url": "https://factory.com/articles/log-redaction-coding-agents",
+      "summary": "Log redaction keeps tokens and personal data out of logs, traces, and error reports. Learn how to inventory sinks, test the final emitted record with canary values, and use Factory security review to catch data exposure in agent-written pull requests.",
+      "source": "Articles",
+      "topics": [
+        "Agent",
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "How to validate Kubernetes manifests before rollout",
+      "date": "2026-09-26",
+      "url": "https://factory.com/articles/kubernetes-manifest-validation-coding-agents",
+      "summary": "Kubernetes manifest validation should render the final objects, run server-side dry run against a matching API server, check field ownership with server-side apply, and keep rollout with reviewers. A practical gate for coding agent changes on Factory.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Retry safety: idempotency, backoff, and agent code",
+      "date": "2026-09-26",
+      "url": "https://factory.com/articles/retry-safety-agent-generated-code",
+      "summary": "Retry safety means a retried call cannot duplicate side effects or multiply load. Review idempotency, retry ownership, backoff, and deadlines in agent code.",
+      "source": "Articles",
+      "topics": [
+        "Agent",
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Build provenance for coding agent artifacts",
+      "date": "2026-09-25",
+      "url": "https://factory.com/articles/build-provenance-coding-agent-artifacts",
+      "summary": "Build provenance links an artifact to its source, workflow, and inputs. Generate SLSA attestations in trusted CI and verify them before releasing agent-built code.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Code ownership for coding agent pull requests",
+      "date": "2026-09-25",
+      "url": "https://factory.com/articles/code-ownership-coding-agent-pull-requests",
+      "summary": "Code ownership routes coding agent pull requests to people who understand the affected systems. Keep ownership rules current, specific, and protected.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How to harden container images without breaking them",
+      "date": "2026-09-25",
+      "url": "https://factory.com/articles/container-image-hardening-coding-agents",
+      "summary": "Container image hardening works best one finding at a time. Learn how to scope an agent task from a scanner result, rebuild and scan the new digest, run the production entrypoint, and review the change with Factory Droid Exec and security review.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How to regenerate API clients without breaking callers",
+      "date": "2026-09-25",
+      "url": "https://factory.com/articles/api-client-generation-coding-agents",
+      "summary": "API client generation should start from a reviewed OpenAPI contract, use a pinned generator, prove the output is reproducible, and compile real consumers before release. Learn the workflow for agent-run regeneration with Factory Droid Exec and review.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Keeping test data private with coding agents",
+      "date": "2026-09-25",
+      "url": "https://factory.com/articles/test-data-privacy-coding-agents",
+      "summary": "Test data privacy for coding agents requires approved fixtures, restricted access, and checks that prevent sensitive records from entering prompts, logs, or commits.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "A software factory should learn from shipped work",
+      "date": "2026-09-24",
+      "url": "https://factory.com/articles/software-factory-feedback-loop",
+      "summary": "A software factory connects incoming signals to reviewed changes and production feedback. Explore Factory’s existing architecture, automations, and validation resources.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Accessibility testing with coding agents",
+      "date": "2026-09-24",
+      "url": "https://factory.com/articles/accessibility-testing-coding-agents",
+      "summary": "Accessibility testing with coding agents combines deterministic scans, keyboard flows, semantic inspection, and human review. Build useful evidence into every UI change.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Agent readiness can cut repeated token work",
+      "date": "2026-09-24",
+      "url": "https://factory.com/articles/agent-readiness-token-efficiency",
+      "summary": "Agent readiness exposes avoidable setup, search, and validation work. Connect repository improvements to token efficiency without inventing a savings benchmark.",
+      "source": "Articles",
+      "topics": [
+        "Agent",
+        "评测"
+      ]
+    },
+    {
+      "title": "Agent readiness: fix the repos slowing your rollout",
+      "date": "2026-09-24",
+      "url": "https://factory.com/articles/agent-readiness-rollout",
+      "summary": "Use agent readiness to find the repositories blocking an AI rollout, prioritize fixes, and measure progress with Factory’s reports and dashboard.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "AI agent controls for private development networks",
+      "date": "2026-09-24",
+      "url": "https://factory.com/articles/ai-agent-controls-private-networks",
+      "summary": "AI agent controls for private networks need enforceable permissions, sandboxing, managed model policy, and review gates. Build a testable policy for Droid.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Audit trails for coding agent changes",
+      "date": "2026-09-24",
+      "url": "https://factory.com/articles/coding-agent-audit-trails",
+      "summary": "A coding agent audit trail connects identity, intent, tool activity, validation, review, and deployment. Learn what evidence to retain without collecting unnecessary data.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Build a self-improving software workflow",
+      "date": "2026-09-24",
+      "url": "https://factory.com/articles/self-improving-software-workflow",
+      "summary": "Build a self-improving software workflow around one recurring failure. Use Factory automations, reviewable instructions, and QA evidence without granting automatic release authority.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Coding agent observability that reviewers can verify",
+      "date": "2026-09-24",
+      "url": "https://factory.com/articles/coding-agent-observability-changes",
+      "summary": "Coding agent observability work needs stable signal names, bounded cardinality, and behavioral evidence. Learn how to review instrumentation changes.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Coding agent productivity metrics that matter",
+      "date": "2026-09-24",
+      "url": "https://factory.com/articles/coding-agent-productivity-metrics",
+      "summary": "Coding agent productivity metrics should connect cost and usage to delivery, quality, and business priorities. Measure outcomes without rewarding code volume.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Coding agent task specifications that work",
+      "date": "2026-09-24",
+      "url": "https://factory.com/articles/coding-agent-task-specifications",
+      "summary": "A coding agent task specification needs a bounded outcome, repository context, acceptance criteria, and verification steps. Use this practical structure for delegated work.",
+      "source": "Articles",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Coding agents in monorepos, with clear boundaries",
+      "date": "2026-09-24",
+      "url": "https://factory.com/articles/coding-agents-in-monorepos",
+      "summary": "AI coding agents in monorepos need explicit package boundaries, local instructions, dependency graphs, and affected tests. Make large repositories easier to change safely.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Configuration drift repair with coding agents",
+      "date": "2026-09-24",
+      "url": "https://factory.com/articles/coding-agent-configuration-drift",
+      "summary": "Configuration drift repair with coding agents starts from approved baselines, separates evidence from fixes, and keeps changes reviewable.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Context compaction must preserve the next step",
+      "date": "2026-09-24",
+      "url": "https://factory.com/articles/coding-agent-context-compaction",
+      "summary": "Context compaction shrinks a long agent session so work can continue. See what it must keep, and what Factory's study of 36,611 session messages found.",
+      "source": "Articles",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Cross-repository coding agent coordination",
+      "date": "2026-09-24",
+      "url": "https://factory.com/articles/cross-repository-coding-agents",
+      "summary": "Cross-repository coding agents need explicit dependency order, isolated workspaces, compatible changes, and release evidence. Use this plan for coordinated updates.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Enterprise software modernization beyond the demo",
+      "date": "2026-09-24",
+      "url": "https://factory.com/articles/enterprise-software-modernization",
+      "summary": "Enterprise software modernization needs clear scope and reviewable evidence. Comarch’s published migrations show how Factory Missions fit that work.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "EU AI deployment beyond the regional endpoint",
+      "date": "2026-09-24",
+      "url": "https://factory.com/articles/eu-sovereign-ai-deployment",
+      "summary": "EU AI deployment requires separate decisions about session content, inference, identity, and control-plane ownership. Compare regional Factory hosting with Factory Private.",
+      "source": "Articles",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Evaluating self-improving software after release",
+      "date": "2026-09-24",
+      "url": "https://factory.com/articles/evaluating-self-improving-software",
+      "summary": "Evaluating self-improving software requires stable checks and comparable work. Connect workflow changes to accepted outcomes, human correction, cost, and later failures.",
+      "source": "Articles",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "Factory and Claude Code: compare completed work",
+      "date": "2026-09-24",
+      "url": "https://factory.com/articles/factory-claude-code-token-efficiency",
+      "summary": "Compare Factory and Claude Code token efficiency using accepted changes, billed usage, cache behavior, and reruns. Keep model and harness effects separate.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Factory Droid vs Cursor",
+      "date": "2026-09-24",
+      "url": "https://factory.com/articles/factory-vs-cursor",
+      "summary": "Factory vs Cursor after Cursor joined SpaceX. Compare Factory’s software engineering platform with Cursor’s editor and agents, from daily work to enterprise deployment.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Factory Managed vs Private: choosing the boundary",
+      "date": "2026-09-24",
+      "url": "https://factory.com/articles/factory-managed-vs-private",
+      "summary": "Compare Factory Managed vs Private across control-plane ownership, model access, telemetry, and operations. Choose a deployment around your actual requirements.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Factory Private architecture inside your boundary",
+      "date": "2026-09-24",
+      "url": "https://factory.com/articles/factory-private-architecture",
+      "summary": "Factory Private architecture puts the control plane in your infrastructure. Plan the model, network, telemetry, and operating boundaries before a pilot.",
+      "source": "Articles",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Factory vs Warp Factories: compare the delivery loop",
+      "date": "2026-09-24",
+      "url": "https://factory.com/articles/factory-vs-warp",
+      "summary": "Warp Factories and Factory both target cloud software factories. Compare Warp's Oz Platform and harness choice with Factory's Droids, context, and deployment.",
+      "source": "Articles",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Fast inference changes the coding-agent workflow",
+      "date": "2026-09-24",
+      "url": "https://factory.com/articles/fast-inference-coding-agents",
+      "summary": "Evaluate fast inference for coding agents across providers and gateways. Compare response latency, model compatibility, cost, and time to a validated result.",
+      "source": "Articles",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Finding the cause of flaky tests with coding agents",
+      "date": "2026-09-24",
+      "url": "https://factory.com/articles/flaky-test-triage-coding-agents",
+      "summary": "Flaky test triage needs repeatable evidence, controlled reruns, and a narrow fix. Learn how coding agents can investigate intermittent CI failures without hiding them.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How enterprise AI gets approved engineering context",
+      "date": "2026-09-24",
+      "url": "https://factory.com/articles/regulated-engineering-context",
+      "summary": "Enterprise AI coding agents need the ticket, design note, and conversation behind a change, under the same access rules as the code. Learn how to pilot approved context, what Nav reported, and how Factory connects sources and enforces controls.",
+      "source": "Articles",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "How to evaluate coding agents on your codebase",
+      "date": "2026-09-24",
+      "url": "https://factory.com/articles/evaluating-coding-agents-on-your-codebase",
+      "summary": "Evaluate coding agents with representative tasks, reproducible environments, independent acceptance checks, and a record of cost and human intervention.",
+      "source": "Articles",
+      "topics": [
+        "Agent",
+        "评测"
+      ]
+    },
+    {
+      "title": "How to run a runtime upgrade with coding agents",
+      "date": "2026-09-24",
+      "url": "https://factory.com/articles/coding-agent-runtime-upgrades",
+      "summary": "A runtime upgrade starts from a supported target and a passing baseline. Learn how to find every version selector, repair one compatibility class at a time, validate the deployed artifact, and use Factory to run the migration across repositories.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How to write an AGENTS.md file, with an example",
+      "date": "2026-09-24",
+      "url": "https://factory.com/articles/agents-md-guide",
+      "summary": "An AGENTS.md file tells coding agents how to work in your repository. Learn how to write one with verified commands, scope boundaries, and completion checks.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Keeping long-running coding agents on track",
+      "date": "2026-09-24",
+      "url": "https://factory.com/articles/long-running-coding-agent-control",
+      "summary": "Long-running coding agents need bounded milestones, externalized state, independent validation, and clear stop conditions. Use these controls for multi-day work.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Least-privilege access for coding agents",
+      "date": "2026-09-24",
+      "url": "https://factory.com/articles/least-privilege-coding-agents",
+      "summary": "Least-privilege access for coding agents limits files, commands, networks, and credentials to what each task needs. Use this review checklist before granting autonomy.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Legacy modernization with private AI agents",
+      "date": "2026-09-24",
+      "url": "https://factory.com/articles/legacy-modernization-private-ai",
+      "summary": "Plan legacy modernization with private AI around behavior preservation, internal dependencies, and reviewable milestones. Keep code and validation inside the approved boundary.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Localization testing with coding agents",
+      "date": "2026-09-24",
+      "url": "https://factory.com/articles/coding-agent-localization-testing",
+      "summary": "Localization testing with coding agents checks translated interfaces for layout, formatting, direction, missing messages, and functional regressions.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Model routing has to account for the warm cache",
+      "date": "2026-09-24",
+      "url": "https://factory.com/articles/cache-aware-model-routing",
+      "summary": "Model routing can lose its price advantage when a switch discards cached context. Factory’s research explains why task state belongs in the decision.",
+      "source": "Articles",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Private AI for model research and post-training",
+      "date": "2026-09-24",
+      "url": "https://factory.com/articles/private-ai-model-post-training",
+      "summary": "Private AI keeps model research close to protected code, weights, and evaluation data. NVIDIA’s published Factory deployment shows why task trajectories matter.",
+      "source": "Articles",
+      "topics": [
+        "后训练与 RL",
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Private AI package work needs durable context",
+      "date": "2026-09-24",
+      "url": "https://factory.com/articles/private-ai-package-maintenance",
+      "summary": "Package maintenance means patching CVEs, applying upstream changes, and remembering why past decisions were made. Learn how long-running agents keep that context and how to run this work privately.",
+      "source": "Articles",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Protecting API compatibility with coding agents",
+      "date": "2026-09-24",
+      "url": "https://factory.com/articles/api-compatibility-coding-agents",
+      "summary": "API compatibility checks help coding agents change services without surprising consumers. Compare contracts, trace callers, and validate old and new behavior.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Release note automation with coding agents",
+      "date": "2026-09-24",
+      "url": "https://factory.com/articles/release-note-automation-coding-agents",
+      "summary": "Release note automation needs verified scope, audience-aware language, and links to evidence. Learn how coding agents can draft notes without inventing impact.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Removing stale feature flags with coding agents",
+      "date": "2026-09-24",
+      "url": "https://factory.com/articles/coding-agent-feature-flag-cleanup",
+      "summary": "Feature flag cleanup requires proof that a flag is stale. Coding agents can remove the obsolete branch and evaluation call while testing the permanent behavior.",
+      "source": "Articles",
+      "topics": [
+        "Agent",
+        "评测"
+      ]
+    },
+    {
+      "title": "Reproducible environments for coding agents",
+      "date": "2026-09-24",
+      "url": "https://factory.com/articles/reproducible-coding-agent-environments",
+      "summary": "Reproducible environments for coding agents make failures diagnosable and results comparable. Pin tools, preserve commands, isolate changes, and capture evidence.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Reviewing agent-generated pull requests at scale",
+      "date": "2026-09-24",
+      "url": "https://factory.com/articles/reviewing-agent-generated-pull-requests",
+      "summary": "Review agent-generated pull requests with bounded diffs, automated checks, ownership rules, and evidence that lets human reviewers focus on consequential decisions.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Safer database migrations with coding agents",
+      "date": "2026-09-24",
+      "url": "https://factory.com/articles/coding-agent-database-migrations",
+      "summary": "Database migrations with coding agents need staged schema changes, compatibility tests, rollback evidence, and human approval without hiding operational risk.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Safer dependency updates with coding agents",
+      "date": "2026-09-24",
+      "url": "https://factory.com/articles/coding-agent-dependency-updates",
+      "summary": "AI dependency updates need more than a version bump. Scope compatibility work, inspect transitive changes, run focused tests, and keep every update reviewable.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Safer infrastructure as code changes with agents",
+      "date": "2026-09-24",
+      "url": "https://factory.com/articles/infrastructure-as-code-agent-review",
+      "summary": "Infrastructure as code changes need plan evidence, policy checks, and controlled application. Learn how coding agents can prepare reviewable cloud changes.",
+      "source": "Articles",
+      "topics": [
+        "Agent",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "SBOM automation: generate an SBOM for every release",
+      "date": "2026-09-24",
+      "url": "https://factory.com/articles/sbom-automation-coding-agents",
+      "summary": "SBOM automation in CI. Generate the SBOM from resolved components, validate it against SPDX or CycloneDX, and diff it against the last release.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Self-improving software architecture in practice",
+      "date": "2026-09-24",
+      "url": "https://factory.com/articles/self-improving-software-architecture",
+      "summary": "Self-improving software architecture connects operational evidence to reviewed changes. Define what can change, where learning persists, and who controls the next release.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Self-improving software needs a failure record",
+      "date": "2026-09-24",
+      "url": "https://factory.com/articles/self-improving-software-feedback",
+      "summary": "Self-improving software needs evidence that a change removed a recurring failure. Factory’s published Signals research shows that loop with human approval before merge.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Test fixture maintenance with coding agents",
+      "date": "2026-09-24",
+      "url": "https://factory.com/articles/coding-agent-test-fixture-maintenance",
+      "summary": "Test fixture maintenance with coding agents can remove hidden dependencies, reduce setup cost, and preserve the behavior each test proves.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Test impact analysis for coding agent changes",
+      "date": "2026-09-24",
+      "url": "https://factory.com/articles/test-impact-analysis-coding-agents",
+      "summary": "Test impact analysis helps coding agents select fast checks without missing affected behavior. Learn how to combine dependency data with risk-based validation.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Token efficiency starts with smaller tool results",
+      "date": "2026-09-24",
+      "url": "https://factory.com/articles/token-efficiency-tool-results",
+      "summary": "Improve token efficiency by controlling tool output, search scope, and repeated context. Use Factory’s existing measurement and harness resources to test the result.",
+      "source": "Articles",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Visual regression testing with coding agents",
+      "date": "2026-09-24",
+      "url": "https://factory.com/articles/coding-agent-visual-regression-testing",
+      "summary": "Visual regression testing with coding agents combines stable screenshots, targeted interaction, and human review of intentional UI changes.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "What enterprise software teams build with Factory",
+      "date": "2026-09-24",
+      "url": "https://factory.com/articles/enterprise-software-customer-projects",
+      "summary": "Published Factory case studies show enterprise software work across modernization, secure packages, financial products, search infrastructure, and day-0 launches.",
+      "source": "Articles",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Which model is best for legacy code?",
+      "date": "2026-09-24",
+      "url": "https://factory.com/news/legacy-bench-specialized-intelligence-index",
+      "summary": "Factory Team | September 24, 2026 Today, Factory’s Legacy-Bench joins Fireworks’ Specialized Intelligence Index (SII), ...",
+      "source": "News",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Factory Router cuts inference costs by 63%",
+      "date": "2026-09-23",
+      "url": "https://factory.com/news/factory-router-inference-savings",
+      "summary": "When we introduced Factory Router in June, benchmarks showed 20–25% lower inference costs while maintaining near-frontie...",
+      "source": "News",
+      "topics": [
+        "推理工程",
+        "评测",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Backporting production fixes with coding agents",
+      "date": "2026-09-22",
+      "url": "https://factory.com/articles/coding-agent-production-backports",
+      "summary": "Coding agent backports need explicit release branches, preserved intent, and version-specific tests. Learn how to prepare reviewable fixes without widening scope.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Dead code removal with coding agents",
+      "date": "2026-09-22",
+      "url": "https://factory.com/articles/dead-code-removal-coding-agents",
+      "summary": "Dead code removal with coding agents needs reachability evidence, small patches, and behavior-focused tests. Learn how to delete unused code without hidden breakage.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How to catch performance regressions before merge",
+      "date": "2026-09-22",
+      "url": "https://factory.com/articles/coding-agent-performance-regression-review",
+      "summary": "Performance regression review compares a branch with its merge base under the same workload, budget, and environment. Learn how to set baselines, measure variance, and use Factory code review and Droid Exec to make findings reproducible.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How to keep secrets out of AI agent commits",
+      "date": "2026-09-22",
+      "url": "https://factory.com/articles/agent-generated-commit-secret-scanning",
+      "summary": "Secret scanning for AI agent commits works in layers. Limit what the agent can read, block secrets at commit time with Droid Shield, scan again in CI, and rotate any credential that reached a remote. A practical setup for teams using coding agents.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Merge conflict resolution with coding agents",
+      "date": "2026-09-22",
+      "url": "https://factory.com/articles/coding-agent-merge-conflict-resolution",
+      "summary": "Coding agent merge conflict resolution needs a known base, semantic checks, and focused validation. Learn how to turn a conflicted branch into a reviewable change.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "AI agent telemetry inside private networks",
+      "date": "2026-09-18",
+      "url": "https://factory.com/articles/ai-agent-telemetry-privacy",
+      "summary": "AI agent telemetry should answer an operational question without collecting unnecessary code. Choose metrics, identity detail, and content export deliberately.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "AI code data residency: where your code really goes",
+      "date": "2026-09-18",
+      "url": "https://factory.com/articles/ai-code-data-residency",
+      "summary": "AI code data residency covers more than the Git server. Trace where model context, session records, integrations, and telemetry go before approving an agent.",
+      "source": "Articles",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Air-gapped AI development: run coding agents offline",
+      "date": "2026-09-18",
+      "url": "https://factory.com/articles/air-gapped-ai-development",
+      "summary": "Air-gapped AI development needs an internal model, offline artifacts, and enforced network isolation. See what the Factory airgap build skips and how to test it.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Introducing Flexible Deployment Options at Factory",
+      "date": "2026-09-18",
+      "url": "https://factory.com/news/factory-private",
+      "summary": "{/* cspell:ignore Jian Zhang */} Today, we’re introducing Factory Private, a new deployment option that lets organizati...",
+      "source": "News",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "On-prem AI development inside your security boundary",
+      "date": "2026-09-18",
+      "url": "https://factory.com/articles/on-prem-ai-development",
+      "summary": "On-prem AI development needs more than a local agent. Place the control plane, model endpoint, build tools, and telemetry inside the approved boundary.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Private AI security remediation with review gates",
+      "date": "2026-09-18",
+      "url": "https://factory.com/articles/private-ai-security-remediation",
+      "summary": "Private AI security remediation, CVEs included, ties a validated finding to a bounded fix, regression tests, and approval, with evidence inside the boundary.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Self-hosted AI agents: who runs the control plane",
+      "date": "2026-09-18",
+      "url": "https://factory.com/articles/self-hosted-ai-agents",
+      "summary": "Self-hosted AI agents put the control plane, session data, models, and updates under your team. Compare those responsibilities with a managed deployment first.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Self-hosted models for confidential source code",
+      "date": "2026-09-18",
+      "url": "https://factory.com/articles/private-ai-model-gateways",
+      "summary": "Self-hosted models give enterprises an inference placement choice. Verify gateway routes, credentials, model policy, and task compatibility before using confidential code.",
+      "source": "Articles",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "SOC 2 for AI coding tools: evidence to request",
+      "date": "2026-09-18",
+      "url": "https://factory.com/articles/soc-2-ai-coding-tools",
+      "summary": "SOC 2 for AI coding tools requires a review of report scope, operating period, data flows, and customer controls. Evaluate evidence instead of relying on a badge.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Factory now available on Claude Marketplace, bringing autonomous software development to the enterprise",
+      "date": "2026-09-09",
+      "url": "https://factory.com/news/claude-marketplace",
+      "summary": "Enterprise customers can apply Anthropic spend commitments toward Factory, giving engineering teams more ways to build...",
+      "source": "News",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "What it Takes for Coding Agents to Complete Large Software Tasks",
+      "date": "2026-08-27",
+      "url": "https://factory.com/news/what-it-takes-for-coding-agents-to-complete-large-software-tasks",
+      "summary": "Models have become very good at problems with compact, stable criteria for success. Much of the past year's progress in...",
+      "source": "News",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Connect Droid to the tools that run your company",
+      "date": "2026-08-25",
+      "url": "https://factory.com/news/personas-and-connectors",
+      "summary": "Connect the apps your team already uses so Droid can take on work across them. Most of the context Droid needs doesn’t s...",
+      "source": "News",
+      "topics": [
+        "Agent",
+        "对齐与安全",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Why model routing must be in the harness",
+      "date": "2026-08-24",
+      "url": "https://factory.com/news/model-routing-belongs-in-the-harness",
+      "summary": "Inference spend is rising as agents are deployed more widely, take on more complex tasks, and run longer autonomously. E...",
+      "source": "News",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Launching the Factory Guild",
+      "date": "2026-08-14",
+      "url": "https://factory.com/news/factory-guild",
+      "summary": "Build with Droids. Get rewarded. Ascend through the ranks. Today, we are opening the Factory Guild for applications. The...",
+      "source": "News",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Introducing Agent Effectiveness",
+      "date": "2026-08-13",
+      "url": "https://factory.com/news/agent-effectiveness",
+      "summary": "Agent Effectiveness is now generally available in Factory Analytics for Enterprise organizations. It connects Factory se...",
+      "source": "News",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Factory Enables Autonomous Software Engineering for High-Security Environments with NVIDIA Nemotron",
+      "date": "2026-08-11",
+      "url": "https://factory.com/news/nvidia-dgx-spark",
+      "summary": "Factory is bringing the autonomous software factory to DGX Spark, built with NVIDIA Nemotron 3.5 Lightning. For securit...",
+      "source": "News",
+      "topics": [
+        "Agent",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Factory Joins Open Weights and American AI Leadership",
+      "date": "2026-08-04",
+      "url": "https://factory.com/news/open-weights-american-ai-leadership",
+      "summary": "Factory has signed the Open Weights and American AI Leadership letter, alongside Microsoft, NVIDIA, and 230 other organ...",
+      "source": "News",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Designing an AI-Native Enterprise Organizational Model",
+      "date": "2026-08-03",
+      "url": "https://factory.com/news/enterprise-organization-model",
+      "summary": "A large engineering organization is a complex orchestration. Dozens of departments, subsidiaries, and regulated groups o...",
+      "source": "News",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Inside the software factory, from task to review",
+      "date": "2026-07-18",
+      "url": "https://factory.com/articles/what-is-a-software-factory",
+      "summary": "A software factory makes software delivery repeatable and measurable. Understand its history, the agent-native feedback loop, and the engineering work needed to operate one.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How to use GLM-5.2 in Factory",
+      "date": "2026-07-15",
+      "url": "https://factory.com/articles/glm-on-factory",
+      "summary": "GLM-5.2 is an open-weight model family available natively in Factory. This guide covers what GLM is, how to select it in the Droid CLI and app, its reasoning levels and credit multiplier, and when to reach for it on coding work.",
+      "source": "Articles",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Incident Response",
+      "date": "2026-07-10",
+      "url": "https://factory.com/news/incident-response",
+      "summary": "On-call alerts have always been stomach-dropping moments. Someone's dinner, weekend, or launch review gets hijacked for ...",
+      "source": "News",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Software factory architecture and pattern, stage by stage",
+      "date": "2026-07-08",
+      "url": "https://factory.com/articles/what-is-a-software-factory-architecture",
+      "summary": "Software factory architecture traced through one bug report, with the pattern and the stages a software factory diagram should show, from intake to feedback.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Working with Droid in the Desktop App",
+      "date": "2026-07-07",
+      "url": "https://factory.com/news/working-with-droid-in-the-desktop-app",
+      "summary": "The Factory Desktop App now makes working with Droid feel less like delegating and more like building together. Across a...",
+      "source": "News",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Droid Shield 2.0: learned secret detection",
+      "date": "2026-07-01",
+      "url": "https://factory.com/news/droid-shield-2-0",
+      "summary": "Droid Shield 2.0: learned secret detection Factory's Droids write, refactor, and commit code autonomously at a volume th...",
+      "source": "News",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How to use Kimi K3 in Factory",
+      "date": "2026-07-01",
+      "url": "https://factory.com/articles/kimi-k2-on-factory",
+      "summary": "Move a workflow from retired Kimi K2.5 to Kimi K3 in Factory. Select the model, set reasoning effort, and check its credit multiplier before running a coding task.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How enterprises automate software development privately",
+      "date": "2026-06-24",
+      "url": "https://factory.com/articles/how-enterprises-automate-software-development",
+      "summary": "How enterprises automate software development when source code cannot leave their control: private deployment, data residency, air-gapped operation, model control, and telemetry privacy, with recent AI tooling incidents and customer examples.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "AutoWiki",
+      "date": "2026-06-17",
+      "url": "https://factory.com/news/wiki",
+      "summary": "AutoWiki generates a living wiki for each repository in your organization, automating the documentation process from you...",
+      "source": "News",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How to use MiniMax in Factory",
+      "date": "2026-06-17",
+      "url": "https://factory.com/articles/minimax-on-factory",
+      "summary": "MiniMax is an open-weight model family available natively in Factory. This guide covers what MiniMax is, how to select it in the Droid CLI and app, its reasoning levels and credit multiplier, and when to use it for coding work.",
+      "source": "Articles",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Factory 2.0: From coding agents to software factories",
+      "date": "2026-06-15",
+      "url": "https://factory.com/news/software-factory",
+      "summary": "In 2023, we launched Factory with the mission to bring autonomy to software engineering. While others were using models...",
+      "source": "News",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Introducing Automated Security Review",
+      "date": "2026-06-11",
+      "url": "https://factory.com/news/automated-security-review",
+      "summary": "The most dangerous security bugs often look like ordinary code review details: a missing authorization check, a user-con...",
+      "source": "News",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Best software factory tools in 2027, compared by workflow",
+      "date": "2026-06-10",
+      "url": "https://factory.com/articles/best-software-factory-platforms-2027",
+      "summary": "Compare the best software factory tools, from GitHub Copilot and Cursor to Claude Code, Aider, Continue, and Factory, by where work runs and how changes ship.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How to use DeepSeek V4 in Factory",
+      "date": "2026-06-03",
+      "url": "https://factory.com/articles/deepseek-on-factory",
+      "summary": "DeepSeek V4 is an open-weight model available natively in Factory. This guide covers what DeepSeek is, how to select DeepSeek V4 Pro in the Droid CLI and app, its reasoning levels and credit multiplier, and when to use it.",
+      "source": "Articles",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Factory Router",
+      "date": "2026-06-01",
+      "url": "https://factory.com/news/factory-router",
+      "summary": "Engineers track leaderboards and spend critical hours evaluating incremental performance gains between models. The most ...",
+      "source": "News",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "How to measure agent readiness",
+      "date": "2026-05-27",
+      "url": "https://factory.com/articles/measuring-agent-readiness",
+      "summary": "Agent readiness measures how well a codebase supports autonomous coding agents. This guide covers how to measure it with Factory, using the readiness report in the Droid CLI, the readiness dashboard, and the readiness reports API.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Deferred Context Engine",
+      "date": "2026-05-20",
+      "url": "https://factory.com/news/deferred-context-engine",
+      "summary": "Droid's context engine now loads internal tool schemas, MCP tool schemas, skills, and plugin instructions only when a ta...",
+      "source": "News",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Which Model Reviews Code Best?",
+      "date": "2026-04-29",
+      "url": "https://factory.com/news/code-review-benchmark",
+      "summary": "Every code review Droid produces is backed by a model. But which model gives the best results for the cost? The answer m...",
+      "source": "News",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "Automated QA: Testing Your App the Way a Real User Would",
+      "date": "2026-04-23",
+      "url": "https://factory.com/news/automated-qa",
+      "summary": "The tests passed and the linters were green, yet the login form still broke in production because nobody actually clicke...",
+      "source": "News",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Droid Computers",
+      "date": "2026-04-22",
+      "url": "https://factory.com/news/droid-computers",
+      "summary": "Today, we're opening up access to Droid Computers: persistent machines for remotely orchestrating Droids. Spin one up i...",
+      "source": "News",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How Missions Work",
+      "date": "2026-04-10",
+      "url": "https://factory.com/news/missions-architecture",
+      "summary": "Agent sessions work well for focused tasks, but most real projects are too broad and complex for a single context windo...",
+      "source": "News",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "The Factory Desktop App",
+      "date": "2026-04-08",
+      "url": "https://factory.com/news/factory-desktop",
+      "summary": "Today we're releasing the Factory desktop app. A native interface for Droids that work across every part of your softwar...",
+      "source": "News",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Legacy-Bench: Can AI Agents Maintain the World's Most Critical Software?",
+      "date": "2026-04-01",
+      "url": "https://factory.com/news/legacy-bench",
+      "summary": "The software that processes trillions in daily financial settlements, routes telephone calls across continents, and adju...",
+      "source": "News",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Factory Analytics",
+      "date": "2026-03-11",
+      "url": "https://factory.com/news/factory-analytics",
+      "summary": "\"How has AI actually accelerated my organization?\" It's the question behind every enterprise AI investment review. Toke...",
+      "source": "News",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "The best AI coding agents for enterprise teams in 2027",
+      "date": "2026-03-04",
+      "url": "https://factory.com/articles/best-ai-coding-agents-for-enterprise-2027",
+      "summary": "A reference comparison of AI coding agents suitable for enterprise software development in 2027, with an emphasis on the requirements that distinguish enterprise-grade platforms from individual-developer tools.",
+      "source": "Articles",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Introducing Missions",
+      "date": "2026-02-26",
+      "url": "https://factory.com/news/missions",
+      "summary": "Factory can now see projects through to completion, whether they take six hours or six days. You describe what you want ...",
+      "source": "News",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Wipro and Factory Partner to Accelerate Agent-Native Software Development For Enterprises Globally",
+      "date": "2026-01-28",
+      "url": "https://factory.com/news/wipro",
+      "summary": "Wipro Limited, (NYSE: WIT, BSE: 507685, NSE: WIPRO), a leading AI-powered technology services and consulting company, a...",
+      "source": "News",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Signals: Toward a Self-Improving Agent",
+      "date": "2026-01-23",
+      "url": "https://factory.com/news/factory-signals",
+      "summary": "Traditional product analytics tell you what happened. Session duration, tool calls executed, completion rates. But they...",
+      "source": "News",
+      "topics": [
+        "Agent",
+        "RSI 与自改进"
+      ]
+    },
+    {
+      "title": "Introducing Agent Readiness",
+      "date": "2026-01-20",
+      "url": "https://factory.com/news/agent-readiness",
+      "summary": "Introducing Agent Readiness Factory can now evaluate how well your codebase supports autonomous development. Run /readin...",
+      "source": "News",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Let Me Droid That For You: What 780K Agent Searches Reveal",
+      "date": "2026-01-07",
+      "url": "https://factory.com/news/what-droid-searches",
+      "summary": "When developers work with AI coding agents, they inevitably need information that exists outside the codebase. API docu...",
+      "source": "News",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Evaluating Context Compression for AI Agents",
+      "date": "2025-12-16",
+      "url": "https://factory.com/news/evaluating-compression",
+      "summary": "When an AI agent helps you work through a complex task across hundreds of messages, what happens when it runs out of me...",
+      "source": "News",
+      "topics": [
+        "Agent",
+        "评测",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "The Droid Wars: Breaking up an AI‑orchestrated cyber fraud campaign",
+      "date": "2025-11-20",
+      "url": "https://factory.com/news/droid-neutralizing-fraud",
+      "summary": "Over the course of several days in October we detected and disrupted a highly automated cyber operation that had attemp...",
+      "source": "News",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Palo Alto Networks and Factory: Secure AI-Powered Development at Scale",
+      "date": "2025-11-18",
+      "url": "https://factory.com/news/palo-alto-networks-partnership",
+      "summary": "Controlling prompt injection risk We're excited to share that Factory is now natively integrated with Palo Alto Network...",
+      "source": "News",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Snyk and Factory: Embedding Security into Agent-Native Development",
+      "date": "2025-11-05",
+      "url": "https://factory.com/news/snyk-partnership",
+      "summary": "Securing Code at the Speed of Development We're excited to announce our partnership with Snyk, the AI security company,...",
+      "source": "News",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Droid: The #1 Software Development Agent on Terminal-Bench",
+      "date": "2025-09-25",
+      "url": "https://factory.com/news/terminal-bench",
+      "summary": "Droid: The #1 Software Development Agent on Terminal-Bench With a score of 58.75%, Droid sets the new state-of-the-art o...",
+      "source": "News",
+      "topics": [
+        "Agent",
+        "评测"
+      ]
+    },
+    {
+      "title": "Using Linters to Direct Agents",
+      "date": "2025-09-05",
+      "url": "https://factory.com/news/using-linters-to-direct-agents",
+      "summary": "Linters can encode your architecture, boundaries, and ergonomics directly into the code generation loop, exactly where L...",
+      "source": "News",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "The Context Window Problem: Scaling Agents Beyond Token Limits",
+      "date": "2025-08-25",
+      "url": "https://factory.com/news/context-window-problem",
+      "summary": "Large language models have limited context windows - approximately 1 million tokens. In contrast, a typical enterprise m...",
+      "source": "News",
+      "topics": [
+        "Agent",
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Factory joins AGENTS.md collaboration with OpenAI",
+      "date": "2025-08-19",
+      "url": "https://factory.com/news/agents-md",
+      "summary": "Factory has joined the industry working group convened by OpenAI to define AGENTS.md, a simple, open standard that gives...",
+      "source": "News",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "GPT-5 is Available in Factory",
+      "date": "2025-08-05",
+      "url": "https://factory.com/news/gpt5",
+      "summary": "Delegate with Confidence Through our evaluations, we have found that GPT-5 is highly agentic, thorough, and brings excep...",
+      "source": "News",
+      "topics": [
+        "Agent",
+        "模型发布",
+        "评测"
+      ]
+    },
+    {
+      "title": "Microsoft Azure Marketplace now features Factory",
+      "date": "2025-07-24",
+      "url": "https://factory.com/news/microsoft-azure-marketplace",
+      "summary": "We are pleased to announce our partnership with Microsoft and the availability of Factory on the Azure Marketplace. Ent...",
+      "source": "News",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Compressing Context",
+      "date": "2025-07-21",
+      "url": "https://factory.com/news/compressing-context",
+      "summary": "Compressing Context LLMs attend only to the tokens in their current prompt. Because every model enforces a finite contex...",
+      "source": "News",
+      "topics": [
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Agent Native Development",
+      "date": "2025-07-01",
+      "url": "https://factory.com/news/build-with-agents",
+      "summary": "When used correctly, AI agents provide massive leverage for software development. Many developers acknowledge this reali...",
+      "source": "News",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Factory is GA: Droids for the Entire SDLC",
+      "date": "2025-05-28",
+      "url": "https://factory.com/news/factory-is-ga",
+      "summary": "Software development is more than just coding. Introducing Droids -- the world's first software development agents. Star...",
+      "source": "News",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Factory: The Command Center for Software Development",
+      "date": "2025-02-25",
+      "url": "https://factory.com/news/factory-the-command-center-for-software-development",
+      "summary": "The Hard Part of Coding isn’t the Code The hard part of coding isn’t the code, it’s everything else. The hard part is sp...",
+      "source": "News",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Code Droid: A Technical Report",
+      "date": "2024-06-18",
+      "url": "https://factory.com/news/code-droid-technical-report",
+      "summary": "Introduction At Factory, our technical vision is driven by our mission to bring autonomy to software engineering. We are...",
+      "source": "News",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Factory Achieves SOC 2 Certification",
+      "date": "2024-04-08",
+      "url": "https://factory.com/news/soc-ii-certification",
+      "summary": "We are thrilled to announce that Factory has achieved the SOC 2 Type I certification, reinforcing our commitment to the ...",
+      "source": "News",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Announcing our $5M fundraise from Sequoia and Lux to Bring Autonomy to Software Engineering",
+      "date": "2023-11-02",
+      "url": "https://factory.com/news/announcing-our-5m-fundraise",
+      "summary": "Software is the foundation of modern society. But creating it remains a bespoke, confusing, and largely unmanageable pro...",
+      "source": "News",
+      "topics": [
+        "Agent"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,902 @@
+{
+  "id": "cmuml",
+  "fetchedAt": "2026-12-10",
+  "posts": [
+    {
+      "title": "Safety Nudges: Supporting User Judgment in the Age of AI Chatbots",
+      "date": "2026-12-09",
+      "url": "https://blog.ml.cmu.edu/2026/12/09/safety-nudges-supporting-user-judgment-in-the-age-of-ai-chatbots/",
+      "summary": "Figure 1: Safety Nudges user interface. Image 1 shows an example conversation with a nudge, highlighting an inline “evidence span” that grounds the identified issue (A); the Issues detected chip appended to the most recent assistant message (B); and the nudge panel that opens when the chip is clicked, containing a…",
+      "source": "ML Blog",
+      "topics": [
+        "对齐与安全",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Carnegie Mellon at NeurIPS 2026",
+      "date": "2026-12-06",
+      "url": "https://blog.ml.cmu.edu/2026/12/06/carnegie-mellon-at-neurips-2026/",
+      "summary": "CMU researchers are presenting 246 papers at the Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS 2026), held from December 6-12 at the International Convention Centre in Sydney, Australia. Here is a quick overview of the areas our researchers are working on: Here are our most frequent…",
+      "source": "ML Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Predicting Alignment Generalization with Value Representations",
+      "date": "2026-11-30",
+      "url": "https://blog.ml.cmu.edu/2026/11/30/predicting-alignment-generalization-with-value-representations/",
+      "summary": "We generally want our AI assistants to be helpful, honest, and harmless – but when we train models in this way, what kinds of unexpected side effects might emerge, and what could go wrong? With LLM usage becoming increasingly ubiquitous in our daily lives, LLM alignment is more important than ever. Developers usually…",
+      "source": "ML Blog",
+      "topics": [
+        "对齐与安全",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Towards a Science of Capable Autonomous Agents & Provable Safety — Part I",
+      "date": "2026-11-19",
+      "url": "https://blog.ml.cmu.edu/2026/11/19/towards-a-science-of-capable-autonomous-agents-provable-safety/",
+      "summary": "Part I: Capable Agents As AI agents swiftly become increasingly capable and ubiquitous throughout society, it becomes a more pressing matter to understand (1) what we might expect to emerge inside of them, and (2) what, if any, guarantees we may have in controlling them. My long-term research vision is to build a…",
+      "source": "ML Blog",
+      "topics": [
+        "Agent",
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Towards a Science of Capable Autonomous Agents & Provable Safety — Part II",
+      "date": "2026-11-19",
+      "url": "https://blog.ml.cmu.edu/2026/11/19/towards-a-science-of-capable-autonomous-agents-provable-safety-part-ii/",
+      "summary": "Part II: Provable Safety In Part I, I talked about what agents must contain as they become increasingly capable. Here, I talk about having provable guarantees on their safety, in spite of these capabilities. This is in large part a contrast from what AI safety used to be like, where more capability ensured more safety:…",
+      "source": "ML Blog",
+      "topics": [
+        "Agent",
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Forking-Sequences — Part I: Statistically and Computationally Efficient Multi-Horizon Forecasting",
+      "date": "2026-08-10",
+      "url": "https://blog.ml.cmu.edu/2026/08/10/forking-sequences-part-i-statistically-and-computationally-efficient-multi-horizon-forecasting/",
+      "summary": "Based on: Potosnak, W., Wolff, M., Cao, M., Ma, R., Konstantinova, T., Efimov, D., Mahoney, M.W., Oreshkin, B., & Olivares, K.G. “Forking-Sequences: Statistically and Computationally Efficient Multi-Horizon Forecasting with Reduced Volatility.” Transactions on Machine Learning Research, 2026. (Disclaimer: Code…",
+      "source": "ML Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Forking-Sequences — Part II: Multi-Horizon Forecast Ensembling with Reduced Volatility",
+      "date": "2026-08-10",
+      "url": "https://blog.ml.cmu.edu/2026/08/10/forking-sequences-part-ii-multi-horizon-forecast-ensembling-with-reduced-volatility/",
+      "summary": "Based on: Potosnak, W., Wolff, M., Cao, M., Ma, R., Konstantinova, T., Efimov, D., Mahoney, M.W., Oreshkin, B., & Olivares, K.G. “Forking-Sequences: Statistically and Computationally Efficient Multi-Horizon Forecasting with Reduced Volatility.” Transactions on Machine Learning Research, 2026. (Disclaimer: Code…",
+      "source": "ML Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Healthcare Benchmarks Are Only as Good as Their Assumptions",
+      "date": "2026-06-19",
+      "url": "https://blog.ml.cmu.edu/2026/06/19/healthcare-benchmarks-are-only-as-good-as-their-assumptions/",
+      "summary": "In healthcare settings where patients use LLMs as a medical assistant, LLM performance differs between evaluation and deployment. (a) Bean et al. (2025) find a 61 percentage point difference between evaluation and deployment. (b) We argue this gap arises not from poorly designed benchmarks, but from implicit…",
+      "source": "ML Blog",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Pre-Training Isn’t Bitter Enough",
+      "date": "2026-06-17",
+      "url": "https://blog.ml.cmu.edu/2026/06/17/pre-training-isnt-bitter-enough/",
+      "summary": "Richard Sutton’s “Bitter Lesson” is usually read as a warning against building too much human knowledge into AI systems. Over the long run, the methods that win are not the ones that encode our clever intuition most directly, but the ones that scale: search, learning, and other general methods that can absorb more…",
+      "source": "ML Blog",
+      "topics": [
+        "预训练与数据"
+      ]
+    },
+    {
+      "title": "Teaching Vision-Language Models to Speak Cinema",
+      "date": "2026-05-13",
+      "url": "https://blog.ml.cmu.edu/2026/05/13/teaching-vision-language-models-to-speak-cinema/",
+      "summary": "A year of building a video caption pipeline with 100+ professional creators, and what it taught us about scaling supervision instead of models. By Zhiqiu Lin and Chancharik Mitra. Based on our CVPR 2026 work, Building a Precise Video Language with Human-AI Oversight (Highlight, Top 3%). How close is today’s video…",
+      "source": "ML Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "When Should AI Step Aside?: Teaching Agents When Humans Want to Intervene",
+      "date": "2026-04-13",
+      "url": "https://blog.ml.cmu.edu/2026/04/13/when-should-ai-step-aside-teaching-agents-when-humans-want-to-intervene/",
+      "summary": "Recent advances in large language models (LLMs) have enabled AI agents to perform increasingly complex tasks in web navigation. Despite this progress, effective use of such agents continues to rely on human involvement to correct misinterpretations or adjust outputs that diverge from their preferences. However, current…",
+      "source": "ML Blog",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "LumberChunker: Long-Form Narrative Document Segmentation",
+      "date": "2026-03-17",
+      "url": "https://blog.ml.cmu.edu/2026/03/17/lumberchunker-long-form-narrative-document-segmentation/",
+      "summary": "Links:Paper | Code | Data LumberChunker lets an LLM decide where a long story should be split, creating more natural chunks that help Retrieval Augmented Generation (RAG) systems retrieve the right information. Introduction Long-form narrative documents usually have an explicit structure, such as chapters or sections,…",
+      "source": "ML Blog",
+      "topics": [
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Carnegie Mellon at NeurIPS 2025",
+      "date": "2026-02-11",
+      "url": "https://blog.ml.cmu.edu/2026/02/11/carnegie-mellon-at-neurips-2025/",
+      "summary": "CMU researchers are presenting 156 papers at the Thirty-Ninth Annual Conference on Neural Information Processing Systems (NeurIPS 2025), held from December 2nd-December 7th at the San Diego Convention. Here is a quick overview of the areas our researchers are working on: Here are our most frequent collaborator…",
+      "source": "ML Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Yes, AI, There is a Santa Claus",
+      "date": "2025-12-23",
+      "url": "https://blog.ml.cmu.edu/2025/12/23/is-santa-real/",
+      "summary": "People use LLMs to ask for insight on a variety of important questions: future planning, emotional problems, scientific research. But in late December, one can expect some LLM users to be asking another, perhaps more pressing question: Is Santa Claus real? Indeed, children have been consulting external sources for this…",
+      "source": "ML Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Validating LLM-as-a-Judge Systems under Rating Indeterminacy",
+      "date": "2025-12-09",
+      "url": "https://blog.ml.cmu.edu/2025/12/09/validating-llm-as-a-judge-systems-under-rating-indeterminacy/",
+      "summary": "Figure 1: Our framework for validating LLM-as-a-judge systems under rating indeterminacy, where items in a subjective rating task can have multiple “correct” ratings. Our framework provides guidance on (i) how to structure rating tasks to capture rater disagreement, (ii) how to aggregate disagreement into labels, and…",
+      "source": "ML Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How to Explore to Scale RL Training of LLMs on Hard Problems?",
+      "date": "2025-11-26",
+      "url": "https://blog.ml.cmu.edu/2025/11/26/how-to-explore-to-scale-rl-training-of-llms-on-hard-problems/",
+      "summary": "LLM RL typically operates in one of three exploration regimes: sharpening, chaining, or guided exploration; standard RL stays in the first two and plateaus on hard problems, even those in the training set. Mixing easy and hard data triggers interference, causing reward-rich tasks to drown out hard ones and stall…",
+      "source": "ML Blog",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Learning from Failure to Tackle Extremely Hard Problems",
+      "date": "2025-10-27",
+      "url": "https://blog.ml.cmu.edu/2025/10/27/learning-from-failure-to-tackle-extremely-hard-problems/",
+      "summary": "This blog post is based on the work BaNEL: Exploration Posteriors for Generative Modeling Using Only Negative Rewards. Tackling Very Hard Problems The ultimate aim of machine learning research is to push machines beyond human limits in critical applications, including the next generation of theorem proving, algorithmic…",
+      "source": "ML Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Diffusion Beats Autoregressive in Data-Constrained Settings",
+      "date": "2025-09-22",
+      "url": "https://blog.ml.cmu.edu/2025/09/22/diffusion-beats-autoregressive-in-data-constrained-settings/",
+      "summary": "Check out our new blog post on “Diffusion beats Autoregressive in Data-Constrained settings”. The era of infinite internet data is ending. This research paper asks: What is the right generative modeling objective when data—not compute—is the bottleneck?",
+      "source": "ML Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Verlog: A Multi-turn RL framework for LLM agents",
+      "date": "2025-09-15",
+      "url": "https://blog.ml.cmu.edu/2025/09/15/verlog-a-multi-turn-rl-framework-for-llm-agents/",
+      "summary": "Verlog is a multi-turn reinforcement learning framework built for long-horizon LLM-agentic tasks with highly variable episode lengths. Extending VeRL and BALROG while following the proven design principles of pytorch-a2c-ppo-acktr-gail, it introduces specialized optimizations for stable and efficient training when…",
+      "source": "ML Blog",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "大模型研究",
+        "Agentic RL"
+      ]
+    },
+    {
+      "title": "RLHF 101: A Technical Tutorial on Reinforcement Learning from Human Feedback",
+      "date": "2025-06-01",
+      "url": "https://blog.ml.cmu.edu/2025/06/01/rlhf-101-a-technical-tutorial-on-reinforcement-learning-from-human-feedback/",
+      "summary": "Reinforcement Learning from Human Feedback (RLHF) is a popular technique used to align AI systems with human preferences by training them using feedback from people, rather than relying solely on predefined reward functions. Instead of coding every desirable behavior manually (which is often infeasible in complex…",
+      "source": "ML Blog",
+      "topics": [
+        "Agent",
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Unlearning or Obfuscating? Jogging the Memory of Unlearned LLMs via Benign Relearning",
+      "date": "2025-05-22",
+      "url": "https://blog.ml.cmu.edu/2025/05/22/unlearning-or-obfuscating-jogging-the-memory-of-unlearned-llms-via-benign-relearning/",
+      "summary": "Machine unlearning is a promising approach to mitigate undesirable memorization of training data in ML models. In this post, we will discuss our work (which appeared at ICLR 2025) demonstrating that existing approaches for unlearning in LLMs are surprisingly susceptible to a simple set of benign relearning attacks:…",
+      "source": "ML Blog",
+      "topics": [
+        "预训练与数据",
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Allie: A Human-Aligned Chess Bot",
+      "date": "2025-04-21",
+      "url": "https://blog.ml.cmu.edu/2025/04/21/allie-a-human-aligned-chess-bot/",
+      "summary": "Play against Allie on lichess! Introduction In 1948, Alan Turning designed what might be the first chess playing AI, a paper program that Turing himself acted as the computer for. Since then, chess has been a testbed for nearly every generation of AI advancement. After decades of improvement, today’s top chess engines…",
+      "source": "ML Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "LLM Unlearning Benchmarks are Weak Measures of Progress",
+      "date": "2025-04-18",
+      "url": "https://blog.ml.cmu.edu/2025/04/18/llm-unlearning-benchmarks-are-weak-measures-of-progress/",
+      "summary": "TL;DR: “Machine unlearning” aims to remove data from models without retraining the model completely. Unfortunately, state-of-the-art benchmarks for evaluating unlearning in LLMs are flawed, especially because they separately test “forget queries” and “retain queries” without examining potential dependencies between…",
+      "source": "ML Blog",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Copilot Arena: A Platform for Code",
+      "date": "2025-04-09",
+      "url": "https://blog.ml.cmu.edu/2025/04/09/copilot-arena-a-platform-for-code/",
+      "summary": "Figure 1. Copilot Arena is a VSCode extension that collects human preferences of code directly from developers. As model capabilities improve, large language models (LLMs) are increasingly integrated into user environments and workflows. In particular, software developers code with LLM-powered tools in integrated…",
+      "source": "ML Blog",
+      "topics": [
+        "Agent",
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Optimizing LLM Test-Time Compute Involves Solving a Meta-RL Problem",
+      "date": "2025-01-08",
+      "url": "https://blog.ml.cmu.edu/2025/01/08/optimizing-llm-test-time-compute-involves-solving-a-meta-rl-problem/",
+      "summary": "Figure 1: Training models to optimize test-time compute and learn “how to discover” correct responses, as opposed to the traditional learning paradigm of learning “what answer” to output. The major strategy to improve large language models (LLMs) thus far has been to use more and more high-quality data for supervised…",
+      "source": "ML Blog",
+      "topics": [
+        "后训练与 RL",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Inductive biases of neural network modularity in spatial navigation",
+      "date": "2025-01-02",
+      "url": "https://blog.ml.cmu.edu/2025/01/02/inductive-biases-of-neural-network-modularity-in-spatial-navigation/",
+      "summary": "TL;DR: The brain may have evolved a modular architecture for daily tasks, with circuits featuring functionally specialized modules that match the task structure. We hypothesize that this architecture enables better learning and generalization than architectures with less specialized modules. To test this, we trained…",
+      "source": "ML Blog",
+      "topics": [
+        "可解释性",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Human-AI Collaboration in Physical Tasks",
+      "date": "2024-12-12",
+      "url": "https://blog.ml.cmu.edu/2024/12/12/human-ai-collaboration-in-physical-tasks/",
+      "summary": "TL;DR: At SmashLab, we’re creating an intelligent assistant that uses the sensors in a smartwatch to support physical tasks such as cooking and DIY. This blog post explores how we use less intrusive scene understanding—compared to cameras—to enable helpful, context-aware interactions for task execution in their daily…",
+      "source": "ML Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "ScribeAgent: Fine-Tuning Open-Source LLMs for Enhanced Web Navigation",
+      "date": "2024-12-06",
+      "url": "https://blog.ml.cmu.edu/2024/12/06/scribeagent-fine-tuning-open-source-llms-for-enhanced-web-navigation/",
+      "summary": "TL;DR: LLM web agents are designed to predict a sequence of actions to complete a user-specified task. Most existing agents are built on top of general-purpose, proprietary models like GPT-4 and rely heavily on prompt engineering. We demonstrate that fine-tuning open-source LLMs using a large set of high-quality, real-…",
+      "source": "ML Blog",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "模型发布",
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Identification of Hazardous Areas for Priority Landmine Clearance: AI for Humanitarian Mine Action",
+      "date": "2024-11-07",
+      "url": "https://blog.ml.cmu.edu/2024/11/07/identification-of-hazardous-areas-for-priority-landmine-clearance-ai-for-humanitarian-mine-action/",
+      "summary": "TL;DR: Landmines pose a persistent threat and hinder development in over 70 war-affected countries. Humanitarian demining aims to clear contaminated areas, but progress is slow: at the current pace, it will take 1,100 years to fully demine the planet. In close collaboration with the UN and local NGOs, we co-develop an…",
+      "source": "ML Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Jailbreaking LLM-Controlled Robots",
+      "date": "2024-10-29",
+      "url": "https://blog.ml.cmu.edu/2024/10/29/jailbreaking-llm-controlled-robots/",
+      "summary": "Summary. Recent research has shown that large language models (LLMs) such as ChatGPT are susceptible to jailbreaking attacks, wherein malicious users fool an LLM into generating toxic content (e.g., bomb-building instructions). However, these attacks are generally limited to producing text. In this blog post, we…",
+      "source": "ML Blog",
+      "topics": [
+        "对齐与安全",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "VQAScore: Evaluating and Improving Vision-Language Generative Models",
+      "date": "2024-10-07",
+      "url": "https://blog.ml.cmu.edu/2024/10/07/vqascore-evaluating-and-improving-vision-language-generative-models/",
+      "summary": "Introduction Text-to-image/video models like Midjourney, Imagen3, Stable Diffusion, and Sora can generate aesthetic, photo-realistic visuals from natural language prompts, for example, given “Several giant woolly mammoths approach, treading through a snowy meadow…”, Sora generates: But how do we know if these models…",
+      "source": "ML Blog",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "No Free Lunch in LLM Watermarking: Trade-offs in Watermarking Design Choices",
+      "date": "2024-09-27",
+      "url": "https://blog.ml.cmu.edu/2024/09/27/no-free-lunch-in-llm-watermarking-trade-offs-in-watermarking-design-choices/",
+      "summary": "Advances in generative models have made it possible for AI-generated text, code, and images to mirror human-generated content in many applications. Watermarking, a technique that embeds information in the output of a model to verify its source, aims to mitigate the misuse of such AI-generated content. Current…",
+      "source": "ML Blog",
+      "topics": [
+        "对齐与安全",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Rethinking LLM Memorization",
+      "date": "2024-09-13",
+      "url": "https://blog.ml.cmu.edu/2024/09/13/rethinking-llm-memorization/",
+      "summary": "Introduction A central question in the discussion of large language models (LLMs) concerns the extent to which they memorize their training data versus how they generalize to new tasks and settings. Most practitioners seem to (at least informally) believe that LLMs do some degree of both: they clearly memorize parts of…",
+      "source": "ML Blog",
+      "topics": [
+        "预训练与数据",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Causal Inference under Incentives: An Annotated Reading List",
+      "date": "2024-08-22",
+      "url": "https://blog.ml.cmu.edu/2024/08/22/causal-inference-under-incentives-an-annotated-reading-list/",
+      "summary": "Causal inference is the process of determining whether and how a cause leads to an effect, typically using statistical methods to distinguish correlation from causation. Learning causal relationships from data is an important task across a wide variety of domains ranging from healthcare and drug development, to online…",
+      "source": "ML Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "CMU-MATH Team’s Innovative Approach Secures 2nd Place at the AIMO Prize",
+      "date": "2024-07-29",
+      "url": "https://blog.ml.cmu.edu/2024/07/29/cmu-math-teams-innovative-approach-secures-2nd-place-at-the-aimo-prize/",
+      "summary": "Recently, our CMU-MATH team proudly clinched 2nd place in the Artificial Intelligence Mathematical Olympiad (AIMO) out of 1,161 participating teams, earning a prize of $65,536! This prestigious competition aims to revolutionize AI in mathematical problem-solving, with the ultimate goal of building a publicly-shared AI…",
+      "source": "ML Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Beyond the Mud: Datasets, Benchmarks, and Methods for Computer Vision in Off-Road Racing",
+      "date": "2024-03-22",
+      "url": "https://blog.ml.cmu.edu/2024/03/22/beyond-the-mud-datasets-benchmarks-and-methods-for-computer-vision-in-off-road-racing/",
+      "summary": "TL;DR: Off-the-shelf text spotting and re-identification models fail in basic off-road racing settings, even more so during muddy events. Making matters worse, there aren’t any public datasets to evaluate or improve models in this domain. To this end, we introduce datasets, benchmarks, and methods for the challenging…",
+      "source": "ML Blog",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "NLPositionality: Characterizing Design Biases of Datasets and Models",
+      "date": "2024-03-01",
+      "url": "https://blog.ml.cmu.edu/2024/03/01/nlpositionality-characterizing-design-biases-of-datasets-and-models/",
+      "summary": "TLDR; Design biases in NLP systems, such as performance differences for different populations, often stem from their creator’s positionality, i.e., views and lived experiences shaped by identity and background. Despite the prevalence and risks of design biases, they are hard to quantify because researcher, system, and…",
+      "source": "ML Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Creative Robot Tool Use with Large Language Models",
+      "date": "2023-12-08",
+      "url": "https://blog.ml.cmu.edu/2023/12/08/creative-robot-tool-use-with-large-language-models/",
+      "summary": "TLDR: We introduce RoboTool, enabling robots to use tools creatively with large language models, which solves long-horizon hybrid discrete-continuous planning problems with the environment- and embodiment-related constraints. Tool use is an essential hallmark of advanced intelligence. Some animals can use tools to…",
+      "source": "ML Blog",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Supporting Human-AI Collaboration in Auditing LLMs with LLMs",
+      "date": "2023-09-22",
+      "url": "https://blog.ml.cmu.edu/2023/09/22/supporting-human-ai-collaboration-in-auditing-llms-with-llms/",
+      "summary": "Illustration depicting the process of a human and a large language model working together to find failure cases in a (not necessarily different) large language model. Overview In the era of ChatGPT, where people increasingly take assistance from a large language model (LLM) in day-to-day tasks, rigorously auditing…",
+      "source": "ML Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Validating Large Language Models with ReLM",
+      "date": "2023-06-05",
+      "url": "https://blog.ml.cmu.edu/2023/06/05/validating-large-language-models-with-relm/",
+      "summary": "ReLM enables writing tests that are guaranteed to come from the set of valid strings, such as dates. Without ReLM, LLMs are free to complete prompts with non-date answers, which are difficult to assess. TL;DR: While large language models (LLMs) have been touted for their ability to generate natural-sounding text, there…",
+      "source": "ML Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Are Model Explanations Useful in Practice? Rethinking How to Support Human-ML Interactions.",
+      "date": "2023-03-31",
+      "url": "https://blog.ml.cmu.edu/2023/03/31/are-model-explanations-useful-in-practice-rethinking-how-to-support-human-ml-interactions/",
+      "summary": "Figure 1. This blog post discusses the effectiveness of black-box model explanations in aiding end users to make decisions. We observe that explanations do not in fact help with concrete applications such as fraud detection and paper matching for peer review. Our work further motivates novel directions for developing…",
+      "source": "ML Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Towards Behavior-Driven AI Development",
+      "date": "2023-03-24",
+      "url": "https://blog.ml.cmu.edu/2023/03/24/zeno/",
+      "summary": "Behavior-driven AI development centers model iteration on evaluating and improving specific real-world use cases.",
+      "source": "ML Blog",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "RLPrompt: Optimizing Discrete Text Prompts with Reinforcement Learning",
+      "date": "2023-02-24",
+      "url": "https://blog.ml.cmu.edu/2023/02/24/rlprompt-optimizing-discrete-text-prompts-with-reinforcement-learning/",
+      "summary": "Figure 1: Overview of RL Prompt for discrete prompt optimization. All language models (LMs) are frozen. We build our policy network by training a task-specific multi-layer perceptron (MLP) network inserted into a frozen pre-trained LM. The figure above illustrates 1) generation of a prompt (left), 2) example usages in…",
+      "source": "ML Blog",
+      "topics": [
+        "后训练与 RL",
+        "预训练与数据",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Bottom-up Top-Down Detection Transformers For Open Vocabulary Object Detection",
+      "date": "2023-01-13",
+      "url": "https://blog.ml.cmu.edu/2023/01/13/bottom-up-top-down-detection-transformers-for-open-vocabulary-object-detection/",
+      "summary": "We perform open vocabulary detection of the objects mentioned in the sentence using both bottom-up and top-down feedback. Object detection is the fundamental computer vision task of finding all “objects” that are present in a visual scene. However, this raises the question, what is an object? Typically, this question…",
+      "source": "ML Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Causal Confounds in Sequential Decision Making",
+      "date": "2022-11-28",
+      "url": "https://blog.ml.cmu.edu/2022/11/28/causal-confounds-in-sequential-decision-making/",
+      "summary": "A standard assumption in sequential decision making is that we observe everything required to make good decisions. In practice however, this isn’t always the case. We discuss two specific examples (temporally correlated noise (a) and unobserved contexts (c)) that have stymied the use of IL/RL algorithms (in autonomous…",
+      "source": "ML Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "How do Authors’ Perceptions about their Papers Compare with Co-authors’ Perceptions and Peer-review Decisions?",
+      "date": "2022-11-22",
+      "url": "https://blog.ml.cmu.edu/2022/11/22/neurips2021-author-perception-experiment/",
+      "summary": "Alina Beygelzimer, Yann N. Dauphin, Percy Liang, Jennifer Wortman Vaughan(NeurIPS 2021 Program Chairs) Charvi Rastogi, Ivan Stelmakh, Zhenyu Xue, Hal Daumé III, Emma Pierson, and Nihar B. Shah There is a considerable body of research on peer review. Within the machine learning community, there have been experiments…",
+      "source": "ML Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Tackling Diverse Tasks with Neural Architecture Search",
+      "date": "2022-10-14",
+      "url": "https://blog.ml.cmu.edu/2022/10/14/tackling-diverse-tasks-with-neural-architecture-search/",
+      "summary": "DASH searches for the optimal kernel size and dilation rate efficiently from a large set of options for each convolutional layer in a CNN backbone. The resulting model can achieve task-specific feature extraction and work as well as hand-designed expert architectures, making DASH an effective tool for tackling diverse…",
+      "source": "ML Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Tracking Any Pixel in a Video",
+      "date": "2022-09-09",
+      "url": "https://blog.ml.cmu.edu/2022/09/09/tracking-any-pixel-in-a-video/",
+      "summary": "We upgrade pixels into PIPs: “Persistent Independent Particles”. With this representation, we track any pixel over time, and overcome visibility issues with a learned temporal prior. Motion estimation is a fundamental task of computer vision, with extremely broad applications. By tracking something, you can build…",
+      "source": "ML Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Recurrent Model-Free RL Can Be a Strong Baseline for Many POMDPs",
+      "date": "2022-08-26",
+      "url": "https://blog.ml.cmu.edu/2022/08/26/recurrent-model-free-rl-can-be-a-strong-baseline-for-many-pomdps-2/",
+      "summary": "Figure 1. Our implementation of recurrent model-free RL outperforms the on-policy version (PPO/A2C-GRU), and a recent model-based POMDP algorithm (VRM) on most tasks of a POMDP benchmark where VRM was evaluated in their paper. While algorithms for decision-making typically focus on relatively easy problems where…",
+      "source": "ML Blog",
+      "topics": [
+        "后训练与 RL",
+        "评测"
+      ]
+    },
+    {
+      "title": "Galaxies on Graph Neural Networks",
+      "date": "2022-08-19",
+      "url": "https://blog.ml.cmu.edu/2022/08/19/galaxies-on-graph-neural-networks/",
+      "summary": "The current accelerated expansion of the Universe is driven by the mysterious dark energy. Upcoming astronomical imaging surveys, such as LSST at Rubin Observatory, are set to provide unprecedented precise measurement of cosmological parameters, including this dark energy, using measurements such as weak gravitational…",
+      "source": "ML Blog",
+      "topics": [
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Does AutoML work for diverse tasks?",
+      "date": "2022-07-07",
+      "url": "https://blog.ml.cmu.edu/2022/07/07/automl-for-diverse-tasks/",
+      "summary": "Over the past decade, machine learning (ML) has grown rapidly in both popularity and complexity. Driven by advances in deep neural networks, ML is now being applied far beyond its traditional domains like computer vision and text processing, with applications in areas as diverse as solving partial differential…",
+      "source": "ML Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Deep Attentive Variational Inference",
+      "date": "2022-05-27",
+      "url": "https://blog.ml.cmu.edu/2022/05/27/deep-attentive-variational-inference/",
+      "summary": "Figure 1: Overview of a local variational layer (left) and an attentive variational layer (right) proposed in this post. Attention blocks in the variational layer are responsible for capturing long-range statistical dependencies in the latent space of the hierarchy. Generative models are a class of machine learning…",
+      "source": "ML Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "An Experimental Design Perspective on Model-Based Reinforcement Learning",
+      "date": "2022-05-06",
+      "url": "https://blog.ml.cmu.edu/2022/05/06/barl/",
+      "summary": "Reinforcement learning (RL) has achieved astonishing successes in domains where the environment is easy to simulate. For example, in games like Go or those in the Atari library, agents can play millions of games in the course of days to explore the environment and find superhuman policies. However, transfer of these…",
+      "source": "ML Blog",
+      "topics": [
+        "Agent",
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Improving RL with Lookahead: Learning Off-Policy with Online Planning",
+      "date": "2022-01-07",
+      "url": "https://blog.ml.cmu.edu/2022/01/07/loop/",
+      "summary": "Overview of LOOP: LOOP reduces dependency on value errors by using an H-step Lookahead Policy that plans online using learned dynamics with a terminal value function. The value function is efficiently learned by a model-free off-policy algorithm using the transitions collected in the environment when the H-step…",
+      "source": "ML Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Strategic Instrumental Variable Regression: Recovering Causal Relationships from Strategic Responses",
+      "date": "2021-08-27",
+      "url": "https://blog.ml.cmu.edu/2021/08/27/strategic-instrumental-variable-regression-recovering-causal-relationships-from-strategic-responses/",
+      "summary": "In social domains, machine learning algorithms often prompt individuals to strategically modify their observable attributes to receive more favorable predictions. As a result, the distribution the predictive model is trained on may differ from the one it operates on in deployment. While such distribution shifts, in…",
+      "source": "ML Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "PLAS: Latent Action Space for Offline Reinforcement Learning",
+      "date": "2021-04-30",
+      "url": "https://blog.ml.cmu.edu/2021/04/30/plas-latent-action-space-for-offline-reinforcement-learning/",
+      "summary": "Overview: To avoid out-of-distribution actions in the Offline Reinforcement Learning problem, we propose to implicitly constrain the policy by modifying the action space instead of enforcing explicit constraints. The policy is trained to output a latent action which will be passed into a decoder pretrained with the…",
+      "source": "ML Blog",
+      "topics": [
+        "后训练与 RL",
+        "预训练与数据",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Experiments with the ICML 2020 Peer-Review Process",
+      "date": "2020-12-01",
+      "url": "https://blog.ml.cmu.edu/2020/12/01/icml2020exp/",
+      "summary": "The International Conference on Machine Learning (ICML) is a flagship machine learning conference that in 2020 received 4,990 submissions and managed a pool of 3,931 reviewers, area chairs, and expert reviewers. Given that the stakes in the review process are high — the careers of researchers are often significantly…",
+      "source": "ML Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "On Learning Language-Invariant Representations for Universal Machine Translation",
+      "date": "2020-10-23",
+      "url": "https://blog.ml.cmu.edu/2020/10/23/on-learning-language-invariant-representations-for-universal-machine-translation/",
+      "summary": "Despite the recent improvements in neural machine translation (NMT), training a large NMT model with hundreds of millions of parameters usually requires a collection of parallel corpora at a large scale, on the order of millions or even billions of aligned sentences for supervised training (Arivazhagan et al.). While…",
+      "source": "ML Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Plan2Explore: Active Model-Building for Self-Supervised Visual Reinforcement Learning",
+      "date": "2020-10-06",
+      "url": "https://blog.ml.cmu.edu/2020/10/06/plan2explore/",
+      "summary": "To operate successfully in unstructured open-world environments, autonomous intelligent agents need to solve many different tasks and learn new tasks quickly. Reinforcement learning has enabled artificial agents to solve complex tasks both in simulation and real world. However, it requires collecting large amounts of…",
+      "source": "ML Blog",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "Agentic RL"
+      ]
+    },
+    {
+      "title": "Generalizing Randomized Smoothing for Pointwise-Certified Defenses to Data Poisoning Attacks",
+      "date": "2020-09-25",
+      "url": "https://blog.ml.cmu.edu/2020/09/25/generalizing-randomized-smoothing/",
+      "summary": "Adversarial examples—targeted, human-imperceptible modifications to a test input that cause a deep network to fail catastrophically—have taken the machine learning community by storm, with a large body of literature dedicated to understanding and preventing this phenomenon (see these surveys). Understanding why deep…",
+      "source": "ML Blog",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "4 – The Overfitting Iceberg",
+      "date": "2020-08-31",
+      "url": "https://blog.ml.cmu.edu/2020/08/31/4-overfitting/",
+      "summary": "Overfitting, as a conventional and important topic of machine learning, has been well-studied with tons of solid fundamental theories and empirical evidence. However, as breakthroughs in deep learning (DL) are rapidly changing science and society in recent years, ML practitioners have observed many phenomena that seem…",
+      "source": "ML Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "6 – Interpretability",
+      "date": "2020-08-31",
+      "url": "https://blog.ml.cmu.edu/2020/08/31/6-interpretability/",
+      "summary": "The objectives machine learning models optimize for do not always reflect the actual desiderata of the task at hand. Interpretability in models allows us to evaluate their decisions and obtain information that the objective alone cannot confer. Interpretability takes many forms and can be difficult to define; we first…",
+      "source": "ML Blog",
+      "topics": [
+        "可解释性"
+      ]
+    },
+    {
+      "title": "7 – Causal Inference",
+      "date": "2020-08-31",
+      "url": "https://blog.ml.cmu.edu/2020/08/31/7-causality/",
+      "summary": "The rules of causality play a role in almost everything we do. Criminal conviction is based on the principle of being the cause of a crime (guilt) as judged by a jury and most of us consider the effects of our actions before we make a decision. Therefore, it is reasonable to assume that considering causality in a world…",
+      "source": "ML Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "F19 – Topics in data analysis",
+      "date": "2020-08-31",
+      "url": "https://blog.ml.cmu.edu/2020/08/31/f19-topics-in-data-analysis/",
+      "summary": "What is data analysis? A simple definition is: the application of machine learning and statistical methods to real world data to solve a problem. While this statement is simple, data analysis eventually requires expertise from a vast number of disciplines such as the real world domain in question (e.g. healthcare,…",
+      "source": "ML Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "High-Frequency Component Helps Explain the Generalization of Convolutional Neural Networks",
+      "date": "2020-08-14",
+      "url": "https://blog.ml.cmu.edu/2020/08/14/high-frequency-component-helps-explain-the-generalization-of-convolutional-neural-networks/",
+      "summary": "There are many works aiming to explain the generalization behavior of neural networks using heavy mathematical machinery, but we will do something different here: with a simple and intuitive twist of data, we will show that many generalization mysteries (like adversarial vulnerability, BatchNorm’s efficacy, and the…",
+      "source": "ML Blog",
+      "topics": [
+        "对齐与安全",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Maintaining the Illusion of Reality: Transfer in RL by Keeping Agents in the DARC",
+      "date": "2020-07-31",
+      "url": "https://blog.ml.cmu.edu/2020/07/31/maintaining-the-illusion-of-reality-transfer-in-rl-by-keeping-agents-in-the-darc/",
+      "summary": "Reinforcement learning (RL) is often touted as a promising approach for costly and risk-sensitive applications, yet practicing and learning in those domains directly is expensive. It costs time (e.g., OpenAI’s Dota2 project used 10,000 years of experience), it costs money (e.g., “inexpensive” robotic arms used in…",
+      "source": "ML Blog",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "Agentic RL"
+      ]
+    },
+    {
+      "title": "Learning to Explore using Active Neural SLAM",
+      "date": "2020-06-19",
+      "url": "https://blog.ml.cmu.edu/2020/06/19/learning-to-explore-using-active-neural-slam/",
+      "summary": "Active Neural SLAM is a modular navigation system that learns to explore unseen indoor environments. Advances in machine learning, computer vision and robotics have opened up avenues of building intelligent robots which can navigate in the physical world and perform complex tasks in our homes and offices. Exploration…",
+      "source": "ML Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Unsupervised Meta-Learning: Learning to Learn without Supervision",
+      "date": "2020-05-01",
+      "url": "https://blog.ml.cmu.edu/2020/05/01/unsupervised-meta-learning-learning-to-learn-without-supervision/",
+      "summary": "The history of machine learning has largely been a story of increasing abstraction. In the dawn of ML, researchers spent considerable effort engineering features. As deep learning gained popularity, researchers then shifted towards tuning the update rules and learning rates for their optimizers. Recent research in…",
+      "source": "ML Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Are Sixteen Heads Really Better than One?",
+      "date": "2020-03-20",
+      "url": "https://blog.ml.cmu.edu/2020/03/20/are-sixteen-heads-really-better-than-one/",
+      "summary": "Since their inception in this 2017 paper by Vaswani et al., transformer models have become a staple of NLP research. They are used in machine translation, language modeling, and in general in most recent state-of-the-art pretrained models (Devlin et al. (2018), Radford et al. (2018), Yang et al. (2019), Liu et al.…",
+      "source": "ML Blog",
+      "topics": [
+        "预训练与数据",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Inherent Tradeoffs in Learning Fair Representations",
+      "date": "2020-02-28",
+      "url": "https://blog.ml.cmu.edu/2020/02/28/inherent-tradeoffs-in-learning-fair-representations/",
+      "summary": "With the prevalence of machine learning applications in high-stakes domains (e.g., criminal judgment, medical testing, online advertising, etc.), it is crucial to ensure that these decision-support systems do not propagate existing bias or discrimination that might exist in historical data. Broadly speaking, there are…",
+      "source": "ML Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "RL for Planning and Planning for RL",
+      "date": "2020-02-13",
+      "url": "https://blog.ml.cmu.edu/2020/02/13/rl-for-planning-and-planning-for-rl/",
+      "summary": "The figure above illustrates the method:(a) Goal-conditioned RL often fails to reach distant goals, but can successfully reach the goal if starting nearby (inside the green region). (b) Our goal is to use observations in our replay buffer (yellow squares) as waypoints leading to the goal. (c) We automatically find…",
+      "source": "ML Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "RoboNet: A Dataset for Large-Scale Multi-Robot Learning",
+      "date": "2019-11-26",
+      "url": "https://blog.ml.cmu.edu/2019/11/26/robonet/",
+      "summary": "In the last decade, we’ve seen learning-based systems provide transformative solutions for a wide range of perception and reasoning problems, from recognizing objects in images to recognizing and translating human speech. Recent progress in deep reinforcement learning (i.e. integrating deep neural networks into…",
+      "source": "ML Blog",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "ARUBA: Learning-to-Learn with Less Regret",
+      "date": "2019-11-22",
+      "url": "https://blog.ml.cmu.edu/2019/11/22/aruba/",
+      "summary": "In the classical machine learning setup, we aim to learn a single model for a single task given many training samples from the same distribution. However, in many practical applications, we are in fact exposed to several distinct yet related tasks that have only a few examples each. Because the data now come from…",
+      "source": "ML Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Federated Learning: Challenges, Methods, and Future Directions",
+      "date": "2019-11-12",
+      "url": "https://blog.ml.cmu.edu/2019/11/12/federated-learning-challenges-methods-and-future-directions/",
+      "summary": "What is federated learning? How does it differ from traditional large-scale machine learning, distributed optimization, and privacy-preserving data analysis? What do we understand currently about federated learning, and what problems are left to explore? In this post, we briefly answer these questions, and describe…",
+      "source": "ML Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Ultra-Wide Deep Nets and the Neural Tangent Kernel (NTK)",
+      "date": "2019-10-03",
+      "url": "https://blog.ml.cmu.edu/2019/10/03/ultra-wide-deep-nets-and-the-neural-tangent-kernel-ntk/",
+      "summary": "Traditional wisdom in machine learning holds that there is a careful trade-off between training error and generalization gap. There is a “sweet spot” for the model complexity such that the model (i) is big enough to achieve reasonably good training error, and (ii) is small enough so that the generalization gap – the…",
+      "source": "ML Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Policy Certificates and Minimax-Optimal PAC Bounds for Episodic Reinforcement Learning",
+      "date": "2019-08-16",
+      "url": "https://blog.ml.cmu.edu/2019/08/16/policy-certificates-and-minimax-optimal-pac-bounds-for-episodic-reinforcement-learning/",
+      "summary": "Designing reinforcement learning methods which find a good policy with as few samples as possible is a key goal of both empirical and theoretical research. On the theoretical side there are two main ways, regret- or PAC (probably approximately correct) bounds, to measure and guarantee sample-efficiency of a method.",
+      "source": "ML Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "MAPLE: Towards Interpretable Tree Ensembles",
+      "date": "2019-07-13",
+      "url": "https://blog.ml.cmu.edu/2019/07/13/towards-interpretable-tree-ensembles/",
+      "summary": "Machine learning is increasingly used to make critical decisions such as a doctor’s diagnosis, a biologist’s experimental design, and a lender’s loan decision. In these areas, mistakes can be the difference between life and death, can lead to wasted time and money, and can have serious legal consequences.",
+      "source": "ML Blog",
+      "topics": [
+        "可解释性"
+      ]
+    },
+    {
+      "title": "Using Deep Learning to Help Us Understand Language Processing in the Brain",
+      "date": "2019-05-31",
+      "url": "https://blog.ml.cmu.edu/2019/05/31/using-deep-learning-to-help-us-understand-language-processing-in-the-brain/",
+      "summary": "Imagine for a moment that we can take snippets of text, give them to a computational model, and that the model can perfectly predict some of the brain activity recorded from a person who was reading the same text. Can we learn anything about how the brain works from this model? If we trust the model, then we can at…",
+      "source": "ML Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Explaining a Black-box Using Deep Variational Information Bottleneck Approach",
+      "date": "2019-05-17",
+      "url": "https://blog.ml.cmu.edu/2019/05/17/explaining-a-black-box-using-deep-variational-information-bottleneck-approach/",
+      "summary": "The Rise of Artificial Intelligence Over the past decade, artificial intelligence (AI) has achieved remarkable success in many fields such as healthcare, automotive, and marketing. The capabilities of sophisticated, autonomous decision systems driven by AI keep evolving and moving from lab to reality. Many of these…",
+      "source": "ML Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Representer Point Selection for Explaining Deep Neural Networks",
+      "date": "2019-04-19",
+      "url": "https://blog.ml.cmu.edu/2019/04/19/representer-point-selection-explain-dnn/",
+      "summary": "Why did a Deep Neural Network (DNN) make a certain prediction? Although DNNs have been shown to be extremely accurate predictors in a range of domains, they are still largely black-box functions—even to the experts who train them—due to their complicated structure with compositions of multiple layers of nonlinearities.…",
+      "source": "ML Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Building Machine Learning Models via Comparisons",
+      "date": "2019-03-29",
+      "url": "https://blog.ml.cmu.edu/2019/03/29/building-machine-learning-models-via-comparisons/",
+      "summary": "Nowadays most machine learning (ML) models predict labels from features. In classification tasks, an ML model predicts a categorical value and in regression tasks, an ML model predicts a real value. These ML models thus require a large amount of feature-label pairs. While in practice it is not hard to obtain features…",
+      "source": "ML Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "A Continuous-Time View of Early Stopping for Least Squares (or: How I Learned to Stop Worrying and Love Early Stopping)",
+      "date": "2019-03-07",
+      "url": "https://blog.ml.cmu.edu/2019/03/07/a-continuous-time-view-of-early-stopping-for-least-squares/",
+      "summary": "These days, it seems as though tools from statistics and machine learning are being used almost everywhere. Methods from the literature can now be seen on the critical path in a number of different fields and industries. A consequence of this sort of proliferation is that, increasingly, both non-specialists and…",
+      "source": "ML Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Contextual Parameter Generation for Neural Machine Translation",
+      "date": "2019-01-14",
+      "url": "https://blog.ml.cmu.edu/2019/01/14/contextual-parameter-generation-for-universal-neural-machine-translation/",
+      "summary": "Machine translation is the problem of translating sentences from some source language to a target language. Neural machine translation (NMT), directly models the mapping of a source language to a target language without any need for training or tuning any component of the system separately. This has led to a rapid…",
+      "source": "ML Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introducing the ML@CMU Blog",
+      "date": "2018-12-12",
+      "url": "https://blog.ml.cmu.edu/2018/12/12/introducing-the-mlcmu-blog/",
+      "summary": "CMU is a leader in the field of machine learning research, both within the Machine Learning Department (MLD) and across the university in general. Traditional conference and journal publications, along with technical talks, are our primary avenues for disseminating our research. However, given the increasing societal…",
+      "source": "ML Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Massively Parallel Hyperparameter Optimization",
+      "date": "2018-12-12",
+      "url": "https://blog.ml.cmu.edu/2018/12/12/massively-parallel-hyperparameter-optimization/",
+      "summary": "Machine learning algorithms typically have configuration parameters, or hyperparameters, that influence their output and ultimately predictive accuracy (Melis et al., 2018). Some common examples of hyperparameters include learning rate, dropout, and activation function for neural networks, maximum tree depth for random…",
+      "source": "ML Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    }
+  ]
+}

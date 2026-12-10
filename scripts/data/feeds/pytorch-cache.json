@@ -1,0 +1,458 @@
+{
+  "excluded": [
+    {
+      "title": "From Models to Moments: What Developers Built During ExecuTorch Hackathon",
+      "date": "2026-12-03",
+      "url": "https://pytorch.org/blog/from-models-to-moments-what-developers-built-during-executorch-hackathon/",
+      "summary": "TL;DR What happens when you put open source AI, powerful edge hardware, and a room full of highly motivated developers together for 48 hours? At the ExecuTorch Hackathon at Founder’s...",
+      "source": "PyTorch Blog"
+    },
+    {
+      "title": "Celebrating the 2026 PyTorch Foundation Contributor Award Winners and Nominees",
+      "date": "2026-11-16",
+      "url": "https://pytorch.org/blog/2026-pytorch-foundation-contributor-awards/",
+      "summary": "Meet the 15 winners and 11 nominees of the 2026 PyTorch Foundation Contributor Awards, recognizing contributions to PyTorch, vLLM, Ray, and DeepSpeed.",
+      "source": "PyTorch Blog"
+    },
+    {
+      "title": "PyTorch Foundation Ambassador Community Highlights November 2026",
+      "date": "2026-11-16",
+      "url": "https://pytorch.org/blog/pytorch-ambassador-community-highlights-november-2026/",
+      "summary": "PyTorch Foundation Ambassadors bring people together to learn, share technical knowledge and contribute to PyTorch Foundation projects and the wider open source AI ecosystem. In this November roundup, we highlight...",
+      "source": "PyTorch Blog"
+    },
+    {
+      "title": "Nebius Joins the PyTorch Foundation as a Platinum Member",
+      "date": "2026-10-20",
+      "url": "https://pytorch.org/blog/nebius-joins-the-pytorch-foundation-as-a-platinum-member/",
+      "summary": "The PyTorch Foundation, the vendor-neutral home for the open source intelligence layer, is announcing today that Nebius has joined as a Platinum member. Nebius, the AI cloud company, is building...",
+      "source": "PyTorch Blog"
+    },
+    {
+      "title": "Nscale Joins the PyTorch Foundation as a Platinum Member",
+      "date": "2026-10-20",
+      "url": "https://pytorch.org/blog/nscale-joins-the-pytorch-foundation-as-a-platinum-member/",
+      "summary": "London, U. K., 20 October 2026 – The PyTorch Foundation, the vendor-neutral home for the open source intelligence layer, is announcing today that Nscale has joined as a Platinum member....",
+      "source": "PyTorch Blog"
+    },
+    {
+      "title": "PyTorch Foundation Welcomes Nine New Members As Momentum Builds Around Open Source AI Center of Gravity",
+      "date": "2026-10-20",
+      "url": "https://pytorch.org/blog/pytorch-foundation-welcomes-nine-new-members-as-momentum-builds-around-open-source-ai-center-of-gravity/",
+      "summary": "New Platinum members include Nebius, Nscale and Shopify, deepening the PyTorch Foundation’s role as the intelligence layer for open source AI development Summary The PyTorch Foundation announced nine new members,...",
+      "source": "PyTorch Blog"
+    },
+    {
+      "title": "How Shopify built a continual learning loop with PyTorch and vLLM",
+      "date": "2026-09-22",
+      "url": "https://pytorch.org/blog/how-shopify-built-a-continual-learning-loop-with-pytorch-and-vllm/",
+      "summary": "TL;DR: This case study explores how Shopify compresses production failures into model weights every day, beats frontier-model quality, and cuts serving costs 96% by building a continual learning loop with...",
+      "source": "PyTorch Blog"
+    },
+    {
+      "title": "Cambricon Joins the PyTorch Foundation as a Platinum Member",
+      "date": "2026-09-08",
+      "url": "https://pytorch.org/blog/cambricon-joins-the-pytorch-foundation-as-a-platinum-member/",
+      "summary": "The PyTorch Foundation, a community-driven hub for open source AI under the Linux Foundation, is announcing today that Cambricon has joined as a Platinum member. Founded in 2016, Cambricon is...",
+      "source": "PyTorch Blog"
+    },
+    {
+      "title": "PyTorch Ecosystem Landscape Welcomes Perforated, AReaL, TorchJD, RLinf, Miles, SMG, FiftyOne, TokenSpeed, VisualTorch, and TorchSurv",
+      "date": "2026-08-26",
+      "url": "https://pytorch.org/blog/pytorch-ecosystem-landscape-q3-update/",
+      "summary": "The PyTorch Ecosystem Working Group is happy to welcome 10 new projects to the PyTorch Ecosystem Landscape including Perforated, AReaL, TorchJD, RLinf, Miles, SMG, FiftyOne, TokenSpeed, VisualTorch, and TorchSurv. The...",
+      "source": "PyTorch Blog"
+    },
+    {
+      "title": "PyTorch by the Sea: The inaugural Santa Cruz PyTorch Meetup",
+      "date": "2026-08-06",
+      "url": "https://pytorch.org/blog/pytorch-by-the-sea-the-inaugural-santa-cruz-pytorch-meetup/",
+      "summary": "TL;DR The inaugural Santa Cruz PyTorch Meetup brought together 45 local engineers, students, and leaders for GPU/CUDA talks and lightning presentations on chemistry, plant health, and autonomous driving – demonstrating...",
+      "source": "PyTorch Blog"
+    },
+    {
+      "title": "Building the Future of On-Device AI at the ExecuTorch Hackathon",
+      "date": "2026-07-02",
+      "url": "https://pytorch.org/blog/building-the-future-of-on-device-ai-at-the-executorch-hackathon/",
+      "summary": "This past weekend in San Francisco, builders, researchers, mobile developers, and AI practitioners came together for the ExecuTorch Hackathon, a two-day, on-site event focused on a practical and increasingly important...",
+      "source": "PyTorch Blog"
+    },
+    {
+      "title": "Shopify Joins the PyTorch Foundation as a Platinum Member",
+      "date": "2026-07-01",
+      "url": "https://pytorch.org/blog/shopify-joins-the-pytorch-foundation-as-a-platinum-member/",
+      "summary": "The PyTorch Foundation, a community-driven hub for open source AI under the Linux Foundation, is announcing today that Shopify has joined as a Platinum member. Shopify provides essential internet infrastructure...",
+      "source": "PyTorch Blog"
+    },
+    {
+      "title": "Schedule Now Available for KubeCon + CloudNativeCon + OpenInfra Summit + PyTorch Conference China",
+      "date": "2026-06-18",
+      "url": "https://pytorch.org/blog/schedule-now-available-for-kubecon-cloudnativecon-openinfra-summit-pytorch-conference-china/",
+      "summary": "AI is transforming how we build, deploy, and operate technology. Open source is making it possible. KubeCon + CloudNativeCon + OpenInfra Summit + PyTorch Conference China will take place September...",
+      "source": "PyTorch Blog"
+    },
+    {
+      "title": "Nominations Open for the 2026 PyTorch Foundation Contributor Awards",
+      "date": "2026-06-17",
+      "url": "https://pytorch.org/blog/nominations-open-for-the-2026-pytorch-foundation-contributor-awards/",
+      "summary": "Nominations are now open for the 2026 PyTorch Foundation Contributor Awards! These awards recognize outstanding individuals whose contributions help strengthen PyTorch Foundation-hosted projects, including PyTorch, vLLM, DeepSpeed, Ray, Helion, and...",
+      "source": "PyTorch Blog"
+    },
+    {
+      "title": "PyTorch Meetup Singapore: A milestone in APAC",
+      "date": "2026-06-12",
+      "url": "https://pytorch.org/blog/pytorch-meetup-singapore-a-milestone-in-apac/",
+      "summary": "TL;DR Eighty engineers, researchers, and community builders gathered for the inaugural PyTorch Meetup Singapore. Hosted at the Red Hat Asia Pacific office and organised by Sudhir Dharanendraiah, Ayush Satyam, Sumantro...",
+      "source": "PyTorch Blog"
+    },
+    {
+      "title": "How LinkedIn Uses PyTorch to Solve Extreme-Scale Optimization Problems",
+      "date": "2026-06-01",
+      "url": "https://pytorch.org/blog/how-linkedin-uses-pytorch-to-solve-extreme-scale-optimization-problems/",
+      "summary": "TL;DR: This case study demonstrates how LinkedIn re-architected its distributed linear programming solver, DuaLip, by developing a GPU-accelerated PyTorch version to handle extreme-scale optimization challenges like web applications. This transition...",
+      "source": "PyTorch Blog"
+    },
+    {
+      "title": "Alibaba Cloud Joins the PyTorch Foundation as a Platinum Member",
+      "date": "2026-05-27",
+      "url": "https://pytorch.org/blog/alibaba-cloud-joins-the-pytorch-foundation-as-a-platinum-member/",
+      "summary": "The PyTorch Foundation, a community-driven hub for open source AI under the Linux Foundation, is announcing today that Alibaba Cloud has joined as a Platinum member. Alibaba Cloud is a...",
+      "source": "PyTorch Blog"
+    },
+    {
+      "title": "KubeCon + CloudNativeCon + OpenInfra Summit + PyTorch Conference China 2026 CFP & Registration Now Open",
+      "date": "2026-03-12",
+      "url": "https://pytorch.org/blog/kubecon-cloudnativecon-openinfra-summit-pytorch-conference-china-2026-cfp-registration-now-open/",
+      "summary": "Both the Call for Proposals and registration are now open for KubeCon + CloudNativeCon + OpenInfra Summit + PyTorch Conference China 2026, taking place 8-9 September in Shanghai. This is...",
+      "source": "PyTorch Blog"
+    },
+    {
+      "title": "Kubetorch Joins the PyTorch Ecosystem Landscape: A Fast, Pythonic, Fault-Tolerant Interface into Kubernetes for ML",
+      "date": "2026-02-27",
+      "url": "https://pytorch.org/blog/kubetorch-joins-the-pytorch-ecosystem-landscape/",
+      "summary": "Kubetorch enables ML research and development on Kubernetes, across training, inference, RL, evals, data processing, and more, in a deceptively simple and unopinionated package. For many teams, Kubernetes is increasingly...",
+      "source": "PyTorch Blog"
+    },
+    {
+      "title": "Mooncake Joins PyTorch Ecosystem",
+      "date": "2026-02-12",
+      "url": "https://pytorch.org/blog/mooncake-joins-pytorch-ecosystem/",
+      "summary": "We are thrilled to announce that Mooncake has officially joined the PyTorch Ecosystem! By integrating Mooncake’s high-performance KVCache transfer and storage capabilities with PyTorch-native inference engines like SGLang, vLLM, and...",
+      "source": "PyTorch Blog"
+    },
+    {
+      "title": "PyTorch Foundation in 2025: A Year in Review and the Road Ahead",
+      "date": "2026-01-15",
+      "url": "https://pytorch.org/blog/pytorch-foundation-in-2025-a-year-in-review/",
+      "summary": "2025 was a defining year for PyTorch Foundation. In May, we announced our expansion into an umbrella foundation and welcomed our first foundation-hosted projects: vLLM and DeepSpeed, alongside PyTorch. In...",
+      "source": "PyTorch Blog"
+    },
+    {
+      "title": "PyTorch Foundation at NeurIPS 2025: PyTorch Community Highlights, Sessions, & Takeaways",
+      "date": "2025-12-16",
+      "url": "https://pytorch.org/blog/pytorch-foundation-at-neurips-2025/",
+      "summary": "NeurIPS 2025 brought together researchers, engineers, maintainers, and ecosystem contributors from across the AI community. PyTorch Foundation participated throughout the week with workshops, talks, posters, a co-hosted community reception, and...",
+      "source": "PyTorch Blog"
+    },
+    {
+      "title": "PINA Joins the PyTorch Ecosystem: A Unified Framework for Scientific Machine Learning",
+      "date": "2025-11-18",
+      "url": "https://pytorch.org/blog/pina-joins-the-pytorch-ecosystem-a-unified-framework-for-scientific-machine-learning/",
+      "summary": "Scientific Machine Learning (SciML) is reshaping how complex physical and scientific systems are modelled and simulated. As researchers tackle increasingly sophisticated problems, the need for flexible and scalable tools has...",
+      "source": "PyTorch Blog"
+    },
+    {
+      "title": "Accelerating the Future of Open Source AI: PyTorch Conference 2025 Recap",
+      "date": "2025-11-12",
+      "url": "https://pytorch.org/blog/pytorch-conference-2025-recap/",
+      "summary": "PyTorch Conference 2025 brought together 3,432 developers, researchers, and innovators from 1,026 organizations across the global AI ecosystem for two days of keynotes, technical sessions, and community connection. The program...",
+      "source": "PyTorch Blog"
+    },
+    {
+      "title": "LMCache Joins the PyTorch Ecosystem: Accelerating the Future of AI, One Cache at a Time",
+      "date": "2025-10-30",
+      "url": "https://pytorch.org/blog/lmcache-joins-pytorch-ecosystem/",
+      "summary": "We’re delighted to announce that LMCache has officially become a PyTorch Ecosystem project, joining the growing family of open source tools advancing AI inference. To view the PyTorch Ecosystem, see...",
+      "source": "PyTorch Blog"
+    },
+    {
+      "title": "Dell Technologies Joins the PyTorch Foundation as a Premier Member",
+      "date": "2025-10-22",
+      "url": "https://pytorch.org/blog/dell-technologies-joins-the-pytorch-foundation-as-a-premier-member/",
+      "summary": "The PyTorch Foundation, a community-driven hub supporting the open source PyTorch framework and a broader portfolio of innovative open source AI projects, is announcing today that Dell Technologies has joined...",
+      "source": "PyTorch Blog"
+    },
+    {
+      "title": "Snowflake Joins the PyTorch Foundation as a Premier Member",
+      "date": "2025-10-07",
+      "url": "https://pytorch.org/blog/snowflake-joins-the-pytorch-foundation-as-a-premier-member/",
+      "summary": "The PyTorch Foundation, a community-driven hub supporting the open source PyTorch framework and a broader portfolio of innovative open source AI projects, is announcing today that Snowflake, the AI Data...",
+      "source": "PyTorch Blog"
+    },
+    {
+      "title": "Measuring Intelligence Summit at PyTorch Conference",
+      "date": "2025-10-01",
+      "url": "https://pytorch.org/blog/measuring-intelligence-summit-at-pytorch-conference/",
+      "summary": "The Measuring Intelligence Summit on October 21 in San Francisco, co-located with PyTorch Conference 2025, brings together experts in AI evaluation to discuss the critical question: how do we effectively...",
+      "source": "PyTorch Blog"
+    },
+    {
+      "title": "AI Infra Summit at PyTorch Conference",
+      "date": "2025-09-18",
+      "url": "https://pytorch.org/blog/ai-infra-summit-at-pytorch-conference/",
+      "summary": "On October 21st, the AI Infra Summit comes to San Francisco and PyTorch Conference 2025, bringing together experts building the infrastructure behind the latest explosion in AI innovation. This half-day...",
+      "source": "PyTorch Blog"
+    },
+    {
+      "title": "PyTorch Day China Recap",
+      "date": "2025-08-13",
+      "url": "https://pytorch.org/blog/pytorch-day-china-recap/",
+      "summary": "On June 7, 2025, PyTorch Day China was held in Beijing, co-hosted by PyTorch Foundation and the Beijing Academy of Artificial Intelligence (BAAI). The one-day conference featured 16 talks and...",
+      "source": "PyTorch Blog"
+    },
+    {
+      "title": "Nominations Open for the 2025 PyTorch Contributor Awards",
+      "date": "2025-07-31",
+      "url": "https://pytorch.org/blog/nominations-open-for-the-2025-pytorch-contributor-awards/",
+      "summary": "Nominations are now open for the 2025 PyTorch Contributor Awards! These awards shine a spotlight on the incredible individuals whose work and dedication are driving innovation, collaboration, and community-building within...",
+      "source": "PyTorch Blog"
+    },
+    {
+      "title": "PyTorch on Kubernetes: Kubeflow Trainer Joins the PyTorch Ecosystem",
+      "date": "2025-07-28",
+      "url": "https://pytorch.org/blog/pytorch-on-kubernetes-kubeflow-trainer-joins-the-pytorch-ecosystem/",
+      "summary": "We’re thrilled to announce that the Kubeflow Trainer project has been integrated into the PyTorch ecosystem! This integration ensures that Kubeflow Trainer aligns with PyTorch’s standards and practices, giving developers a reliable, scalable, and community-backed solution to run PyTorch on Kubernetes.",
+      "source": "PyTorch Blog"
+    },
+    {
+      "title": "Open Source AI is Transforming the Economy—Here’s What the Data Shows",
+      "date": "2025-06-04",
+      "url": "https://pytorch.org/blog/open-source-ai-is-transforming-the-economy-heres-what-the-data-shows/",
+      "summary": "As we approach the midpoint of 2025, the potential of AI to transform businesses, economies, and industries is not only widely anticipated and nearly universal but also well documented. In a commissioned project by Meta, LF Research set out to capture existing evidence on this topic, with the specific aim of…",
+      "source": "PyTorch Blog"
+    },
+    {
+      "title": "PyTorch Hangzhou Meetup Recap: Exploring the AI Open Source Ecosystem and Cutting-Edge Technology Practices",
+      "date": "2025-05-27",
+      "url": "https://pytorch.org/blog/pytorch-hangzhou-meetup-recap-exploring-the-ai-open-source-ecosystem-and-cutting-edge-technology-practices/",
+      "summary": "On May 17, the PyTorch Meetup was successfully held in Hangzhou, drawing nearly 60 developers and industry experts from companies including Huawei, Tencent, Ant Group, and ByteDance. The event focused...",
+      "source": "PyTorch Blog"
+    },
+    {
+      "title": "How OpenSynth Uses PyTorch to Accelerate Compute for Energy Modelling Applications",
+      "date": "2025-05-14",
+      "url": "https://pytorch.org/blog/how-opensynth-uses-pytorch-to-accelerate-compute-for-energy-modelling-applications/",
+      "summary": "OpenSynth has recently leveraged PyTorch to improve the experience of its users and community. OpenSynth is an open source community hosted by LF Energy that is democratising access to synthetic...",
+      "source": "PyTorch Blog"
+    },
+    {
+      "title": "PyTorch Foundation Welcomes DeepSpeed as a Hosted Project",
+      "date": "2025-05-07",
+      "url": "https://pytorch.org/blog/pytorch-foundation-welcomes-deepspeed-as-a-hosted-project/",
+      "summary": "The PyTorch Foundation is excited to welcome DeepSpeed, a deep learning optimization library, as a PyTorch Foundation-hosted project. Contributed by Microsoft, DeepSpeed empowers developers to streamline distributed training and inference,...",
+      "source": "PyTorch Blog"
+    },
+    {
+      "title": "Recap of the PyTorch Korea User Group Meetup: A Technical Conference with a PyTorch Core Maintainer",
+      "date": "2025-05-05",
+      "url": "https://pytorch.org/blog/pt-korea-user-group-recap/",
+      "summary": "At the end of March, the PyTorch Korea User Group hosted a special meetup that brought together prominent speakers for deep discussions on the PyTorch core and its broader ecosystem....",
+      "source": "PyTorch Blog"
+    },
+    {
+      "title": "How IBM Research Uses PyTorch and TerraTorch to Make Geospatial Computer Vision Accessible for Everyone",
+      "date": "2025-05-01",
+      "url": "https://pytorch.org/blog/how-ibm-uses-pt-terratorch/",
+      "summary": "Earth Observation-based analytics are becoming essential for understanding our planet — from monitoring deforestation to tracking urban development and analyzing the impacts of climate change. However, the coding and deep...",
+      "source": "PyTorch Blog"
+    },
+    {
+      "title": "PyTorch Foundation Expands to an Umbrella Foundation to Accelerate AI Innovation",
+      "date": "2025-04-30",
+      "url": "https://pytorch.org/blog/pt-foundation-expands/",
+      "summary": "Today, I am thrilled to announce a significant milestone for the PyTorch Foundation: we are expanding our scope to become an umbrella foundation, allowing us to host additional projects. This...",
+      "source": "PyTorch Blog"
+    },
+    {
+      "title": "How Intel Uses PyTorch to Empower Generative AI through Intel Arc GPUs",
+      "date": "2025-01-24",
+      "url": "https://pytorch.org/blog/how-intel-uses-pytorch-to-empower-generative-ai-through-intel-arc-gpus/",
+      "summary": "Intel has long been at the forefront of technological innovation, and its recent venture into Generative AI (GenAI) solutions is no exception. With the rise of AI-powered gaming experiences, Intel...",
+      "source": "PyTorch Blog"
+    },
+    {
+      "title": "PyTorch Grows as the Dominant Open Source Framework for AI and ML: 2024 Year in Review",
+      "date": "2024-12-23",
+      "url": "https://pytorch.org/blog/2024-year-in-review/",
+      "summary": "This past year was a monumental year for PyTorch from major releases to the flagship PyTorch Conference. We’ve seen incredible growth in contributions from more than 3,500 individuals and 3,000...",
+      "source": "PyTorch Blog"
+    },
+    {
+      "title": "docTR joins PyTorch Ecosystem: From Pixels to Data, Building a Recognition Pipeline with PyTorch and docTR",
+      "date": "2024-12-18",
+      "url": "https://pytorch.org/blog/doctr-joins-pytorch-ecosystem/",
+      "summary": "We’re thrilled to announce that the docTR project has been integrated into the PyTorch ecosystem! This integration ensures that docTR aligns with PyTorch’s standards and practices, giving developers a reliable,...",
+      "source": "PyTorch Blog"
+    },
+    {
+      "title": "Rebellions Joins the PyTorch Foundation as a General Member",
+      "date": "2024-11-21",
+      "url": "https://pytorch.org/blog/rebellions/",
+      "summary": "The PyTorch Foundation, a neutral home for the deep learning community to collaborate on the open source PyTorch framework and ecosystem, is announcing today that Rebellions has joined as a...",
+      "source": "PyTorch Blog"
+    },
+    {
+      "title": "PyTorch Conference 2024 Recap: On Fire 🔥",
+      "date": "2024-10-02",
+      "url": "https://pytorch.org/blog/pytorch-conference-2024-recap/",
+      "summary": "The 2024 PyTorch Conference in San Francisco gathered nearly 1,500 AI researchers, developers, and enthusiasts. Over two days, the event featured engaging discussions, insightful keynotes, and hands-on sessions focused on...",
+      "source": "PyTorch Blog"
+    },
+    {
+      "title": "Arm Joins the PyTorch Foundation as a Premier Member",
+      "date": "2024-09-12",
+      "url": "https://pytorch.org/blog/arm-joins-pytorch/",
+      "summary": "The PyTorch Foundation, a neutral home for the deep learning community to collaborate on the open source PyTorch framework and ecosystem, is announcing today that Arm has joined as a premier member....",
+      "source": "PyTorch Blog"
+    },
+    {
+      "title": "PyTorch Shanghai Meetup Notes",
+      "date": "2024-09-08",
+      "url": "https://pytorch.org/blog/pytorch-shanghai-notes/",
+      "summary": "Summary We are honored to successfully host the PyTorch Shanghai Meetup on August 15, 2024. This Meetup has received great attention from the industry. We invited senior PyTorch developers from...",
+      "source": "PyTorch Blog"
+    },
+    {
+      "title": "PyTorch Foundation Welcomes New Executive Director",
+      "date": "2024-06-11",
+      "url": "https://pytorch.org/blog/new-executive-director/",
+      "summary": "The PyTorch Foundation is excited to welcome Matt White, our new executive director. The PyTorch Foundation formed in 2022 with the goal to drive adoption of AI tooling by fostering...",
+      "source": "PyTorch Blog"
+    },
+    {
+      "title": "Snowflake Joins the PyTorch Foundation as a General Member",
+      "date": "2023-12-05",
+      "url": "https://pytorch.org/blog/snowflake-joins-pytorch/",
+      "summary": "The PyTorch Foundation, a neutral home for the deep learning community to collaborate on the open source PyTorch framework and ecosystem, is announcing today that Snowflake has joined as a...",
+      "source": "PyTorch Blog"
+    },
+    {
+      "title": "Lightning AI Joins the PyTorch Foundation as a Premier Member",
+      "date": "2023-11-17",
+      "url": "https://pytorch.org/blog/lightning-ai-joins-pytorch/",
+      "summary": "The PyTorch Foundation, a neutral home for the deep learning community to collaborate on the open source PyTorch framework and ecosystem, is announcing today that Lightning AI has joined as...",
+      "source": "PyTorch Blog"
+    },
+    {
+      "title": "Huawei Joins the PyTorch Foundation as a Premier Member",
+      "date": "2023-10-17",
+      "url": "https://pytorch.org/blog/huawei-joins-pytorch/",
+      "summary": "Today, the PyTorch Foundation, a neutral home for the deep learning community to collaborate on the open source PyTorch framework and ecosystem, announced that Huawei has joined as a premier...",
+      "source": "PyTorch Blog"
+    },
+    {
+      "title": "Graphcore Joins the PyTorch Foundation as a General Member",
+      "date": "2023-09-06",
+      "url": "https://pytorch.org/blog/graphcore-joins-pytorch/",
+      "summary": "The PyTorch Foundation, a neutral home for the deep learning community to collaborate on the open source PyTorch framework and ecosystem, is announcing today that Graphcore has joined as a...",
+      "source": "PyTorch Blog"
+    },
+    {
+      "title": "Intel Joins the PyTorch Foundation as a Premier Member",
+      "date": "2023-08-10",
+      "url": "https://pytorch.org/blog/intel-joins-pytorch/",
+      "summary": "The PyTorch Foundation, a neutral home for the deep learning community to collaborate on the open source PyTorch framework and ecosystem, is announcing today that Intel has joined as a...",
+      "source": "PyTorch Blog"
+    },
+    {
+      "title": "Hugging Face Joins the PyTorch Foundation as a Premier Member",
+      "date": "2023-08-03",
+      "url": "https://pytorch.org/blog/hugging-face-joins/",
+      "summary": "The PyTorch Foundation, a neutral home for the deep learning community to collaborate on the open source PyTorch framework and ecosystem, is announcing today that Hugging Face has joined as...",
+      "source": "PyTorch Blog"
+    },
+    {
+      "title": "IBM Joins the PyTorch Foundation as a Premier Member",
+      "date": "2023-07-27",
+      "url": "https://pytorch.org/blog/ibm-joins-pytorch/",
+      "summary": "The PyTorch Foundation, part of The Linux Foundation, is pleased to announce that IBM has joined as a premier member. The foundation serves as a neutral space for the deep...",
+      "source": "PyTorch Blog"
+    },
+    {
+      "title": "Case Study: PathAI Uses PyTorch to Improve Patient Outcomes with AI-powered Pathology",
+      "date": "2022-07-15",
+      "url": "https://pytorch.org/blog/pathai-uses-pytorch-to-improve-patient-outcomes-with-ai-powered-pathology/",
+      "summary": "​​PathAI is the leading provider of AI-powered technology tools and services for pathology (the study of disease). Our platform was built to enable substantial improvements to the accuracy of diagnosis and...",
+      "source": "PyTorch Blog"
+    },
+    {
+      "title": "Case Study: Amazon Ads Uses PyTorch and AWS Inferentia to Scale Models for Ads Processing",
+      "date": "2022-02-24",
+      "url": "https://pytorch.org/blog/amazon-ads-case-study/",
+      "summary": "Amazon Ads uses PyTorch, TorchServe, and AWS Inferentia to reduce inference costs by 71% and drive scale out. Amazon Ads helps companies build their brand and connect with shoppers through...",
+      "source": "PyTorch Blog"
+    },
+    {
+      "title": "Announcing the Winners of the 2021 PyTorch Annual Hackathon",
+      "date": "2021-12-08",
+      "url": "https://pytorch.org/blog/announcing-the-winners-of-the-2021-pytorch-annual-hackathon/",
+      "summary": "More than 1,900 people worked hard in this year’s PyTorch Annual Hackathon to create unique tools and applications for PyTorch developers and researchers. Notice: None of the projects submitted to...",
+      "source": "PyTorch Blog"
+    },
+    {
+      "title": "Announcing PyTorch Annual Hackathon 2021",
+      "date": "2021-09-08",
+      "url": "https://pytorch.org/blog/pytorch-hackathon-2021/",
+      "summary": "We’re excited to announce the PyTorch Annual Hackathon 2021! This year, we’re looking to support the community in creating innovative PyTorch tools, libraries, and applications. 2021 is the third year...",
+      "source": "PyTorch Blog"
+    },
+    {
+      "title": "PyTorch Ecosystem Day 2021 Recap and New Contributor Resources",
+      "date": "2021-05-10",
+      "url": "https://pytorch.org/blog/ecosystem-day-2021-recap/",
+      "summary": "Thank you to our incredible community for making the first ever PyTorch Ecosystem Day a success! The day was filled with discussions on new developments, trends and challenges showcased through...",
+      "source": "PyTorch Blog"
+    },
+    {
+      "title": "Announcing the Winners of the 2020 Global PyTorch Summer Hackathon",
+      "date": "2020-10-01",
+      "url": "https://pytorch.org/blog/announcing-the-winners-of-the-2020-global-pytorch-summer-hackathon/",
+      "summary": "More than 2,500 participants in this year’s Global PyTorch Summer Hackathon pushed the envelope to create unique new tools and applications for PyTorch developers and researchers. Notice: None of the...",
+      "source": "PyTorch Blog"
+    },
+    {
+      "title": "PyTorch 1.6 released w/ Native AMP Support, Microsoft joins as maintainers for Windows",
+      "date": "2020-07-28",
+      "url": "https://pytorch.org/blog/pytorch-1-6-released/",
+      "summary": "Today, we’re announcing the availability of PyTorch 1.6, along with updated domain libraries. We are also excited to announce the team at Microsoft is now maintaining Windows builds and binaries and will...",
+      "source": "PyTorch Blog"
+    },
+    {
+      "title": "OpenMined and PyTorch partner to launch fellowship funding for privacy-preserving ML community",
+      "date": "2019-12-06",
+      "url": "https://pytorch.org/blog/openmined-and-pytorch-launch-fellowship-funding-for-privacy-preserving-ml/",
+      "summary": "Many applications of machine learning (ML) pose a range of security and privacy challenges. In particular, users may not be willing or allowed to share their data, which prevents them...",
+      "source": "PyTorch Blog"
+    },
+    {
+      "title": "PyTorch adds new tools and libraries, welcomes Preferred Networks to its community",
+      "date": "2019-11-16",
+      "url": "https://pytorch.org/blog/pytorch-adds-new-tools-and-libraries-welcomes-preferred-networks-to-its-community/",
+      "summary": "PyTorch continues to be used for the latest state-of-the-art research on display at the NeurIPS conference next week, making up nearly 70% of papers that cite a framework. In addition, we’re excited...",
+      "source": "PyTorch Blog"
+    },
+    {
+      "title": "PyTorch Adds New Ecosystem Projects for Encrypted AI and Quantum Computing, Expands PyTorch Hub",
+      "date": "2019-07-18",
+      "url": "https://pytorch.org/blog/pytorch-ecosystem/",
+      "summary": "The PyTorch ecosystem includes projects, tools, models and libraries from a broad community of researchers in academia and industry, application developers, and ML engineers. The goal of this ecosystem is...",
+      "source": "PyTorch Blog"
+    }
+  ],
+  "ignored": [],
+  "aliases": {},
+  "archives": [
+    "https://pytorch.org/blog/feed/",
+    "https://pytorch.org/blog/page/{n}/"
+  ]
+}

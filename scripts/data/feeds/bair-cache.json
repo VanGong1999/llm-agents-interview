@@ -1,0 +1,384 @@
+{
+  "excluded": [
+    {
+      "title": "How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference",
+      "date": "2026-12-02",
+      "url": "https://bair.berkeley.edu/blog/2026/12/02/peel/",
+      "summary": "Many essential robotic manipulation tasks – ranging from food preparation to surgery and craftsmanship – remain stubbornly out of reach for autonomous systems. What makes these tasks so difficult? Unlike standard operations (e.g. pick-and-place) where success is binary, tasks like peeling a potato are characterized by…",
+      "source": "BAIR Blog"
+    },
+    {
+      "title": "BAIR at CoRL 2026",
+      "date": "2026-11-09",
+      "url": "https://bair.berkeley.edu/blog/2026/11/09/bair-at-corl-2026/",
+      "summary": "--> The Conference on Robot Learning (CoRL) takes place November 9–12, 2026, in Austin, Texas. BAIR faculty, postdocs and students will be presenting research at various sessions, including an Early Career Keynote from Professor Negar Mehr. See below for the full schedule of sessions with BAIR members, including papers…",
+      "source": "BAIR Blog"
+    },
+    {
+      "title": "Gradient-based Planning for World Models at Longer Horizons",
+      "date": "2026-04-20",
+      "url": "https://bair.berkeley.edu/blog/2026/04/20/grasp/",
+      "summary": "GRASP is a new gradient-based planner for learned dynamics (a world model) that makes long-horizon planning practical by lifting trajectories into virtual states, stochastic state iterates for exploration, and gradient reshaping so action signals stay clean.",
+      "source": "BAIR Blog"
+    },
+    {
+      "title": "What exactly does word2vec learn?",
+      "date": "2025-09-01",
+      "url": "https://bair.berkeley.edu/blog/2025/09/01/qwem-word2vec-theory/",
+      "summary": "",
+      "source": "BAIR Blog"
+    },
+    {
+      "title": "Whole-Body Conditioned Egocentric Video Prediction",
+      "date": "2025-07-01",
+      "url": "https://bair.berkeley.edu/blog/2025/07/01/peva/",
+      "summary": "",
+      "source": "BAIR Blog"
+    },
+    {
+      "title": "Repurposing Protein Folding Models for Generation with Latent Diffusion",
+      "date": "2025-04-08",
+      "url": "https://bair.berkeley.edu/blog/2025/04/08/plaid/",
+      "summary": "",
+      "source": "BAIR Blog"
+    },
+    {
+      "title": "How to Evaluate Jailbreak Methods: A Case Study with the StrongREJECT Benchmark",
+      "date": "2024-08-28",
+      "url": "https://bair.berkeley.edu/blog/2024/08/28/strong-reject/",
+      "summary": "",
+      "source": "BAIR Blog"
+    },
+    {
+      "title": "Are We Ready for Multi-Image Reasoning? Launching VHs: The Visual Haystacks Benchmark!",
+      "date": "2024-07-20",
+      "url": "https://bair.berkeley.edu/blog/2024/07/20/visual-haystacks/",
+      "summary": "Visual Haystacks: Answering Harder Questions About Sets of Images",
+      "source": "BAIR Blog"
+    },
+    {
+      "title": "TinyAgent: Function Calling at the Edge",
+      "date": "2024-05-29",
+      "url": "https://bair.berkeley.edu/blog/2024/05/29/tiny-agent/",
+      "summary": "",
+      "source": "BAIR Blog"
+    },
+    {
+      "title": "Modeling Extremely Large Images with xT",
+      "date": "2024-03-21",
+      "url": "https://bair.berkeley.edu/blog/2024/03/21/xt/",
+      "summary": "xT: Nested Tokenization for Larger Context in Large Images",
+      "source": "BAIR Blog"
+    },
+    {
+      "title": "2024 BAIR Graduate Directory",
+      "date": "2024-03-11",
+      "url": "https://bair.berkeley.edu/blog/2024/03/11/grads-2024/",
+      "summary": "",
+      "source": "BAIR Blog"
+    },
+    {
+      "title": "Goal Representations for Instruction Following",
+      "date": "2023-10-17",
+      "url": "https://bair.berkeley.edu/blog/2023/10/17/grif/",
+      "summary": "",
+      "source": "BAIR Blog"
+    },
+    {
+      "title": "On the Stepwise Nature of <br> Self-Supervised Learning",
+      "date": "2023-07-10",
+      "url": "https://bair.berkeley.edu/blog/2023/07/10/stepwise-ssl/",
+      "summary": "",
+      "source": "BAIR Blog"
+    },
+    {
+      "title": "Generating 3D Molecular Conformers via Equivariant Coarse-Graining and Aggregated Attention",
+      "date": "2023-06-29",
+      "url": "https://bair.berkeley.edu/blog/2023/06/29/coarsenconf/",
+      "summary": "",
+      "source": "BAIR Blog"
+    },
+    {
+      "title": "Interactive Fleet Learning",
+      "date": "2023-04-06",
+      "url": "https://bair.berkeley.edu/blog/2023/04/06/ifl/",
+      "summary": "",
+      "source": "BAIR Blog"
+    },
+    {
+      "title": "Koala: A Dialogue Model for Academic Research",
+      "date": "2023-04-03",
+      "url": "https://bair.berkeley.edu/blog/2023/04/03/koala/",
+      "summary": "",
+      "source": "BAIR Blog"
+    },
+    {
+      "title": "Keeping Learning-Based Control Safe by Regulating Distributional Shift",
+      "date": "2022-09-19",
+      "url": "https://bair.berkeley.edu/blog/2022/09/19/ldm-control/",
+      "summary": "To regulate the distribution shift experience by learning-based controllers, we seek a mechanism for constraining the agent to regions of high data density throughout its trajectory (left). Here, w...",
+      "source": "BAIR Blog"
+    },
+    {
+      "title": "Reverse engineering the NTK: towards first-principles architecture design",
+      "date": "2022-08-29",
+      "url": "https://bair.berkeley.edu/blog/2022/08/29/reverse-engineering/",
+      "summary": "",
+      "source": "BAIR Blog"
+    },
+    {
+      "title": "Why do Policy Gradient Methods work so well in Cooperative MARL? Evidence from Policy Representation",
+      "date": "2022-07-10",
+      "url": "https://bair.berkeley.edu/blog/2022/07/10/pg-ar/",
+      "summary": "",
+      "source": "BAIR Blog"
+    },
+    {
+      "title": "FIGS: Attaining XGBoost-level performance with the interpretability and speed of CART",
+      "date": "2022-06-30",
+      "url": "https://bair.berkeley.edu/blog/2022/06/30/figs/",
+      "summary": "",
+      "source": "BAIR Blog"
+    },
+    {
+      "title": "The Berkeley Crossword Solver",
+      "date": "2022-05-20",
+      "url": "https://bair.berkeley.edu/blog/2022/05/20/crosswords/",
+      "summary": "Building the world's best automated crossword solver",
+      "source": "BAIR Blog"
+    },
+    {
+      "title": "Rethinking Human-in-the-Loop for Artificial Augmented Intelligence",
+      "date": "2022-05-03",
+      "url": "https://bair.berkeley.edu/blog/2022/05/03/human-in-the-loop/",
+      "summary": "It is time to rethink human-in-the-loop.",
+      "source": "BAIR Blog"
+    },
+    {
+      "title": "Deep Dynamics Models for Dexterous Manipulation",
+      "date": "2019-09-30",
+      "url": "https://bair.berkeley.edu/blog/2019/09/30/deep-dynamics/",
+      "summary": "",
+      "source": "BAIR Blog"
+    },
+    {
+      "title": "Sample Efficient Evolutionary Algorithm for Analog Circuit Design",
+      "date": "2019-09-26",
+      "url": "https://bair.berkeley.edu/blog/2019/09/26/circuits/",
+      "summary": "",
+      "source": "BAIR Blog"
+    },
+    {
+      "title": "1000x Faster Data Augmentation",
+      "date": "2019-06-07",
+      "url": "https://bair.berkeley.edu/blog/2019/06/07/data_aug/",
+      "summary": "",
+      "source": "BAIR Blog"
+    },
+    {
+      "title": "Autonomous Vehicles for Social Good: Learning to Solve Congestion",
+      "date": "2019-06-03",
+      "url": "https://bair.berkeley.edu/blog/2019/06/03/benchmarks/",
+      "summary": "",
+      "source": "BAIR Blog"
+    },
+    {
+      "title": "Robots that Learn to Use Improvised Tools",
+      "date": "2019-04-11",
+      "url": "https://bair.berkeley.edu/blog/2019/04/11/tools/",
+      "summary": "In many animals, tool-use skills emerge from a combination of observationallearning and experimentation. For example, by watching one another, chimpanzeescan learn how to use twigs to “fish” for in...",
+      "source": "BAIR Blog"
+    },
+    {
+      "title": "CVPR 2019 Challenges on Domain Adaptation in Autonomous Driving",
+      "date": "2019-03-27",
+      "url": "https://bair.berkeley.edu/blog/2019/03/27/cvpr-competition/",
+      "summary": "We all dream of a future in which autonomous cars can drive us to every cornerof the world. Numerous researchers and companies are working day and night tochase this dream by overcoming scientific ...",
+      "source": "BAIR Blog"
+    },
+    {
+      "title": "Announcing the BAIR Open Research Commons",
+      "date": "2019-03-24",
+      "url": "https://bair.berkeley.edu/blog/2019/03/24/bair-commons/",
+      "summary": "Last updated November 2020.The University of California Berkeley Artificial Intelligence Research (BAIR)Lab is pleased to announce the BAIR Open Research Commons, a new industrialaffiliate program ...",
+      "source": "BAIR Blog"
+    },
+    {
+      "title": "Manipulation By Feel",
+      "date": "2019-03-21",
+      "url": "https://bair.berkeley.edu/blog/2019/03/21/tactile/",
+      "summary": "Guiding our fingers while typing, enabling us to nimbly strike a matchstick, andinserting a key in a keyhole all rely on our sense of touch. It has beenshown that the sense of touch isvery importan...",
+      "source": "BAIR Blog"
+    },
+    {
+      "title": "Controlling False Discoveries in Large-Scale Experimentation: Challenges and Solutions",
+      "date": "2019-02-15",
+      "url": "https://bair.berkeley.edu/blog/2019/02/15/false-discoveries/",
+      "summary": "“Scientific research has changed the world. Now it needs to change itself.”- The Economist, 2013There has been a growing concern about the validity of scientific findings. A multitude of journals, ...",
+      "source": "BAIR Blog"
+    },
+    {
+      "title": "Learning Preferences by Looking at the World",
+      "date": "2019-02-11",
+      "url": "https://bair.berkeley.edu/blog/2019/02/11/learning_preferences/",
+      "summary": "It would be great if we could all have household robots do our chores for us.Chores are tasks that we want done to make our houses cater more to ourpreferences; they are a way in which we want our ...",
+      "source": "BAIR Blog"
+    },
+    {
+      "title": "Physics-Based Learned Design: Teaching a Microscope How to Image",
+      "date": "2018-11-26",
+      "url": "https://bair.berkeley.edu/blog/2018/11/26/physics-learning/",
+      "summary": "Figure 1: (left) LED Array Microscope constructed using a standardcommercial microscope and an LED array. (middle) Close up on the LED array domemounted on the microscope. (right) LED array display...",
+      "source": "BAIR Blog"
+    },
+    {
+      "title": "Learning Acrobatics by Watching YouTube",
+      "date": "2018-10-09",
+      "url": "https://bair.berkeley.edu/blog/2018/10/09/sfv/",
+      "summary": "Simulated characters imitating skills from YouTube videos.Whether it’s everyday tasks like washing our hands or stunning feats ofacrobatic prowess, humans are able to learn an incredible array of s...",
+      "source": "BAIR Blog"
+    },
+    {
+      "title": "One-Shot Imitation from Watching Videos",
+      "date": "2018-06-28",
+      "url": "https://bair.berkeley.edu/blog/2018/06/28/daml/",
+      "summary": "Learning a new skill by observing another individual, the ability to imitate, isa key part of intelligence in human and animals. Can we enable a robot to do thesame, learning to manipulate a new ob...",
+      "source": "BAIR Blog"
+    },
+    {
+      "title": "BDD100K Blog Update",
+      "date": "2018-06-18",
+      "url": "https://bair.berkeley.edu/blog/2018/06/18/bdd-update/",
+      "summary": "We are excited by the interest and excitement generated by our BDD100K dataset.Our data release and blog post were covered in an unsolicited article bythe UC Berkeley newspaper, the Daily Cal, whic...",
+      "source": "BAIR Blog"
+    },
+    {
+      "title": "BDD100K: A Large-scale Diverse Driving Video Database",
+      "date": "2018-05-30",
+      "url": "https://bair.berkeley.edu/blog/2018/05/30/bdd/",
+      "summary": "Update 06/18/2018: please also check our follow-up blog post afterreading this.TL;DR, we released the largest and most diverse driving video dataset with richannotations called BDD100K. You can acc...",
+      "source": "BAIR Blog"
+    },
+    {
+      "title": "Transfer Your Font Style with GANs",
+      "date": "2018-03-13",
+      "url": "https://bair.berkeley.edu/blog/2018/03/13/mcgan/",
+      "summary": "Left: Given movie poster, Right: New movie title generated by MC-GAN.Text is a prominent visual element of 2D design. Artists invest significant timeinto designing glyphs that are visually compatib...",
+      "source": "BAIR Blog"
+    },
+    {
+      "title": "Learning Robot Objectives from Physical Human Interaction",
+      "date": "2018-02-06",
+      "url": "https://bair.berkeley.edu/blog/2018/02/06/phri/",
+      "summary": "Humans physically interact with each other every day – from grabbing someone’s hand when they are about to spill their drink, to giving your friend a nudge to steer them in the right direction, phy...",
+      "source": "BAIR Blog"
+    },
+    {
+      "title": "Kernel Feature Selection via Conditional Covariance Minimization",
+      "date": "2018-01-23",
+      "url": "https://bair.berkeley.edu/blog/2018/01/23/kernels/",
+      "summary": "Feature selection is a common method for dimensionality reduction thatencourages model interpretability. With large data sets becoming ever moreprevalent, feature selection has seen widespread usag...",
+      "source": "BAIR Blog"
+    },
+    {
+      "title": "Towards Intelligent Industrial Co-robots",
+      "date": "2017-12-12",
+      "url": "https://bair.berkeley.edu/blog/2017/12/12/corobots/",
+      "summary": "Democratization of Robots in FactoriesIn modern factories, human workers and robots are two major workforces. For safety concerns, the two are normally separated with robots confined in metal cages...",
+      "source": "BAIR Blog"
+    },
+    {
+      "title": "FaSTrack: Ensuring Safe Real-Time Navigation of Dynamic Systems",
+      "date": "2017-12-05",
+      "url": "https://bair.berkeley.edu/blog/2017/12/05/fastrack/",
+      "summary": "The Problem: Fast and Safe Motion PlanningReal time autonomous motion planning and navigation is hard, especially when wecare about safety. This becomes even more difficult when we have systems wit...",
+      "source": "BAIR Blog"
+    },
+    {
+      "title": "The Emergence of a Fovea while Learning to Attend",
+      "date": "2017-11-09",
+      "url": "https://bair.berkeley.edu/blog/2017/11/09/learn-to-attend-fovea/",
+      "summary": "Why we need AttentionWhat we see through our eyes is only a very small part of the world around us. At any given time our eyes are sampling only a fraction of the surrounding light field. Even with...",
+      "source": "BAIR Blog"
+    },
+    {
+      "title": "DART: Noise Injection for Robust Imitation Learning",
+      "date": "2017-10-26",
+      "url": "https://bair.berkeley.edu/blog/2017/10/26/dart/",
+      "summary": "Toyota HSR Trained with DART to Make a Bed.In Imitation Learning (IL), also known as Learning from Demonstration (LfD), arobot learns a control policy from analyzing demonstrations of the policyper...",
+      "source": "BAIR Blog"
+    },
+    {
+      "title": "Learning a Multi-View Stereo Machine",
+      "date": "2017-09-05",
+      "url": "https://bair.berkeley.edu/blog/2017/09/05/unified-3d/",
+      "summary": "Consider looking at a photograph of a chair.We humans have the remarkable capacity of inferring properties about the 3D shape of the chair from this single photograph even if we might not have seen...",
+      "source": "BAIR Blog"
+    },
+    {
+      "title": "How to Escape Saddle Points Efficiently",
+      "date": "2017-08-31",
+      "url": "https://bair.berkeley.edu/blog/2017/08/31/saddle-efficiency/",
+      "summary": "This post was initially published on Off the Convex Path. It is reposted here with authors’ permission.A core, emerging problem in nonconvex optimization involves the escape of saddle points. While...",
+      "source": "BAIR Blog"
+    },
+    {
+      "title": "Cooperatively Learning Human Values",
+      "date": "2017-08-17",
+      "url": "https://bair.berkeley.edu/blog/2017/08/17/cooperatively-learning-human-values/",
+      "summary": "Be careful what you reward“Be careful what you wish for!” – we’ve all heard it! The story of King Midasis there to warn us of what might happen when we’re not. Midas, a king who lovesgold, runs int...",
+      "source": "BAIR Blog"
+    },
+    {
+      "title": "Captioning Novel Objects in Images",
+      "date": "2017-08-08",
+      "url": "https://bair.berkeley.edu/blog/2017/08/08/novel-object-captioning/",
+      "summary": "Given an image, humans can easily infer the salient entities in it, and describe the scene effectively, such as, where objects are located (in a forest or in a kitchen?), what attributes an object ...",
+      "source": "BAIR Blog"
+    },
+    {
+      "title": "The Confluence of Geometry and Learning",
+      "date": "2017-07-11",
+      "url": "https://bair.berkeley.edu/blog/2017/07/11/confluence-of-geometry-and-learning/",
+      "summary": "Given only a single 2D image, humans are able to effortlessly infer the rich 3D structure of the underlying scene. Since inferring 3D from 2D is an ambiguous task by itself (see e.g. the left figur...",
+      "source": "BAIR Blog"
+    },
+    {
+      "title": "Constrained Policy Optimization",
+      "date": "2017-07-06",
+      "url": "https://bair.berkeley.edu/blog/2017/07/06/cpo/",
+      "summary": "(Based on joint work with David Held, Aviv Tamar, and Pieter Abbeel.)Deep reinforcement learning (RL) has enabled some remarkable achievements in hard control problems: with deep RL, agents have le...",
+      "source": "BAIR Blog"
+    }
+  ],
+  "ignored": [],
+  "aliases": {},
+  "archives": [
+    "https://bair.berkeley.edu/blog/",
+    "https://bair.berkeley.edu/blog/feed.xml",
+    "https://bair.berkeley.edu/blog/page{n}/"
+  ],
+  "retry": [
+    {
+      "url": "https://bair.berkeley.edu/blog/2025/11/01/rl-without-td-learning/",
+      "listed": {
+        "date": "2025/11/01"
+      },
+      "source": "BAIR Blog"
+    },
+    {
+      "url": "https://bair.berkeley.edu/blog/2026/01/10/information-driven-imaging/",
+      "listed": {
+        "date": "2026/01/10"
+      },
+      "source": "BAIR Blog"
+    },
+    {
+      "url": "https://bair.berkeley.edu/blog/2026/03/13/spex/",
+      "listed": {
+        "date": "2026/03/13"
+      },
+      "source": "BAIR Blog"
+    }
+  ]
+}

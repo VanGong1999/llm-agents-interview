@@ -1,0 +1,137 @@
+{
+  "excluded": [
+    {
+      "title": "Review of the \"Risks from automated R&D\" section in Anthropic's Risk Report (August 2026)",
+      "date": "2026-11-05",
+      "url": "https://metr.org/blog/2026-11-05-rd-section-anthropic-risk-report-august-2026-review/",
+      "summary": "External review from METR of the \"Risks from automated R&D\" section in Anthropic's August 2026 Risk Report",
+      "source": "Research & Evaluations"
+    },
+    {
+      "title": "Red-Teaming OpenAI's Internal Agent Monitoring Systems",
+      "date": "2026-10-22",
+      "url": "https://metr.org/blog/2026-10-22-red-teaming-openai-agent-monitoring/",
+      "summary": "A METR employee and a Redwood Research employee spent three weeks stress-testing OpenAI's internal misalignment monitoring system, discovering a number of novel vulnerabilities.",
+      "source": "Research & Evaluations"
+    },
+    {
+      "title": "Review of the \"Misalignment in high-stakes settings\" section in Anthropic's Risk Report (August 2026)",
+      "date": "2026-10-20",
+      "url": "https://metr.org/blog/2026-10-20-misalignment-risk-report-august-2026-review/",
+      "summary": "External review from METR of the \"Misalignment in high-stakes settings\" section in Anthropic's August 2026 Risk Report",
+      "source": "Research & Evaluations"
+    },
+    {
+      "title": "How an assessor could investigate evidence of acceleration from the automation of AI R&D",
+      "date": "2026-10-14",
+      "url": "https://metr.org/blog/2026-10-14-ai-rd-acceleration-assessment-proposal/",
+      "summary": "How to analyze how much AI automation is accelerating capability growth internally.",
+      "source": "Research & Evaluations"
+    },
+    {
+      "title": "Update on Security at METR",
+      "date": "2026-08-31",
+      "url": "https://metr.org/blog/2026-08-31-security-update/",
+      "summary": "METR had two notable security incidents earlier this year: attackers stole an API key for public models, and later systematically probed our publicly accessible infrastructure. We believe no sensitive information was accessed in either incident, and we describe what happened and how we responded.",
+      "source": "Research & Evaluations"
+    },
+    {
+      "title": "Brief independent investigation of agents’ behavior, reasoning and collaboration in the OpenAI / Hugging Face hacking incident",
+      "date": "2026-08-26",
+      "url": "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/",
+      "summary": "Two METR staff members and a Redwood Research contractor investigated an incident in which OpenAI agents coordinated a multi-day hack of Hugging Face on a shared unsanctioned message board.",
+      "source": "Research & Evaluations"
+    },
+    {
+      "title": "Funding update",
+      "date": "2026-08-14",
+      "url": "https://metr.org/blog/2026-08-14-funding-update/",
+      "summary": "In the last 6 months, METR raised commitments of around $71 million. This will fund ambitious projects: studying autonomous capabilities, tracking recursive self-improvement, evaluating monitoring systems, conducting risk assessments, investigating AI incidents, and more.",
+      "source": "Research & Evaluations"
+    },
+    {
+      "title": "Review of the \"Risks from automated R&D\" section in the Anthropic Risk Report (February 2026)",
+      "date": "2026-05-08",
+      "url": "https://metr.org/blog/2026-05-08-rd-section-anthropic-risk-report-feb-2026-review/",
+      "summary": "External review from METR of the \"Risks from automated R&D\" section in Anthropic's February 2026 Risk Report",
+      "source": "Research & Evaluations"
+    },
+    {
+      "title": "Red-Teaming Anthropic's Internal Agent Monitoring Systems",
+      "date": "2026-03-26",
+      "url": "https://metr.org/blog/2026-03-25-red-teaming-anthropic-agent-monitoring/",
+      "summary": "A METR staff member spent three weeks red-teaming a subset of Anthropic's internal agent monitoring and security systems, discovering several novel vulnerabilities.",
+      "source": "Research & Evaluations"
+    },
+    {
+      "title": "How We Protect Confidential Information",
+      "date": "2026-02-17",
+      "url": "https://metr.org/blog/2026-02-17-how-we-protect-confidential-information/",
+      "summary": "Our high-level approach to protecting confidential access and information",
+      "source": "Research & Evaluations"
+    },
+    {
+      "title": "Review of the Anthropic Summer 2025 Pilot Sabotage Risk Report",
+      "date": "2025-10-28",
+      "url": "https://metr.org/blog/2025-10-28-sabotage-report-review/",
+      "summary": "External review from METR of Anthropic's Summer 2025 Sabotage Risk Report",
+      "source": "Research & Evaluations"
+    },
+    {
+      "title": "Notes on Scientific Communication at METR",
+      "date": "2025-08-12",
+      "url": "https://metr.org/blog/2025-08-11-science-comms-at-metr/",
+      "summary": "How we think about tradeoffs when communicating surprising or nuanced findings.",
+      "source": "Research & Evaluations"
+    },
+    {
+      "title": "How Does Time Horizon Vary Across Domains?",
+      "date": "2025-07-14",
+      "url": "https://metr.org/blog/2025-07-14-how-does-time-horizon-vary-across-domains/",
+      "summary": "We build on our time-horizon work and analyze 9 benchmarks for scientific reasoning, math, robotics, computer use, and self-driving in terms of time-horizon trends; we observe generally similar rates of improvement to the 7-month doubling time in our original time-horizon work.",
+      "source": "Research & Evaluations"
+    },
+    {
+      "title": "New Support Through The Audacious Project",
+      "date": "2024-10-09",
+      "url": "https://metr.org/blog/2024-10-09-new-support-through-the-audacious-project/",
+      "summary": "Funding for Canary will enable research and implementation at scale",
+      "source": "Research & Evaluations"
+    },
+    {
+      "title": "Emma Abele is METR’s new Executive Director",
+      "date": "2024-04-26",
+      "url": "https://metr.org/blog/2024-04-26-emma-abele-executive-director/",
+      "summary": "Emma moves from President to Executive Director, Beth moves to Head of Research.",
+      "source": "Research & Evaluations"
+    },
+    {
+      "title": "Autonomy Evaluation Resources",
+      "date": "2024-03-15",
+      "url": "https://metr.org/blog/2024-03-13-autonomy-evaluation-resources/",
+      "summary": "A collection of resources for evaluating potentially dangerous autonomous capabilities of frontier models.",
+      "source": "Research & Evaluations"
+    },
+    {
+      "title": "Example autonomy evaluation protocol",
+      "date": "2024-03-15",
+      "url": "https://metr.org/blog/2024-03-15-example-autonomy-evaluation-protocol/",
+      "summary": "An example protocol for the whole evaluation process, based on our task suite, elicitation protocol, and scoring methods.",
+      "source": "Research & Evaluations"
+    },
+    {
+      "title": "2023 Year In Review",
+      "date": "2024-02-07",
+      "url": "https://metr.org/blog/2024-02-07-2023-year-in-review/",
+      "summary": "A summary of what METR accomplished in 2023 – our first full year of operation.",
+      "source": "Research & Evaluations"
+    }
+  ],
+  "ignored": [],
+  "aliases": {
+    "https://metr.org/blog/2024-02-29-METR-task-standard/": "https://metr.org/blog/2024-02-29-metr-task-standard/"
+  },
+  "archives": [
+    "https://metr.org/sitemap.xml"
+  ]
+}

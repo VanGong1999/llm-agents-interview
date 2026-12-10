@@ -1,0 +1,26 @@
+{
+  "id": "yaoshunyu",
+  "fetchedAt": "2026-12-09",
+  "posts": [
+    {
+      "title": "The Second Half",
+      "date": "2025-04-10",
+      "url": "http://ysymyth.github.io/The-Second-Half/",
+      "summary": "tldr: We’re at AI’s halftime.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Ungrounded Meaning",
+      "date": "2021-04-24",
+      "url": "http://ysymyth.github.io/Ungrounded-Meaning/",
+      "summary": "Thoughts on paper Provable Limitations of Acquiring Meaning from Ungrounded Form: What will Future Language Models Understand? and beyond.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    }
+  ]
+}

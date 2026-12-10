@@ -1,0 +1,15 @@
+{
+  "excluded": [
+    {
+      "title": "Mixtral: The best open model, MoE trade-offs, release lessons, Mistral raises $400mil, Google's loss, vibes vs marketing",
+      "date": "2023-12-11",
+      "url": "https://www.interconnects.ai/p/mixtral",
+      "summary": "We have an amazing open mixture of experts model for the holidays!",
+      "source": "Interconnects"
+    }
+  ],
+  "ignored": [],
+  "aliases": {
+    "https://www.interconnects.ai/p/introducing-trillium-labs": "https://blog.trilliumlabs.org/p/introducing-trillium-labs"
+  }
+}

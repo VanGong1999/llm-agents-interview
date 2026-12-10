@@ -1,0 +1,404 @@
+{
+  "excluded": [
+    {
+      "title": "スタートアップ向け「Sakana Startup Program」を開始、Antlerが初のエコシステムパートナーに",
+      "date": "2026-12-03",
+      "url": "https://sakana.ai/startup-program/",
+      "summary": "スタートアップ向け「Sakana Startup Program」を開始、Antlerが初のエコシステムパートナーに",
+      "source": "Research Blog"
+    },
+    {
+      "title": "Sakana AI、防衛・インテリジェンス領域専門子会社「Sakana Defense」を設立",
+      "date": "2026-11-30",
+      "url": "https://sakana.ai/sakana-defense/",
+      "summary": "Sakana AI、防衛・インテリジェンス領域専門子会社「Sakana Defense」を設立",
+      "source": "Research Blog"
+    },
+    {
+      "title": "Sakana Marlinアップデート：調査の深さと速さを引き上げる新モード「Twilight 2.0」「Midnight 2.0」と、スライド出力の刷新",
+      "date": "2026-11-26",
+      "url": "https://sakana.ai/marlin-update-2/",
+      "summary": "Sakana Marlinアップデート：調査の深さと速さを引き上げる新モード「Twilight 2.0」「Midnight 2.0」と、スライド出力の刷新",
+      "source": "Research Blog"
+    },
+    {
+      "title": "Sakana Namazu Small",
+      "date": "2026-11-25",
+      "url": "https://sakana.ai/namazu-small/",
+      "summary": "Sakana Namazu Small",
+      "source": "Research Blog"
+    },
+    {
+      "title": "JFinBench: 最新の金融資格試験を用いた日本語金融ベンチマークの公開",
+      "date": "2026-11-17",
+      "url": "https://sakana.ai/jfinbench/",
+      "summary": "JFinBench: 最新の金融資格試験を用いた日本語金融ベンチマークの公開",
+      "source": "Research Blog"
+    },
+    {
+      "title": "Sakana API Platform、エンタープライズ向けにアーリーアクセスプログラムを開始",
+      "date": "2026-10-28",
+      "url": "https://sakana.ai/api-platform-earlyaccess/",
+      "summary": "Sakana API Platform、エンタープライズ向けにアーリーアクセスプログラムを開始",
+      "source": "Research Blog"
+    },
+    {
+      "title": "オープンエンドな探索を意思決定支援へ：推薦の質と多様性を高める「QD-Rec」を提案",
+      "date": "2026-10-20",
+      "url": "https://sakana.ai/qd-rec/",
+      "summary": "オープンエンドな探索を意思決定支援へ：推薦の質と多様性を高める「QD-Rec」を提案",
+      "source": "Research Blog"
+    },
+    {
+      "title": "Sakana Chatが覚えていることを見てみよう：メモリを可視化する新機能「My Fish」",
+      "date": "2026-10-15",
+      "url": "https://sakana.ai/my-fish/",
+      "summary": "Sakana Chatが覚えていることを見てみよう：メモリを可視化する新機能「My Fish」",
+      "source": "Research Blog"
+    },
+    {
+      "title": "SAIL: Scaling In-Context Imitation Learning",
+      "date": "2026-09-28",
+      "url": "https://sakana.ai/sail/",
+      "summary": "SAIL: Scaling In-Context Imitation Learning",
+      "source": "Research Blog"
+    },
+    {
+      "title": "The Next Frontier: Welcoming AI Pioneer Jürgen Schmidhuber to Sakana AI",
+      "date": "2026-09-24",
+      "url": "https://sakana.ai/schmidhuber/",
+      "summary": "The Next Frontier: Welcoming AI Pioneer Jürgen Schmidhuber to Sakana AI",
+      "source": "Research Blog"
+    },
+    {
+      "title": "Sakana Chatをアップデート：最新モデルに刷新、メモリー機能を追加",
+      "date": "2026-09-17",
+      "url": "https://sakana.ai/chat-fugumax/",
+      "summary": "Sakana Chatをアップデート：最新モデルに刷新、メモリー機能を追加",
+      "source": "Research Blog"
+    },
+    {
+      "title": "Sakana Marlinアップデート：レポートと対話する「Interactive Reading」と、出力スライドのPowerPoint対応",
+      "date": "2026-09-16",
+      "url": "https://sakana.ai/marlin-update/",
+      "summary": "Sakana Marlinアップデート：レポートと対話する「Interactive Reading」と、出力スライドのPowerPoint対応",
+      "source": "Research Blog"
+    },
+    {
+      "title": "Training 1000-layer networks without backpropagation",
+      "date": "2026-09-14",
+      "url": "https://sakana.ai/pc-alm/",
+      "summary": "Training 1000-layer networks without backpropagation",
+      "source": "Research Blog"
+    },
+    {
+      "title": "Introducing Fugu Max and Fugu Ultra v2: Orchestrating the Pareto Frontier",
+      "date": "2026-09-11",
+      "url": "https://sakana.ai/fugu-max-release/",
+      "summary": "Introducing Fugu Max and Fugu Ultra v2: Orchestrating the Pareto Frontier",
+      "source": "Research Blog"
+    },
+    {
+      "title": "Sakana Translateをアップデート：翻訳モデルに新世代「Sakana Namazu」を搭載",
+      "date": "2026-08-21",
+      "url": "https://sakana.ai/translate-update/",
+      "summary": "Sakana Translateをアップデート：翻訳モデルに新世代「Sakana Namazu」を搭載",
+      "source": "Research Blog"
+    },
+    {
+      "title": "Sakana Chatがアップデート：「Sakana Fugu」と新世代「Sakana Namazu」が利用可能に",
+      "date": "2026-08-13",
+      "url": "https://sakana.ai/chat-update/",
+      "summary": "Sakana Chatがアップデート：「Sakana Fugu」と新世代「Sakana Namazu」が利用可能に",
+      "source": "Research Blog"
+    },
+    {
+      "title": "ベースモデルに依存しないオーケストレーションに向けて：Gemma 4版 Sakana Fuguの検証",
+      "date": "2026-08-10",
+      "url": "https://sakana.ai/fugu-gemma4/",
+      "summary": "ベースモデルに依存しないオーケストレーションに向けて：Gemma 4版 Sakana Fuguの検証",
+      "source": "Research Blog"
+    },
+    {
+      "title": "UnMaskFork: Test-Time Scaling for Masked Diffusion via Deterministic Action Branching",
+      "date": "2026-07-23",
+      "url": "https://sakana.ai/umf/",
+      "summary": "UnMaskFork: Test-Time Scaling for Masked Diffusion via Deterministic Action Branching",
+      "source": "Research Blog"
+    },
+    {
+      "title": "Introducing Fugu-Cyber: our new orchestration model that achieves state-of-the-art performance on real-world cybersecurity benchmarks",
+      "date": "2026-07-21",
+      "url": "https://sakana.ai/fugu-cyber-release/",
+      "summary": "Introducing Fugu-Cyber: our new orchestration model that achieves state-of-the-art performance on real-world cybersecurity benchmarks",
+      "source": "Research Blog"
+    },
+    {
+      "title": "Smart Cellular Bricks: Towards Collective Intelligence for the Physical World",
+      "date": "2026-07-13",
+      "url": "https://sakana.ai/smart-cellular-bricks/",
+      "summary": "Smart Cellular Bricks: Towards Collective Intelligence for the Physical World",
+      "source": "Research Blog"
+    },
+    {
+      "title": "Sakana Translate：Sakana Chatが翻訳に対応、翻訳・添削・質疑の3機能を搭載",
+      "date": "2026-07-06",
+      "url": "https://sakana.ai/translate-release/",
+      "summary": "Sakana Translate：Sakana Chatが翻訳に対応、翻訳・添削・質疑の3機能を搭載",
+      "source": "Research Blog"
+    },
+    {
+      "title": "Learning Multi-Agent Coordination via Sheaf-ADMM",
+      "date": "2026-07-05",
+      "url": "https://sakana.ai/sheaf-admm/",
+      "summary": "Learning Multi-Agent Coordination via Sheaf-ADMM",
+      "source": "Research Blog"
+    },
+    {
+      "title": "Bridging Spherical Black-Box Optimizers",
+      "date": "2026-07-04",
+      "url": "https://sakana.ai/bbob/",
+      "summary": "Bridging Spherical Black-Box Optimizers",
+      "source": "Research Blog"
+    },
+    {
+      "title": "Sakana Fugu: One Model to Command Them All",
+      "date": "2026-06-22",
+      "url": "https://sakana.ai/fugu-release/",
+      "summary": "Sakana Fugu: One Model to Command Them All",
+      "source": "Research Blog"
+    },
+    {
+      "title": "Learning to Orchestrate Agents in Natural Language with the Conductor",
+      "date": "2026-04-27",
+      "url": "https://sakana.ai/learning-to-orchestrate/",
+      "summary": "Learning to Orchestrate Agents in Natural Language with the Conductor",
+      "source": "Research Blog"
+    },
+    {
+      "title": "Sakana Fugu: A Multi-Agent Orchestration System as a Foundation Model",
+      "date": "2026-04-24",
+      "url": "https://sakana.ai/fugu-beta/",
+      "summary": "Sakana Fugu: A Multi-Agent Orchestration System as a Foundation Model",
+      "source": "Research Blog"
+    },
+    {
+      "title": "新しいBusiness Intelligenceへ：Ultra Deep Researchアシスタント「Sakana Marlin」βテスト開始",
+      "date": "2026-04-02",
+      "url": "https://sakana.ai/marlin-beta/",
+      "summary": "新しいBusiness Intelligenceへ：Ultra Deep Researchアシスタント「Sakana Marlin」βテスト開始",
+      "source": "Research Blog"
+    },
+    {
+      "title": "最大規模のオープン基盤モデルを各国仕様へ適応させる事後学習技術を開発",
+      "date": "2026-03-24",
+      "url": "https://sakana.ai/namazu-alpha/",
+      "summary": "最大規模のオープン基盤モデルを各国仕様へ適応させる事後学習技術を開発",
+      "source": "Research Blog"
+    },
+    {
+      "title": "Announcing a Strategic Partnership with Datadog",
+      "date": "2026-02-26",
+      "url": "https://sakana.ai/datadog/",
+      "summary": "Announcing a Strategic Partnership with Datadog",
+      "source": "Research Blog"
+    },
+    {
+      "title": "Announcing a Strategic Investment from Citi",
+      "date": "2026-02-24",
+      "url": "https://sakana.ai/citi/",
+      "summary": "Announcing a Strategic Investment from Citi",
+      "source": "Research Blog"
+    },
+    {
+      "title": "オフィス移転のお知らせ",
+      "date": "2026-02-16",
+      "url": "https://sakana.ai/azabudai-hills/",
+      "summary": "オフィス移転のお知らせ",
+      "source": "Research Blog"
+    },
+    {
+      "title": "An Unofficial Guide to Prepare for a Research Position Application",
+      "date": "2026-01-20",
+      "url": "https://sakana.ai/unofficial-guide/",
+      "summary": "An Unofficial Guide to Prepare for a Research Position Application",
+      "source": "Research Blog"
+    },
+    {
+      "title": "Announcing Our Series B",
+      "date": "2025-11-17",
+      "url": "https://sakana.ai/series-b/",
+      "summary": "Announcing Our Series B",
+      "source": "Research Blog"
+    },
+    {
+      "title": "Applied Team メンバー紹介",
+      "date": "2025-10-30",
+      "url": "https://sakana.ai/applied-team-profiles/",
+      "summary": "Applied Team メンバー紹介",
+      "source": "Research Blog"
+    },
+    {
+      "title": "Competition and Attraction Improve Model Fusion",
+      "date": "2025-08-25",
+      "url": "https://sakana.ai/m2n2/",
+      "summary": "Competition and Attraction Improve Model Fusion",
+      "source": "Research Blog"
+    },
+    {
+      "title": "Towards Automating Long-Horizon Algorithm Engineering for Hard Optimization Problems",
+      "date": "2025-06-17",
+      "url": "https://sakana.ai/ale-bench/",
+      "summary": "Towards Automating Long-Horizon Algorithm Engineering for Hard Optimization Problems",
+      "source": "Research Blog"
+    },
+    {
+      "title": "実用的なアルゴリズムエンジニアリングの自動化へ：ALE-BenchおよびALE-Agentの開発",
+      "date": "2025-06-17",
+      "url": "https://sakana.ai/ale-bench-jp/",
+      "summary": "実用的なアルゴリズムエンジニアリングの自動化へ：ALE-BenchおよびALE-Agentの開発",
+      "source": "Research Blog"
+    },
+    {
+      "title": "Sakana AI、北國フィナンシャルホールディングスと戦略提携 地域金融×AIの推進に向けたMOUを締結",
+      "date": "2025-06-10",
+      "url": "https://sakana.ai/hokkokubank/",
+      "summary": "Sakana AI、北國フィナンシャルホールディングスと戦略提携<br/>地域金融×AIの推進に向けたMOUを締結",
+      "source": "Research Blog"
+    },
+    {
+      "title": "EDINET-Bench: 有価証券報告書を用いた日本語金融ベンチマークの公開",
+      "date": "2025-06-09",
+      "url": "https://sakana.ai/edinet-bench/",
+      "summary": "EDINET-Bench: 有価証券報告書を用いた日本語金融ベンチマークの公開",
+      "source": "Research Blog"
+    },
+    {
+      "title": "Announcing a Multiyear Partnership between Sakana AI and MUFG Bank",
+      "date": "2025-05-19",
+      "url": "https://sakana.ai/mufg-bank/",
+      "summary": "Announcing a Multiyear Partnership between Sakana AI and MUFG Bank",
+      "source": "Research Blog"
+    },
+    {
+      "title": "Introducing Continuous Thought Machines",
+      "date": "2025-05-12",
+      "url": "https://sakana.ai/ctm/",
+      "summary": "Introducing Continuous Thought Machines",
+      "source": "Research Blog"
+    },
+    {
+      "title": "江戸時代の古文風テキストで会話できるチャットボット「からまる」を公開：過去の書物の継続学習による大規模言語モデルの開発",
+      "date": "2025-04-01",
+      "url": "https://sakana.ai/karamaru/",
+      "summary": "江戸時代の古文風テキストで会話できるチャットボット「からまる」を公開：過去の書物の継続学習による大規模言語モデルの開発",
+      "source": "Research Blog"
+    },
+    {
+      "title": "Sakana AI Wins Award at US-Japan Competition for Defense Innovation",
+      "date": "2025-03-24",
+      "url": "https://sakana.ai/defense-challenge-2025/",
+      "summary": "Sakana AI Wins Award at US-Japan Competition for Defense Innovation",
+      "source": "Research Blog"
+    },
+    {
+      "title": "サカナの論文ミス CEOが語る勇み足とAIのごまかし問題",
+      "date": "2025-03-03",
+      "url": "https://sakana.ai/ai-cuda-engineer-post-mortem/",
+      "summary": "サカナの論文ミス CEOが語る勇み足とAIのごまかし問題",
+      "source": "Research Blog"
+    },
+    {
+      "title": "新手法「TAID」を用いた小規模日本語言語モデル「TinySwallow-1.5B」の公開",
+      "date": "2025-01-30",
+      "url": "https://sakana.ai/taid-jp/",
+      "summary": "新手法「TAID」を用いた小規模日本語言語モデル「TinySwallow-1.5B」の公開",
+      "source": "Research Blog"
+    },
+    {
+      "title": "Automating the Search for Artificial Life with Foundation Models",
+      "date": "2024-12-24",
+      "url": "https://sakana.ai/asal/",
+      "summary": "Automating the Search for Artificial Life with Foundation Models",
+      "source": "Research Blog"
+    },
+    {
+      "title": "Population-based Model Merging via Quality Diversity",
+      "date": "2024-12-03",
+      "url": "https://sakana.ai/cycleqd/",
+      "summary": "Population-based Model Merging via Quality Diversity",
+      "source": "Research Blog"
+    },
+    {
+      "title": "多様性を重視した集団ベースのモデルマージ",
+      "date": "2024-12-03",
+      "url": "https://sakana.ai/cycleqd-jp/",
+      "summary": "多様性を重視した集団ベースのモデルマージ",
+      "source": "Research Blog"
+    },
+    {
+      "title": "シリーズA【続報】：日本のリーディングカンパニーから資金を調達、日本市場での事業展開を加速",
+      "date": "2024-09-17",
+      "url": "https://sakana.ai/series-a-jp/",
+      "summary": "シリーズA【続報】：日本のリーディングカンパニーから資金を調達、日本市場での事業展開を加速",
+      "source": "Research Blog"
+    },
+    {
+      "title": "Announcing Our Series A",
+      "date": "2024-09-04",
+      "url": "https://sakana.ai/series-a/",
+      "summary": "Announcing Our Series A",
+      "source": "Research Blog"
+    },
+    {
+      "title": "進化的モデルマージによる視覚言語モデルの新たな能力の獲得 複数の画像を扱える日本語視覚言語モデルを公開",
+      "date": "2024-08-02",
+      "url": "https://sakana.ai/evovlm-jp/",
+      "summary": "進化的モデルマージによる視覚言語モデルの新たな能力の獲得 複数の画像を扱える日本語視覚言語モデルを公開",
+      "source": "Research Blog"
+    },
+    {
+      "title": "画像生成モデルへの進化的モデルマージの適用 日本語対応した高速な画像生成モデルを教育目的で公開",
+      "date": "2024-04-22",
+      "url": "https://sakana.ai/evosdxl-jp/",
+      "summary": "画像生成モデルへの進化的モデルマージの適用<br/>日本語対応した高速な画像生成モデルを教育目的で公開",
+      "source": "Research Blog"
+    },
+    {
+      "title": "Evolving New Foundation Models: Unleashing the Power of Automating Model Development",
+      "date": "2024-03-21",
+      "url": "https://sakana.ai/evolutionary-model-merge/",
+      "summary": "Evolving New Foundation Models: Unleashing the Power of Automating Model Development",
+      "source": "Research Blog"
+    },
+    {
+      "title": "進化的アルゴリズムによる基盤モデルの構築",
+      "date": "2024-03-21",
+      "url": "https://sakana.ai/evolutionary-model-merge-jp/",
+      "summary": "進化的アルゴリズムによる基盤モデルの構築",
+      "source": "Research Blog"
+    },
+    {
+      "title": "We received a supercomputing grant from the Japanese government",
+      "date": "2024-02-02",
+      "url": "https://sakana.ai/nedo-grant/",
+      "summary": "We received a supercomputing grant from the Japanese government",
+      "source": "Research Blog"
+    },
+    {
+      "title": "We raised $30M to develop nature-inspired AI in Japan",
+      "date": "2024-01-16",
+      "url": "https://sakana.ai/seed-round/",
+      "summary": "We raised $30M to develop nature-inspired AI in Japan",
+      "source": "Research Blog"
+    }
+  ],
+  "ignored": [
+    "https://sakana.ai/company-info-old/",
+    "https://sakana.ai/rsi-lab-jp/"
+  ],
+  "aliases": {},
+  "archives": [
+    "https://sakana.ai/blog/?label=research"
+  ]
+}

@@ -1,0 +1,2449 @@
+{
+  "excluded": [
+    {
+      "title": "Encryption just had its Y2K moment. And Replit is ready.",
+      "date": "2026-12-05",
+      "url": "https://replit.com/blog/encryption-y2k-moment",
+      "summary": "You probably remember Y2K. The world worried computers would fail when the clock hit 2000. Then midnight came, and almost nothing happened, because...",
+      "source": "Blog"
+    },
+    {
+      "title": "Securely connect Replit to your private network with Tunnels",
+      "date": "2026-11-20",
+      "url": "https://replit.com/blog/build-with-private-data-using-tunnels",
+      "summary": "A self-driving company needs agents that can investigate issues, prepare reports and build with company data. When that data sits on a private network...",
+      "source": "Blog"
+    },
+    {
+      "title": "Build where your business works: Replit at Microsoft Ignite",
+      "date": "2026-11-18",
+      "url": "https://replit.com/blog/build-where-your-business-works-replit-at-microsoft-ignite",
+      "summary": "The people closest to a business problem often know what needs to change, but haven’t always had the tools to change it themselves. AI is giving more of...",
+      "source": "Blog"
+    },
+    {
+      "title": "Introducing Replit Missions",
+      "date": "2026-11-17",
+      "url": "https://replit.com/blog/introducing-replit-missions",
+      "summary": "Today, we’re launching Replit Missions to help your teams take on the complex work they haven't had time or capacity for: winning more enterprise...",
+      "source": "Blog"
+    },
+    {
+      "title": "Replit Agent can now buy for your business and help you reach customers",
+      "date": "2026-11-12",
+      "url": "https://replit.com/blog/replit-agent-ads-commerce",
+      "summary": "Today we’re giving Replit Agent two new jobs: buying supplies for your business with Link and Visa, and helping you reach customers with Google Ads. In...",
+      "source": "Blog"
+    },
+    {
+      "title": "Replit’s Architecture Behind Secure Agent Work",
+      "date": "2026-10-28",
+      "url": "https://replit.com/blog/architecture-behind-secure-agent-work",
+      "summary": "Last week’s security disclosures offered a glimpse of the challenges ahead. Critical flaws surfaced across software that much of the internet depends on...",
+      "source": "Blog"
+    },
+    {
+      "title": "Anyone can now bring their ideas into the company codebase",
+      "date": "2026-10-27",
+      "url": "https://replit.com/blog/anyone-can-bring-ideas-to-company-codebase",
+      "summary": "Save a seat to hear directly from our product team in a webinar on November 5! Since we launched the first generally available coding agent in 2024...",
+      "source": "Blog"
+    },
+    {
+      "title": "Security vulnerabilities across the internet: How Replit is protecting your business",
+      "date": "2026-10-23",
+      "url": "https://replit.com/blog/security-vulnerabilities-across-the-internet",
+      "summary": "The vulnerabilities disclosed this week affect software that much of the internet depends on. They create real risks for businesses and more work for the...",
+      "source": "Blog"
+    },
+    {
+      "title": "Replit Monitoring Agent: Your very own software engineering team",
+      "date": "2026-10-22",
+      "url": "https://replit.com/blog/replit-monitoring-agent",
+      "summary": "Anyone who has published an app knows that dreaded message from a user: “Doesn’t work for me”. At a large company, an on-call engineer gets paged...",
+      "source": "Blog"
+    },
+    {
+      "title": "Bring Your Own Cloud to Replit",
+      "date": "2026-10-16",
+      "url": "https://replit.com/blog/bring-your-own-cloud",
+      "summary": "Enterprise teams want to build apps connected to their company’s systems and data. But strict security requirements often mean development and production...",
+      "source": "Blog"
+    },
+    {
+      "title": "Introducing Replit Solutions Partners",
+      "date": "2026-10-13",
+      "url": "https://replit.com/blog/introducing-replit-solutions-partners",
+      "summary": "When anyone in an organization can put AI to work on the problems they know best, the way the organization operates starts to change. Designers turn ideas...",
+      "source": "Blog"
+    },
+    {
+      "title": "Putting business analysis in everyone’s hands",
+      "date": "2026-09-25",
+      "url": "https://replit.com/blog/replit-acquires-atta",
+      "summary": "Today, we’re announcing that Replit has acquired San Francisco-based Atta, bringing its approach to business analysis and high-quality, purpose-built...",
+      "source": "Blog"
+    },
+    {
+      "title": "Databricks Integration is Now Available with Native Lakebase Support",
+      "date": "2026-09-10",
+      "url": "https://replit.com/blog/databricks2026",
+      "summary": "The Replit | Databricks integration gives enterprise teams a faster path to utilizing governed data for production-ready applications. Today, we’re...",
+      "source": "Blog"
+    },
+    {
+      "title": "Replit Introduces Free Mode to Expand What is Possible with AI",
+      "date": "2026-08-18",
+      "url": "https://replit.com/blog/replit-introduces-free-mode",
+      "summary": "AI models are now capable and affordable enough to make once-unreachable outcomes practical. The opportunity for everyone to pursue and collaborate on...",
+      "source": "Blog"
+    },
+    {
+      "title": "Black-Box Pen Tests on Replit",
+      "date": "2026-08-17",
+      "url": "https://replit.com/blog/black-box-pen-tests",
+      "summary": "See how Replit's new black-box pen testing simulates real attacks to find vulnerabilities hidden from code-only scans.",
+      "source": "Blog"
+    },
+    {
+      "title": "Govern Replit at scale",
+      "date": "2026-08-16",
+      "url": "https://replit.com/blog/new-enterprise-governance-tools",
+      "summary": "New Admin API, Audit Logs, and Workspace Settings give organizations more insight and flexibility into how they adopt AI with Replit. Replit helps teams...",
+      "source": "Blog"
+    },
+    {
+      "title": "Introducing Replit Design",
+      "date": "2026-07-29",
+      "url": "https://replit.com/blog/introducing-replit-design",
+      "summary": "A new creative class is rising: people who see an idea in their mind and refuse to wait to make it. Today, we’re launching Replit Design, a new creative...",
+      "source": "Blog"
+    },
+    {
+      "title": "The Self-Driving Company",
+      "date": "2026-07-16",
+      "url": "https://replit.com/blog/self-driving-company",
+      "summary": "In the past six months, engineers at Replit have nearly tripled code output. Review times held steady. Reversions and product incidents have stayed flat...",
+      "source": "Blog"
+    },
+    {
+      "title": "Vibe Coding's Coachella Moment Just Happened. Inside Replit's Inaugural Vibecon.",
+      "date": "2026-06-22",
+      "url": "https://replit.com/blog/vibecon",
+      "summary": "The industrial space on the Lower East Side was completely transformed. Raw concrete and exposed beams were saturated with vibrant color and pulsing...",
+      "source": "Blog"
+    },
+    {
+      "title": "Replit is now available in Claude",
+      "date": "2026-06-17",
+      "url": "https://replit.com/blog/replit-claude",
+      "summary": "Replit is now available directly inside Claude, making it easier than ever to go from a conversation to a fully built, shipped product - without losing...",
+      "source": "Blog"
+    },
+    {
+      "title": "Customize Replit Agent with Skills & Custom Instructions",
+      "date": "2026-06-10",
+      "url": "https://replit.com/blog/custom-skills",
+      "summary": "Every team has conventions. How you structure a project. How you handle secrets. Your design system, your testing standards, your code style. The problem...",
+      "source": "Blog"
+    },
+    {
+      "title": "Replit | Databricks: Where fast app building meets granular data governance",
+      "date": "2026-06-10",
+      "url": "https://replit.com/blog/databricksjune2026",
+      "summary": "Today, we're excited to announce two significant updates to the Replit and Databricks integration we launched in February: the user-to-machine (U2M)...",
+      "source": "Blog"
+    },
+    {
+      "title": "Package Firewall: Blocking 8,000+ malicious packages daily",
+      "date": "2026-06-09",
+      "url": "https://replit.com/blog/package-firewall",
+      "summary": "Replit already scans your projects for vulnerable dependencies, and audits your dependencies before you publish. But risk shows up earlier than that...",
+      "source": "Blog"
+    },
+    {
+      "title": "Build a custom Shopify storefront on Replit",
+      "date": "2026-06-04",
+      "url": "https://replit.com/blog/create-a-custom-shopify-store",
+      "summary": "Starting today, anyone can design and launch a custom Shopify storefront by chatting with the Replit Agent. Describe the store you want, and Agent...",
+      "source": "Blog"
+    },
+    {
+      "title": "Meet Replit SEO Agent",
+      "date": "2026-06-03",
+      "url": "https://replit.com/blog/seo-agent",
+      "summary": "You shipped your app. Now what? Publishing is only the beginning. Your app may look great, but if no one can find it, it stays invisible. Getting...",
+      "source": "Blog"
+    },
+    {
+      "title": "Unlocking a New Way to Build Enterprise Data Apps with Microsoft Fabric",
+      "date": "2026-06-01",
+      "url": "https://replit.com/blog/microsoft-fabric",
+      "summary": "We believe enterprise software should move at the speed of ideas. Today, we’re collaborating with Microsoft to make it dramatically easier for enterprises...",
+      "source": "Blog"
+    },
+    {
+      "title": "Replit Enterprise, Now Self-Serve",
+      "date": "2026-05-21",
+      "url": "https://replit.com/blog/enterprise-self-serve",
+      "summary": "Starting today, any organization can purchase Replit Enterprise directly on our website, configure SSO and SCIM, invite their team, and start building...",
+      "source": "Blog"
+    },
+    {
+      "title": "Mothers who build",
+      "date": "2026-05-10",
+      "url": "https://replit.com/blog/mothers-who-build",
+      "summary": "A stream of consciousness By Haya Odeh, Co-founder & Head of Design, Replit May 2026 From the moment I got married, the question started. When are you...",
+      "source": "Blog"
+    },
+    {
+      "title": "Security Center 2.0: Act on vulnerabilities in bulk across all your apps",
+      "date": "2026-05-07",
+      "url": "https://replit.com/blog/security-center",
+      "summary": "Replit is the most secure place to vibe code. Today, we're making it dramatically easier to use the Security Center to understand your security posture...",
+      "source": "Blog"
+    },
+    {
+      "title": "Secure more apps with External Access Tokens and Private Publishing",
+      "date": "2026-05-06",
+      "url": "https://replit.com/blog/secure-more-apps",
+      "summary": "At Replit, we want all users to be able to build secure applications. In addition to features like Security Agent and Auto Protect, you can restrict...",
+      "source": "Blog"
+    },
+    {
+      "title": "Introducing Replit App Monitoring",
+      "date": "2026-04-29",
+      "url": "https://replit.com/blog/app-monitoring",
+      "summary": "At Replit, we're on a mission to automate software creation for everybody. We want to become your fully AI-powered engineering team. But building your app...",
+      "source": "Blog"
+    },
+    {
+      "title": "Introducing Replit Auto-Protect",
+      "date": "2026-04-22",
+      "url": "https://replit.com/blog/auto-protect",
+      "summary": "Modern applications rely heavily on external packages, often open source and maintained by third parties. When new vulnerabilities - tracked as CVEs...",
+      "source": "Blog"
+    },
+    {
+      "title": "Replit Wins 2026 Google Cloud Partner of the Year Award",
+      "date": "2026-04-21",
+      "url": "https://replit.com/blog/google-cloud-partner-award-winner",
+      "summary": "More than 50 million users around the globe now build apps on Replit. They’re not all engineers. They’re product managers, operators, founders, students...",
+      "source": "Blog"
+    },
+    {
+      "title": "Making scroll-stopping videos with Replit Animation",
+      "date": "2026-04-15",
+      "url": "https://replit.com/blog/viral-videos-replit-animation",
+      "summary": "In February, we launched Replit Animation: enabling anyone to create motion-style videos within minutes. This would normally take days with expert tools...",
+      "source": "Blog"
+    },
+    {
+      "title": "Beyond the App: Using Vibe Coding to Ship Decks, Dashboards, and Launch Assets",
+      "date": "2026-04-08",
+      "url": "https://replit.com/blog/vibe-coding-decks-and-dashboards",
+      "summary": "Vibe coding isn't just for building software. Product managers are using the same workflow to produce slide decks, dashboards, and launch assets.",
+      "source": "Blog"
+    },
+    {
+      "title": "How product managers ship faster using Replit's agentic workflows",
+      "date": "2026-04-06",
+      "url": "https://replit.com/blog/product-managers-ship-faster-with-replit",
+      "summary": "Manual artifact sync slows PMs down. See how Replit's agentic workflows eliminate the gap between what's built and what's documented.",
+      "source": "Blog"
+    },
+    {
+      "title": "Why smart PMs are using vibe coding to cut design delays",
+      "date": "2026-04-02",
+      "url": "https://replit.com/blog/cut-design-delays-with-vibe-coding",
+      "summary": "Skip the design bottleneck. PMs can run a 90-minute vibe coding design sprint in Replit to explore UI directions before handing off to designers.",
+      "source": "Blog"
+    },
+    {
+      "title": "A Product Manager's guide to using AI to build working prototypes",
+      "date": "2026-03-31",
+      "url": "https://replit.com/blog/pm-guide-using-ai-to-build-prototypes",
+      "summary": "Every prototyping round-trip costs PMs weeks of delays and lost intent. Learn how AI cuts that cycle from weeks to hours without the handoffs.",
+      "source": "Blog"
+    },
+    {
+      "title": "Live from Replit HQ: Agent 4 Launch Pt. 1",
+      "date": "2026-03-23",
+      "url": "https://replit.com/blog/live-from-hq-agent4-launch-pt2",
+      "summary": "Meet the team behind Agent 4. Co-founders Haya and Amjad join engineers and designers to share how we built parallel tasks, branching, and collaboration.",
+      "source": "Blog"
+    },
+    {
+      "title": "Live from Replit HQ: Agent 4 Launch Pt. 1",
+      "date": "2026-03-20",
+      "url": "https://replit.com/blog/live-from-hq-agent4-launch-pt1",
+      "summary": "Go behind the scenes with the Replit team on Agent 4 launch day: live demos, the people who built it, and a look at what's coming next.",
+      "source": "Blog"
+    },
+    {
+      "title": "What’s changed from Replit Agent 3 to Agent 4",
+      "date": "2026-03-19",
+      "url": "https://replit.com/blog/whats-changed-agent3-to-agent4",
+      "summary": "Agent 4 evolves the tools you already know. See how Design Mode, collaboration, and the build workflow have been transformed for every builder.",
+      "source": "Blog"
+    },
+    {
+      "title": "Introducing Replit Agent 4: Built for Creativity",
+      "date": "2026-03-11",
+      "url": "https://replit.com/blog/introducing-agent-4-built-for-creativity",
+      "summary": "Introducing Agent 4—Replit's fastest, most versatile Agent yet. Push the boundaries of what's possible in vibe coding and build production-ready apps faster.",
+      "source": "Blog"
+    },
+    {
+      "title": "The Future is Actually Very Human",
+      "date": "2026-03-11",
+      "url": "https://replit.com/blog/replit-raises-400-million-dollars",
+      "summary": "Replit raises $400M at a $9B valuation and launches Agent 4—10x faster than Agent 3—so you can build and ship any app from idea to production.",
+      "source": "Blog"
+    },
+    {
+      "title": "Vibe Code Videos in Replit: Ship Motion-Style",
+      "date": "2026-03-06",
+      "url": "https://replit.com/blog/vibe-code-videos-in-replit",
+      "summary": "Replit Animation lets builders create launch-ready motion videos right inside Replit, so you can ship polished launch clips alongside your app.",
+      "source": "Blog"
+    },
+    {
+      "title": "Building Spookseek AR on Replit: How a Designer Shipped an AR Ghost Hunting Game in a Week",
+      "date": "2026-02-27",
+      "url": "https://replit.com/blog/building-ar-mobile-app-on-replit",
+      "summary": "Learn how designer turned builder Ruth Heasman used Replit to ship Spookseek AR, an AR ghost hunting game, in one week.",
+      "source": "Blog"
+    },
+    {
+      "title": "Replit Pro Is Here — and Core Now Offers Even Better Value",
+      "date": "2026-02-24",
+      "url": "https://replit.com/blog/pro-plan",
+      "summary": "Replit Pro is here. Get powerful Agent modes, tiered credits, priority support, and better collaboration. Core drops to $20/month. See what's new.",
+      "source": "Blog"
+    },
+    {
+      "title": "Building Mobile Apps on Replit: Case Study + Inside Look From Product Team",
+      "date": "2026-02-20",
+      "url": "https://replit.com/blog/building-mobile-apps-on-replit",
+      "summary": "Learn how to build and ship a mobile iOS app on Replit — featuring a real builder case study and product insights from Replit's own design team.",
+      "source": "Blog"
+    },
+    {
+      "title": "Ship Enterprise Data Apps Faster with Replit and Databricks",
+      "date": "2026-02-18",
+      "url": "https://replit.com/blog/replit-and-databricks",
+      "summary": "See how Replit and Databricks help teams turn data into production-ready enterprise applications faster—from first prompt in Replit to deployment on Databricks.",
+      "source": "Blog"
+    },
+    {
+      "title": "Vibe Coding Data Apps with Replit + Snowflake - Part 2 [webinar]",
+      "date": "2026-02-13",
+      "url": "https://replit.com/blog/replit-and-snowflake-webinar-pt2",
+      "summary": "Turn Snowflake dashboards into real data apps with Replit. Forecasting, drill-downs, Slack alerts, and an embedded assistant—all in one place.",
+      "source": "Blog"
+    },
+    {
+      "title": "Vibe Coding Data Apps with Replit + Snowflake [webinar]",
+      "date": "2026-01-30",
+      "url": "https://replit.com/blog/replit-and-snowflake-webinar",
+      "summary": "Build data applications with Replit's Snowflake connector using natural language. No coding required—go from idea to production dashboard in minutes.",
+      "source": "Blog"
+    },
+    {
+      "title": "Building a Private Bookmark Manager and Browser Extension in Replit [webinar]",
+      "date": "2026-01-23",
+      "url": "https://replit.com/blog/bookmark-manager-browser-extension",
+      "summary": "We build a bookmark manager with Chrome extension live using Agent 3. Learn prompt engineering, debugging, and production deployment strategies.",
+      "source": "Blog"
+    },
+    {
+      "title": "Mobile Apps on Replit: Idea to App Store in Minutes",
+      "date": "2026-01-15",
+      "url": "https://replit.com/blog/mobile-apps",
+      "summary": "Build and publish mobile apps with natural language on Replit. No coding required. From idea to App Store in minutes.",
+      "source": "Blog"
+    },
+    {
+      "title": "How RevOps Teams Are Building Their Own Tools with Vibe Coding",
+      "date": "2026-01-14",
+      "url": "https://replit.com/blog/revops-vibecoding-webinar",
+      "summary": "See how RevOps teams at Quotapath and Replit build custom tools in hours using vibe coding—no technical background required. Real examples included.",
+      "source": "Blog"
+    },
+    {
+      "title": "ChatPRD + Replit: From Spec to Running App in Minutes",
+      "date": "2026-01-13",
+      "url": "https://replit.com/blog/chatprd",
+      "summary": "ChatPRD now integrates with Replit Agent to turn product specs into deployed apps in minutes. Validate ideas before committing resources.",
+      "source": "Blog"
+    },
+    {
+      "title": "2025: Replit in Review",
+      "date": "2025-12-31",
+      "url": "https://replit.com/blog/2025-replit-in-review",
+      "summary": "2025 was our biggest year yet. We shipped hundreds of features that made building faster, more accessible, and more powerful - from foundational Agent...",
+      "source": "Blog"
+    },
+    {
+      "title": "Now You Can Build with Replit in ChatGPT",
+      "date": "2025-12-22",
+      "url": "https://replit.com/blog/replit-in-chatgpt",
+      "summary": "Now you can go from idea to app in minutes right within ChatGPT using the Replit integration. Learn how.",
+      "source": "Blog"
+    },
+    {
+      "title": "Introducing Race to Revenue to Support the New Generation of Builders",
+      "date": "2025-12-09",
+      "url": "https://replit.com/blog/race-to-revenue",
+      "summary": "Replit partners with Ramp, HubSpot, Stripe & others. Get 000s in credits, 8-week mentorship, & CEO showcase. Build your bootstrapped business.",
+      "source": "Blog"
+    },
+    {
+      "title": "Critical Security Vulnerability in React Server Components",
+      "date": "2025-12-04",
+      "url": "https://replit.com/blog/critical-security-vulnerability-in-react-server-components",
+      "summary": "Yesterday, a critical vulnerability in React Server Components was announced that affects both reactjs and Vercel’s NextJs. The vulnerability is present...",
+      "source": "Blog"
+    },
+    {
+      "title": "Campus x Replit: Vibe Coding 101 Course",
+      "date": "2025-11-23",
+      "url": "https://replit.com/blog/campus-vibe-coding-101-course",
+      "summary": "Replit Launches “Vibe Coding 101,” a New Beginner-Friendly Course with Campus.edu Replit and Campus are teaming up to launch Vibe Coding 101—a fresh...",
+      "source": "Blog"
+    },
+    {
+      "title": "Data Connectors",
+      "date": "2025-11-20",
+      "url": "https://replit.com/blog/data-connectors",
+      "summary": "Introducing Enterprise Data Warehouse Connectors Build Data Apps with Agent in Minutes Today, we’re excited to roll out native data warehouse connectors...",
+      "source": "Blog"
+    },
+    {
+      "title": "Fast Mode",
+      "date": "2025-11-19",
+      "url": "https://replit.com/blog/fast-mode",
+      "summary": "Introducing Fast Mode: Instant, Precise Control Over Your Agent Today, we’re excited to launch Fast Mode, the fastest way to guide the Agent to perform...",
+      "source": "Blog"
+    },
+    {
+      "title": "Build AI Apps Instantly with Replit AI Integrations",
+      "date": "2025-11-08",
+      "url": "https://replit.com/blog/ai-integrations",
+      "summary": "Getting started with AI should feel magical. But until now, building with AI meant jumping through hoops: creating developer accounts, hunting down API...",
+      "source": "Blog"
+    },
+    {
+      "title": "Bring your Vercel project to Replit (in minutes)",
+      "date": "2025-10-02",
+      "url": "https://replit.com/blog/how-to-migrate-from-vercel",
+      "summary": "Bring your Vercel app to Replit and let the Agent do the heavy lifting—so you can ship faster. How it works Open “Import to Replit” From the Import page...",
+      "source": "Blog"
+    },
+    {
+      "title": "Introducing Connectors",
+      "date": "2025-10-01",
+      "url": "https://replit.com/blog/connectors",
+      "summary": "Build Apps & Automations That Work With the Tools You Already Use Today, we’re excited to launch Connectors—a new way to build apps and automations that...",
+      "source": "Blog"
+    },
+    {
+      "title": "Replit acquires OpenInt",
+      "date": "2025-10-01",
+      "url": "https://replit.com/blog/replit-acquires-openint",
+      "summary": "Today we’re announcing that Replit has acquired OpenInt—our first acquisition. This pairing has a shared history: years ago, I referred the OpenInt team...",
+      "source": "Blog"
+    },
+    {
+      "title": "How Replit is Protecting You From the \"Shai-Hulud\" Worm",
+      "date": "2025-09-18",
+      "url": "https://replit.com/blog/npm-supply-chain-attack",
+      "summary": "Recently, a sophisticated supply chain attack compromised the popular @ctrl/tinycolor NPM package, which receives over 2 million weekly downloads...",
+      "source": "Blog"
+    },
+    {
+      "title": "Introducing Agent 3: Our Most Autonomous Agent Yet",
+      "date": "2025-09-10",
+      "url": "https://replit.com/blog/introducing-agent-3-our-most-autonomous-agent-yet",
+      "summary": "We’re excited to introduce Agent 3—our most advanced and autonomous Agent yet. Compared to Agent V2, it is a major leap forward. It is 10x more...",
+      "source": "Blog"
+    },
+    {
+      "title": "Replit expands Google Cloud Collaboration with new Google Cloud Marketplace Listing",
+      "date": "2025-09-04",
+      "url": "https://replit.com/blog/replit-expands-google-cloud-collaboration-with-new-google-cloud-marketplace-listing",
+      "summary": "We’re excited to share that Replit is now available for purchase on Google Cloud Marketplace—marking another key milestone in our collaboration with...",
+      "source": "Blog"
+    },
+    {
+      "title": "Introducing Plan Mode: A safer way to vibe code",
+      "date": "2025-09-03",
+      "url": "https://replit.com/blog/introducing-plan-mode-a-safer-way-to-vibe-code",
+      "summary": "We are excited to announce Plan Mode, a new way to collaborate with Replit Agent. This mode provides a dedicated space for ideation, task outlining, and...",
+      "source": "Blog"
+    },
+    {
+      "title": "Agent is now available to build apps with any framework",
+      "date": "2025-09-02",
+      "url": "https://replit.com/blog/agent-on-any-framework",
+      "summary": "We are excited to announce that Replit Agent is now available to assist in building apps across all development frameworks. This allows more advanced...",
+      "source": "Blog"
+    },
+    {
+      "title": "How PMs Build Fintech Prototypes with Replit + Plaid",
+      "date": "2025-08-29",
+      "url": "https://replit.com/blog/fintech-pm-customer-story",
+      "summary": "Bringing a new product idea to life often depends on resources that aren’t always readily available, like engineering time, staging environments, or...",
+      "source": "Blog"
+    },
+    {
+      "title": "Introducing the Most Comprehensive Design Support for AI Apps",
+      "date": "2025-08-26",
+      "url": "https://replit.com/blog/introducing-comprehensive-design-support-for-ai-apps",
+      "summary": "We are excited to announce the most comprehensive Design Support for Replit built Apps—setting a new standard for AI app building. With this release, your...",
+      "source": "Blog"
+    },
+    {
+      "title": "Introducing App Storage – building apps with images, video, and PDFs just got easier",
+      "date": "2025-08-13",
+      "url": "https://replit.com/blog/app-storage",
+      "summary": "Introducing App Storage – building apps with images, video, and PDFs just got easier Today we're excited to announce App Storage, Replit's built-in object...",
+      "source": "Blog"
+    },
+    {
+      "title": "Doubling down on our commitment to secure vibe coding",
+      "date": "2025-07-29",
+      "url": "https://replit.com/blog/doubling-down-on-our-commitment-to-secure-vibe-coding",
+      "summary": "We are excited to share that we have recently launched a series of features that demonstrate our continued commitment to making Replit the safest place...",
+      "source": "Blog"
+    },
+    {
+      "title": "Introducing Queue: A smarter way to work with Agent",
+      "date": "2025-07-22",
+      "url": "https://replit.com/blog/introducing-queue-a-smarter-way-to-work-with-agent",
+      "summary": "Today, we’re excited to introduce Queue, a new capability designed to enhance the core Replit Agent experience. Queue allows users to submit multiple...",
+      "source": "Blog"
+    },
+    {
+      "title": "Introducing a safer way to Vibe Code with Replit Databases",
+      "date": "2025-07-21",
+      "url": "https://replit.com/blog/introducing-a-safer-way-to-vibe-code-with-replit-databases",
+      "summary": "Until now, Replit apps used a single database for both development and live customer data, making it challenging to safely test and deploy updates. We're...",
+      "source": "Blog"
+    },
+    {
+      "title": "Introducing Domain Purchasing on Replit",
+      "date": "2025-07-16",
+      "url": "https://replit.com/blog/domain-purchasing-on-replit",
+      "summary": "Today, we're excited to announce the launch of Domain Purchasing on Replit. With this new feature, you can now search, purchase, and configure custom...",
+      "source": "Blog"
+    },
+    {
+      "title": "Introducing Web Search for Replit Agent: Your Smart App Creation Partner",
+      "date": "2025-07-14",
+      "url": "https://replit.com/blog/web-search",
+      "summary": "Introducing Web Search for Replit Agent We're excited to announce a major enhancement to Replit Agent: Web Search capabilities. Replit Agent already has...",
+      "source": "Blog"
+    },
+    {
+      "title": "Effort-Based Pricing Recap",
+      "date": "2025-07-13",
+      "url": "https://replit.com/blog/effort-based-pricing-recap",
+      "summary": "On June 18th, we enabled a new pricing feature called Effort-Based Pricing for all newly signed up Replit users. After monitoring usage for two weeks, we...",
+      "source": "Blog"
+    },
+    {
+      "title": "Introducing Dynamic Intelligence for Replit Agent",
+      "date": "2025-07-01",
+      "url": "https://replit.com/blog/dynamic-intelligence",
+      "summary": "Today, we're excited to introduce three new capabilities that bring Dynamic Intelligence to Replit Agent. With this advancement, the Agent gains enhanced...",
+      "source": "Blog"
+    },
+    {
+      "title": "Introducing Effort-Based Pricing for Replit Agent",
+      "date": "2025-06-18",
+      "url": "https://replit.com/blog/effort-based-pricing",
+      "summary": "We’re updating how pricing works for Replit Agent to better reflect the effort—measured in terms of time and computation—the Agent uses to fulfill each...",
+      "source": "Blog"
+    },
+    {
+      "title": "Import Figma and Other Design Tools into Agent with Replit Import",
+      "date": "2025-06-10",
+      "url": "https://replit.com/blog/import",
+      "summary": "Today we're launching Replit Import — a new way for creators to import their designs into Replit and transform them into secure, production-ready...",
+      "source": "Blog"
+    },
+    {
+      "title": "Click, Edit, Ship — Introducing Element Editor",
+      "date": "2025-05-23",
+      "url": "https://replit.com/blog/element-editor",
+      "summary": "What's new and improved: Direct text editing — You can now simply click on any text element and start typing to change it directly! It works just like...",
+      "source": "Blog"
+    },
+    {
+      "title": "Replit: The Safest Place for Vibe Coding",
+      "date": "2025-05-15",
+      "url": "https://replit.com/blog/safe-vibe-coding",
+      "summary": "We’re beefing up security. We’re launching the world’s best vibe coding history feature. And for those of you bringing Replit to work, we’re improving our...",
+      "source": "Blog"
+    },
+    {
+      "title": "Introducing Replit Auth: add secure login to your app",
+      "date": "2025-05-08",
+      "url": "https://replit.com/blog/auth",
+      "summary": "User login, social sign-in, and user management — all from a single prompt with Replit Auth We’ve heard from users that user login can be one of the...",
+      "source": "Blog"
+    },
+    {
+      "title": "How Zinus Saves $140,000+ and Cuts Development Time by 50% with Replit",
+      "date": "2025-04-15",
+      "url": "https://replit.com/blog/zinus-customer-story",
+      "summary": "The Zinus team turned a costly, time-consuming process into an efficient, automated system by developing internally with Replit. Company: Zinus, Inc...",
+      "source": "Blog"
+    },
+    {
+      "title": "Agent Just Got Eyes — Click. Describe. Done.",
+      "date": "2025-03-13",
+      "url": "https://replit.com/blog/cartographer",
+      "summary": "Making changes to your app should be as fast as possible. Instead of manually describing what to edit, what if you could just click? Now you can. Meet...",
+      "source": "Blog"
+    },
+    {
+      "title": "Replit launches the first software creation Agent on iOS and Android",
+      "date": "2025-02-04",
+      "url": "https://replit.com/blog/try-agent",
+      "summary": "You've always wondered why that app didn't exist. Now you can — Make an App for That. We’re thrilled to announce that everyone can now try Replit Agent...",
+      "source": "Blog"
+    },
+    {
+      "title": "Repls are now Replit Apps",
+      "date": "2025-01-31",
+      "url": "https://replit.com/blog/replit-apps",
+      "summary": "Today we made a big update to how we name things on Replit. What we previously called “Repls” are now “Replit Apps”, or just “Apps” for short. It’s a...",
+      "source": "Blog"
+    },
+    {
+      "title": "Zero to MVP",
+      "date": "2024-11-13",
+      "url": "https://replit.com/blog/zerotomvp",
+      "summary": "Since joining Replit, I’ve faced a harsh truth—I’ve never written a line of code. As a UC Berkeley student studying business journalism, coding feels out...",
+      "source": "Blog"
+    },
+    {
+      "title": "SpotHero: Innovation through Rapid Prototyping",
+      "date": "2024-11-12",
+      "url": "https://replit.com/blog/spothero-innovation-through-rapid-prototyping-case-study",
+      "summary": "SpotHero: Innovation through Rapid Prototyping With Replit Teams, the SpotHero marketing team has developed internal tools, data integrations, and...",
+      "source": "Blog"
+    },
+    {
+      "title": "How we name things",
+      "date": "2024-11-05",
+      "url": "https://replit.com/blog/how-we-name-things",
+      "summary": "What’s in a name? Well, a lot, but first and foremost: stress. Whether we’re naming our babies, pets, companies, or features, we tend to worry a lot about...",
+      "source": "Blog"
+    },
+    {
+      "title": "From localhost to live",
+      "date": "2024-10-08",
+      "url": "https://replit.com/blog/from-localhost-to-live",
+      "summary": "If you have a body, you are an athlete. Bill Bowerman, Co-founder, Nike The title \"programmer\" was always reserved for those who code. So it make sense...",
+      "source": "Blog"
+    },
+    {
+      "title": "Introducing Deployment Rollbacks",
+      "date": "2024-08-26",
+      "url": "https://replit.com/blog/introducing-deployment-rollbacks",
+      "summary": "Deployment rollbacks are a new feature that allow you to quickly and confidently version your deployments. Rollbacks allow you to restore a previous...",
+      "source": "Blog"
+    },
+    {
+      "title": "Rebranding Replit: Inspiration to Action",
+      "date": "2024-08-20",
+      "url": "https://replit.com/blog/rebranding-replit-inspiration-to-action",
+      "summary": "At Replit, AI isn’t merely a footnote to our work. Our mission is to democratize software development, and AI is a step change in our ability to do so...",
+      "source": "Blog"
+    },
+    {
+      "title": "Introducing Replit Projects",
+      "date": "2024-07-19",
+      "url": "https://replit.com/blog/introducing-replit-projects",
+      "summary": "We’re excited to announce Projects for Replit, a new way to collaborate with your team. This feature is in beta now, available to all Replit Teams...",
+      "source": "Blog"
+    },
+    {
+      "title": "Introducing Replit Teams",
+      "date": "2024-07-16",
+      "url": "https://replit.com/blog/teams",
+      "summary": "In today's fast-paced work environment, using real-time collaboration tools like Google Docs and Figma comes naturally to most of us. As a result, we've...",
+      "source": "Blog"
+    },
+    {
+      "title": "SkillsEngine: Accelerating product & design with Replit Teams",
+      "date": "2024-07-16",
+      "url": "https://replit.com/blog/skillsengine-accelerating-product-and-design-with-replit-teams",
+      "summary": "Replit Teams transformed the SkillsEngine Product and Design team from a traditional no-code department to a prolific team that writes, shares, and ships...",
+      "source": "Blog"
+    },
+    {
+      "title": "Announcing Replit Guides",
+      "date": "2024-06-06",
+      "url": "https://replit.com/blog/replit-guides",
+      "summary": "Today, we are launching our first version of Replit Guides. Guides provide end-to-end content for learning new skills and building new applications. We...",
+      "source": "Blog"
+    },
+    {
+      "title": "Using Replit to get our grandfather the daily baseball scores",
+      "date": "2024-05-21",
+      "url": "https://replit.com/blog/using-replit-to-get-my-grandfather-in-law-the-daily-baseball-scores",
+      "summary": "A few weeks ago, I was having dinner with my in-laws, when my grandfather-in-law came marching over. I knew something was wrong. Mind you, he is not a...",
+      "source": "Blog"
+    },
+    {
+      "title": "Introducing Object Storage",
+      "date": "2024-05-02",
+      "url": "https://replit.com/blog/object-storage",
+      "summary": "We’re excited to announce Replit Object Storage, a fast and durable way to persist files and other unstructured data. Object Storage ensures your data is...",
+      "source": "Blog"
+    },
+    {
+      "title": "Replit Developer Day recap",
+      "date": "2024-04-03",
+      "url": "https://replit.com/blog/devday-recap",
+      "summary": "On April 2nd, we hosted our second annual Developer Day live from San Francisco. We announced our biggest evolution yet – we’re making the power of Replit...",
+      "source": "Blog"
+    },
+    {
+      "title": "Builder Profile: Pietro Schirano",
+      "date": "2024-04-02",
+      "url": "https://replit.com/blog/pietro-schirano",
+      "summary": "Pietro Schirano is the co-founder of EverArt. By pursuing his ideas on Replit, he’s been able to nurture a curiosity in AI into a startup with multiple...",
+      "source": "Blog"
+    },
+    {
+      "title": "Get early access to Replit Teams",
+      "date": "2024-04-02",
+      "url": "https://replit.com/blog/teams-beta",
+      "summary": "We’re bringing the power of Replit to your team, so that you can collaborate, develop, and deploy software together. The future of collaborative software...",
+      "source": "Blog"
+    },
+    {
+      "title": "Builder Profile: Mason Kim",
+      "date": "2024-04-01",
+      "url": "https://replit.com/blog/mason-kim-zinus",
+      "summary": "As a Global DevOps Engineer at Zinus, Mason (Junkuk) Kim’s role is to build software to enable the marketing, business, and customer service teams to...",
+      "source": "Blog"
+    },
+    {
+      "title": "Introducing Scheduled Deployments",
+      "date": "2024-03-26",
+      "url": "https://replit.com/blog/scheduled-deployments",
+      "summary": "Today, we are launching Scheduled Deployments. This service allows you to schedule your applications to run at predetermined time intervals seamlessly...",
+      "source": "Blog"
+    },
+    {
+      "title": "Replit to Figma: Experiment with Replit's Figma",
+      "date": "2024-02-22",
+      "url": "https://replit.com/blog/figma-to-replit",
+      "summary": "Turn your Figma designs into functional web apps with the new Figma to Replit plugin—streamline your design-to-code workflow and go from prototype to...",
+      "source": "Blog"
+    },
+    {
+      "title": "Introducing Multiplayer AI Chat",
+      "date": "2024-02-14",
+      "url": "https://replit.com/blog/multiplayer-ai",
+      "summary": "One of our core beliefs at Replit is that multiplayer collaboration makes building software more creative and efficient. After introducing Replit AI for...",
+      "source": "Blog"
+    },
+    {
+      "title": "Sharding Infrastructure: The Regional Goval Project",
+      "date": "2024-02-14",
+      "url": "https://replit.com/blog/regional-goval",
+      "summary": "The main task of the infrastructure team at Replit is to ensure your Repls run well. A Repl can be thought of as a Linux container with a filesystem. To...",
+      "source": "Blog"
+    },
+    {
+      "title": "Flexible Credits and Usage-Based Billing",
+      "date": "2024-02-12",
+      "url": "https://replit.com/blog/flexible-credits-and-usage-based-billing",
+      "summary": "Replit has evolved from a simple online editor to a comprehensive end-to-end software development platform trusted by developers worldwide. As we’ve...",
+      "source": "Blog"
+    },
+    {
+      "title": "Replit in Review: A Recap of What We Shipped in 2023",
+      "date": "2023-12-27",
+      "url": "https://replit.com/blog/replit-recap-2023",
+      "summary": "In 2023, we brought the vision of idea to software, fast, to reality. We shipped the first conversational AI programmer to code your ideas faster, made AI...",
+      "source": "Blog"
+    },
+    {
+      "title": "Introducing Spellburst, A Replit x Stanford HAI Collaboration",
+      "date": "2023-12-26",
+      "url": "https://replit.com/blog/spellburst",
+      "summary": "At Replit, we’re lucky to work with brilliant people who are building the programming tools of the future. This past year, we had the privilege of sharing...",
+      "source": "Blog"
+    },
+    {
+      "title": "Builder Profile: Ismail Pelaseyed",
+      "date": "2023-12-22",
+      "url": "https://replit.com/blog/ismail-pelaseyed",
+      "summary": "Ismail Pelaseyed is the CTO and co-founder of Superagent, an open-source framework that enables developers to build, manage, and deploy AI Assistants...",
+      "source": "Blog"
+    },
+    {
+      "title": "Company Spotlight: CrewAI",
+      "date": "2023-12-21",
+      "url": "https://replit.com/blog/crew-ai",
+      "summary": "AI agents are here to stay Large Language Models (LLMs) are everywhere, doing various jobs, from chatting to parsing documents. Soon after LLMs took the...",
+      "source": "Blog"
+    },
+    {
+      "title": "9 AI Templates and Playgrounds for Your Business",
+      "date": "2023-12-20",
+      "url": "https://replit.com/blog/business-ai-templates",
+      "summary": "Integrating the latest AI tools into your team can be a significant advantage. However, assessing these tools and setting them up to run can take time and...",
+      "source": "Blog"
+    },
+    {
+      "title": "Updates to Social Features on Replit",
+      "date": "2023-12-15",
+      "url": "https://replit.com/blog/social-updates",
+      "summary": "In 2024, we're excited to introduce improvements to our social features on Replit, all centered around making it easier to share and explore code. We...",
+      "source": "Blog"
+    },
+    {
+      "title": "Showcasing Startups on Replit",
+      "date": "2023-12-13",
+      "url": "https://replit.com/blog/startup-showcase-2023-12-13",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "Company Spotlight: Techjays",
+      "date": "2023-12-05",
+      "url": "https://replit.com/blog/company-spotlight-techjays",
+      "summary": "Company Overview Techjays, a software development services company based in India and the US, specializes in helping startups and product companies evolve...",
+      "source": "Blog"
+    },
+    {
+      "title": "Advent of Code on Replit",
+      "date": "2023-12-01",
+      "url": "https://replit.com/blog/adventofcode",
+      "summary": "It’s the most wonderful time of the year: Advent of Code! Advent of Code is a month-long programming challenge with a new daily puzzle you can solve in...",
+      "source": "Blog"
+    },
+    {
+      "title": "Company Spotlight: Boosty Labs",
+      "date": "2023-11-21",
+      "url": "https://replit.com/blog/company-spotlight-boosty-labs",
+      "summary": "Boosty Labs' 50+ developers adopts Replit Core to increase collaboration and productivity with AI Boosty Labs, a leading Ukrainian development studio with...",
+      "source": "Blog"
+    },
+    {
+      "title": "Builder Profile: Michael Jelly",
+      "date": "2023-11-20",
+      "url": "https://replit.com/blog/magicflow",
+      "summary": "Michael Jelly is a founder and software developer focusing on productivity apps. His journey as a builder began after a brief stint in corporate...",
+      "source": "Blog"
+    },
+    {
+      "title": "Transitioning to Replit Core",
+      "date": "2023-11-20",
+      "url": "https://replit.com/blog/transitioning-replit-core",
+      "summary": "Last week, we launched Replit Core - a singular membership plan that represents the end-to-end software builder experience. We heard a lot of excitement...",
+      "source": "Blog"
+    },
+    {
+      "title": "Builder Profile: Steve Moraco",
+      "date": "2023-11-17",
+      "url": "https://replit.com/blog/steve-moraco",
+      "summary": "Steve Moraco is a professional photographer by trade. A few months ago, he built an app based on an iOS shortcut using drag-and-drop tools on his phone...",
+      "source": "Blog"
+    },
+    {
+      "title": "Builder Profile: Marwan Elwaraki and Salwa Al-Alami",
+      "date": "2023-11-16",
+      "url": "https://replit.com/blog/sweet-dreams",
+      "summary": "Meet Marwan and Salwa, the London-based couple behind Sweet Dreams, an app designed for diabetic patients and their families to manage health...",
+      "source": "Blog"
+    },
+    {
+      "title": "Showcasing Startups on Replit",
+      "date": "2023-11-16",
+      "url": "https://replit.com/blog/startup-showcase-2023-11-16",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "Builder Profile: Andrew Davison",
+      "date": "2023-11-15",
+      "url": "https://replit.com/blog/andrew-davison",
+      "summary": "Andrew Davison is an entrepreneur and automation expert who uses Replit and AI to build tools that streamline his and his clients’ work. Andrew is a new...",
+      "source": "Blog"
+    },
+    {
+      "title": "Announcing Replit Core - The Essential Membership for Builders",
+      "date": "2023-11-14",
+      "url": "https://replit.com/blog/replit-core",
+      "summary": "At Replit, we are on a mission to empower the next billion software creators. As we reflected on our mission and heard feedback from our community, we...",
+      "source": "Blog"
+    },
+    {
+      "title": "Builder Profile: Priyaa Kalyanaraman and Purvanshi Mehta",
+      "date": "2023-11-14",
+      "url": "https://replit.com/blog/lica",
+      "summary": "Priyaa and Purvanshi are the co-founders of Lica, a content creation platform that lets anyone create videos with a single click. Priyaa is a former...",
+      "source": "Blog"
+    },
+    {
+      "title": "Prioritizing Employee Liquidity at Replit",
+      "date": "2023-11-06",
+      "url": "https://replit.com/blog/prioritizing-employee-liquidity",
+      "summary": "Early in my career, a mentor shared the following. \"For the next two years, you should join the highest profile startup you can, ignore everything else in...",
+      "source": "Blog"
+    },
+    {
+      "title": "Builder Profile: Jake Weber",
+      "date": "2023-11-03",
+      "url": "https://replit.com/blog/printernet",
+      "summary": "Jake Weber is a multidisciplinary designer, engineer, and writer who has always been drawn to invention as a kind of balance between art and real-world...",
+      "source": "Blog"
+    },
+    {
+      "title": "Showcasing Startups on Replit",
+      "date": "2023-10-27",
+      "url": "https://replit.com/blog/startup-showcase-2023-10-27",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "How Replit is Empowering Global Developers - Akashdeep's Story",
+      "date": "2023-10-24",
+      "url": "https://replit.com/blog/economic-empowerment",
+      "summary": "Our ambitious goal at Replit is to bring the next billion software creators online. This means looking beyond the United States, to developing countries...",
+      "source": "Blog"
+    },
+    {
+      "title": "Openv0: The Open-Source, AI-Driven Generative UI Component Framework",
+      "date": "2023-10-23",
+      "url": "https://replit.com/blog/openv0-spotlight",
+      "summary": "For any web or front-end developer, component generation is a manual and arduous process involving collaboration with designers. Components are the...",
+      "source": "Blog"
+    },
+    {
+      "title": "Showcasing Startups on Replit",
+      "date": "2023-10-13",
+      "url": "https://replit.com/blog/startup-showcase-2023-10-13",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "Announcing Replit AI for All",
+      "date": "2023-10-09",
+      "url": "https://replit.com/blog/ai4all",
+      "summary": "For every human endeavor, there inevitably arrives a moment when an innovation profoundly elevates the potential for productivity. For instance...",
+      "source": "Blog"
+    },
+    {
+      "title": "Bring Your Idea to Production Event Recap",
+      "date": "2023-10-04",
+      "url": "https://replit.com/blog/deployments-event",
+      "summary": "Last week, the SF builder community gathered for an exciting evening at the Andreesen Horowitz office. The mission? Helping developers go from idea to...",
+      "source": "Blog"
+    },
+    {
+      "title": "Showcasing Startups on Replit",
+      "date": "2023-09-29",
+      "url": "https://replit.com/blog/startup-showcase-2023-09-29",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "Replit Core: Go from idea to software, fast",
+      "date": "2023-09-27",
+      "url": "https://replit.com/blog/core-plan-value",
+      "summary": "The Replit Core subscription is the best developer tool subscription in the market to go idea to software, fast. And it is the most valuable. A similar...",
+      "source": "Blog"
+    },
+    {
+      "title": "Superagent.sh on Replit: An open-source framework for creating AI-assistants",
+      "date": "2023-09-26",
+      "url": "https://replit.com/blog/superagent",
+      "summary": "Demand for AI-driven solutions is surging, and using an AI-assistant is the fastest way to integrate AI into any product. Superagent’s assistants leverage...",
+      "source": "Blog"
+    },
+    {
+      "title": "Showcasing Startups on Replit",
+      "date": "2023-09-15",
+      "url": "https://replit.com/blog/startup-showcase-2023-09-15",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "Introducing the Replit Desktop App",
+      "date": "2023-09-14",
+      "url": "https://replit.com/blog/desktop-app",
+      "summary": "Replit is first and foremost a cloud-based company. You can code, run, and deploy your favorite apps using virtually any technology or framework, all on...",
+      "source": "Blog"
+    },
+    {
+      "title": "Deploy Bun Apps that Autoscale on Replit",
+      "date": "2023-09-12",
+      "url": "https://replit.com/blog/deploy-bun-apps-on-replit",
+      "summary": "Using Replit Autoscale Deployments, developers can launch Bun apps that automatically scale from zero to meet customer demand, combining the speed of Bun...",
+      "source": "Blog"
+    },
+    {
+      "title": "Announcing Autoscale and Static Deployments",
+      "date": "2023-09-06",
+      "url": "https://replit.com/blog/autoscale",
+      "summary": "Today, we are announcing our biggest release yet. Scalable hosting infrastructure directly from the editor. This release transforms Replit into an...",
+      "source": "Blog"
+    },
+    {
+      "title": "Speeding up Deployments with Lazy Image Streaming",
+      "date": "2023-09-06",
+      "url": "https://replit.com/blog/deployments-image-streaming",
+      "summary": "Replit Deployments is our new offering that allows you to quickly go from idea, to code, to production. To make the experience as seamless as possible, we...",
+      "source": "Blog"
+    },
+    {
+      "title": "Showcasing Startups on Replit",
+      "date": "2023-08-30",
+      "url": "https://replit.com/blog/startup-showcase-2023-08-30",
+      "summary": "The fastest way to start, ship, and share This past year, our team has been hard at work releasing some of our most advanced infrastructure improvements...",
+      "source": "Blog"
+    },
+    {
+      "title": "New Workspace Features to Keep Your API Keys Safe",
+      "date": "2023-08-16",
+      "url": "https://replit.com/blog/secret-scanner",
+      "summary": "As the community using Replit continues to grow, we want to help all users follow best practices and store API keys and secrets securely, rather than...",
+      "source": "Blog"
+    },
+    {
+      "title": "Empowering Educators with MagicSchool and Replit Deployments",
+      "date": "2023-06-30",
+      "url": "https://replit.com/blog/replit-deployments-magic-school",
+      "summary": "Replit is where builders come to bring their software and app ideas to life, fast. We’re showcasing builders and the software they created and deployed on...",
+      "source": "Blog"
+    },
+    {
+      "title": "Internship Experience At Replit",
+      "date": "2023-06-25",
+      "url": "https://replit.com/blog/internship-experience-at-replit",
+      "summary": "Hey! I'm Nathan. It's been a short but exciting few months at Replit, and I wanted to share my experience with you all. The Journey Begins I started...",
+      "source": "Blog"
+    },
+    {
+      "title": "Keeping Your API Keys Safe",
+      "date": "2023-06-09",
+      "url": "https://replit.com/blog/keeping-your-api-keys-safe",
+      "summary": "Replit gives you the power to both build your own applications and to leverage powerful third party services through their APIs. By integrating third...",
+      "source": "Blog"
+    },
+    {
+      "title": "Revolutionizing Language Learning with Replit Deployments",
+      "date": "2023-06-07",
+      "url": "https://replit.com/blog/camp-lingo",
+      "summary": "Replit is where builders come to bring their software and app ideas to life, fast. We’re showcasing builders and the software they created and deployed on...",
+      "source": "Blog"
+    },
+    {
+      "title": "Replit AI Manifesto",
+      "date": "2023-06-06",
+      "url": "https://replit.com/blog/replit-ai-manifesto",
+      "summary": "Amjad Masad, CEO: I'm excited to welcome Michele Catasta to the Replit team as our VP of AI. Michele joins us from Google, where he was Head of Applied...",
+      "source": "Blog"
+    },
+    {
+      "title": "Replit Builders Series - NodePad: From Idea to MVP with Replit Deployments",
+      "date": "2023-06-01",
+      "url": "https://replit.com/blog/nodepad",
+      "summary": "Replit is where builders come to bring their software and app ideas to life, fast. We’re showcasing builders and software they created and deployed on...",
+      "source": "Blog"
+    },
+    {
+      "title": "May 18 Replit downtime",
+      "date": "2023-05-20",
+      "url": "https://replit.com/blog/may-18-replit-downtime",
+      "summary": "Yesterday, we had a period of about 2h from 11:45 to 13:56 (Pacific Time) in which all users were unable to access their Repls through the site. We have...",
+      "source": "Blog"
+    },
+    {
+      "title": "Recapping the SPC-Replit AI Hackathon",
+      "date": "2023-05-09",
+      "url": "https://replit.com/blog/spc-ai-hackathon",
+      "summary": "This is a guest post by South Park Commons. SPC is a community of 500+ builders, technologists, and domain experts with locations in San Francisco and New...",
+      "source": "Blog"
+    },
+    {
+      "title": "Announcing Replit Extensions",
+      "date": "2023-05-01",
+      "url": "https://replit.com/blog/extensions",
+      "summary": "At Developer Day, we revealed our commitment to increasing the extensibility of Replit to better serve the diverse needs of our community of makers and...",
+      "source": "Blog"
+    },
+    {
+      "title": "Copyright Law in the Age of AI: The Role of Licensing in Replit's Development",
+      "date": "2023-05-01",
+      "url": "https://replit.com/blog/copyright-law-in-the-age-of-ai",
+      "summary": "Thousands of unique users code in Replit every day. Few of them probably give much thought to the copyright that attaches to their code. They might be...",
+      "source": "Blog"
+    },
+    {
+      "title": "Replit Bounties: Ship Code in Your Sleep",
+      "date": "2023-04-30",
+      "url": "https://replit.com/blog/bounties-ship-in-your-sleep",
+      "summary": "\"Through Bounties, I was able to get high-quality developers that are able to fulfill a problem statement really fast. Replit’s Bounty Hunters ensure that...",
+      "source": "Blog"
+    },
+    {
+      "title": "A Recap of Replit Developer Day",
+      "date": "2023-04-25",
+      "url": "https://replit.com/blog/replit-developer-day-recap",
+      "summary": "At Developer Day, we announced: Production-grade Deployments straight from your IDE A more powerful Workspace Secure Workspace Extensions Replit’s...",
+      "source": "Blog"
+    },
+    {
+      "title": "Raising $97.4M at $1.16B Valuation to Expand our Cloud Services and Lead in AI Development",
+      "date": "2023-04-25",
+      "url": "https://replit.com/blog/b-extension",
+      "summary": "Note: The press release for our funding announcement can be found below. You can find the original press release here. Replit is Building the Best Cloud...",
+      "source": "Blog"
+    },
+    {
+      "title": "Replit Deployments - the fastest way from idea → production",
+      "date": "2023-04-12",
+      "url": "https://replit.com/blog/deployments-launch",
+      "summary": "After a 5 year hosting beta, we're ready to deploy. Introducing Replit Deployments Today we’re releasing Replit Deployments, the fastest way to go from...",
+      "source": "Blog"
+    },
+    {
+      "title": "Replit + Chroma: AI for the next billion software creators",
+      "date": "2023-04-05",
+      "url": "https://replit.com/blog/chroma",
+      "summary": "Guest post by Chroma Today we’re announcing the Chroma template for Replit, the next step towards bringing the power of AI application development to the...",
+      "source": "Blog"
+    },
+    {
+      "title": "Replit Bounties: The Best Place to Build and Launch MVPs",
+      "date": "2023-04-05",
+      "url": "https://replit.com/blog/bounties-christian-ulstrup-case-study",
+      "summary": "\"If I had turnkey access to this liquid, global talent pool in previous product roles, it would have been amazing for developing prototypes and taking...",
+      "source": "Blog"
+    },
+    {
+      "title": "Applications of Generative AI Webinar",
+      "date": "2023-03-31",
+      "url": "https://replit.com/blog/ai-panel",
+      "summary": "In case you missed it, last week we hosted legendary AI Researcher Jim Fan from NVIDIA AI for an incredible discussion on all things Generative AI. During...",
+      "source": "Blog"
+    },
+    {
+      "title": "Replit and Google Cloud Partner to Advance Generative AI for Software Development",
+      "date": "2023-03-28",
+      "url": "https://replit.com/blog/google-partnership",
+      "summary": "Note: Since this announcement, Replit AI has launched a series of new features and updates. For most current information, check out our Replit AI page...",
+      "source": "Blog"
+    },
+    {
+      "title": "Building Ghostwriter Chat",
+      "date": "2023-03-27",
+      "url": "https://replit.com/blog/ghostwriter-building",
+      "summary": "At Replit, we strive to give our users the most powerful programming environment, and what better way is there than giving them an AI pair programmer...",
+      "source": "Blog"
+    },
+    {
+      "title": "Building Ghostwriter Chat",
+      "date": "2023-03-24",
+      "url": "https://replit.com/blog/building-ghostwriter-chat",
+      "summary": "Why did we build it? At Replit, we want to give people the most powerful programming environment, and what better way is there than giving people access...",
+      "source": "Blog"
+    },
+    {
+      "title": "An update to cover pages",
+      "date": "2023-03-20",
+      "url": "https://replit.com/blog/new-cover-page",
+      "summary": "We're excited to announce that Replit rolled out a big visual update to cover pages last week. With this update, Repl content comes first more than ever...",
+      "source": "Blog"
+    },
+    {
+      "title": "Deploy a Cloudflare Worker from Replit – anytime, anywhere",
+      "date": "2023-03-01",
+      "url": "https://replit.com/blog/cloudflare-workers",
+      "summary": "From large-scale businesses to nonprofits to anyone on the Internet, Cloudflare aims to make developer applications faster, more secure and more reliable...",
+      "source": "Blog"
+    },
+    {
+      "title": "Celebrating 20 Million Replit Developers",
+      "date": "2023-02-16",
+      "url": "https://replit.com/blog/20-million-developers",
+      "summary": "Today, we celebrate 20 million developers on Replit. They've created 240M+ Repls, ranging from multiplayer games to production software with the power of...",
+      "source": "Blog"
+    },
+    {
+      "title": "Altimeter Capital: Supporting builders in AI with Bounties",
+      "date": "2023-02-11",
+      "url": "https://replit.com/blog/bounties-altimeter-case-study",
+      "summary": "About Bounties Bounties is a marketplace where anyone can connect with and contract top software creators from the Replit community. These developers are...",
+      "source": "Blog"
+    },
+    {
+      "title": "Git in the Shell",
+      "date": "2023-01-30",
+      "url": "https://replit.com/blog/git-in-the-shell",
+      "summary": "Starting today, the Git command-line tools of all Repls provide a much better experience and integrate with your GitHub account. If you connect your...",
+      "source": "Blog"
+    },
+    {
+      "title": "Replit x India (Part 2)",
+      "date": "2023-01-27",
+      "url": "https://replit.com/blog/replit-x-india-part-2",
+      "summary": "Introducing the official launch of Replit India - Replit's first international launch! Thank you to the 2M+ developers from India who have signed up for...",
+      "source": "Blog"
+    },
+    {
+      "title": "It's Genuary!",
+      "date": "2023-01-26",
+      "url": "https://replit.com/blog/genuary",
+      "summary": "You may have thought that we're in the month of January, but we're actually in the month of Genuary! Genuary \"is an artificially generated month of time...",
+      "source": "Blog"
+    },
+    {
+      "title": "PostgreSQL Database Preview Now Available On Replit",
+      "date": "2023-01-23",
+      "url": "https://replit.com/blog/postgresql-db-launch",
+      "summary": "Databases and web apps go together like peanut butter and jelly. In a word, they're inseparable. And despite all the amazing innovations in NoSQL data...",
+      "source": "Blog"
+    },
+    {
+      "title": "Announcing more power and changes to pricing",
+      "date": "2023-01-17",
+      "url": "https://replit.com/blog/new-year-new-replit",
+      "summary": "Launching more power and upcoming changes to your Hacker benefits and individual powerups Replit has changed a lot since we launched in 2016 — evolving...",
+      "source": "Blog"
+    },
+    {
+      "title": "The Fourth Age Of Programming",
+      "date": "2023-01-04",
+      "url": "https://replit.com/blog/fourth",
+      "summary": "The technological singularity—or simply the singularity—is a hypothetical future point in time at which technological growth becomes uncontrollable and...",
+      "source": "Blog"
+    },
+    {
+      "title": "Replit in Review: A Recap of What We Shipped in 2022",
+      "date": "2023-01-03",
+      "url": "https://replit.com/blog/replit-recap-2022",
+      "summary": "As we work on game-changing features for 2023, we wanted to take a look back at the major things we shipped in 2022. Here are some highlights! Shipping...",
+      "source": "Blog"
+    },
+    {
+      "title": "Custom Themes",
+      "date": "2022-12-22",
+      "url": "https://replit.com/blog/themes",
+      "summary": "Today we're super excited to announce the launch of one of our most requested features to date. For almost as long as Replit has been around, people in...",
+      "source": "Blog"
+    },
+    {
+      "title": "Creating a Stable Diffusion Startup in 60 Days with Replit Bounties — A Case Study",
+      "date": "2022-12-02",
+      "url": "https://replit.com/blog/bounties-magic-prints-case-study",
+      "summary": "Introducing the Startup Magic Prints is an e-commerce store where customers can generate AI artwork and add that artwork to accessories that can be...",
+      "source": "Blog"
+    },
+    {
+      "title": "Announcing Replit Reps Cohort 2",
+      "date": "2022-11-25",
+      "url": "https://replit.com/blog/replit-reps",
+      "summary": "Applications are now open for the Spring 2023 cohort of Replit Reps, which will kick off in February 2023! For those who aren't familiar, Replit Reps are...",
+      "source": "Blog"
+    },
+    {
+      "title": "Tutorial Jam Winners",
+      "date": "2022-11-17",
+      "url": "https://replit.com/blog/tutorial-jam-2022",
+      "summary": "The inaugural tutorial jam has come to an end! Our wonderful Replit community shipped some fantastic learning experiences! Contestants were tasked with...",
+      "source": "Blog"
+    },
+    {
+      "title": "Bounties - Bring your ideas to life",
+      "date": "2022-11-15",
+      "url": "https://replit.com/blog/bounties",
+      "summary": "Imagine a tool where you describe your problem and get a solution built for you. No, this isn't AI or a new \"no code\" tool. Today we're introducing...",
+      "source": "Blog"
+    },
+    {
+      "title": "How the Deel content team shipped an internal website in 1 week with Replit Bounties — A Case Study",
+      "date": "2022-11-15",
+      "url": "https://replit.com/blog/bounties-deel-case-study",
+      "summary": "About Bounties Bounties is a marketplace on Replit where anyone can connect with and contract top creators on Replit to complete software development...",
+      "source": "Blog"
+    },
+    {
+      "title": "See Your Currently Running Repls",
+      "date": "2022-11-11",
+      "url": "https://replit.com/blog/repl-status",
+      "summary": "Have you ever wondered which of your repls are running at a given time? Do you know which ones are currently serving traffic, and which ones need to be...",
+      "source": "Blog"
+    },
+    {
+      "title": "Meet Replit Ghostwriter, your partner in code",
+      "date": "2022-10-31",
+      "url": "https://replit.com/blog/ghostwriter",
+      "summary": "A Ghost ... that codes. Today we unleash Ghostwriter, Replit's Coding AI, to the public for 1,000 Cycles ($10) per month. Ghostwriter makes coding fast...",
+      "source": "Blog"
+    },
+    {
+      "title": "Replit Mobile App",
+      "date": "2022-10-19",
+      "url": "https://replit.com/blog/mobile-app",
+      "summary": "Introducing the Replit mobile app for Android and iOS. Today, we’re excited to announce the launch of the Replit mobile app. With the mobile app, you can...",
+      "source": "Blog"
+    },
+    {
+      "title": "Replit x India (Part 1)",
+      "date": "2022-10-18",
+      "url": "https://replit.com/blog/india-part-1",
+      "summary": "Plug: If you're excited about what we're building and would like to partner with us in India, please reach out at anshul@replit.com! No other country in...",
+      "source": "Blog"
+    },
+    {
+      "title": "Discuss code in context with Inline Threads",
+      "date": "2022-10-13",
+      "url": "https://replit.com/blog/threads-v2",
+      "summary": "Part of what makes Replit so exciting to us is our community. We're always looking for new ways to help our creators connect, collaborate, and create...",
+      "source": "Blog"
+    },
+    {
+      "title": "Analytics For Every Repl",
+      "date": "2022-10-12",
+      "url": "https://replit.com/blog/repl-analytics",
+      "summary": "Web hosting on Replit is simple yet effective. When you start a server in your repl, we automatically detect which port it opened on and provide a public...",
+      "source": "Blog"
+    },
+    {
+      "title": "Replit's New Logomark",
+      "date": "2022-10-04",
+      "url": "https://replit.com/blog/new-logo",
+      "summary": "You may have noticed that Replit's logo looks a little different than it did last week. In summary: we're using what we call the \"prompt\" we already use...",
+      "source": "Blog"
+    },
+    {
+      "title": "Fluid layout customization with Splits",
+      "date": "2022-09-28",
+      "url": "https://replit.com/blog/splits",
+      "summary": "A few weeks ago we released Tabs, which allowed people to open up different files and tools you want, side by side. But the Workspace’s overall layout was...",
+      "source": "Blog"
+    },
+    {
+      "title": "Replit 100 Days of Code",
+      "date": "2022-09-20",
+      "url": "https://replit.com/blog/100-days-of-code",
+      "summary": "We're excited to announce that today we are launching Replit's 100 Days of Code!! In just 15 minutes a day, you will build real world projects every day...",
+      "source": "Blog"
+    },
+    {
+      "title": "Replit’s Commitment to Trust, Safety, and Integrity",
+      "date": "2022-09-12",
+      "url": "https://replit.com/blog/trust-and-safety-at-replit",
+      "summary": "When you sit down to a nice meal at a restaurant with family or friends, safety shouldn’t have to be your first concern. You should be able to trust that...",
+      "source": "Blog"
+    },
+    {
+      "title": "Ghostwriter AI & Complete Code Beta",
+      "date": "2022-09-08",
+      "url": "https://replit.com/blog/ai",
+      "summary": "Update: Ghostwriter is out now! In 2018 when we announced Multiplayer Mode, we said it's the most significant evolution of Replit to date. For the first...",
+      "source": "Blog"
+    },
+    {
+      "title": "My internship experience at Replit.",
+      "date": "2022-09-02",
+      "url": "https://replit.com/blog/internship-lily",
+      "summary": "Hey, it’s your friendly community intern, Lily! It’s been 8 months since I became an intern at Replit, and this blog post concludes my awesome journey...",
+      "source": "Blog"
+    },
+    {
+      "title": "Welcoming Heroku Users to Replit",
+      "date": "2022-08-30",
+      "url": "https://replit.com/blog/heroku-alternatives",
+      "summary": "Last week, Heroku announced they are discontinuing their free hosting plan. We get it. Offering free hosting and compute is extremely challenging, but...",
+      "source": "Blog"
+    },
+    {
+      "title": "Ethical hacking on Replit",
+      "date": "2022-08-15",
+      "url": "https://replit.com/blog/ethical-hacking-on-replit",
+      "summary": "We’re proud to say that Replit was built by and for hackers. A hacker, as defined in an early Internet glossary, is “A person who delights in having an...",
+      "source": "Blog"
+    },
+    {
+      "title": "A Tale of Two Tabs",
+      "date": "2022-08-11",
+      "url": "https://replit.com/blog/tabs",
+      "summary": "Today we're launching a long-awaited feature in the Workspace: Tabs! Yes, you can finally: Open two files side by side Open as many shells as you'd like...",
+      "source": "Blog"
+    },
+    {
+      "title": "My Experience as a Replit Design Intern",
+      "date": "2022-08-05",
+      "url": "https://replit.com/blog/clement-internship",
+      "summary": "Hi! Hi! My name is Clément, aka Bookie0, and I'm a 15 year old high school student from New York City. This summer, I had the awesome experience of being...",
+      "source": "Blog"
+    },
+    {
+      "title": "Template Jam 2022 — Phase 2 Winners",
+      "date": "2022-08-01",
+      "url": "https://replit.com/blog/template-jam-phase-2-winners",
+      "summary": "We are now finished calculating the winners for the second phase of the contest using a super-secret formula that measures community reception! You can...",
+      "source": "Blog"
+    },
+    {
+      "title": "The New Game: Engaging 15M Next Generation Developers",
+      "date": "2022-07-27",
+      "url": "https://replit.com/blog/company-profiles",
+      "summary": "Today, we launch partnerships with 19 companies, offering 35+ templates for Replit users to build with. The goal? Helping our community build the...",
+      "source": "Blog"
+    },
+    {
+      "title": "Kajam 2022 Winners",
+      "date": "2022-07-14",
+      "url": "https://replit.com/blog/Kajam-winners22",
+      "summary": "What’s Kajam? Kajam is Replit’s official game jam where members of our community build games, play games, and sometimes even win cash prizes for their...",
+      "source": "Blog"
+    },
+    {
+      "title": "How to Get Your Repl Noticed",
+      "date": "2022-07-08",
+      "url": "https://replit.com/blog/how-to-get-your-repl-noticed",
+      "summary": "Ok, so you've built an awesome project on Replit and are ready to share it. Now what? How do you get your first users? How do you make it stand out? In...",
+      "source": "Blog"
+    },
+    {
+      "title": "Announcing the Replit Ventures 2022 (RV1) Cohort",
+      "date": "2022-06-23",
+      "url": "https://replit.com/blog/RV-teams",
+      "summary": "With over 150 applications from +25 countries, the Replit Ventures 2022 (RV1) field was extremely competitive. Today, we are excited to welcome 13 teams...",
+      "source": "Blog"
+    },
+    {
+      "title": "The New Publish Flow",
+      "date": "2022-06-02",
+      "url": "https://replit.com/blog/publishing",
+      "summary": "TL;DR - sharing stuff you make on Replit is now easier than ever. Replit has the most powerful primitive of any social platform that has ever existed. On...",
+      "source": "Blog"
+    },
+    {
+      "title": "“Generate code”: state what you want, get code back",
+      "date": "2022-06-01",
+      "url": "https://replit.com/blog/generate-code",
+      "summary": "Today, we're launching “Generate code” to all subscribers of our Hacker Plan. With “Generate code”, you state what you'd like your code to do, and an...",
+      "source": "Blog"
+    },
+    {
+      "title": "Announcing Kajam 2022! Here's how to get started...",
+      "date": "2022-05-31",
+      "url": "https://replit.com/blog/announcing-kajam-2022",
+      "summary": "We are stoked to announce Kajam 2022 - Replit's second annual game jam! If you're interested in registering head right on over to the official Kajam site...",
+      "source": "Blog"
+    },
+    {
+      "title": "Announcing the Replit Ventures Builder Kit",
+      "date": "2022-05-26",
+      "url": "https://replit.com/blog/RV1-BuilderKit",
+      "summary": "A few weeks ago, we announced Replit Ventures. 12 teams from across the world will receive: A $10,000 grant Ten weeks of mentorship Expertise from guest...",
+      "source": "Blog"
+    },
+    {
+      "title": "Tips for safer social repl development",
+      "date": "2022-05-18",
+      "url": "https://replit.com/blog/safer-social-repl-development",
+      "summary": "Replit makes coding into a social activity, in many different ways. You can easily share your repl with our vibrant developer community to receive...",
+      "source": "Blog"
+    },
+    {
+      "title": "Template Jam 2022",
+      "date": "2022-05-16",
+      "url": "https://replit.com/blog/template-jam",
+      "summary": "Since we introduced templates, many of you have asked to get in on the action. We have some amazing community templates already, but we want to get...",
+      "source": "Blog"
+    },
+    {
+      "title": "Automating Minecraft on Replit",
+      "date": "2022-05-09",
+      "url": "https://replit.com/blog/automating-minecraft-on-replit",
+      "summary": "Replcraft is a library that allows you to automate parts of your base on a Minecraft server using code, directly from a repl. Replcraft allows you to get...",
+      "source": "Blog"
+    },
+    {
+      "title": "Announcing Replit Ventures 2022",
+      "date": "2022-05-05",
+      "url": "https://replit.com/blog/replitventures2022",
+      "summary": "Apply to RV1 here Today, we are excited to announce Replit Ventures 2022 (aka RV1), and this year, we have huge news for our community: we are 10x’ing the...",
+      "source": "Blog"
+    },
+    {
+      "title": "Winning projects of MadeWithReplit",
+      "date": "2022-04-22",
+      "url": "https://replit.com/blog/mwr-winners",
+      "summary": "Whats #MadeWithReplit? MadeWithReplit was our first ever ReplCon hackathon! Participants had the chance to win amazing cash prizes, share their work with...",
+      "source": "Blog"
+    },
+    {
+      "title": "How Do You Do, Fellow Teachers?",
+      "date": "2022-04-19",
+      "url": "https://replit.com/blog/helloDavid",
+      "summary": "Hi everyone! I'm David Morgan (@LessonHacker), I'm stepping into the Teacher + Customer Success role and am ridiculously excited to be working at Replit...",
+      "source": "Blog"
+    },
+    {
+      "title": "Your New Replit Profile",
+      "date": "2022-04-18",
+      "url": "https://replit.com/blog/profile2",
+      "summary": "You may have noticed that the \"My Repls\" and \"profile\" pages look different. We decided to combine these surfaces into one unified page. The new profiles...",
+      "source": "Blog"
+    },
+    {
+      "title": "We Built a Search Engine",
+      "date": "2022-03-31",
+      "url": "https://replit.com/blog/search",
+      "summary": "For the past few months, we have been building a Replit-native search engine. It is remarkably powerful, and we are really excited for you all to try it...",
+      "source": "Blog"
+    },
+    {
+      "title": "Build a Speech-to-Text App with AssemblyAI on Replit",
+      "date": "2022-03-29",
+      "url": "https://replit.com/blog/build-a-speech-to-text-app-with-assemblyai-on-replit",
+      "summary": "Transcription, or speech-to-text (STT), is a very helpful feature for various use cases, from AI assistants to video captioning. You can use it to create...",
+      "source": "Blog"
+    },
+    {
+      "title": "Build Your Own Livestreaming Service with api.video",
+      "date": "2022-03-26",
+      "url": "https://replit.com/blog/build-your-own-livestreaming-service-with-api-video",
+      "summary": "With the recent shift in the popularity of remote work environments, the demand for livestreaming services has increased. Even prior to the shift, many...",
+      "source": "Blog"
+    },
+    {
+      "title": "Making a Real-Time Chat App with Supabase on Replit",
+      "date": "2022-03-23",
+      "url": "https://replit.com/blog/making-real-time-chat-app-with-supabase-on-replit",
+      "summary": "Firebase is arguably the most popular backend as a service (BaaS) offering. It’s created by Google and comes with almost everything you’d need to create a...",
+      "source": "Blog"
+    },
+    {
+      "title": "Operating Principles",
+      "date": "2022-03-22",
+      "url": "https://replit.com/blog/operating-principles",
+      "summary": "Mission first Computers are the most powerful tools to exist in the history of humanity. Sadly most people are mere consumers of these machines. Only a...",
+      "source": "Blog"
+    },
+    {
+      "title": "Reasons Not to Join Replit",
+      "date": "2022-03-17",
+      "url": "https://replit.com/blog/reasons-not-to-join-replit",
+      "summary": "We want the people at Replit to really love working here (we do!). To help you make an informed decision about whether that would be the case for you, we...",
+      "source": "Blog"
+    },
+    {
+      "title": "Hack Week 2022 Recap",
+      "date": "2022-03-09",
+      "url": "https://replit.com/blog/hackweek22",
+      "summary": "Hey, everyone! I’m sure you all heard about the infamous, annual Replit Hack Week, but what exactly is it? Every year, we come together as a team to...",
+      "source": "Blog"
+    },
+    {
+      "title": "Kaboom Draw",
+      "date": "2022-02-28",
+      "url": "https://replit.com/blog/kaboomdraw",
+      "summary": "Programming is hard, especially for beginners where the code <-> output feedback loop is cumbersome. People need to click run button, see output, change...",
+      "source": "Blog"
+    },
+    {
+      "title": "Getting Started with Solidity on Replit",
+      "date": "2022-02-18",
+      "url": "https://replit.com/blog/getting-started-with-solidity-on-replit",
+      "summary": "Have you ever wanted to quickly prototype an idea, reproduce a bug, or share a code demo? Maybe you just got an idea for a new smart contract that allows...",
+      "source": "Blog"
+    },
+    {
+      "title": "Make a Multiplayer Game with Kaboom.js and Heroic Labs",
+      "date": "2022-02-15",
+      "url": "https://replit.com/blog/make-a-multiplayer-game-with-kaboom-and-heroic-labs",
+      "summary": "Many developers are familiar with Replit, the in-browser IDE. However, you may not know that it can be used to make full applications and games. With...",
+      "source": "Blog"
+    },
+    {
+      "title": "What We Look for When We Interview",
+      "date": "2022-02-03",
+      "url": "https://replit.com/blog/get-hired",
+      "summary": "We’re on a mission to bring the next billion software creators online. In 2022, to get there, we're focusing on: Making Replit run fast on popular devices...",
+      "source": "Blog"
+    },
+    {
+      "title": "Getting Started with Rust on Replit",
+      "date": "2022-01-21",
+      "url": "https://replit.com/blog/getting-started-with-rust-on-replit",
+      "summary": "If you’ve been debating which new programming language to learn, Rust is a strong option. According to a recent Stack Overflow developer survey, Rust is...",
+      "source": "Blog"
+    },
+    {
+      "title": "Use Replit At Work With Teams Pro",
+      "date": "2022-01-19",
+      "url": "https://replit.com/blog/teamspro",
+      "summary": "For the past 6 months, we have been testing Teams Pro while in private beta. Today, we are excited to release it to the world. Teams Pro is Replit for...",
+      "source": "Blog"
+    },
+    {
+      "title": "2021 Kajam Winners",
+      "date": "2021-12-23",
+      "url": "https://replit.com/blog/kajam-winners",
+      "summary": "Kajam Winners It was a dark room with mystique and seriousness that accompanied the feverous whispers. Seven people stood in the room, held down only by...",
+      "source": "Blog"
+    },
+    {
+      "title": "$80m to bring the next billion software creators online",
+      "date": "2021-12-09",
+      "url": "https://replit.com/blog/b",
+      "summary": "Following our Series A announcement earlier this year, I'm thrilled to announce that we raised Series B financing from new and existing investors. This...",
+      "source": "Blog"
+    },
+    {
+      "title": "Deploying Django to Replit",
+      "date": "2021-12-03",
+      "url": "https://replit.com/blog/deploying-django",
+      "summary": "Django is a Python framework for building out full-fledged web applications. It’s loved by developers due to its battery-included philosophy and comes...",
+      "source": "Blog"
+    },
+    {
+      "title": "Replit Blocks Adult Content and Malware",
+      "date": "2021-12-02",
+      "url": "https://replit.com/blog/family-friendly-dns",
+      "summary": "At Replit, we have created a general purpose computing environment that anyone can use to run whatever programs they want, and access whatever services...",
+      "source": "Blog"
+    },
+    {
+      "title": "Replit Art Gallery: An introduction to Replit's Illustrator - Joe Baker",
+      "date": "2021-10-27",
+      "url": "https://replit.com/blog/artist-introduction",
+      "summary": "Who makes Replit art? Hi! Thats me! My name is Joe and I’m Replit’s illustrator. I have been making art/graphics/multi media for the last 10 years. I...",
+      "source": "Blog"
+    },
+    {
+      "title": "Design Systems @ Replit: Better Tokens",
+      "date": "2021-10-26",
+      "url": "https://replit.com/blog/rui-tokens",
+      "summary": "Part 1 of a series about our evolving design system, RUI (Replit User Interface). Replit is growing fast, as an application and a team. New features are...",
+      "source": "Blog"
+    },
+    {
+      "title": "Faster Nix Repl Startup",
+      "date": "2021-10-13",
+      "url": "https://replit.com/blog/nix-perf-improvements",
+      "summary": "For the past few months we have been working on improving our Nix integration. Nix allows users to easily use over 80,000 Linux packages in a repl. Nix...",
+      "source": "Blog"
+    },
+    {
+      "title": "Enter the Shadows with Dark Mode",
+      "date": "2021-10-05",
+      "url": "https://replit.com/blog/dark_mode",
+      "summary": "Looking for how to change your Replit theme? Click here. It's spooky season, so we have a spooky feature for you: Dark Mode™ is now available for everyone...",
+      "source": "Blog"
+    },
+    {
+      "title": "Data Loss: a sad tale with a happy ending",
+      "date": "2021-09-10",
+      "url": "https://replit.com/blog/data-loss",
+      "summary": "Earlier this year, we discovered that we were losing data for some of our users. This manifested as either repls being completely empty after reloading...",
+      "source": "Blog"
+    },
+    {
+      "title": "New Kaboom Workspace",
+      "date": "2021-09-09",
+      "url": "https://replit.com/blog/kaboom2000",
+      "summary": "We made a better kaboom workspace on replit.",
+      "source": "Blog"
+    },
+    {
+      "title": "Making Replit Faster for Everyone",
+      "date": "2021-09-01",
+      "url": "https://replit.com/blog/faster-repls",
+      "summary": "Replit's mission is to make programming accessible and provide computer superpowers. To achieve that goal, repls need to be fast. To that end we've been...",
+      "source": "Blog"
+    },
+    {
+      "title": "Replit Joins Google for Education Integrated Solutions Initiative",
+      "date": "2021-08-24",
+      "url": "https://replit.com/blog/google-pr",
+      "summary": "New Replit features, powered by Google Cloud, make it easier than ever for students to code. Replit is announcing it has joined the Google Cloud Partner...",
+      "source": "Blog"
+    },
+    {
+      "title": "Replit²",
+      "date": "2021-08-06",
+      "url": "https://replit.com/blog/replit-compute",
+      "summary": "Replit has many use cases and features, but one that's less talked about is its ability to serve as a secure compute environment for specialized apps...",
+      "source": "Blog"
+    },
+    {
+      "title": "Building Alexa Skills On Replit",
+      "date": "2021-08-02",
+      "url": "https://replit.com/blog/replexa",
+      "summary": "At Replit, we want to give everyone in the world computer superpowers. We’re making it easy for anyone with a Replit account to seamlessly build and host...",
+      "source": "Blog"
+    },
+    {
+      "title": "Building a web app with Nix (Because why not?)",
+      "date": "2021-07-16",
+      "url": "https://replit.com/blog/nix_web_app",
+      "summary": "Learning a new programming language can be a very difficult task. Where should you start? How do I improve my skills from \"Hello, World!\" to building...",
+      "source": "Blog"
+    },
+    {
+      "title": "Building the future of collaborative coding",
+      "date": "2021-07-09",
+      "url": "https://replit.com/blog/collaborative-coding",
+      "summary": "One of the most powerful aspects of Replit is the ability to collaborate with friends and peers in real time. When we first added support for multiplayer...",
+      "source": "Blog"
+    },
+    {
+      "title": "Our First Replit Ventures",
+      "date": "2021-07-06",
+      "url": "https://replit.com/blog/rv0",
+      "summary": "Our first Replit Ventures was a tremendous success. Some of our teams were accepted into the best startup accelerators in the world while others had $1mm+...",
+      "source": "Blog"
+    },
+    {
+      "title": "Multiplayer Debugging Experience for Python, Node.js, Java, and C/C++",
+      "date": "2021-07-02",
+      "url": "https://replit.com/blog/multiplayer-debugging",
+      "summary": "A couple of months ago, we announced our intention to create a new collaborative program comprehension experience for your repls. This project isn't just...",
+      "source": "Blog"
+    },
+    {
+      "title": "Dynamic version for Nix derivations",
+      "date": "2021-06-25",
+      "url": "https://replit.com/blog/nix_dynamic_version",
+      "summary": "UPDATE - 05/07/2021 Thanks to Travis Cardwell for letting us know that Nix requires the version part of the derivation name to start with a digit. The...",
+      "source": "Blog"
+    },
+    {
+      "title": "Lessons on CS Equity from the RESPECT Conference",
+      "date": "2021-06-11",
+      "url": "https://replit.com/blog/respect",
+      "summary": "I had the pleasure of attending the RESPECT conference last month, convening with and hearing from a number of CS educators and researchers throughout the...",
+      "source": "Blog"
+    },
+    {
+      "title": "[RVO] How Nisawa is Enabling Reliable Delivery in African Cities",
+      "date": "2021-06-10",
+      "url": "https://replit.com/blog/nisawa",
+      "summary": "Can you imagine how you’d get a package or meal delivered to you if your house did not have a physical address? Now imagine how that would work if your...",
+      "source": "Blog"
+    },
+    {
+      "title": "[RV0] How we used focus and prioritization to transform our student-run startup",
+      "date": "2021-06-09",
+      "url": "https://replit.com/blog/petcode",
+      "summary": "Running a successful startup is like driving a nail through a thick piece of wood. You can hammer as hard as you want, but without a sharp nail–extreme...",
+      "source": "Blog"
+    },
+    {
+      "title": "[RV0] How we gameified exploratory CS with Tech Roulette",
+      "date": "2021-06-04",
+      "url": "https://replit.com/blog/executebig",
+      "summary": "We're Execute Big, a CS education non-profit org, and as three-person strong team, our mission is to give every student the chance to explore and...",
+      "source": "Blog"
+    },
+    {
+      "title": "How we went from supporting 50 languages to all of them",
+      "date": "2021-05-24",
+      "url": "https://replit.com/blog/nix",
+      "summary": "At Replit, we want to give our users the most powerful, flexible, and easy-to-get-started coding environment. However, it has been limiting because we...",
+      "source": "Blog"
+    },
+    {
+      "title": "Replit Apps",
+      "date": "2021-05-12",
+      "url": "https://replit.com/blog/apps",
+      "summary": "In a few years, you’ll be able to build your own operating system. You’ll have a place to browse the web, find people to hang out with, play games, learn...",
+      "source": "Blog"
+    },
+    {
+      "title": "How to send $ETH in 19 lines of Python",
+      "date": "2021-05-05",
+      "url": "https://replit.com/blog/eth",
+      "summary": "With the emergence of blockchain technology, people can get paid from anywhere in the world. This type of transaction is revolutionary because we are able...",
+      "source": "Blog"
+    },
+    {
+      "title": "Replit Empowers Synctera to Find Hidden Talent",
+      "date": "2021-05-03",
+      "url": "https://replit.com/blog/Synctera",
+      "summary": "Talent is one of the most important factors in the success of a new business, and Synctera has been using Replit to run a technical interview process that...",
+      "source": "Blog"
+    },
+    {
+      "title": "Why We Built Our Own DNS Infrastructure",
+      "date": "2021-04-29",
+      "url": "https://replit.com/blog/dns",
+      "summary": "This post is part of a series about the wonderful world of clusters. Check out the first post for an overview of what clusters are all about. In this post...",
+      "source": "Blog"
+    },
+    {
+      "title": "Why We Switched From Webpack To Vite",
+      "date": "2021-04-28",
+      "url": "https://replit.com/blog/vite",
+      "summary": "At Replit, our mission is to make programming more accessible. We provide people with free compute in the cloud so that they can build apps on any device...",
+      "source": "Blog"
+    },
+    {
+      "title": "A whiteboard for every repl",
+      "date": "2021-04-23",
+      "url": "https://replit.com/blog/draw",
+      "summary": "Replit is a place where beginners, educators, and professionals alike can code and share their ideas collaboratively. Something that goes hand and hand...",
+      "source": "Blog"
+    },
+    {
+      "title": "Debug, Debugger, Debuggest!—A new Collaborative Comprehension Experience",
+      "date": "2021-04-23",
+      "url": "https://replit.com/blog/debuggest",
+      "summary": "Earlier this year, we decided to close the #1 most requested entry in our Canny board, which requested to improve our previous debugger so that it could...",
+      "source": "Blog"
+    },
+    {
+      "title": "Announcing Secrets Management",
+      "date": "2021-04-19",
+      "url": "https://replit.com/blog/secrets",
+      "summary": "Replit is the go-to place for a lot of people to build their applications. People build chatbots, web applications, games, and so much more. Naturally...",
+      "source": "Blog"
+    },
+    {
+      "title": "Announcing Replit Ventures",
+      "date": "2021-04-13",
+      "url": "https://replit.com/blog/ventures",
+      "summary": "TL;DR Replit Ventures will give a grant of $2000 each to 4 startups and 1 non-profit (in Bitcoin) with a chance for more funding later on. They will have...",
+      "source": "Blog"
+    },
+    {
+      "title": "Meet the college students who used Replit to build a startup with $1,000 in monthly revenue in 3 weeks",
+      "date": "2021-04-13",
+      "url": "https://replit.com/blog/blubbr",
+      "summary": "Hi 👋🏻, I'm Søren. I'm a computer science student based in Seattle, Washington. I've always been interested in the intersection of finance and computer...",
+      "source": "Blog"
+    },
+    {
+      "title": "Boosts",
+      "date": "2021-04-12",
+      "url": "https://replit.com/blog/boosts",
+      "summary": "Our Hacker plan has always been a great choice if you need more powerful repls. In addition to benefits like private repls, more storage, and always on...",
+      "source": "Blog"
+    },
+    {
+      "title": "Introducing system audio",
+      "date": "2021-04-08",
+      "url": "https://replit.com/blog/system-audio",
+      "summary": "We know that games are an important part of our commitment to making programming more accessible, more creative, and more fun. Back in February when we...",
+      "source": "Blog"
+    },
+    {
+      "title": "Securing your graphic repls",
+      "date": "2021-04-07",
+      "url": "https://replit.com/blog/vnc-passwords",
+      "summary": "Have you ever wished to be able to protect your graphic repls against prying eyes? Starting today, all VNC connections are automatically protected by the...",
+      "source": "Blog"
+    },
+    {
+      "title": "Introducing Kaboom",
+      "date": "2021-04-06",
+      "url": "https://replit.com/blog/kaboom",
+      "summary": "Games are awesome, making games is even more awesome. I love making games, making games makes me happy, being happy makes me make better games, i hope...",
+      "source": "Blog"
+    },
+    {
+      "title": "Welcome to the Wonderful World of Clusters",
+      "date": "2021-03-26",
+      "url": "https://replit.com/blog/welcome-to-the-wonderful-world-of-clusters",
+      "summary": "Having a solid foundation is critical for us to be able to fulfill our mission of making programming more accessible, more creative, and more fun. We did...",
+      "source": "Blog"
+    },
+    {
+      "title": "Replit Case Study - Creating a 700+ User Web App in a Month",
+      "date": "2021-03-23",
+      "url": "https://replit.com/blog/fast-dev",
+      "summary": "Hey there 👋🏻 My name is Rishabh Anand and I am an ex-resident at the National University of Singapore's (NUS) Raffles Hall of residence. It's one of the...",
+      "source": "Blog"
+    },
+    {
+      "title": "Introducing the Python package cache",
+      "date": "2021-03-19",
+      "url": "https://replit.com/blog/python-package-cache",
+      "summary": "Figuring out how to install third-party libraries can derail people from learning to code or starting a new side project. We built the Universal Package...",
+      "source": "Blog"
+    },
+    {
+      "title": "Markdown Preview",
+      "date": "2021-03-11",
+      "url": "https://replit.com/blog/markdown-preview",
+      "summary": "It's always been super fast to start writing markdown in a repl. However, the more we used it, the more we realized there were some key features we were...",
+      "source": "Blog"
+    },
+    {
+      "title": "Replit Case Study - Catalyst Coding Club",
+      "date": "2021-03-11",
+      "url": "https://replit.com/blog/case_study_catalyst",
+      "summary": "Realizing the lack of exposure to STEM skills for younger students, a group of high school students started Catalyst, a club to introduce students all...",
+      "source": "Blog"
+    },
+    {
+      "title": "Replit Dotcom",
+      "date": "2021-03-10",
+      "url": "https://replit.com/blog/dotcom",
+      "summary": "tl;dr In the next few days, we'll be moving domains from \"repl.it\" to \"replit.com.\" Nothing is required on your end -- all urls will automatically...",
+      "source": "Blog"
+    },
+    {
+      "title": "Introducing Threads: Have Conversations Around Code",
+      "date": "2021-03-09",
+      "url": "https://replit.com/blog/threads",
+      "summary": "A few months ago, we announced Annotations for our education users, a feature which lets Replit collaborators highlight code and discuss it in context. As...",
+      "source": "Blog"
+    },
+    {
+      "title": "Replit Teams for Education is Leaving Beta!",
+      "date": "2021-03-02",
+      "url": "https://replit.com/blog/teams_release",
+      "summary": "*Edit: As of March 2022, Teams for Education is free for all educators. You can gain access here. At Replit we believe that computers give people...",
+      "source": "Blog"
+    },
+    {
+      "title": "HTTPS by default",
+      "date": "2021-02-26",
+      "url": "https://replit.com/blog/https",
+      "summary": "The easiest, fastest way to put a server on the internet should also come with secure defaults. That's why we're excited to announce that Replit is now...",
+      "source": "Blog"
+    },
+    {
+      "title": "Series A to Revolutionize Computing",
+      "date": "2021-02-18",
+      "url": "https://replit.com/blog/seriesa",
+      "summary": "Our mission is to give everyone in the world computer superpowers. We build powerful yet approachable tools & platforms for developers, students, and...",
+      "source": "Blog"
+    },
+    {
+      "title": "Hosting Apps with Always On",
+      "date": "2021-02-09",
+      "url": "https://replit.com/blog/alwayson",
+      "summary": "Today we're excited to announce that Always On repls are available to all hackers! Anyone with Hacker plan can choose up to 5 repls and keep them running...",
+      "source": "Blog"
+    },
+    {
+      "title": "Introducing Spotlight pages",
+      "date": "2021-02-03",
+      "url": "https://replit.com/blog/spotlight",
+      "summary": "Replit has never been just about code. It's also about the stories we tell, the apps and games we build, and how we collaborate. It's a part of Replit's...",
+      "source": "Blog"
+    },
+    {
+      "title": "Killing Containers at Scale",
+      "date": "2021-02-01",
+      "url": "https://replit.com/blog/killing-containers-at-scale",
+      "summary": "To make it so that anyone with a web browser can code on Replit, our backend infrastructures runs on preemptible VMs. That means the computer running your...",
+      "source": "Blog"
+    },
+    {
+      "title": "Rails in 30 seconds",
+      "date": "2021-01-30",
+      "url": "https://replit.com/blog/rails",
+      "summary": "Philosophically, Replit and Rails are incredibly aligned. We both exist to remove excessive configuration and complexity that stands in the way of...",
+      "source": "Blog"
+    },
+    {
+      "title": "Going Global",
+      "date": "2021-01-28",
+      "url": "https://replit.com/blog/global",
+      "summary": "We had the idea for Replit in Jordan, launched as a startup in New York, and incorporated as a company in San Mateo. The US gave us the infrastructure...",
+      "source": "Blog"
+    },
+    {
+      "title": "Native Graphics Love ❤️",
+      "date": "2021-01-15",
+      "url": "https://replit.com/blog/native-graphics-love",
+      "summary": "We have reimagined the native graphics experience on Replit. Our community of educators and hackers have given us immense feedback on graphics performance...",
+      "source": "Blog"
+    },
+    {
+      "title": "Tabbed Shell",
+      "date": "2020-12-29",
+      "url": "https://replit.com/blog/tabbed-shell",
+      "summary": "Among the many things that makes Repl.it special is our ability to provide free compute to millions of users. We've built a platform that not only lets...",
+      "source": "Blog"
+    },
+    {
+      "title": "Input/Outputing Testing & Autograding",
+      "date": "2020-12-16",
+      "url": "https://replit.com/blog/input-output-tests",
+      "summary": "Today, a highly requested feature has been released: Input/Output testing & autograding. The Input/Output Tests pane is embeded within all new and...",
+      "source": "Blog"
+    },
+    {
+      "title": "How Far We've Come",
+      "date": "2020-12-01",
+      "url": "https://replit.com/blog/how-far",
+      "summary": "In early September we set out to simplify and stabilize Replit. \"There's no better time to cut back than when you're growing,\" said Amjad. We've been...",
+      "source": "Blog"
+    },
+    {
+      "title": "Replit's Community Standards",
+      "date": "2020-11-28",
+      "url": "https://replit.com/blog/community-standards",
+      "summary": "Welcome to the Replit Community! While you're here, please help us keep this community safe, supportive, and creative by adhering to our Community Values...",
+      "source": "Blog"
+    },
+    {
+      "title": "reCAPTCHA and the anonymous experience",
+      "date": "2020-11-04",
+      "url": "https://replit.com/blog/anon",
+      "summary": "When we started Repl.it, we set out to remove all friction from getting started with programming. That also meant getting out of the way and letting you...",
+      "source": "Blog"
+    },
+    {
+      "title": "Programming Language Jam Results",
+      "date": "2020-10-11",
+      "url": "https://replit.com/blog/pljamresults",
+      "summary": "We're thrilled to announce the PL Jam results. Here are the criteria our judges used: Freshness: How novel are the ideas behind the language? This...",
+      "source": "Blog"
+    },
+    {
+      "title": "How Fig Shipped an MVP in Two Weeks During YC",
+      "date": "2020-10-06",
+      "url": "https://replit.com/blog/fig",
+      "summary": "My name is Brendan Falk. I am one of the co-founders of Fig (YC S20). Fig adds visual apps and shortcuts to your Terminal. We make it easy for developers...",
+      "source": "Blog"
+    },
+    {
+      "title": "Code Annotations (available now for Teams for Education!)",
+      "date": "2020-09-29",
+      "url": "https://replit.com/blog/annotations-for-education",
+      "summary": "The future of programming is collaborative. To this end, we've just added a new feature that unlocks a lot of potential for educators: the ability to...",
+      "source": "Blog"
+    },
+    {
+      "title": "Focusing on a solid foundation",
+      "date": "2020-09-21",
+      "url": "https://replit.com/blog/quality",
+      "summary": "At Repl.it, our mission is to make programming more accessible, more creative, and more fun. A place away from the modern software development grind. It’s...",
+      "source": "Blog"
+    },
+    {
+      "title": "A database for every repl",
+      "date": "2020-09-14",
+      "url": "https://replit.com/blog/database",
+      "summary": "Repl.it is already the best place to build your apps. But there was a missing piece: where do you store your data? We’re introducing Repl.it Database: a...",
+      "source": "Blog"
+    },
+    {
+      "title": "CLUI Command bar and Search",
+      "date": "2020-08-27",
+      "url": "https://replit.com/blog/commandbar",
+      "summary": "One of the challenges of adding new functionality to any interface is balancing discoverability with visual clutter. We've written before about how a...",
+      "source": "Blog"
+    },
+    {
+      "title": "Emmet support",
+      "date": "2020-07-27",
+      "url": "https://replit.com/blog/emmet",
+      "summary": "Emmet is a plugin for many popular text editors which greatly improves HTML & CSS workflow, it's also one that's been requested by many of our users. It...",
+      "source": "Blog"
+    },
+    {
+      "title": "Dear users coming from Glitch",
+      "date": "2020-07-23",
+      "url": "https://replit.com/blog/glitch",
+      "summary": "First, at Replit we're not motivated by competition. What we care about the most is making programming and computing more accessible. That means anyone...",
+      "source": "Blog"
+    },
+    {
+      "title": "Multitabs",
+      "date": "2020-07-02",
+      "url": "https://replit.com/blog/multitabs",
+      "summary": "Repl.it is a great place for prototyping ideas and starting new projects. However as your projects get bigger, the editing experience starts feeling a...",
+      "source": "Blog"
+    },
+    {
+      "title": "Share where you are in a Repl with Deeplinking",
+      "date": "2020-05-22",
+      "url": "https://replit.com/blog/deeplinking",
+      "summary": "Oftentimes when we're sharing a repl with a friend we want to link them to exactly where we are in our project. Well now you can with deeplinking...",
+      "source": "Blog"
+    },
+    {
+      "title": "Terminal Links",
+      "date": "2020-04-30",
+      "url": "https://replit.com/blog/terminal-links",
+      "summary": "Terminals make it hard to copy things: Selecting text works differently to what people are used to, and ^C aborts the current program. Links are hard to...",
+      "source": "Blog"
+    },
+    {
+      "title": "Improving Repl.it's Mobile UX",
+      "date": "2020-04-28",
+      "url": "https://replit.com/blog/mobile",
+      "summary": "I like the process of writing because of how simple and portable the tools are. Regardless of time or place, a way to write things down is never far away...",
+      "source": "Blog"
+    },
+    {
+      "title": "Bringing Repl.it's Marketing to the Modern Age",
+      "date": "2020-04-17",
+      "url": "https://replit.com/blog/new_marketing",
+      "summary": "If you've been on the Repl.it landing page recently, you may have noticed a bit of a change! We spent a few weeks revamping our marketing pages and wanted...",
+      "source": "Blog"
+    },
+    {
+      "title": "Terminal Search",
+      "date": "2020-04-14",
+      "url": "https://replit.com/blog/termsearch",
+      "summary": "When you're deep into a debugging session printing a bunch of here, there, and wat, the output in the terminal can get hard to read. That's when search...",
+      "source": "Blog"
+    },
+    {
+      "title": "Packaging Support for Java - Try Maven Packages in Your Browser",
+      "date": "2020-03-25",
+      "url": "https://replit.com/blog/maven",
+      "summary": "Java is one of the most popular languages on Repl.it, and the JVM powers many of our other languages (Java Swing, Clojure, Kotlin). We want to make it as...",
+      "source": "Blog"
+    },
+    {
+      "title": "How to Conduct Remote Interviews",
+      "date": "2020-03-20",
+      "url": "https://replit.com/blog/interview",
+      "summary": "Remote interviews can be hard, especially if you’ve never done them before. With the COVID-19 crisis, we’re seeing a lot of teams forced to transition to...",
+      "source": "Blog"
+    },
+    {
+      "title": "Teach Coding Remotely - free for public schools and 80% discount for everyone else",
+      "date": "2020-03-13",
+      "url": "https://replit.com/blog/remote",
+      "summary": "*Edit: As of March 2022, Teams for Education is free for all educators. You can gain access here. We've been hearing from our teacher community that...",
+      "source": "Blog"
+    },
+    {
+      "title": "CLUI: Building a Graphical Command Line",
+      "date": "2020-03-05",
+      "url": "https://replit.com/blog/clui",
+      "summary": "“Command line interfaces. Once that was all we had. Then they disappeared, replaced by what we thought was a great advance: GUIs. GUIs were - and still...",
+      "source": "Blog"
+    },
+    {
+      "title": "Making Repl.it Collaborative at Heart",
+      "date": "2019-09-18",
+      "url": "https://replit.com/blog/collab",
+      "summary": "Coding, people believed, was an activity hackers did alone. While that might have been true in the past, the world is changing. New programmers come...",
+      "source": "Blog"
+    },
+    {
+      "title": "Repl.it GFX: Native graphics development in the browser",
+      "date": "2019-03-21",
+      "url": "https://replit.com/blog/gfx",
+      "summary": "At Repl.it we live and breathe making software creation easier. With our programming environment, you could start coding in your favorite language in...",
+      "source": "Blog"
+    },
+    {
+      "title": "Repl.it Multiplayer",
+      "date": "2018-12-06",
+      "url": "https://replit.com/blog/multi",
+      "summary": "Today we're announcing the most-significant evolution of our platform — something we've been building towards for a long time that we're thrilled to share...",
+      "source": "Blog"
+    },
+    {
+      "title": "Repl.it raises $4.5M, announces a million users",
+      "date": "2018-10-22",
+      "url": "https://replit.com/blog/a16z",
+      "summary": "We're thrilled to announce that we have raised a Seed round led by Andreessen Horowitz, with Marc Andreessen and Andrew Chen championing the deal. We're...",
+      "source": "Blog"
+    },
+    {
+      "title": "File Switcher",
+      "date": "2018-10-16",
+      "url": "https://replit.com/blog/fileswitcher",
+      "summary": "A few days ago we shipped a simple feature that will save our users time in finding and opening files, especially for larger projects. This can even be...",
+      "source": "Blog"
+    },
+    {
+      "title": "Rejected Then Recruited: Our Journey into Y Combinator",
+      "date": "2018-09-25",
+      "url": "https://replit.com/blog/yc",
+      "summary": "\"The intoxicating delight of sudden understanding\"1 best describes what I felt the first time I derived the Y Combinator (guided by the Little Schemer...",
+      "source": "Blog"
+    },
+    {
+      "title": "Universal Package Manager",
+      "date": "2018-07-19",
+      "url": "https://replit.com/blog/packager",
+      "summary": "Open-source has revolutionized software development -- it wouldn't be an overstatement to say that it's been the most significant productivity win for...",
+      "source": "Blog"
+    },
+    {
+      "title": "Zero Setup VSCode Intelligence",
+      "date": "2018-07-02",
+      "url": "https://replit.com/blog/intel",
+      "summary": "At Repl.it our goal is to provide state of the art in developer tools to everyone in the world, for free. When we started moving our product beyond a...",
+      "source": "Blog"
+    },
+    {
+      "title": "React Framework Preboot",
+      "date": "2018-06-13",
+      "url": "https://replit.com/blog/preboot",
+      "summary": "Two days ago we introduced our beta support for React frameworks, ranging from static-site generators like GatsbyJS, to fullstack frameworks like Next.js...",
+      "source": "Blog"
+    },
+    {
+      "title": "Repl.it ❤️ React",
+      "date": "2018-06-07",
+      "url": "https://replit.com/blog/react",
+      "summary": "Despite the negative press covfefe around React.js when it first came out, I instantly fell in love with it. The thing I liked the most about it was the...",
+      "source": "Blog"
+    },
+    {
+      "title": "Repl.it: the IDE That Grows—from Playgrounds to Fullstack Apps",
+      "date": "2018-03-13",
+      "url": "https://replit.com/blog/platform",
+      "summary": "At Repl.it we come to work every day to explore a single idea—what if programming just worked? What if instead of fiddling around with packages...",
+      "source": "Blog"
+    },
+    {
+      "title": "Live Server Development and Deployment (Beta)",
+      "date": "2018-03-12",
+      "url": "https://replit.com/blog/deploy",
+      "summary": "Repl.it is becoming the platform where developers come to learn and build. With web hosting we also made it possible to host websites and since then we've...",
+      "source": "Blog"
+    },
+    {
+      "title": "Require Ruby Gems",
+      "date": "2018-03-08",
+      "url": "https://replit.com/blog/ruby_gems",
+      "summary": "On the heels of our Node.js npm support announcement, we're pleased to announce that we now support Ruby Gems too. We're excited to have the Ruby...",
+      "source": "Blog"
+    },
+    {
+      "title": "Introducing Node.js package support",
+      "date": "2018-03-07",
+      "url": "https://replit.com/blog/node_modules",
+      "summary": "Ever since we introduced third-party package support for Python we've seen an explosion of exciting programs on Repl.it. Everything from games to...",
+      "source": "Blog"
+    },
+    {
+      "title": "New and improved repls page",
+      "date": "2018-02-26",
+      "url": "https://replit.com/blog/my_repls",
+      "summary": "People use Repl.it in a variety of ways; some use it for building and shipping applications, while others use it for working on homework, and many others...",
+      "source": "Blog"
+    },
+    {
+      "title": "Modular, fast, small: how we built a server-rendered IDE",
+      "date": "2018-02-14",
+      "url": "https://replit.com/blog/ide",
+      "summary": "At Repl.it our mission is to make programming more accessible, which means our coding environment needs to be lightweight, load fast, and work from...",
+      "source": "Blog"
+    },
+    {
+      "title": "Teaching refugees how to code",
+      "date": "2018-01-26",
+      "url": "https://replit.com/blog/refugees",
+      "summary": "At Repl.it our mission is to make programming more accessible. We can’t do this alone so it’s great to partner with non-profits and hack clubs that share...",
+      "source": "Blog"
+    },
+    {
+      "title": "Your websites hosted on Repl.it",
+      "date": "2018-01-22",
+      "url": "https://replit.com/blog/hosting",
+      "summary": "People in our community build awesome games, apps, and websites on Repl.it's web programming environment, but until now they didn't have any easy way of...",
+      "source": "Blog"
+    },
+    {
+      "title": "New in Repls: autosave, custom urls, and more",
+      "date": "2017-11-12",
+      "url": "https://replit.com/blog/new_repls",
+      "summary": "We are always excited about launching new features and sharing with you, our dear users, what we’ve been up to. For the past few months, Amjad, Mason and...",
+      "source": "Blog"
+    },
+    {
+      "title": "A Few Updates in the Workspace",
+      "date": "2017-09-08",
+      "url": "https://replit.com/blog/workspace-update",
+      "summary": "We strive to make the workspace as useful as possible while keeping it intuitive and approachable. We get a crazy number of requests for features every...",
+      "source": "Blog"
+    },
+    {
+      "title": "Two Stories from Our Community",
+      "date": "2017-08-23",
+      "url": "https://replit.com/blog/two_stories",
+      "summary": "Like any other startup, we go through ups and downs. However, we try to keep a positive energy, and you, my friends, contribute to that by sending your...",
+      "source": "Blog"
+    },
+    {
+      "title": "Your Repl.it Profile",
+      "date": "2017-07-05",
+      "url": "https://replit.com/blog/profile",
+      "summary": "We're constantly surprised and delighted by the creativity of people in our community. Whether it be games, animations, utilities, or simply snippets to...",
+      "source": "Blog"
+    },
+    {
+      "title": "Check out my Repl!",
+      "date": "2017-05-29",
+      "url": "https://replit.com/blog/sessions-repls",
+      "summary": "The label \"sessions\" is very near and dear to my heart. I vividly remember how Amjad came up with the name and why. After we learned that people would...",
+      "source": "Blog"
+    },
+    {
+      "title": "Introducing Kotlin REPL",
+      "date": "2017-05-18",
+      "url": "https://replit.com/blog/kotlin",
+      "summary": "On the heels of Google announcing native Kotlin support on Android yesterday, we thought it'd be cool to get a Kotlin REPL up so that people can try it...",
+      "source": "Blog"
+    },
+    {
+      "title": "Require any npm package",
+      "date": "2017-03-28",
+      "url": "https://replit.com/blog/npm",
+      "summary": "Last year we introduced support for importing any Python package from PyPi and -- although we don't have perfect support for all packages -- it turned out...",
+      "source": "Blog"
+    },
+    {
+      "title": "Start Coding with Clojure on Replit",
+      "date": "2017-03-03",
+      "url": "https://replit.com/blog/clojure",
+      "summary": "Earlier this week we introduced Haskell support. And now, as promised, we're continuing to add more functional languages. So today we're excited to...",
+      "source": "Blog"
+    },
+    {
+      "title": "Start Coding with Haskell on Replit",
+      "date": "2017-02-27",
+      "url": "https://replit.com/blog/haskell",
+      "summary": "We heard your requests for Haskell and today we're excited to finally announce Haskell as yet another language we support. We've decided to put our focus...",
+      "source": "Blog"
+    },
+    {
+      "title": "Enable Assignment Dependencies with Teams for Education",
+      "date": "2017-01-27",
+      "url": "https://replit.com/blog/assignment-dependencies",
+      "summary": "Fundementally, learning is about completing basic material before moving on to more advanced stuff. -- a teacher giving us feedback. At Repl.it we're...",
+      "source": "Blog"
+    },
+    {
+      "title": "Infinite Loops",
+      "date": "2017-01-23",
+      "url": "https://replit.com/blog/infinite-loops",
+      "summary": "At Repl.it we aim to make the full power of programming easily accessible for everyone. That's why when we designed our code execution service we decided...",
+      "source": "Blog"
+    },
+    {
+      "title": "Reorder Assignments with Teams for Education",
+      "date": "2017-01-19",
+      "url": "https://replit.com/blog/assignment-reordering",
+      "summary": "At Repl.it our mission is to make programming more accessible, and the best way we found to achieve this is to support, you, the teachers on the ground...",
+      "source": "Blog"
+    },
+    {
+      "title": "Live File Updates",
+      "date": "2016-12-23",
+      "url": "https://replit.com/blog/file-updates",
+      "summary": "Today we're excited to release a feature which shows any files your program creates directly inside the REPL. And any time that file changes it will be...",
+      "source": "Blog"
+    },
+    {
+      "title": "Python Package Search",
+      "date": "2016-12-02",
+      "url": "https://replit.com/blog/package-search",
+      "summary": "We recently made it possible to import any package from PyPi. However, people who missed the announcement didn't know this was possible. There was also no...",
+      "source": "Blog"
+    },
+    {
+      "title": "Introducing Step Debugging for Python",
+      "date": "2016-11-28",
+      "url": "https://replit.com/blog/python-debugger",
+      "summary": "Debug your Python3 programs from your browser At Repl.it, our goal is to make programming more accessible, and as part of this we aim to provide the full...",
+      "source": "Blog"
+    },
+    {
+      "title": "Introducing Pylint Support",
+      "date": "2016-11-12",
+      "url": "https://replit.com/blog/pylint",
+      "summary": "Today, we're excited to introduce lint support for Python3. Where previously you had to run your code, look at the console for an error, find the line...",
+      "source": "Blog"
+    },
+    {
+      "title": "from PyPi import *",
+      "date": "2016-10-25",
+      "url": "https://replit.com/blog/python-import",
+      "summary": "Import any Python Package At Repl.it, our goal is to make programming more accessible, and as part of this we aim to provide the full power of popular...",
+      "source": "Blog"
+    },
+    {
+      "title": "Introducing Turtle Graphics For Python",
+      "date": "2016-10-04",
+      "url": "https://replit.com/blog/python-turtle",
+      "summary": "Ever since the LOGO programming language educators have been using Turtle Graphics to demonstrate the power of programming to their students while making...",
+      "source": "Blog"
+    },
+    {
+      "title": "Scheduled Assignments",
+      "date": "2016-09-28",
+      "url": "https://replit.com/blog/scheduled-assignment",
+      "summary": "Today, we're introducing scheduled assignments. Teachers using Repl.it Classroom can now schedule assignments to be published in the future. You can...",
+      "source": "Blog"
+    },
+    {
+      "title": "Vagueness to Clarity",
+      "date": "2016-07-28",
+      "url": "https://replit.com/blog/vagueness-clarity",
+      "summary": "Simple design is not only how the product looks like, but more importantly, how the product functions; it’s about creating the easiest and simplest path...",
+      "source": "Blog"
+    },
+    {
+      "title": "Every Project Should Have Its Own REPL",
+      "date": "2016-07-21",
+      "url": "https://replit.com/blog/project-repl",
+      "summary": "It's no secret we're big fans of REPLs. We believe that immediate access to the programming environment accelerates learning and is generally more...",
+      "source": "Blog"
+    },
+    {
+      "title": "View Student Performance with Classroom Overview",
+      "date": "2016-06-29",
+      "url": "https://replit.com/blog/classroomoverview",
+      "summary": "Before we decided to build repl.it classroom, we paid a visit to one of the schools using us in the classroom. I felt excited and anxious at the same...",
+      "source": "Blog"
+    },
+    {
+      "title": "Distributed Websocket Rate Limiting",
+      "date": "2016-06-26",
+      "url": "https://replit.com/blog/websocket-rate-limiting",
+      "summary": "Rate limiting is standard practice for services offering an API. It's used for both protecting against bad actors, for example, attempting DOS attacks and...",
+      "source": "Blog"
+    },
+    {
+      "title": "Autocomplete Your Code with Replit",
+      "date": "2016-06-18",
+      "url": "https://replit.com/blog/autocomplete",
+      "summary": "Autocomplete plays a big role in how we use software, imagine a world where you have to type full search terms without predictions into google search...",
+      "source": "Blog"
+    },
+    {
+      "title": "A Swift REPL",
+      "date": "2016-06-14",
+      "url": "https://replit.com/blog/swift",
+      "summary": "In this age of containers it's much easier to run arbitrary code in the cloud. The harder parts are scaling the service, making it reliable, and —as in...",
+      "source": "Blog"
+    },
+    {
+      "title": "Hello World",
+      "date": "2016-06-14",
+      "url": "https://replit.com/blog/helloworld",
+      "summary": "We're excited to launch this new part of our site. First, we have a place to share with you all the exciting features we're building (things that don't...",
+      "source": "Blog"
+    }
+  ],
+  "ignored": [],
+  "aliases": {}
+}

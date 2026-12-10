@@ -1,0 +1,34 @@
+{
+  "excluded": [
+    {
+      "title": "The fall of “what you can do” and the rise of “who you know”",
+      "date": "2026-11-11",
+      "url": "https://www.jasonwei.net/blog/the-fall-of-what-you-can-do-and-the-rise-of-who-you-know",
+      "summary": "Traditionally, many of us believe in a world where how hard you work is more important than who you know. I used to subscribe to this idea as both a scientist, who believed that facts about our world are agnostic to who says them, and as an American, who grew up believing that success was a function of how hard you…",
+      "source": "Blog"
+    },
+    {
+      "title": "The best three hours in San Francisco",
+      "date": "2026-10-06",
+      "url": "https://www.jasonwei.net/blog/the-best-three-hours-in-san-francisco",
+      "summary": "Visiting San Francisco for the first time? Welcome. The thing to understand about SF is that it is a city of duality. It is probably the only city where you can see a self-driving car drive itself past a homeless person. Within a few dozen blocks, you can traverse the entire spectrum of the human condition, from the…",
+      "source": "Blog"
+    },
+    {
+      "title": "Cognitive reward shapes in sports and career",
+      "date": "2026-08-20",
+      "url": "https://www.jasonwei.net/blog/cognitive-reward-shapes-in-sports-and-career",
+      "summary": "Sports are amazing environments to learn. When you play a sport for thousands of hours, you start to see the world through that sport. It is a simple fact—your biological neural network is being conditioned to respond to the behavior incentivized by the rules of the sport. The funny thing is that most people choose…",
+      "source": "Blog"
+    },
+    {
+      "title": "Research I enjoy",
+      "date": "2022-12-29",
+      "url": "https://www.jasonwei.net/blog/research-i-enjoy",
+      "summary": "Doing research that is enjoyable is critical to producing outstanding work. Research is a long-term endeavor (done over decades!), involving challenges, failures, and drama. It will be hard to sustain a career doing work that is not enjoyable. In this blog post I reflect on my work in the past few years, focusing in…",
+      "source": "Blog"
+    }
+  ],
+  "ignored": [],
+  "aliases": {}
+}

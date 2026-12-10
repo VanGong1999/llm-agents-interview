@@ -1,0 +1,1006 @@
+{
+  "excluded": [
+    {
+      "title": "Building a Faster, Cheaper PDF-Parsing Skill for Claude Agents: A LiteParse Case Study",
+      "date": "2026-06-15",
+      "url": "https://www.llamaindex.ai/blog/building-a-better-liteparse-skill-with-evals",
+      "summary": "See how iterating on a LiteParse skill through trace analysis and evals cut Claude agent costs by 37% while boosting answer quality on real-world PDF QA tasks.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 6-10-26",
+      "date": "2026-06-10",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-6-10-26",
+      "summary": "ParseBench heads to CVPR 2026, Parse-Flow launches for visual document intelligence workflows, Anthropic Fable 5 posts strong ParseBench results, and LlamaParse adds granular bounding boxes for word-, line-, and cell-level audit trails. Plus, join us in SF for the DAIS AI Engineer Happy Hour and The Agent Open, AI’s…",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 5-26-26",
+      "date": "2026-05-26",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-5-26-26",
+      "summary": "LlamaParse now parses Apple HEIC files natively, and every Parse, Extract, and Classify job ships with full latency metrics. We also released a template that plugs LlamaParse into Google's new sandboxed Agents API, and a 600-line demo agent that answers questions on SEC filings with citations highlighted on the…",
+      "source": "Blog"
+    },
+    {
+      "title": "OCR in Healthcare: Patient Data Extraction & HIPAA",
+      "date": "2026-05-21",
+      "url": "https://www.llamaindex.ai/blog/ocr-in-healthcare-automating-patient-data",
+      "summary": "Learn how structured OCR extraction automates patient data from claims, lab results, and discharge summaries while staying HIPAA-compliant.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 5-19-26",
+      "date": "2026-05-19",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-5-19-26",
+      "summary": "Register for our ParseBench webinar to learn how to evaluate the accuracy of your document ingestion pipelines. Two new open-source repos for keeping document parsing fully local, and a quick recap from our recent events at Singapore and NYC.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2026-04-21",
+      "date": "2026-04-21",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2026-04-21",
+      "summary": "This week: we launched ParseBench, the first document OCR benchmark built for AI agents, with deep-dive videos on three of the five new accuracy metrics (TableRecordMatch, ChartDataPointMatch, and Content Faithfulness). Plus — LiteParse gets its official home on the site after crossing 4.3K GitHub stars, Anthropic Opus…",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2026-04-14",
+      "date": "2026-04-14",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2026-04-14",
+      "summary": "This week we're spotlighting ParseBench — the first open-source document OCR benchmark built for the agentic era — alongside LiteParse's explosive growth (4K+ GitHub stars in 3 weeks), a structure-aware PDF QA pipeline with LanceDB, and a new partnership with Auth0 on secure document agents. Plus: two live workshops…",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter: Intelligent Table Extraction & LiteSearch",
+      "date": "2026-03-31",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2026-03-31",
+      "summary": "Deep dives on intelligent table extraction, LiteSearch for fully local retrieval, Word document parsing breakthroughs, and Gemini Live API voice integration.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2026-03-24",
+      "date": "2026-03-24",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2026-03-24",
+      "summary": "This week: we open-sourced LiteParse — a lightweight, local document parser built from years of LlamaParse development. Plus, a deep dive into context engineering, new agent skills integration across 40+ agents, visual grounding with bounding boxes, and a smart financial assistant built with Google and Gemini.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2026-03-17",
+      "date": "2026-03-17",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2026-03-17",
+      "summary": "This week we're announcing the winners of the LlamaAgents Contest, sharing a deep dive into how agentic OCR achieves 90-95%+ straight-through processing rates, and walking through a new demo for building searchable audio knowledge bases with Gemini Embedding 2 and LlamaParse. We also have a major semtools v3.0.0…",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2026-03-10",
+      "date": "2026-03-10",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2026-03-10",
+      "summary": "This week explores why PDF parsing is insanely hard—from glyph shapes with no semantic meaning to tables that don't exist as objects. Join our live webinar March 26th at 9 AM PST where we parse the ugliest documents across every leading model side by side. LlamaIndex has evolved from a RAG framework into a…",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2026-02-24",
+      "date": "2026-02-24",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2026-02-24",
+      "summary": "This week: LlamaCloud is becoming LlamaParse, LlamaAgents Builder now supports file uploads, last chance to enter the LlamaAgents contest, a Gemini 3.1 Pro receipt analyzer demo, why reasoning models actually hurt document parsing performance, new page-level citations in LlamaExtract, and an upcoming webinar on scaling…",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2026-02-17",
+      "date": "2026-02-17",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2026-02-17",
+      "summary": "This week explores the future of long-horizon document agents working autonomously on complex tasks, a new PostHog integration for LLM analytics, and an invoice reconciler demo powered by LlamaParse and LlamaParse. Logan Markewich shares thoughts on how LLM-powered coding agents are reshaping open source development.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2026-02-10",
+      "date": "2026-02-10",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2026-02-10",
+      "summary": "Join our Document Agent Olympics competition for $200 prizes, register for the AWS AI Builder Lab in San Francisco (Feb 13th), and don't miss our upcoming webinar on February 26th with Stack AI on scaling document ingestion. NTTDATA shares how they scale enterprise AI with LlamaIndex.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIdnex Newsletter 2026-02-03",
+      "date": "2026-02-03",
+      "url": "https://www.llamaindex.ai/blog/llamaidnex-newsletter-2026-02-03",
+      "summary": "This week features the launch of LlamaAgents Builder for natural language agent creation, a Private Equity Assistant showcasing complete workflow automation with LlamaParse SDK, and an AI-powered presentation generator combining Claude Agent SDK with LlamaParse. Updates include Semtools v2 with full LlamaParse v2 API…",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2026-01-27",
+      "date": "2026-01-27",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2026-01-27",
+      "summary": "Major updates this week: LlamaParse v2 API launches with new LlamaParse SDKs, fully revamped n8n integrations, and our AI Leader Series featuring Experian's customer support agents. Plus, last chance to register for our January 29th webinar on transforming messy spreadsheets into AI-ready data with LlamaSheets.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2026-01-20",
+      "date": "2026-01-20",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2026-01-20",
+      "summary": "This week celebrates DungeonMaster AI winning our MCP hackathon with autonomous D&D gameplay using specialized agents and 30+ MCP tools. Jerry Liu explores how filesystems are replacing complex tool ecosystems as the primary interface for AI agents. We compare filesystem tools vs vector search, dive into context…",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2026-01-13",
+      "date": "2026-01-13",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2026-01-13",
+      "summary": "This week features exciting developments in document processing and agent workflows. Highlights include vibe-coding document extraction (deploy workflows in under a minute), a new tutorial on intelligent resume processing with LlamaSplit and LlamaExtract, and Jerry Liu's form-filling agent powered by LlamaParse and…",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2026-01-06",
+      "date": "2026-01-06",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2026-01-06",
+      "summary": "Welcome to 2026! Join Logan Markewich's first webinar: Turn Messy Spreadsheets into Structured Parquet Files with LlamaSheets. This week features Agent Workflows with ACP integration (filesystem tools, MCP servers, persistent memory), pre-built document agent templates for instant deployment, and vibe-coding document…",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter - Looking Back on 2025",
+      "date": "2025-12-30",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2025-12-30",
+      "summary": "Our 2025 Year-End Edition celebrates an incredible year of document AI innovation. Major launches included LlamaAgents for one-click deployment, LlamaParse v2, LlamaSheets for messy spreadsheets, and LlamaSplit for document separation. We shipped Workflow Debugger, and all manner of MCP integrations. The community…",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2025-12-23",
+      "date": "2025-12-23",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2025-12-23",
+      "summary": "Happy holidays! Major updates: LlamaParse v2 launches with simplified four-tier configuration and up to 50% cost reduction. Build secure coding agents with virtual filesystem isolation using AgentFS and Claude or OpenAI. LlamaSplit Beta API automatically separates bundled documents with AI-powered classification. See…",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2025-12-16",
+      "date": "2025-12-16",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2025-12-16",
+      "summary": "Major updates: LlamaSplit API automatically segments bundled documents with AI-powered classification, enhanced security for coding agents using virtual filesystems, and LlamaSheets for handling complex multi-region spreadsheets. Plus async batch PDF processing for large document collections and new SemTools CLI for…",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2025-12-09",
+      "date": "2025-12-09",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2025-12-09",
+      "summary": "Major updates this week: automated spreadsheet analysis with LlamaSheets, async PDF processing for parsing entire folders efficiently, and one-click agent deployment from LlamaParse templates. We're also calling for feedback on LlamaAgents and LlamaSheets—schedule a call with us for a chance to win $50 gift cards.…",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2025-12-02",
+      "date": "2025-12-02",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2025-12-02",
+      "summary": "We've launched LlamaAgents and LlamaSheets over the last few weeks and want your feedback. Fill out our call for feedback forms for a chance to win $50 gift cards. Join us December 4th for a webinar on AI agent document parsing (9AM PT) and office hours for LlamaAgents/LlamaSheets in Discord (11AM PT). Plus, new…",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2025-11-25",
+      "date": "2025-11-25",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2025-11-25",
+      "summary": "Major updates this week: LlamaSheets (beta) transforms messy spreadsheets into AI-ready data, extracting structured tables from complex .xlsx files with merged cells and formatting quirks into clean parquet datasets. LlamaAgents launches in open preview with pre-built templates and one-command deployment. Plus, explore…",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2025-11-18",
+      "date": "2025-11-18",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2025-11-18",
+      "summary": "Join our December 4th webinar on AI-powered document parsing. New experimental agentic chart parsing extracts precise numerical data from line charts. Pathwork case study shows 8x throughput scaling to 40,000 pages weekly. Explore SEC filings templates, email-triggered workflows, and learn how agentic OCR achieves 90%+…",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2025-11-11",
+      "date": "2025-11-11",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2025-11-11",
+      "summary": "Join our December 4th webinar on AI agents for complex document parsing. Watch our MongoDB collaboration on enterprise document processing and explore finance triage agent workflows with LlamaClassify. New email-triggered workflows via Resend integration, plus MavenBio's case study achieving 10x-20x faster workflows.…",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2025-11-04",
+      "date": "2025-11-04",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2025-11-04",
+      "summary": "This Week's LlamaIndex Highlights: LlamaClassify expands to TypeScript with financial document classification demo. Native MCP search integration now available for documentation access. Watch our vibe-coding demo on agent deployment with Claude Code, catch our MongoDB webinar replay on document processing, and join us…",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2025-10-28",
+      "date": "2025-10-28",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2025-10-28",
+      "summary": "This Week's LlamaIndex Highlights: Recognized by TechCrunch as a top AI company! Explore DeepSeek's 10x vision compression, build text-to-SQL with Arctic models, and deploy anomaly detection workflows. New LlamaClassify TypeScript SDK and AWS Bedrock integration available. Join our Thursday MongoDB webinar and meet us…",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2025-10-21",
+      "date": "2025-10-21",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2025-10-21",
+      "summary": "This Week's LlamaIndex Updates: Develop and run LlamaAgents locally with llamactl, debug workflows in real-time with our new Workflow Debugger, and transform natural language into SQL queries with advanced text-to-SQL capabilities. Join our upcoming webinar with MongoDB on document processing at scale, explore custom…",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2025-10-14",
+      "date": "2025-10-14",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2025-10-14",
+      "summary": "This Week's LlamaIndex Highlights: Explore the fundamentals of parsing vs. extraction for document processing, integrate the compact EmbeddingGemma model for on-device RAG, and discover LlamaClassify for intelligent document categorization. Plus, deploy production-ready agents with one-click templates, leverage Claude…",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2025-10-07",
+      "date": "2025-10-07",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2025-10-07",
+      "summary": "This week's LlamaIndex newsletter features LlamaAgents early access: deploy document agents with one click using ready-to-use templates for invoice processing, contract review, and claims handling. Plus: full-stack agent template with CopilotKit, TypeScript workflows documentation, Claude Sonnet 4.5 support, SemTools…",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2025-09-30",
+      "date": "2025-09-30",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2025-09-30",
+      "summary": "LlamaIndex’s latest newsletter dives into how to embed document understanding into Claude Code, shares a full-stack agent example built with Next.js + Tailwind CSS, and spotlights community highlights from Vector Space Day Berlin.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2025-09-23",
+      "date": "2025-09-23",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2025-09-23",
+      "summary": "LlamaIndex is excited to share the latest updates and insights in our September 23, 2025 newsletter. Discover new features, community highlights, and valuable resources to enhance your LlamaIndex experience.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2025-09-09",
+      "date": "2025-09-09",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2025-09-09",
+      "summary": "The LlamaIndex Newsletter for September 9, 2025, brings you the latest insights and updates in the world of data indexing. Discover key trends, innovative techniques, and expert opinions to enhance your data management strategies.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2025-09-02",
+      "date": "2025-09-02",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2025-09-02",
+      "summary": "Discover the latest insights and updates in the LlamaIndex Newsletter for September 2, 2025. Stay informed about key developments and trends that are shaping the future of technology and innovation.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2025-08-26",
+      "date": "2025-08-26",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2025-08-26",
+      "summary": "Discover the latest insights and updates in the LlamaIndex Newsletter for August 26, 2025. This edition features key trends, expert opinions, and essential resources to keep you informed and engaged.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2025-08-19",
+      "date": "2025-08-19",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2025-08-19",
+      "summary": "Stay updated with the latest insights and developments from LlamaIndex in our August 19, 2025 newsletter. Discover key trends, innovative features, and community highlights that are shaping the future of our platform.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2025-08-12",
+      "date": "2025-08-12",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2025-08-12",
+      "summary": "LlamaIndex Newsletter for August 12, 2025, provides the latest updates and insights from the world of data management and analytics. Discover key trends, expert tips, and innovative solutions to enhance your data-driven strategies.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2025-08-05",
+      "date": "2025-08-05",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2025-08-05",
+      "summary": "Stay updated with the latest insights and developments in the LlamaIndex community through our August 5, 2025 newsletter. Discover valuable resources, exciting announcements, and highlights that can help you make the most of your engagement with LlamaIndex.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2025-07-29",
+      "date": "2025-07-29",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2025-07-29",
+      "summary": "Discover the latest updates and insights in the LlamaIndex Newsletter for July 29, 2025. This edition features key developments, tips, and resources to enhance your experience with LlamaIndex.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2025-07-22",
+      "date": "2025-07-22",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2025-07-22",
+      "summary": "Discover the latest insights and updates in the LlamaIndex Newsletter for July 22, 2025. Stay informed about key trends and developments shaping the future of data management and analysis.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2025-07-15",
+      "date": "2025-07-15",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2025-07-15",
+      "summary": "The LlamaIndex Newsletter for July 15, 2025, highlights the latest trends in data integration and AI-driven analytics. Stay informed about cutting-edge developments and best practices that can enhance your data strategy.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2025-07-08",
+      "date": "2025-07-08",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2025-07-08",
+      "summary": "The latest edition of the LlamaIndex Newsletter brings you the most recent updates and insights from the world of LlamaIndex. Stay informed on trends, features, and community highlights that are shaping the future of this innovative platform.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2025-07-01",
+      "date": "2025-07-01",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2025-07-01",
+      "summary": "The LlamaIndex Newsletter for July 1, 2025, offers insightful updates and trends in the tech landscape. Stay informed with the latest developments and strategies to navigate the evolving digital world.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2025-06-24",
+      "date": "2025-06-24",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2025-06-24",
+      "summary": "Discover the latest insights and updates in the LlamaIndex Newsletter for June 24, 2025. This edition features key developments, trends, and tips to enhance your understanding of the evolving landscape.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2025-06-17",
+      "date": "2025-06-17",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2025-06-17",
+      "summary": "LlamaIndex's latest newsletter for June 17, 2025, offers insightful updates on advancements in AI and data management. Discover the latest trends, tools, and strategies shaping the future of technology and how they can benefit your projects.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2025-06-10",
+      "date": "2025-06-10",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2025-06-10",
+      "summary": "LlamaIndex's latest newsletter highlights key developments and insights from the past week, showcasing innovative projects and trends shaping the future of indexing technology. Stay informed with expert analysis and actionable takeaways tailored for industry professionals.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2025-06-03",
+      "date": "2025-06-03",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2025-06-03",
+      "summary": "The latest LlamaIndex Newsletter highlights the key advancements and updates within the platform, showcasing new features designed to enhance user experience. Subscribers can look forward to insights on upcoming enhancements and tips for maximizing their use of LlamaIndex.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2025-05-27",
+      "date": "2025-05-27",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2025-05-27",
+      "summary": "Explore the latest updates and insights from LlamaIndex in our May 27, 2025 newsletter. Stay informed on the newest features, industry trends, and tips to enhance your experience with our platform.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2025-05-20",
+      "date": "2025-05-20",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2025-05-20",
+      "summary": "Discover the latest insights and updates in the LlamaIndex Newsletter for May 20, 2025. This edition highlights key developments in data management and introduces exciting new features designed to enhance your experience.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2025-05-13",
+      "date": "2025-05-13",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2025-05-13",
+      "summary": "The latest LlamaIndex Newsletter delves into the most recent updates and features, highlighting how these advancements can enhance user experience. Stay informed on the latest trends and insights to make the most of your LlamaIndex tools.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2025-05-06",
+      "date": "2025-05-06",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2025-05-06",
+      "summary": "LlamaIndex's latest newsletter highlights key updates and insights for May 2025, featuring advancements in AI technology and their implications for data management. Stay informed with curated articles and expert opinions that shape the future of the industry.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2025-04-29",
+      "date": "2025-04-29",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2025-04-29",
+      "summary": "The latest edition of the LlamaIndex Newsletter highlights key industry trends and insights for April 2025. Stay informed with expert analyses and updates that shape the future of technology and innovation.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2025-04-22",
+      "date": "2025-04-22",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2025-04-22",
+      "summary": "Discover the latest insights and updates from LlamaIndex in our April 22, 2025, newsletter. Stay informed about new features, community highlights, and tips to enhance your experience with our platform.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2025-04-15",
+      "date": "2025-04-15",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2025-04-15",
+      "summary": "Discover the latest insights and updates in the LlamaIndex Newsletter for April 15, 2025. Stay informed about industry trends, new features, and essential resources to enhance your experience.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2025-03-25",
+      "date": "2025-03-25",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2025-03-25",
+      "summary": "The latest edition of the LlamaIndex Newsletter highlights key updates and insights from the past week, featuring trends in data indexing and innovative tools to enhance productivity. Stay informed and elevate your data management strategies with our curated content.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2025-03-18",
+      "date": "2025-03-18",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2025-03-18",
+      "summary": "The LlamaIndex Newsletter for March 18, 2025, highlights the latest advancements in AI technology and their implications for various industries. Subscribers can expect insights into emerging trends, expert opinions, and practical applications to stay ahead in the rapidly evolving digital landscape.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2025-03-11",
+      "date": "2025-03-11",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2025-03-11",
+      "summary": "The latest LlamaIndex Newsletter highlights key developments and insights from the past week. Stay informed about the trends shaping the industry and discover actionable tips to enhance your projects.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2025-03-04",
+      "date": "2025-03-04",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2025-03-04",
+      "summary": "Discover the latest updates and insights in the LlamaIndex Newsletter for March 4, 2025. Stay informed about new features, industry trends, and tips to enhance your experience with LlamaIndex.",
+      "source": "Blog"
+    },
+    {
+      "title": "Series A Funding And LlamaParse GA Update",
+      "date": "2025-03-04",
+      "url": "https://www.llamaindex.ai/blog/announcing-our-series-a-and-llamacloud-general-availability",
+      "summary": "LlamaParse is now generally available! Scale enterprise knowledge agents with our Series A funding and industry-leading document parsing. Discover more.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2025-02-25",
+      "date": "2025-02-25",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2025-02-25",
+      "summary": "The latest edition of the LlamaIndex Newsletter highlights key industry trends and innovative developments shaping the landscape in 2025. Stay informed about essential updates and insights that can drive your strategies forward.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2025-02-18",
+      "date": "2025-02-18",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2025-02-18",
+      "summary": "The latest LlamaIndex Newsletter is here, bringing you the most recent updates and insights from the world of data indexing. Stay informed about new features, industry trends, and tips to enhance your data management strategies.",
+      "source": "Blog"
+    },
+    {
+      "title": "Life Sciences Marketing Automation Case Study",
+      "date": "2025-02-11",
+      "url": "https://www.llamaindex.ai/blog/case-study-how-caidera-ai-accelerates-life-sciences-marketing-with-llamaindex",
+      "summary": "Life sciences marketing automation with LlamaIndex helped Caidera.ai reduce campaign time by 70% and triple compliance speed. Discover the results now.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2025-02-11",
+      "date": "2025-02-11",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2025-02-11",
+      "summary": "Stay updated with the latest insights and developments in the world of LlamaIndex through our February 11, 2025 newsletter. Discover new features, tips for maximizing your experience, and highlights of the community's achievements.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2025-02-04",
+      "date": "2025-02-04",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2025-02-04",
+      "summary": "Discover the latest insights and updates in the LlamaIndex Newsletter for February 4, 2025. Stay informed about key developments and trends that are shaping the industry.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2025-01-28",
+      "date": "2025-01-28",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2025-01-28",
+      "summary": "Discover the latest updates and insights in the LlamaIndex Newsletter for January 28, 2025. Stay informed about key developments and trends shaping the industry this month.",
+      "source": "Blog"
+    },
+    {
+      "title": "Tender RFP Agent Case Study For Construction",
+      "date": "2025-01-28",
+      "url": "https://www.llamaindex.ai/blog/case-study-tender-rfp-agent-for-construction-sector-with-softiq",
+      "summary": "See how SoftIQ used LlamaIndex to build a tender RFP agent that cuts construction bid analysis from days to minutes while boosting accuracy. Discover how.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2025-01-21",
+      "date": "2025-01-21",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2025-01-21",
+      "summary": "Discover the latest updates and insights in the LlamaIndex Newsletter for January 21, 2025. Stay informed about key developments and trends shaping the landscape of data management and analytics.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2025-01-14",
+      "date": "2025-01-14",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2025-01-14",
+      "summary": "The LlamaIndex Newsletter for January 14, 2025, is packed with the latest updates and insights from the world of data indexing. Discover new trends, tips, and innovations that will enhance your understanding and use of LlamaIndex technology.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2024-01-07",
+      "date": "2025-01-07",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2024-01-07",
+      "summary": "The latest LlamaIndex Newsletter highlights key developments and insights for January 2024. Stay informed on industry trends and innovative strategies that can enhance your understanding and application of LlamaIndex tools.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2024-12-24",
+      "date": "2024-12-24",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2024-12-24",
+      "summary": "Discover the latest insights and updates in the LlamaIndex Newsletter for December 24, 2024. This edition highlights key developments, exciting features, and upcoming events that you won't want to miss.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex 2024 Year In Review: Top Releases",
+      "date": "2024-12-20",
+      "url": "https://www.llamaindex.ai/blog/the-year-in-llamaindex-2024",
+      "summary": "Recap the year in LlamaIndex 2024 and major releases like LlamaParse, LlamaParse, and Workflows. Discover how we are scaling enterprise GenAI. Read more.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2024-12-17",
+      "date": "2024-12-17",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2024-12-17",
+      "summary": "LlamaIndex Newsletter for December 17, 2024, features the latest updates in AI advancements and highlights key trends shaping the industry. Stay informed with insights and analysis that can enhance your understanding of the evolving technological landscape.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2024-12-10",
+      "date": "2024-12-10",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2024-12-10",
+      "summary": "The latest edition of the LlamaIndex Newsletter highlights key updates and insights from the world of data indexing. Discover new tools, tips, and trends that can enhance your data management strategies for 2024.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2024-12-03",
+      "date": "2024-12-03",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2024-12-03",
+      "summary": "The latest LlamaIndex newsletter for December 3, 2024, features insights into recent developments and trends in data management. Stay updated with the most relevant tools and strategies to enhance your data-driven decision-making.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2024-11-26",
+      "date": "2024-11-26",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2024-11-26",
+      "summary": "Discover the latest updates and insights in the LlamaIndex Newsletter for November 26, 2024. Stay informed about key trends, features, and strategies to enhance your experience with LlamaIndex.",
+      "source": "Blog"
+    },
+    {
+      "title": "Research Paper Analysis With LlamaParse: Case Study",
+      "date": "2024-11-25",
+      "url": "https://www.llamaindex.ai/blog/case-study-streamlined-research-paper-analysis-with-llamaparse-at-arcee-ai",
+      "summary": "Arcee AI used LlamaParse for research paper analysis to extract complex tables and equations from 4 million PDF pages. Discover their success story now.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2024-11-19",
+      "date": "2024-11-19",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2024-11-19",
+      "summary": "Discover the latest updates and insights in the LlamaIndex Newsletter for November 19, 2024. Stay informed about key developments and trends shaping the landscape this month.",
+      "source": "Blog"
+    },
+    {
+      "title": "Public Sector Document Parsing Case Study",
+      "date": "2024-11-11",
+      "url": "https://www.llamaindex.ai/blog/pursuit-transforms-public-sector-insights-with-llamaparse",
+      "summary": "LlamaParse enables Pursuit to parse millions of public sector documents with 30% higher accuracy. Streamline your document processing now. Discover how.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2024-11-05",
+      "date": "2024-11-05",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2024-11-05",
+      "summary": "The LlamaIndex Newsletter for November 5, 2024, is packed with insights on the latest developments in AI and data management. Stay informed about key trends and innovations that are shaping the future of technology.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2024-10-29",
+      "date": "2024-10-29",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2024-10-29",
+      "summary": "Discover the latest insights and updates in the LlamaIndex Newsletter for October 29, 2024. Stay informed about key developments and trends that are shaping the future of data management and AI integration.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2024-10-22",
+      "date": "2024-10-22",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2024-10-22",
+      "summary": "Explore the latest insights and updates in the LlamaIndex Newsletter for October 22, 2024. Stay informed about key developments and trends shaping the industry this month.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2024-10-15",
+      "date": "2024-10-15",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2024-10-15",
+      "summary": "The latest edition of the LlamaIndex Newsletter delves into emerging trends in data indexing and highlights key innovations to watch for in the coming months. Stay informed about the latest updates and insights that can enhance your data management strategies.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2024-10-08",
+      "date": "2024-10-08",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2024-10-08",
+      "summary": "Stay updated with the latest insights and trends in the tech world through the LlamaIndex Newsletter. This week's edition features key developments, expert analyses, and essential resources that you won't want to miss.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2024-10-01",
+      "date": "2024-10-01",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2024-10-01",
+      "summary": "Discover the latest updates and insights in the LlamaIndex Newsletter for October 2024. Stay informed about new features, industry trends, and tips to enhance your experience with LlamaIndex.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2024-09-24",
+      "date": "2024-09-24",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2024-09-24",
+      "summary": "LlamaIndex's latest newsletter highlights key updates and insights for September 2024. Discover the latest trends in data indexing and how they can enhance your projects.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2024-09-18",
+      "date": "2024-09-18",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2024-09-18",
+      "summary": "Explore the latest updates and insights in the LlamaIndex Newsletter for September 18, 2024. Stay informed on key developments and trends shaping the future of the industry.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2024-09-10",
+      "date": "2024-09-10",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2024-09-10",
+      "summary": "Discover the latest insights and updates in the LlamaIndex Newsletter for September 10, 2024. Stay informed about upcoming features, community highlights, and essential tips to enhance your experience.",
+      "source": "Blog"
+    },
+    {
+      "title": "HR Operations Case Study: Netchex AskHR AI",
+      "date": "2024-09-04",
+      "url": "https://www.llamaindex.ai/blog/case-study-netchex-more-efficient-hr-operations-with-llamaindex-powered-askhr-netchex-ai",
+      "summary": "LlamaIndex enabled Netchex to build an industry-first HR AI in one month. See how RAG and document ingestion improved efficiency and support. Read more.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2024-09-03",
+      "date": "2024-09-03",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2024-09-03",
+      "summary": "Discover the latest updates and insights in the LlamaIndex Newsletter for September 3, 2024. Stay informed on key trends and developments shaping the industry this month.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2024-08-27",
+      "date": "2024-08-27",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2024-08-27",
+      "summary": "Discover the latest insights and updates in the LlamaIndex Newsletter for August 27, 2024. This edition features key developments, expert analyses, and exciting news to keep you informed and engaged.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2024-08-20",
+      "date": "2024-08-20",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2024-08-20",
+      "summary": "Discover the latest insights and updates in the LlamaIndex Newsletter for August 20, 2024. Stay informed about key trends, features, and community highlights that are shaping the future of our platform.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2024-08-13",
+      "date": "2024-08-13",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2024-08-13",
+      "summary": "Discover the latest insights and updates in the LlamaIndex Newsletter for August 13, 2024. Stay informed about new features, industry trends, and expert tips to enhance your data management experience.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2024-08-06",
+      "date": "2024-08-06",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2024-08-06",
+      "summary": "The latest LlamaIndex Newsletter highlights key updates and features for August 2024, showcasing advancements in data indexing and insights into the evolving landscape of AI technologies. Stay informed about the tools and trends shaping the future of data management.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2024-07-30",
+      "date": "2024-07-30",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2024-07-30",
+      "summary": "Discover the latest updates and insights from the LlamaIndex community in our July 30, 2024 newsletter. Stay informed about new features, upcoming events, and valuable resources to enhance your experience.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2024-07-23",
+      "date": "2024-07-23",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2024-07-23",
+      "summary": "The latest edition of the LlamaIndex Newsletter offers insightful updates and highlights from the past week, showcasing key developments and trends in the tech landscape. Stay informed and engaged with the most relevant news and resources to enhance your understanding of the industry.",
+      "source": "Blog"
+    },
+    {
+      "title": "Scaleport.ai Case Study: Faster AI Development",
+      "date": "2024-07-17",
+      "url": "https://www.llamaindex.ai/blog/case-study-how-scaleport-ai-accelerated-development-and-improved-sales-with-llamacloud",
+      "summary": "See how Scaleport.ai used LlamaParse to slash AI development time by 60% and boost sales through rapid prototyping and LlamaParse. Discover how today.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2024-07-16",
+      "date": "2024-07-16",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2024-07-16",
+      "summary": "Discover the latest trends and updates in the LlamaIndex community in this week's newsletter. Stay informed about new features, upcoming events, and tips to enhance your experience with our platform.",
+      "source": "Blog"
+    },
+    {
+      "title": "Autonomous AI Agents Case Study: $1M+ ARR",
+      "date": "2024-07-10",
+      "url": "https://www.llamaindex.ai/blog/case-study-lyzr-taking-autonomous-ai-agents-to-usd1m-arr-with-llamaindex",
+      "summary": "Discover how LlamaIndex helped Lyzr scale autonomous AI agents to $1M+ ARR. Learn the RAG strategies that powered their rapid enterprise growth. Read more.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2024-07-09",
+      "date": "2024-07-09",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2024-07-09",
+      "summary": "LlamaIndex's July 9, 2024 newsletter highlights the latest advancements in AI integration and showcases user success stories. Discover how these innovations are transforming workflows and enhancing productivity across various industries.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2024-07-02",
+      "date": "2024-07-02",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2024-07-02",
+      "summary": "The LlamaIndex Newsletter for July 2, 2024, highlights the latest updates and insights in the world of data indexing. Stay informed on new features, industry trends, and expert tips to enhance your data management strategies.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2024-06-25",
+      "date": "2024-06-25",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2024-06-25",
+      "summary": "The LlamaIndex Newsletter for June 25, 2024, brings you the latest insights and updates in the world of data indexing. Discover new trends, tools, and tips to enhance your data management strategies.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2024-06-18",
+      "date": "2024-06-18",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2024-06-18",
+      "summary": "Discover the latest insights and updates in the LlamaIndex Newsletter for June 18, 2024. Stay informed about key developments and trends that are shaping the landscape of data management and analytics.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2024-06-11",
+      "date": "2024-06-11",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2024-06-11",
+      "summary": "LlamaIndex's latest newsletter highlights key updates and insights from the past week, featuring new developments in the world of data indexing and AI. Stay informed with expert analysis and trends that can shape your understanding of the evolving tech landscape.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2024-06-04",
+      "date": "2024-06-04",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2024-06-04",
+      "summary": "Discover the latest updates and insights in the LlamaIndex Newsletter for June 4, 2024. Stay informed about key developments and trends that are shaping the future of our industry.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2024-05-28",
+      "date": "2024-05-28",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2024-05-28",
+      "summary": "LlamaIndex is excited to share the latest insights and updates in our May 28, 2024 newsletter. Discover innovative trends, tips, and resources that can help you leverage data more effectively in your projects.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2024-05-21",
+      "date": "2024-05-21",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2024-05-21",
+      "summary": "Stay updated with the latest in AI and data management through the LlamaIndex Newsletter, where we explore innovative trends, insightful analyses, and practical tips to enhance your projects. This week, we dive into new features and success stories that can elevate your data strategy.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2024-05-14",
+      "date": "2024-05-14",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2024-05-14",
+      "summary": "Discover the latest insights and updates in the LlamaIndex Newsletter for May 14, 2024. Stay informed about the newest trends, tips, and resources to enhance your knowledge and engagement with the LlamaIndex community.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2024-05-07",
+      "date": "2024-05-07",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2024-05-07",
+      "summary": "Discover the latest updates and insights in the LlamaIndex Newsletter for May 7, 2024. Stay informed about emerging trends and key developments shaping the industry this month.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2024-04-30",
+      "date": "2024-04-30",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2024-04-30",
+      "summary": "The latest LlamaIndex Newsletter is now available, featuring updates on innovative projects and insights into the evolving landscape of data indexing. Stay informed with key trends and developments that could shape your approach to data management.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2024-04-23",
+      "date": "2024-04-23",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2024-04-23",
+      "summary": "Discover the latest insights and updates in the LlamaIndex Newsletter for April 23, 2024. This edition features key trends and developments that are shaping the future of data management and analysis.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2024-04-16",
+      "date": "2024-04-16",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2024-04-16",
+      "summary": "The latest edition of the LlamaIndex Newsletter highlights key updates and insights for April 2024. Stay informed about the latest trends and developments shaping the landscape of data indexing and management.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2024-04-09",
+      "date": "2024-04-09",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2024-04-09",
+      "summary": "Stay updated with the latest insights and developments in the world of LlamaIndex in our April 9th newsletter. This edition covers new features, user tips, and highlights from the community that you won't want to miss.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2024-04-02",
+      "date": "2024-04-02",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2024-04-02",
+      "summary": "The latest LlamaIndex Newsletter is here, packed with insights and updates to enhance your data management strategies. Discover the newest features, tips, and community highlights that can help elevate your projects this month.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2024-03-26",
+      "date": "2024-03-26",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2024-03-26",
+      "summary": "LlamaIndex's latest newsletter explores the exciting advancements in AI and data integration for March 2024. Discover key insights, updates, and trends shaping the future of technology in this informative edition.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2024-03-19",
+      "date": "2024-03-19",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2024-03-19",
+      "summary": "Discover the latest insights and updates in the LlamaIndex Newsletter, featuring key trends and developments in the industry for March 2024. Stay informed and ahead of the curve with our curated content designed to enhance your knowledge and expertise.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2024-03-12",
+      "date": "2024-03-12",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2024-03-12",
+      "summary": "The latest LlamaIndex Newsletter delves into exciting updates and features for March 2024. Discover how these innovations can enhance your data management and analysis experience.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2024-03-05",
+      "date": "2024-03-05",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2024-03-05",
+      "summary": "Stay updated with the latest insights and developments in the tech world with the LlamaIndex Newsletter from March 5, 2024. This issue covers key trends, innovative technologies, and expert opinions shaping the future of the industry.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2024–02–27",
+      "date": "2024-02-27",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2024-02-27-4b9102a0f824",
+      "summary": "LlamaIndex's latest newsletter highlights key developments and insights from the past month, offering readers a comprehensive overview of trends and updates in the industry. Stay informed and discover how these changes may impact your projects and strategies moving forward.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2024–02–20: introducing LlamaParse",
+      "date": "2024-02-20",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2024-02-20-introducing-llamacloud-30511f4662f4",
+      "summary": "LlamaIndex is excited to announce the launch of LlamaParse, a powerful new platform designed to enhance your data management experience. This innovative solution promises improved efficiency and scalability for all your cloud-based needs.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2023–02–13",
+      "date": "2024-02-13",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2023-02-13-26fa79601ba5",
+      "summary": "Discover the latest insights and updates from the LlamaIndex community in our February 13, 2023 newsletter. Stay informed about key developments, trends, and features that are shaping the future of our platform.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2024–02–06",
+      "date": "2024-02-06",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2024-02-06-9a303130ad9f",
+      "summary": "Discover the latest insights and updates in the LlamaIndex Newsletter for February 6, 2024. Stay informed about new features, industry trends, and tips to enhance your experience with LlamaIndex.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2024–01–30",
+      "date": "2024-01-30",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2024-01-30-0d01eb0d8cef",
+      "summary": "The latest edition of the LlamaIndex Newsletter offers insightful updates and trends shaping the industry in January 2024. Stay informed with expert analysis and key developments that can impact your strategies this month.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2024–01–23",
+      "date": "2024-01-23",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2024-01-23-11ee2c211bab",
+      "summary": "Discover the latest insights and updates in the LlamaIndex Newsletter for January 23, 2024. Stay informed on trends, features, and developments that can enhance your understanding and usage of LlamaIndex.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2024–01–16",
+      "date": "2024-01-16",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2024-01-16-752195bed96d",
+      "summary": "The latest LlamaIndex Newsletter provides essential insights and updates for January 2024. Discover key trends and developments shaping the industry this month.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2024–01–09",
+      "date": "2024-01-09",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2024-01-09-6209000da2e6",
+      "summary": "The latest LlamaIndex Newsletter provides insightful updates and trends shaping the data landscape for 2024. Stay informed with key developments and expert opinions to navigate the evolving world of data management.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2024–01–02",
+      "date": "2024-01-02",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2024-01-02-f349db8c1842",
+      "summary": "LlamaIndex kicks off the new year with exciting updates and insights in our latest newsletter. Discover the latest trends, features, and tips to enhance your experience as we dive into 2024.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2023–12–19",
+      "date": "2023-12-19",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2023-12-19-2965a2d03726",
+      "summary": "The latest LlamaIndex Newsletter delves into key updates and insights shaping the landscape of data management. Discover how these developments can enhance your strategies and drive better outcomes in your projects.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2023–12–12",
+      "date": "2023-12-12",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2023-12-12-4a5d542fbb1e",
+      "summary": "Discover the latest insights and updates in the LlamaIndex Newsletter for December 12, 2023. This edition highlights key trends, new features, and tips to enhance your experience with LlamaIndex.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2023–12–05",
+      "date": "2023-12-05",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2023-12-05-faf5ab930264",
+      "summary": "LlamaIndex Newsletter for December 5, 2023, brings you the latest insights and updates from the world of data management. Stay informed about innovative tools and trends that can enhance your data handling strategies.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2023–11–28",
+      "date": "2023-11-28",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2023-11-28-a31be430a786",
+      "summary": "Discover the latest insights and updates in the LlamaIndex Newsletter for November 28, 2023. Stay informed about key developments and trends that are shaping the future of data management and analytics.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2023–11–21",
+      "date": "2023-11-21",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2023-11-21-aa3a71e339f8",
+      "summary": "Discover the latest updates and insights in the LlamaIndex Newsletter for November 21, 2023. Stay informed about new features, community highlights, and tips to enhance your experience with LlamaIndex.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2023–11–14",
+      "date": "2023-11-14",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2023-11-14-dad06ae4284a",
+      "summary": "The latest edition of the LlamaIndex Newsletter explores key updates and insights from the past week, highlighting significant developments in technology and data indexing. Stay informed with our curated content that shapes the future of digital information management.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2023-11–07",
+      "date": "2023-11-08",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2023-11-07-cf20b9a833aa",
+      "summary": "Stay updated with the latest developments and insights in the LlamaIndex ecosystem with our November 7th newsletter. Discover key highlights, new features, and community updates that can enhance your experience and engagement.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2023–10–31",
+      "date": "2023-10-31",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2023-10-31-36244e2b3f0c",
+      "summary": "Discover the latest insights and updates in the LlamaIndex Newsletter for October 2023. Stay informed on trends, features, and community highlights that can enhance your experience and knowledge.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex newsletter 2023–10–24",
+      "date": "2023-10-24",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2023-10-24-4a76204eeaa3",
+      "summary": "The latest LlamaIndex newsletter highlights key updates and insights from the past week, focusing on advancements in data indexing technologies. Stay informed about industry trends and enhance your understanding of how these innovations can impact your projects.",
+      "source": "Blog"
+    },
+    {
+      "title": "LlamaIndex Newsletter 2023–10–17",
+      "date": "2023-10-17",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-newsletter-2023-10-17-33514cbc04a2",
+      "summary": "Explore the latest insights and updates in the LlamaIndex Newsletter for October 17, 2023. Stay informed about key trends and developments shaping the future of data management.",
+      "source": "Blog"
+    },
+    {
+      "title": "Laurie Voss Joins LlamaIndex: VP DevRel",
+      "date": "2023-10-02",
+      "url": "https://www.llamaindex.ai/blog/llamaindex-laurie-voss-an-alpaca-joins-the-llamas-9cae1081adff",
+      "summary": "Laurie Voss joins LlamaIndex as VP of DevRel. See how the npm co-founder helps developers build and customize production-class LLM apps. Read more.",
+      "source": "Blog"
+    },
+    {
+      "title": "Berkeley Hackathon Projects: Prize Winners Guide",
+      "date": "2023-06-30",
+      "url": "https://www.llamaindex.ai/blog/special-feature-berkeley-hackathon-projects-llamaindex-prize-winners-c135681bb6f0",
+      "summary": "The Berkeley Hackathon showcased a range of innovative projects, with the LlamaIndex Prize awarded to the standout entries that demonstrated exceptional creativity and technical prowess. These winning teams are pushing the boundaries of technology and redefining what’s possible in the hackathon space.",
+      "source": "Blog"
+    }
+  ],
+  "ignored": [
+    "https://www.llamaindex.ai/blog/Income-verification-api",
+    "https://www.llamaindex.ai/blog/agentic-document-extraction",
+    "https://www.llamaindex.ai/blog/agentic-document-processing",
+    "https://www.llamaindex.ai/blog/agentic-ocr",
+    "https://www.llamaindex.ai/blog/ai-document-classification",
+    "https://www.llamaindex.ai/blog/deep-extraction",
+    "https://www.llamaindex.ai/blog/kyc-automation",
+    "https://www.llamaindex.ai/blog/mortgage-document-automation",
+    "https://www.llamaindex.ai/blog/ocr-accuracy",
+    "https://www.llamaindex.ai/blog/ocr-for-accounts-payable",
+    "https://www.llamaindex.ai/blog/ocr-for-images",
+    "https://www.llamaindex.ai/blog/ocr-for-invoices",
+    "https://www.llamaindex.ai/blog/ocr-for-kyc",
+    "https://www.llamaindex.ai/blog/ocr-for-receipts",
+    "https://www.llamaindex.ai/blog/ocr-for-tables",
+    "https://www.llamaindex.ai/blog/unstructured-data-extraction"
+  ],
+  "aliases": {},
+  "archives": [
+    "https://www.llamaindex.ai/blog?page={n}"
+  ]
+}

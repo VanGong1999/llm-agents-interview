@@ -1,0 +1,197 @@
+{
+  "id": "answerai",
+  "fetchedAt": "2026-12-10",
+  "posts": [
+    {
+      "title": "Why LLMs can’t make your code simpler",
+      "date": "2026-08-19",
+      "url": "https://www.answer.ai/posts/2026-08-19-llms-code-simpler.html",
+      "summary": "This post was originally published on Medium . tl;dr Peter Naur’s “Programming as Theory building” states that the real programs, what he calls Theory, with capital T, are in the mind of the engineers. The code & documentation are just downstream (and thus incomplete) artifacts. One of my main complaints about LLMs is…",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "So where are all the AI apps?",
+      "date": "2026-03-12",
+      "url": "https://www.answer.ai/posts/2026-03-12-so-where-are-all-the-ai-apps.html",
+      "summary": "Fans of vibecoding and agentic tools say they are 2x as productive, 10x as productive – maybe 100x as productive! Someone built an entire web browser from scratch . Amazing! So, skeptics reasonably ask, where are all the apps? If AI users are becoming (let’s be conservative) merely 2x more productive, then where do we…",
+      "source": "Research Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Can a Contract Freeze the Law on Autonomous Weapons?",
+      "date": "2026-03-02",
+      "url": "https://www.answer.ai/posts/2026-03-02-oai-dow-contract.html",
+      "summary": "By Jeremy Howard and Luke Versweyveld, co-founders of Virgil Law . Jeremy is the Founding CEO of Answer.AI and inventor of the first LLM. Luke is the CEO of Virgil, and an expert on contract law. Background OpenAI recently published Our agreement with the Department of War , in which they included this important…",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The unauthorized tool call problem",
+      "date": "2026-02-18",
+      "url": "https://www.answer.ai/posts/2026-01-20-toolcalling.html",
+      "summary": "The Unauthorized Tool Call Problem Intro Tool calling works great, right? A year ago we were struggling to get it working at all - models would hallucinate functions and parameters, and you had to prompt hard to get them to use web search reliably. Now, chatting with agents that use tools is the norm. It seemed that…",
+      "source": "Research Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How I Created the Karpathy Tokenizers Book Chapter",
+      "date": "2025-10-13",
+      "url": "https://www.answer.ai/posts/2025-10-13-video-to-doc.html",
+      "summary": "In this post, I’m going to explain how I created a book chapter from Andrej Karpathy’s tokenizers video tutorial using SolveIt . The final artifact is a text version with runnable code examples, hyperlinks, images, and additional explanations that go beyond what’s in the video. Before we continue, a quick word about…",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Launching How to Solve It with Code, the antidote to AI fatigue",
+      "date": "2025-10-02",
+      "url": "https://www.answer.ai/posts/2025-10-01-solveit-full.html",
+      "summary": "tldr from Jeremy: “How to Solve it With Code” is a course from fast.ai in iterative problem solving, and a platform (‘Solveit’) to make that easier. The course shows how to use AI in small doses to help learn as you build, but doesn’t rely on AI. The approach is based on decades of research and practice from Eric Ries…",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Cachy: How we made our notebooks 60x faster.",
+      "date": "2025-10-01",
+      "url": "https://www.answer.ai/posts/2025-10-01-cachy.html",
+      "summary": "Intro. At AnswerAI we build software that makes working with A.I. that little bit easier. For example, in the past year we built a series of open source python packages ( Claudette , Cosette ) that make it much simpler to work with LLM providers like Anthropic and OpenAI. These packages make many LLM calls which pose a…",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The Stripe Experience You Deserve",
+      "date": "2025-07-23",
+      "url": "https://www.answer.ai/posts/2025-07-23-faststripe.html",
+      "summary": "TL;DR tldr: I got frustrated with the developer experience I was getting with the Stripe SDK and decided to create, in my opinion, a better one called FastStripe . FastStripe supports the full Stripe API thanks to the awesome OpenAPI spec that Stripe released, but it makes it cleaner, organizes it better, and…",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introducing fastmigrate",
+      "date": "2025-06-13",
+      "url": "https://www.answer.ai/posts/2025-06-13-fastmigrate.html",
+      "summary": "Note TLDR: This post introduces fastmigrate , a Python database migration tool. It focuses on sqlite, and it does not require any particular ORM library. It’s suitable if you want to work directly with sqlite and keep things simple. For instructions, check out the fastmigrate repo . Let’s talk migrations! not the…",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Exploring flexicache",
+      "date": "2025-06-07",
+      "url": "https://www.answer.ai/posts/2025-06-07-exploring-flexicache.html",
+      "summary": "Note from Jeremy: I’m thrilled that the legendary Daniel Roy Greenfeld took the time to dig into a very recent addition I made to fastcore: flexicache . It’s a super useful little tool which nowadays I use all the time. I hope you like it as much as Danny and I do! When coding in Python really like to use decorators to…",
+      "source": "Research Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "TIL: Vision-Language Models Read Worse (or Better) Than You Think",
+      "date": "2025-06-05",
+      "url": "https://www.answer.ai/posts/2025-06-05-readbench.html",
+      "summary": "Welcome to this new TIL, introducing ReadBench . ReadBench is a very straightforward benchmark that we developed to evaluate an important-but-understated aspect of multimodal AI: the ability of models to actually read , reason about and extract information from images of text. The rumours of my ability to answer…",
+      "source": "Research Blog",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "GPU Programming from Scratch",
+      "date": "2025-03-17",
+      "url": "https://www.answer.ai/posts/2025-03-17-gpu-programming-scratch.html",
+      "summary": "Jeremy Howard says: I’m really excited to introduce you all to Sarah Pan, an extraordinary and inspiring AI researcher who began working with Answer.AI whilst still at high school (and she had a first-author paper accepted at NeurIPS too)! Sarah’s first project with us is WebGPU Puzzles , which is the best way I know…",
+      "source": "Research Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "TIL: Masked Language Models Are Surprisingly Capable Zero-Shot Learners",
+      "date": "2025-02-10",
+      "url": "https://www.answer.ai/posts/2025-02-10-modernbert-instruct.html",
+      "summary": "Welcome to this post! As a “TIL”, it’s a purposefully smaller blog post, containing just the key details. If you’d like to know more, head over to the technical report or play with the model on HuggingFace ! TL;DR Traditionally (with some exceptions, of course), encoder models such as BERT are used with a task-specific…",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "MonsterUI: Bringing Beautiful UI to FastHTML",
+      "date": "2025-02-09",
+      "url": "https://www.answer.ai/posts/2025-01-15-monsterui.html",
+      "summary": "Modern web development requires complicated dependencies and extensive boilerplate spread over multiple languages to make good UI. MonsterUI is here to fix that. The Problem with Web UI Development Building attractive web applications has always been complicated. FastHTML simplifies web app development by bringing…",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Thoughts On A Month With Devin",
+      "date": "2025-01-08",
+      "url": "https://www.answer.ai/posts/2025-01-08-devin.html",
+      "summary": "In March 2024, a new AI company burst onto the scene with impressive backing: a $21 million Series A led by Founders Fund, with support from industry leaders including the Collison brothers, Elad Gil, and other tech luminaries. The team behind it? IOI gold medalists - the kind of people that solve programming problems…",
+      "source": "Research Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Finally, a Replacement for BERT: Introducing ModernBERT",
+      "date": "2024-12-19",
+      "url": "https://www.answer.ai/posts/2024-12-19-modernbert.html",
+      "summary": "Finally, a Replacement for BERT Note This is a cross-post of the announcement blog post posted on the 🤗 HuggingFace blog . TL;DR This blog post introduces ModernBERT , a family of state-of-the-art encoder-only models representing improvements over older generation encoders across the board, with a 8192 sequence…",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "nbsanity - Share Notebooks as Polished Web Pages in Seconds",
+      "date": "2024-12-13",
+      "url": "https://www.answer.ai/posts/2024-12-13-nbsanity.html",
+      "summary": "At fastai, we’ve long believed that Jupyter Notebooks are an excellent medium for technical writing, combining live code, visualizations, and narrative text in a single document. However, sharing notebooks in a way that’s both beautiful and accessible has always been a challenge. While GitHub’s notebook viewer is…",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "ShellSage Loves iTerm",
+      "date": "2024-12-10",
+      "url": "https://www.answer.ai/posts/2024-12-10-shellsage-loves-iterm.html",
+      "summary": "This is a quick note on a convenient way to use Nate Cooper’s ShellSage , one of the coolest pieces of tech to come out of AnswerAI recently. As Nate notes, ShellSage relies on tmux to do its magic. tmux is a terminal multiplexer . It traditionally sits in between your terminal emulator (like Terminal.app on macOS) and…",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "ShellSage - Your AI Bash Buddy",
+      "date": "2024-12-05",
+      "url": "https://www.answer.ai/posts/2024-12-05-introducing-shell-sage.html",
+      "summary": "The Problem with Terminals We’ve all been there - staring at the terminal, trying to remember that obscure tar command or the right flags for ssh . Sure, you could Google it, but then you’re context-switching between documentation, Stack Overflow, and your terminal. Or maybe you’re using an AI assistant like ChatGPT or…",
+      "source": "Research Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    }
+  ]
+}

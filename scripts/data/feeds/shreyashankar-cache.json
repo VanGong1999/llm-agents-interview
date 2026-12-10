@@ -1,0 +1,23 @@
+{
+  "excluded": [
+    {
+      "title": "Study Notes for the Berkeley Databases Prelim Exam",
+      "date": "2022-09-12",
+      "url": "https://www.sh-reya.com/blog/db-prelim-notes/",
+      "summary": "My study notes for the Berkeley databases prelim exam, from several months of studying, with links to the syllabus, papers, and further resources.",
+      "source": "Blog"
+    },
+    {
+      "title": "Notes on ARIES: A Transaction Recovery Method Supporting Fine-Granularity Locking and Partial Rollbacks Using Write-Ahead Logging",
+      "date": "2022-07-09",
+      "url": "https://www.sh-reya.com/blog/aries/",
+      "summary": "Notes on ARIES database recovery: write-ahead logging allows a steal, no-force policy, and crash recovery runs in three phases: analysis, redo, and undo.",
+      "source": "Blog"
+    }
+  ],
+  "ignored": [],
+  "aliases": {},
+  "archives": [
+    "https://www.sh-reya.com/blog/"
+  ]
+}

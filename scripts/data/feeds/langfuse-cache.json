@@ -1,0 +1,28 @@
+{
+  "excluded": [
+    {
+      "title": "Langfuse raises $4M",
+      "date": "2023-11-07",
+      "url": "https://langfuse.com/blog/announcing-our-seed-round",
+      "summary": "We're thrilled to announce that Langfuse, the open source observability and analytics solution for LLM applications, has raised a $4m seed round from Lightspeed Venture Partners, La Famiglia and Y Combinator.",
+      "source": "Blog"
+    }
+  ],
+  "ignored": [
+    "https://langfuse.com/blog/2024-12-langfuse-v3-infrastructure-evolution",
+    "https://langfuse.com/blog/2025-01-22-evaluating-voice-ai-agents",
+    "https://langfuse.com/blog/2025-02-20-the-agent-deep-dive-open-deep-research",
+    "https://langfuse.com/blog/2025-02-28-langfuse-february-update",
+    "https://langfuse.com/blog/2025-10-29-launch-week-4",
+    "https://langfuse.com/blog/2025-12-09-building-langfuse-mcp-server",
+    "https://langfuse.com/blog/2026-02-13-will-you-be-my-cli",
+    "https://langfuse.com/blog/2026-03-10-simplify-langfuse-for-scale",
+    "https://langfuse.com/blog/2026-04-27-langfuse-cloud-japan-jp",
+    "https://langfuse.com/blog/joining-clickhouse",
+    "https://langfuse.com/blog/launch-week-1"
+  ],
+  "aliases": {},
+  "archives": [
+    "https://langfuse.com/sitemap-0.xml"
+  ]
+}

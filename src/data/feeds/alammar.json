@@ -1,0 +1,388 @@
+{
+  "id": "alammar",
+  "fetchedAt": "2026-12-09",
+  "posts": [
+    {
+      "title": "Our new book on AI agents is out, and it hit #1",
+      "date": "2026-11-16",
+      "url": "https://newsletter.languagemodels.co/p/our-new-book-on-ai-agents-is-out",
+      "summary": "From the LLM to the agent, in 300+ hand-crafted figures. Our new O’Reilly book with Maarten Grootendorst, plus a giveaway of five ebook copies.",
+      "source": "Language Models & Co.",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Inside NeurIPS 2025: The Year’s AI Research, Mapped",
+      "date": "2025-11-03",
+      "url": "https://newsletter.languagemodels.co/p/the-illustrated-neurips-2025-a-visual",
+      "summary": "Using Cohere's Command A Reasoning and Embed 4 to Visualize the ~6,000 Papers Accepted to NeurIPS 2025",
+      "source": "Language Models & Co.",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The Illustrated GPT-OSS",
+      "date": "2025-08-19",
+      "url": "https://newsletter.languagemodels.co/p/the-illustrated-gpt-oss",
+      "summary": "OpenAI releases their first open source LLM in six years",
+      "source": "Language Models & Co.",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How Transformer LLMs Work [Free Course]",
+      "date": "2025-02-10",
+      "url": "https://newsletter.languagemodels.co/p/how-transformer-llms-work-free-course",
+      "summary": "Maarten and I teamed up with Andrew Ng to bring you the most accessible and up-to-date intro to Transformers yet!",
+      "source": "Language Models & Co.",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The Illustrated DeepSeek-R1",
+      "date": "2025-01-27",
+      "url": "https://newsletter.languagemodels.co/p/the-illustrated-deepseek-r1",
+      "summary": "A recipe for reasoning LLMs",
+      "source": "Language Models & Co.",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "SWE-Bench authors reflect on the state of LLM agents at Neurips 2024",
+      "date": "2025-01-14",
+      "url": "https://newsletter.languagemodels.co/p/swe-bench-authors-reflect-on-the",
+      "summary": "The SWE-bench task measures AI agents on software engineering tasks at the level of a github issue.",
+      "source": "Language Models & Co.",
+      "topics": [
+        "Agent",
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Our book, Hands-On Large Language Models, Is Now Out!",
+      "date": "2024-10-16",
+      "url": "https://newsletter.languagemodels.co/p/our-book-hands-on-large-language",
+      "summary": "We would love to know what you think!",
+      "source": "Language Models & Co.",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "LLM Tokenizers, Semantic Search Course, And book update #2",
+      "date": "2023-11-13",
+      "url": "https://newsletter.languagemodels.co/p/llm-tokenizers-semantic-search-course",
+      "summary": "Let me tell you what large language model Tokenizers are, why they're fascinating, and how they're are under-explored.",
+      "source": "Language Models & Co.",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "We're Writing a Book! \"Hands-On Large Language Models\"",
+      "date": "2023-06-22",
+      "url": "https://newsletter.languagemodels.co/p/were-writing-a-book-hands-on-large",
+      "summary": "With lots of visuals explaining language understanding and generation with LLMs",
+      "source": "Language Models & Co.",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "LLM University, Generative AI, AI Product Moats",
+      "date": "2023-05-21",
+      "url": "https://newsletter.languagemodels.co/p/llm-university-generative-ai-ai-product",
+      "summary": "Enjoy these many awesome videos, articles, and and entire free course",
+      "source": "Language Models & Co.",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Generative AI and AI Product Moats",
+      "date": "2023-05-09",
+      "url": "http://jalammar.github.io/generative-ai-and-ai-product-moats/",
+      "summary": "Here are eight observations I’ve shared recently on the Cohere blog and videos that go over them.: Article: What’s the big deal with Generative AI? Is it the future or the present? Article: AI is Eating The World",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "What a Time for Language Models",
+      "date": "2023-03-26",
+      "url": "https://newsletter.languagemodels.co/p/what-a-time-for-language-models",
+      "summary": "New capabilities, new products, new possible futures",
+      "source": "Language Models & Co.",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Coming soon",
+      "date": "2023-03-12",
+      "url": "https://newsletter.languagemodels.co/p/coming-soon",
+      "summary": "This is Language Models & Co..",
+      "source": "Language Models & Co.",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Remaking Old Computer Graphics With AI Image Generation",
+      "date": "2023-01-01",
+      "url": "http://jalammar.github.io/ai-image-generation-tools/",
+      "summary": "Can AI Image generation tools make re-imagined, higher-resolution versions of old video game graphics? Over the last few days, I used AI image generation to reproduce one of my childhood nightmares. I wrestled with Stable Diffusion, Dall-E and Midjourney to see how these commercial AI generation tools can help retell…",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The Illustrated Stable Diffusion",
+      "date": "2022-10-04",
+      "url": "http://jalammar.github.io/illustrated-stable-diffusion/",
+      "summary": "Translations: Chinese, Vietnamese. (V2 Nov 2022: Updated images for more precise description of forward diffusion. A few more images in this version) AI image generation is the most recent AI capability blowing people’s minds (mine included). The ability to create striking visuals from text descriptions has a magical…",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Applying massive language models in the real world with Cohere",
+      "date": "2022-03-07",
+      "url": "http://jalammar.github.io/applying-large-language-models-cohere/",
+      "summary": "A little less than a year ago, I joined the awesome Cohere team. The company trains massive language models (both GPT-like and BERT-like) and offers them as an API (which also supports finetuning). Its founders include Google Brain alums including co-authors of the original Transformers paper. It’s a fascinating role…",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The Illustrated Retrieval Transformer",
+      "date": "2022-01-03",
+      "url": "http://jalammar.github.io/illustrated-retrieval-transformer/",
+      "summary": "Discussion: Discussion Thread for comments, corrections, or any feedback. Translations: Korean, Russian Summary: The latest batch of language models can be much smaller yet achieve GPT-3 like performance by being able to query a database or search the web for information. A key indication is that building larger and…",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Explainable AI Cheat Sheet",
+      "date": "2021-05-04",
+      "url": "http://jalammar.github.io/explainable-ai/",
+      "summary": "Introducing the Explainable AI Cheat Sheet, your high-level guide to the set of tools and methods that helps humans understand AI/ML models and their predictions. I introduce the cheat sheet in this brief video:",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Finding the Words to Say: Hidden State Visualizations for Language Models",
+      "date": "2021-01-19",
+      "url": "http://jalammar.github.io/hidden-states/",
+      "summary": "By visualizing the hidden state between a model's layers, we can get some clues as to the model's",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Interfaces for Explaining Transformer Language Models",
+      "date": "2020-12-17",
+      "url": "http://jalammar.github.io/explaining-transformers/",
+      "summary": "Interfaces for exploring transformer language models by looking at input saliency and neuron activation. Explorable #1: Input saliency of a list of countries generated by a language model Tap or hover over the output tokens: Explorable #2: Neuron activation analysis reveals four groups of neurons, each is associated…",
+      "source": "Blog",
+      "topics": [
+        "可解释性",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How GPT3 Works - Visualizations and Animations",
+      "date": "2020-07-27",
+      "url": "http://jalammar.github.io/how-gpt3-works-visualizations-animations/",
+      "summary": "Discussions: Hacker News (397 points, 97 comments), Reddit r/MachineLearning (247 points, 27 comments) Translations: German, Korean, Chinese (Simplified), Russian, Turkish The tech world is abuzz with GPT3 hype. Massive language models (like GPT3) are starting to surprise us with their abilities. While not yet…",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "YouTube Series - Jay's Intro to AI",
+      "date": "2020-05-14",
+      "url": "http://jalammar.github.io/jays-intro-to-ai/",
+      "summary": "Check out the first video in my new series introducing the general public to AI and machine learning. My aim for this series is to help people integrate ML into their world-view away from all the hype and overpromises that plauge the topic.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "QCon 2020 - Visual Intro to Machine Learning and Deep Learning",
+      "date": "2020-03-04",
+      "url": "http://jalammar.github.io/qcon-2020-intro-to-ai/",
+      "summary": "I had an incredible time organizing and speaking at the AI/machine learning track at QCon London 2020 where I invited and shared the stage with incredible speakers Vincent Warmerdam, Susanne Groothuis, Peter Elger, and Hien Luu. QCon is a global software conference for software engineers, architects, and team leaders,…",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "A Visual Guide to Using BERT for the First Time",
+      "date": "2019-11-26",
+      "url": "http://jalammar.github.io/a-visual-guide-to-using-bert-for-the-first-time/",
+      "summary": "Translations: Chinese, Korean, Russian Progress has been rapidly accelerating in machine learning models that process language over the last couple of years. This progress has left the research lab and started powering some of the leading digital products. A great example of this is the recent announcement of how the…",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Language Models and Skipgram Recommenders Talk @ MIT",
+      "date": "2019-11-14",
+      "url": "http://jalammar.github.io/mit-analytics-lab-talk/",
+      "summary": "I had a great time speaking at the MIT Analytics Lab about some of my favorite ideas in natural language processing and their practical applications.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The Illustrated GPT-2 (Visualizing Transformer Language Models)",
+      "date": "2019-08-12",
+      "url": "http://jalammar.github.io/illustrated-gpt2/",
+      "summary": "Discussions: Hacker News (64 points, 3 comments), Reddit r/MachineLearning (219 points, 18 comments) Translations: Simplified Chinese, French, Korean, Russian, Turkish This year, we saw a dazzling application of machine learning. The OpenAI GPT-2 exhibited impressive ability of writing coherent and passionate essays…",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "A Visual Intro to NumPy and Data Representation",
+      "date": "2019-06-26",
+      "url": "http://jalammar.github.io/visual-numpy/",
+      "summary": "Discussions: Hacker News (366 points, 21 comments), Reddit r/MachineLearning (256 points, 18 comments) Translations: Chinese 1, Chinese 2, Japanese, Korean The NumPy package is the workhorse of data analysis, machine learning, and scientific computing in the python ecosystem. It vastly simplifies manipulating and…",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Video: Intuition & Use-Cases of Embeddings in NLP & beyond",
+      "date": "2019-05-27",
+      "url": "http://jalammar.github.io/skipgram-recommender-talk/",
+      "summary": "I gave a talk at Qcon London this year. Watch it here: Intuition & Use-Cases of Embeddings in NLP & beyond [YouTube] https://www.infoq.com/presentations/nlp-word-embedding/ [infoQ] In this video, I introduced word embeddings and the word2vec algorithm. I then proceeded to discuss how the word2vec algorithm is used to…",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "The Illustrated Word2vec",
+      "date": "2019-03-27",
+      "url": "http://jalammar.github.io/illustrated-word2vec/",
+      "summary": "Discussions: Hacker News (347 points, 37 comments), Reddit r/MachineLearning (151 points, 19 comments) Translations: Chinese (Simplified), French, Korean, Portuguese, Russian “There is in all things a pattern that is part of our universe. It has symmetry, elegance, and grace - those qualities you find always in that…",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The Illustrated BERT, ELMo, and co. (How NLP Cracked Transfer Learning)",
+      "date": "2018-12-03",
+      "url": "http://jalammar.github.io/illustrated-bert/",
+      "summary": "Discussions: Hacker News (98 points, 19 comments), Reddit r/MachineLearning (164 points, 20 comments) Translations: Chinese (Simplified), French 1, French 2, Japanese, Korean, Persian, Russian, Spanish 2021 Update: I created this brief and highly accessible video intro to BERT The year 2018 has been an inflection point…",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "A Gentle Visual Intro to Data Analysis in Python Using Pandas",
+      "date": "2018-10-29",
+      "url": "http://jalammar.github.io/gentle-visual-intro-to-data-analysis-python-pandas/",
+      "summary": "Discussions: Hacker News (195 points, 51 comments), Reddit r/Python (140 points, 18 comments) If you’re planning to learn data analysis, machine learning, or data science tools in python, you’re most likely going to be using the wonderful pandas library. Pandas is an open source library for data manipulation and…",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The Illustrated Transformer",
+      "date": "2018-06-27",
+      "url": "http://jalammar.github.io/illustrated-transformer/",
+      "summary": "Discussions: Hacker News (65 points, 4 comments), Reddit r/MachineLearning (29 points, 3 comments) Translations: Arabic, Chinese (Simplified) 1, Chinese (Simplified) 2, French 1, French 2, Italian, Japanese, Korean, Persian, Russian, Spanish 1, Spanish 2, Vietnamese Watch: MIT’s Deep Learning State of the Art lecture…",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Visualizing A Neural Machine Translation Model (Mechanics of Seq2seq Models With Attention)",
+      "date": "2018-05-09",
+      "url": "http://jalammar.github.io/visualizing-neural-machine-translation-mechanics-of-seq2seq-models-with-attention/",
+      "summary": "Translations: Chinese (Simplified), French, Japanese, Korean, Persian, Russian, Turkish, Uzbek Watch: MIT’s Deep Learning State of the Art lecture referencing this post May 25th update: New graphics (RNN animation, word embedding graph), color coding, elaborated on the final attention example. Note: The animations…",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Visualizing Pandas' Pivoting and Reshaping Functions",
+      "date": "2018-04-30",
+      "url": "http://jalammar.github.io/visualizing-pandas-pivoting-and-reshaping/",
+      "summary": "Your browser does not support the video tag. I love using python’s Pandas package for data analysis. The 10 Minutes to pandas is a great place to start learning how to use it for data analysis. Things get a lot more interesting once you’re comfortable with the fundamentals and start with Reshaping and Pivot Tables.…",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "A Visual And Interactive Look at Basic Neural Network Math",
+      "date": "2018-03-23",
+      "url": "http://jalammar.github.io/feedforward-neural-networks-visual-interactive/",
+      "summary": "In the previous post, we looked at the basic concepts of neural networks. Let us now take another example as an excuse to guide us to explore some of the basic mathematical ideas involved in prediction with neural networks. Your browser does not support the video tag.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "A Visual and Interactive Guide to the Basics of Neural Networks",
+      "date": "2016-12-14",
+      "url": "http://jalammar.github.io/visual-interactive-guide-basics-neural-networks/",
+      "summary": "Discussions: Hacker News (63 points, 8 comments), Reddit r/programming (312 points, 37 comments) Translations: Arabic, French, Spanish Update: Part 2 is now live: A Visual And Interactive Look at Basic Neural Network Math Motivation I’m not a machine learning expert. I’m a software engineer by training and I’ve had…",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Supercharging Android Apps With TensorFlow (Google's Open Source Machine Learning Library)",
+      "date": "2016-01-06",
+      "url": "http://jalammar.github.io/Supercharging-android-apps-using-tensorflow/",
+      "summary": "Discussion: Reddit r/Android (80 points, 16 comments) In November 2015, Google announced and open sourced TensorFlow, its latest and greatest machine learning library. This is a big deal for three reasons: Machine Learning expertise: Google is a dominant force in machine learning. Its prominence in search owes a lot to…",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    }
+  ]
+}

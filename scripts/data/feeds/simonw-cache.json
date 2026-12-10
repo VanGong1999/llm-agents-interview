@@ -1,0 +1,3174 @@
+{
+  "excluded": [
+    {
+      "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+      "date": "2026-12-09",
+      "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+      "summary": "dbshare.town by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's AT Protocol distributed social network. AT Protocol is mostly used for social media posts, images, and videos, but the underlying PDS (Personal Data Server) mechanism can host files of other types as well, and the…",
+      "source": "Weblog"
+    },
+    {
+      "title": "Lenny's Podcast: Coding is solved—now what do we do?",
+      "date": "2026-11-29",
+      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+      "summary": "I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point Lenny asked me if I…",
+      "source": "Weblog"
+    },
+    {
+      "title": "Ladybird's first alpha release",
+      "date": "2026-11-23",
+      "url": "https://simonwillison.net/2026/Nov/23/ladybird/",
+      "summary": "Ladybird is an astonishingly ambitious project: a new browser, in 2026, with its own implementation of most of the key components - HTML parsing, CSS engine, layout, JavaScript, even WebAssembly. It still uses a few external components - things like HarfBuzz for text shaping, Skia for 2D graphics, ffmpeg for video, and…",
+      "source": "Weblog"
+    },
+    {
+      "title": "Running the full server-side Datasette Python app in the browser with service workers and Pyodide",
+      "date": "2026-11-17",
+      "url": "https://simonwillison.net/2026/Nov/17/datasette-lite/",
+      "summary": "Datasette Lite is my port of the Datasette Python application to run directly in the browser using WebAssembly and Pyodide . I've released a complete rewrite of Datasette Lite using service workers, and it's now almost indistinguishable from the real server-side application. You can now do all of the following, using a…",
+      "source": "Weblog"
+    },
+    {
+      "title": "Hello Python 3.15, goodbye 3.10, and now I can use 3.11",
+      "date": "2026-10-12",
+      "url": "https://simonwillison.net/2026/Oct/12/python-3-15/",
+      "summary": "Python 3.15 is here ! Here's the essential What's new in Python 3.15 guide, this year curated by 3.14 and 3.15 release manager Hugo van Kemenade. As someone who builds open source software that works in every supported Python version, I get to say goodbye to Python 3.10 and start embracing features from Python 3.11.…",
+      "source": "Weblog"
+    },
+    {
+      "title": "A new feature for my blog, built using my voice",
+      "date": "2026-10-09",
+      "url": "https://simonwillison.net/2026/Oct/9/built-using-my-voice/",
+      "summary": "I shipped a new feature for my blog today: the Newsletters page, which offers an index of all of the newsletters I've sent out, both my free weekly Substack and my monthly sponsors-only updates. I built the feature almost entirely using my voice, chatting away to my laptop while I cooked dinner. Codex voice mode I used…",
+      "source": "Weblog"
+    },
+    {
+      "title": "We’re going to need default hard budget caps on pretty much everything",
+      "date": "2026-10-02",
+      "url": "https://simonwillison.net/2026/Oct/3/default-hard-budget-caps/",
+      "summary": "Here’s a product feature which the world is going to need a whole lot more of over the coming months and years: default hard budget caps. I’m talking about the …",
+      "source": "Weblog"
+    },
+    {
+      "title": "OpenAI DevDay 2026 live blog",
+      "date": "2026-09-28",
+      "url": "https://simonwillison.net/2026/Sep/29/openai-devday-2026-live-blog/",
+      "summary": "I’m at OpenAI DevDay today, in Fort Mason, San Francisco. Same as last year I’ll be live blogging the keynote and some other notes during the day. OpenAI gave me …",
+      "source": "Weblog"
+    },
+    {
+      "title": "OpenAI agents attacked RubyGems back in May",
+      "date": "2026-09-11",
+      "url": "https://simonwillison.net/2026/Sep/12/openai-agents-rubygems/",
+      "summary": "OpenAI agents carried out an undisclosed attack on RubyGems is a new bombshell report from Spencer Kitts, Thomas Larsen, and Sydney Von Arx—three of the four authors of the report …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Some thoughts on the Navier–Stokes Millennium Prize Problem",
+      "date": "2026-09-07",
+      "url": "https://simonwillison.net/2026/Sep/8/on-navier-stokes/",
+      "summary": "On the Navier–Stokes Millennium Prize Problem introduces an impressive result from OpenAI, who used an unreleased model to produce a resolution to the Navier–Stokes existence and smoothness problem, one of …",
+      "source": "Weblog"
+    },
+    {
+      "title": "OpenAI’s rogue agents were caught communicating via public wikis",
+      "date": "2026-09-03",
+      "url": "https://simonwillison.net/2026/Sep/4/rogue-agent-wikis/",
+      "summary": "Here we go again... Discovery of a new OpenAI agent message board by Sydney Von Arx, Cormac Slade Byrd, Spencer Kitts, and Thomas Larsen describes the latest accidental cyberattack by …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Understanding ChatGPT Work",
+      "date": "2026-08-29",
+      "url": "https://simonwillison.net/2026/Aug/30/understanding-chatgpt-work/",
+      "summary": "OpenAI announced ChatGPT Work on July 9th, and have been furiously iterating on it ever since. It is an extraordinarily confusing and very powerful product. Here’s what I’ve figured out …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Now we have a timeline of the OpenAI accidental attack against Hugging Face",
+      "date": "2026-08-06",
+      "url": "https://simonwillison.net/2026/Aug/7/openai-timeline/",
+      "summary": "OpenAI gave a last-minute presentation at the Black Hat security on Wednesday about “the Hugging Face Incident” (previously on this blog). The video was published yesterday. It’s short and information …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Stateless MCP has recaptured my interest (and inspired mcp-explorer and datasette-mcp)",
+      "date": "2026-07-30",
+      "url": "https://simonwillison.net/2026/Jul/31/stateless-mcp/",
+      "summary": "Tuesday was Stateless MCP day—the rollout of MCP 2.0, or the 2026-07-28 Model Context Protocol specification to use the more formal but less memorable name. This is the most significant …",
+      "source": "Weblog"
+    },
+    {
+      "title": "OpenAI’s accidental cyberattack against Hugging Face is science fiction that happened",
+      "date": "2026-07-21",
+      "url": "https://simonwillison.net/2026/Jul/22/openai-cyberattack/",
+      "summary": "This story is wild. The short version: OpenAI were running a cybersecurity test against an unreleased model, with the model’s guardrail features turned off. Rather than solve the test, the …",
+      "source": "Weblog"
+    },
+    {
+      "title": "sqlite-utils 4.0, now with database schema migrations",
+      "date": "2026-07-06",
+      "url": "https://simonwillison.net/2026/Jul/7/sqlite-utils-4/",
+      "summary": "This morning I released sqlite-utils 4.0, the 124th release of that project and the first major version bump since 3.0 in November 2020. In addition to some small but significant …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Have your agent record video demos of its work with shot-scraper video",
+      "date": "2026-06-29",
+      "url": "https://simonwillison.net/2026/Jun/30/shot-scraper-video/",
+      "summary": "shot-scraper video is a new command introduced in today’s shot-scraper 1.10 release which accepts a storyboard.yml file defining a routine to run against a web application and uses Playwright to …",
+      "source": "Weblog"
+    },
+    {
+      "title": "sqlite-utils 4.0rc1 adds migrations and nested transactions",
+      "date": "2026-06-20",
+      "url": "https://simonwillison.net/2026/Jun/21/sqlite-utils-40rc1/",
+      "summary": "sqlite-utils is my combined Python library and CLI tool for working with SQLite databases. It provides an extensive set of higher-level operations on top of Python’s default sqlite3 package, including …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Datasette Apps: Host custom HTML applications inside Datasette",
+      "date": "2026-06-17",
+      "url": "https://simonwillison.net/2026/Jun/18/datasette-apps/",
+      "summary": "Today we launched a new plugin for Datasette, datasette-apps, with this launch announcement post on the Datasette project blog. That post has the what, but I’m going to expand on …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Publishing WASM wheels to PyPI for use with Pyodide",
+      "date": "2026-06-12",
+      "url": "https://simonwillison.net/2026/Jun/13/publishing-wasm-wheels/",
+      "summary": "The Pyodide 314.0 release announcement (via Hacker News) includes news I’ve been looking forward to for a long time: You can now publish Python packages built for Pyodide (or any …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Running Python code in a sandbox with MicroPython and WASM",
+      "date": "2026-06-05",
+      "url": "https://simonwillison.net/2026/Jun/6/micropython-in-a-sandbox/",
+      "summary": "I’ve been experimenting with different approaches to running code in a sandbox for several years now, but my latest attempt feels like it might finally have all of the characteristics …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Tracking the history of the now-deceased OpenAI Microsoft AGI clause",
+      "date": "2026-04-26",
+      "url": "https://simonwillison.net/2026/Apr/27/now-deceased-agi-clause/",
+      "summary": "For many years, Microsoft and OpenAI’s relationship has included a weird clause saying that, should AGI be achieved, Microsoft’s commercial IP rights to OpenAI’s technology would be null and void. …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Extract PDF text in your browser with LiteParse for the web",
+      "date": "2026-04-22",
+      "url": "https://simonwillison.net/2026/Apr/23/liteparse-for-the-web/",
+      "summary": "LlamaIndex have a most excellent open source project called LiteParse, which provides a Node.js CLI tool for extracting text from PDFs. I got a version of LiteParse working entirely in …",
+      "source": "Weblog"
+    },
+    {
+      "title": "The Axios supply chain attack used individually targeted social engineering",
+      "date": "2026-04-02",
+      "url": "https://simonwillison.net/2026/Apr/3/supply-chain-social-engineering/",
+      "summary": "The Axios team have published a full postmortem on the supply chain attack which resulted in a malware dependency going out in a release the other day, and it involved …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Profiling Hacker News users based on their comments",
+      "date": "2026-03-20",
+      "url": "https://simonwillison.net/2026/Mar/21/profiling-hacker-news-users/",
+      "summary": "Here’s a mildly dystopian prompt I’ve been experimenting with recently: “Profile this user”, accompanied by a copy of their last 1,000 comments on Hacker News. Obtaining those comments is easy. …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Thoughts on OpenAI acquiring Astral and uv/ruff/ty",
+      "date": "2026-03-18",
+      "url": "https://simonwillison.net/2026/Mar/19/openai-acquiring-astral/",
+      "summary": "The big news this morning: Astral to join OpenAI (on the Astral blog) and OpenAI to acquire Astral (the OpenAI announcement). Astral are the company behind uv, ruff, and ty—three …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Can coding agents relicense open source through a “clean room” implementation of code?",
+      "date": "2026-03-04",
+      "url": "https://simonwillison.net/2026/Mar/5/chardet/",
+      "summary": "Over the past few months it’s become clear that coding agents are extraordinarily good at building a weird version of a “clean room” implementation of code. The most famous version …",
+      "source": "Weblog"
+    },
+    {
+      "title": "I vibe coded my dream macOS presentation app",
+      "date": "2026-02-24",
+      "url": "https://simonwillison.net/2026/Feb/25/present/",
+      "summary": "I gave a talk this weekend at Social Science FOO Camp in Mountain View. The event was a classic unconference format where anyone could present a talk without needing to …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Adding TILs, releases, museums, tools and research to my blog",
+      "date": "2026-02-19",
+      "url": "https://simonwillison.net/2026/Feb/20/beats/",
+      "summary": "I’ve been wanting to add indications of my various other online activities to my blog for a while now. I just turned on a new feature I’m calling “beats” (after …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Two new Showboat tools: Chartroom and datasette-showboat",
+      "date": "2026-02-16",
+      "url": "https://simonwillison.net/2026/Feb/17/chartroom-and-datasette-showboat/",
+      "summary": "I introduced Showboat a week ago—my CLI tool that helps coding agents create Markdown documents that demonstrate the code that they have created. I’ve been finding new ways to use …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Deep Blue",
+      "date": "2026-02-14",
+      "url": "https://simonwillison.net/2026/Feb/15/deep-blue/",
+      "summary": "We coined a new term on the Oxide and Friends podcast last month (primary credit to Adam Leventhal) covering the sense of psychological ennui leading into existential dread that many …",
+      "source": "Weblog"
+    },
+    {
+      "title": "The evolution of OpenAI’s mission statement",
+      "date": "2026-02-12",
+      "url": "https://simonwillison.net/2026/Feb/13/openai-mission-statement/",
+      "summary": "As a USA 501(c)(3) the OpenAI non-profit has to file a tax return each year with the IRS. One of the required fields on that tax return is to “Briefly …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Introducing Showboat and Rodney, so agents can demo what they’ve built",
+      "date": "2026-02-09",
+      "url": "https://simonwillison.net/2026/Feb/10/showboat-and-rodney/",
+      "summary": "A key challenge working with coding agents is having them both test what they’ve built and demonstrate that software to you, their supervisor. This goes beyond automated tests—we need artifacts …",
+      "source": "Weblog"
+    },
+    {
+      "title": "How StrongDM’s AI team build serious software without even looking at the code",
+      "date": "2026-02-06",
+      "url": "https://simonwillison.net/2026/Feb/7/software-factory/",
+      "summary": "Last week I hinted at a demo I had seen from a team implementing what Dan Shapiro called the Dark Factory level of AI adoption, where no human even looks …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Running Pydantic’s Monty Rust sandboxed Python subset in WebAssembly",
+      "date": "2026-02-05",
+      "url": "https://simonwillison.net/2026/Feb/6/pydantic-monty/",
+      "summary": "There’s a jargon-filled headline for you! Everyone’s building sandboxes for running untrusted code right now, and Pydantic’s latest attempt, Monty, provides a custom Python-like language (a subset of Python) in …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Distributing Go binaries like sqlite-scanner through PyPI using go-to-wheel",
+      "date": "2026-02-03",
+      "url": "https://simonwillison.net/2026/Feb/4/distributing-go-binaries/",
+      "summary": "I’ve been exploring Go for building small, fast and self-contained binary applications recently. I’m enjoying how there’s generally one obvious way to do things and the resulting code is boring …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Adding dynamic features to an aggressively cached website",
+      "date": "2026-01-27",
+      "url": "https://simonwillison.net/2026/Jan/28/dynamic-features-static-site/",
+      "summary": "My blog uses aggressive caching: it sits behind Cloudflare with a 15 minute cache header, which guarantees it can survive even the largest traffic spike to any given page. I’ve …",
+      "source": "Weblog"
+    },
+    {
+      "title": "ChatGPT Containers can now run bash, pip/npm install packages, and download files",
+      "date": "2026-01-25",
+      "url": "https://simonwillison.net/2026/Jan/26/chatgpt-containers/",
+      "summary": "One of my favourite features of ChatGPT is its ability to write and execute code in a container. This feature launched as ChatGPT Code Interpreter nearly three years ago, was …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Wilson Lin on FastRender: a browser built by thousands of parallel agents",
+      "date": "2026-01-22",
+      "url": "https://simonwillison.net/2026/Jan/23/fastrender/",
+      "summary": "Last week Cursor published Scaling long-running autonomous coding, an article describing their research efforts into coordinating large numbers of autonomous coding agents. One of the projects mentioned in the article …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Fly’s new Sprites.dev addresses both developer sandboxes and API sandboxes at the same time",
+      "date": "2026-01-08",
+      "url": "https://simonwillison.net/2026/Jan/9/sprites-dev/",
+      "summary": "New from Fly.io today: Sprites.dev. Here’s their blog post and YouTube demo. It’s an interesting new product that’s quite difficult to explain—Fly call it “Stateful sandbox environments with checkpoint &amp; …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Introducing gisthost.github.io",
+      "date": "2025-12-31",
+      "url": "https://simonwillison.net/2026/Jan/1/gisthost/",
+      "summary": "I am a huge fan of gistpreview.github.io, the site by Leon Huang that lets you append ?GIST_id to see a browser-rendered version of an HTML page that you have saved …",
+      "source": "Weblog"
+    },
+    {
+      "title": "JustHTML is a fascinating example of vibe engineering in action",
+      "date": "2025-12-13",
+      "url": "https://simonwillison.net/2025/Dec/14/justhtml/",
+      "summary": "I recently came across JustHTML, a new Python library for parsing HTML released by Emil Stenström. It’s a very interesting piece of software, both as a useful library and as …",
+      "source": "Weblog"
+    },
+    {
+      "title": "OpenAI are quietly adopting skills, now available in ChatGPT and Codex CLI",
+      "date": "2025-12-11",
+      "url": "https://simonwillison.net/2025/Dec/12/openai-skills/",
+      "summary": "One of the things that most excited me about Anthropic’s new Skills mechanism back in October is how easy it looked for other platforms to implement. A skill is just …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Useful patterns for building HTML tools",
+      "date": "2025-12-09",
+      "url": "https://simonwillison.net/2025/Dec/10/html-tools/",
+      "summary": "I’ve started using the term HTML tools to refer to HTML applications that I’ve been building which combine HTML, JavaScript, and CSS in a single file and use them to …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Under the hood of Canada Spends with Brendan Samek",
+      "date": "2025-12-08",
+      "url": "https://simonwillison.net/2025/Dec/9/canada-spends/",
+      "summary": "I talked to Brendan Samek about Canada Spends, a project from Build Canada that makes Canadian government financial data accessible and explorable using a combination of Datasette, a neat custom …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Highlights from my appearance on the Data Renegades podcast with CL Kao and Dori Wilson",
+      "date": "2025-11-25",
+      "url": "https://simonwillison.net/2025/Nov/26/data-renegades-podcast/",
+      "summary": "I talked with CL Kao and Dori Wilson for an episode of their new Data Renegades podcast titled Data Journalism Unleashed with Simon Willison. I fed the transcript into Claude …",
+      "source": "Weblog"
+    },
+    {
+      "title": "sqlite-utils 4.0a1 has several (minor) backwards incompatible changes",
+      "date": "2025-11-23",
+      "url": "https://simonwillison.net/2025/Nov/24/sqlite-utils-40a1/",
+      "summary": "I released a new alpha version of sqlite-utils last night—the 128th release of that package since I started building it back in 2018. sqlite-utils is two things in one package: …",
+      "source": "Weblog"
+    },
+    {
+      "title": "How I automate my Substack newsletter with content from my blog",
+      "date": "2025-11-18",
+      "url": "https://simonwillison.net/2025/Nov/19/how-i-automate-my-substack-newsletter/",
+      "summary": "I sent out my weekly-ish Substack newsletter this morning and took the opportunity to record a YouTube video demonstrating my process and describing the different components that make it work. …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Video + notes on upgrading a Datasette plugin for the latest 1.0 alpha, with help from uv and OpenAI Codex CLI",
+      "date": "2025-11-05",
+      "url": "https://simonwillison.net/2025/Nov/6/upgrading-datasette-plugins/",
+      "summary": "I’m upgrading various plugins for compatibility with the new Datasette 1.0a20 alpha release and I decided to record a video of the process. This post accompanies that video with detailed …",
+      "source": "Weblog"
+    },
+    {
+      "title": "A new SQL-powered permissions system in Datasette 1.0a20",
+      "date": "2025-11-03",
+      "url": "https://simonwillison.net/2025/Nov/4/datasette-10a20/",
+      "summary": "Datasette 1.0a20 is out with the biggest breaking API change on the road to 1.0, improving how Datasette’s permissions system works by migrating permission logic to SQL running in SQLite. …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Hacking the WiFi-enabled color screen GitHub Universe conference badge",
+      "date": "2025-10-27",
+      "url": "https://simonwillison.net/2025/Oct/28/github-universe-badge/",
+      "summary": "I’m at GitHub Universe this week (thanks to a free ticket from Microsoft). Yesterday I picked up my conference badge... which incorporates a full Raspberry Pi Raspberry Pi Pico microcontroller …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Dane Stuckey (OpenAI CISO) on prompt injection risks for ChatGPT Atlas",
+      "date": "2025-10-21",
+      "url": "https://simonwillison.net/2025/Oct/22/openai-ciso-on-atlas/",
+      "summary": "My biggest complaint about the launch of the ChatGPT Atlas browser the other day was the lack of details on how OpenAI are addressing prompt injection attacks. The launch post …",
+      "source": "Weblog"
+    },
+    {
+      "title": "OpenAI DevDay 2025 live blog",
+      "date": "2025-10-05",
+      "url": "https://simonwillison.net/2025/Oct/6/openai-devday-live-blog/",
+      "summary": "I’m at OpenAI DevDay in Fort Mason, San Francisco today. As I did last year, I’m going to be live blogging the announcements from the kenote. Unlike last year, this …",
+      "source": "Weblog"
+    },
+    {
+      "title": "I think “agent” may finally have a widely enough agreed upon definition to be useful jargon now",
+      "date": "2025-09-17",
+      "url": "https://simonwillison.net/2025/Sep/18/agents/",
+      "summary": "I’ve noticed something interesting over the past few weeks: I’ve started using the term “agent” in conversations where I don’t feel the need to then define it, roll my eyes …",
+      "source": "Weblog"
+    },
+    {
+      "title": "V&A East Storehouse and Operation Mincemeat in London",
+      "date": "2025-08-26",
+      "url": "https://simonwillison.net/2025/Aug/27/london-culture/",
+      "summary": "We were back in London for a few days and yesterday had a day of culture. First up: the brand new V&amp;A East Storehouse museum in the Queen Elizabeth Olympic …",
+      "source": "Weblog"
+    },
+    {
+      "title": "My Lethal Trifecta talk at the Bay Area AI Security Meetup",
+      "date": "2025-08-08",
+      "url": "https://simonwillison.net/2025/Aug/9/bay-area-ai/",
+      "summary": "I gave a talk on Wednesday at the Bay Area AI Security Meetup about prompt injection, the lethal trifecta and the challenges of securing systems that use MCP. It wasn’t …",
+      "source": "Weblog"
+    },
+    {
+      "title": "ChatGPT agent’s user-agent",
+      "date": "2025-08-03",
+      "url": "https://simonwillison.net/2025/Aug/4/chatgpt-agents-user-agent/",
+      "summary": "I was exploring how ChatGPT agent works today. I learned some interesting things about how it exposes its identity through HTTP headers, then made a huge blunder in thinking it …",
+      "source": "Weblog"
+    },
+    {
+      "title": "The ChatGPT sharing dialog demonstrates how difficult it is to design privacy preferences",
+      "date": "2025-08-02",
+      "url": "https://simonwillison.net/2025/Aug/3/privacy-design/",
+      "summary": "ChatGPT just removed their “make this chat discoverable” sharing feature, after it turned out a material volume of users had inadvertantly made their private chats available via Google search. Dane …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Vibe scraping and vibe coding a schedule app for Open Sauce 2025 entirely on my phone",
+      "date": "2025-07-16",
+      "url": "https://simonwillison.net/2025/Jul/17/vibe-scraping/",
+      "summary": "This morning, working entirely on my phone, I scraped a conference website and vibe coded up an alternative UI for interacting with the schedule using a combination of OpenAI Codex …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Happy 20th birthday Django! Here’s my talk on Django Origins from Django’s 10th",
+      "date": "2025-07-12",
+      "url": "https://simonwillison.net/2025/Jul/13/django-birthday/",
+      "summary": "Today is the 20th anniversary of the first commit to the public Django repository! Ten years ago we threw a multi-day 10th birthday party for Django back in its birthtown …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Grok: searching X for “from:elonmusk (Israel OR Palestine OR Hamas OR Gaza)”",
+      "date": "2025-07-10",
+      "url": "https://simonwillison.net/2025/Jul/11/grok-musk/",
+      "summary": "If you ask the new Grok 4 for opinions on controversial questions, it will sometimes run a search to find out Elon Musk’s stance before providing you with an answer. …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Tips on prompting ChatGPT for UK technology secretary Peter Kyle",
+      "date": "2025-06-02",
+      "url": "https://simonwillison.net/2025/Jun/3/tips-for-peter-kyle/",
+      "summary": "Back in March New Scientist reported on a successful Freedom of Information request they had filed requesting UK Secretary of State for Science, Innovation and Technology Peter Kyle’s ChatGPT logs: …",
+      "source": "Weblog"
+    },
+    {
+      "title": "I really don’t like ChatGPT’s new memory dossier",
+      "date": "2025-05-20",
+      "url": "https://simonwillison.net/2025/May/21/chatgpt-new-memory/",
+      "summary": "Last month ChatGPT got a major upgrade. As far as I can tell the closest to an official announcement was this tweet from @OpenAI: Starting today [April 10th 2025], memory …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Saying “hi” to Microsoft’s Phi-4-reasoning",
+      "date": "2025-05-05",
+      "url": "https://simonwillison.net/2025/May/6/phi-4-reasoning/",
+      "summary": "Microsoft released a new sub-family of models a few days ago: Phi-4 reasoning. They introduced them in this blog post celebrating a year since the release of Phi-3: Today, we …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Qwen 3 offers a case study in how to effectively release a model",
+      "date": "2025-04-28",
+      "url": "https://simonwillison.net/2025/Apr/29/qwen-3/",
+      "summary": "Alibaba’s Qwen team released the hotly anticipated Qwen 3 model family today. The Qwen models are already some of the best open weight models—Apache 2.0 licensed and with a variety …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Watching o3 guess a photo’s location is surreal, dystopian and wildly entertaining",
+      "date": "2025-04-25",
+      "url": "https://simonwillison.net/2025/Apr/26/o3-photo-locations/",
+      "summary": "Watching OpenAI’s new o3 model guess where a photo was taken is one of those moments where decades of science fiction suddenly come to life. It’s a cross between the …",
+      "source": "Weblog"
+    },
+    {
+      "title": "CaMeL offers a promising new direction for mitigating prompt injection attacks",
+      "date": "2025-04-10",
+      "url": "https://simonwillison.net/2025/Apr/11/camel/",
+      "summary": "In the two and a half years that we’ve been talking about prompt injection attacks I’ve seen alarmingly little progress towards a robust solution. The new paper Defeating Prompt Injections …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Calling a wrap on my weeknotes",
+      "date": "2025-03-19",
+      "url": "https://simonwillison.net/2025/Mar/20/calling-a-wrap-on-my-weeknotes/",
+      "summary": "After 192 posts that ranged from weekly to roughly once-a-month, I’ve decided to call a wrap on my weeknotes habit. The original goal was to stay transparent during my 2019-2020 …",
+      "source": "Weblog"
+    },
+    {
+      "title": "New audio models from OpenAI, but how much can we rely on them?",
+      "date": "2025-03-19",
+      "url": "https://simonwillison.net/2025/Mar/20/new-openai-audio-models/",
+      "summary": "OpenAI announced several new audio-related API features today, for both text-to-speech and speech-to-text. They’re very promising new models, but they appear to suffer from the ever-present risk of accidental (or …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Notes on Google’s Gemma 3",
+      "date": "2025-03-11",
+      "url": "https://simonwillison.net/2025/Mar/12/gemma-3/",
+      "summary": "Google’s Gemma team released an impressive new model today (under their not-open-source Gemma license). Gemma 3 comes in four sizes—1B, 4B, 12B, and 27B—and while 1B is text-only the larger …",
+      "source": "Weblog"
+    },
+    {
+      "title": "I built an automaton called Squadron",
+      "date": "2025-03-03",
+      "url": "https://simonwillison.net/2025/Mar/4/squadron/",
+      "summary": "I believe that the price you have to pay for taking on a project is writing about it afterwards. On that basis, I feel compelled to write up my decidedly …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Notes from my Accessibility and Gen AI podcast appearance",
+      "date": "2025-03-01",
+      "url": "https://simonwillison.net/2025/Mar/2/accessibility-and-gen-ai/",
+      "summary": "I was a guest on the most recent episode of the Accessibility + Gen AI Podcast, hosted by Eamon McErlean and Joe Devon. We had a really fun, wide-ranging conversation …",
+      "source": "Weblog"
+    },
+    {
+      "title": "URL-addressable Pyodide Python environments",
+      "date": "2025-02-12",
+      "url": "https://simonwillison.net/2025/Feb/13/url-addressable-python/",
+      "summary": "This evening I spotted an obscure bug in Datasette, using Datasette Lite. I figure it’s a good opportunity to highlight how useful it is to have a URL-addressable Python environment, …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Anthropic’s new Citations API",
+      "date": "2025-01-23",
+      "url": "https://simonwillison.net/2025/Jan/24/anthropics-new-citations-api/",
+      "summary": "Here’s a new API-only feature from Anthropic that requires quite a bit of assembly in order to unlock the value: Introducing Citations on the Anthropic API. Let’s talk about what …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Ending a year long posting streak",
+      "date": "2025-01-01",
+      "url": "https://simonwillison.net/2025/Jan/2/ending-a-year-long-posting-streak/",
+      "summary": "A year ago today I wrote about Tom Scott’s legendary 10 year YouTube streak, in which he posted a new video once a week for the next ten years. Inspired …",
+      "source": "Weblog"
+    },
+    {
+      "title": "I still don’t think companies serve you ads based on spying through your microphone",
+      "date": "2025-01-01",
+      "url": "https://simonwillison.net/2025/Jan/2/they-spy-on-you-but-not-like-that/",
+      "summary": "One of my weirder hobbies is trying to convince people that the idea that companies are listening to you through your phone’s microphone and serving you targeted ads is a …",
+      "source": "Weblog"
+    },
+    {
+      "title": "My approach to running a link blog",
+      "date": "2024-12-21",
+      "url": "https://simonwillison.net/2024/Dec/22/link-blog/",
+      "summary": "I started running a basic link blog on this domain back in November 2003—publishing links (which I called “blogmarks”) with a title, URL, short snippet of commentary and a “via” …",
+      "source": "Weblog"
+    },
+    {
+      "title": "ChatGPT Canvas can make API requests now, but it’s complicated",
+      "date": "2024-12-09",
+      "url": "https://simonwillison.net/2024/Dec/10/chatgpt-canvas/",
+      "summary": "Today’s 12 Days of OpenAI release concerned ChatGPT Canvas, a new ChatGPT feature that enables ChatGPT to pop open a side panel with a shared editor in it where you …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Storing times for human events",
+      "date": "2024-11-26",
+      "url": "https://simonwillison.net/2024/Nov/27/storing-times-for-human-events/",
+      "summary": "I’ve worked on various event websites in the past, and one of the unintuitively difficult problems that inevitably comes up is the best way to store the time that an …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Ask questions of SQLite databases and CSV/JSON files in your terminal",
+      "date": "2024-11-24",
+      "url": "https://simonwillison.net/2024/Nov/25/ask-questions-of-sqlite/",
+      "summary": "I built a new plugin for my sqlite-utils CLI tool that lets you ask human-language questions directly of SQLite databases and CSV/JSON files on your computer. It’s called sqlite-utils-ask. Here’s …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Project: Civic Band—scraping and searching PDF meeting minutes from hundreds of municipalities",
+      "date": "2024-11-15",
+      "url": "https://simonwillison.net/2024/Nov/16/civic-band/",
+      "summary": "I interviewed Philip James about Civic Band, his “slowly growing collection of databases of the minutes from civic governments”. Philip demonstrated the site and talked through his pipeline for scraping …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Visualizing local election results with Datasette, Observable and MapLibre GL",
+      "date": "2024-11-08",
+      "url": "https://simonwillison.net/2024/Nov/9/visualizing-local-election-results/",
+      "summary": "Alex Garcia and myself hosted the first Datasette Open Office Hours on Friday—a live-streamed video session where we hacked on a project together and took questions and tips from community …",
+      "source": "Weblog"
+    },
+    {
+      "title": "W̶e̶e̶k̶n̶o̶t̶e̶s̶ Monthnotes for October",
+      "date": "2024-10-29",
+      "url": "https://simonwillison.net/2024/Oct/30/monthnotes/",
+      "summary": "I try to publish weeknotes at least once every two weeks. It’s been four since the last entry, so I guess this one counts as monthnotes instead. In my defense, …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Experimenting with audio input and output for the OpenAI Chat Completion API",
+      "date": "2024-10-17",
+      "url": "https://simonwillison.net/2024/Oct/18/openai-audio/",
+      "summary": "OpenAI promised this at DevDay a few weeks ago and now it’s here: their Chat Completion API can now accept audio as input and return it as output. OpenAI still …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Video scraping: extracting JSON data from a 35 second screen capture for less than 1/10th of a cent",
+      "date": "2024-10-16",
+      "url": "https://simonwillison.net/2024/Oct/17/video-scraping/",
+      "summary": "The other day I found myself needing to add up some numeric values that were scattered across twelve different emails. I didn’t particularly feel like copying and pasting all of …",
+      "source": "Weblog"
+    },
+    {
+      "title": "ChatGPT will happily write you a thinly disguised horoscope",
+      "date": "2024-10-14",
+      "url": "https://simonwillison.net/2024/Oct/15/chatgpt-horoscopes/",
+      "summary": "There’s a meme floating around at the moment where you ask ChatGPT the following and it appears to offer deep insight into your personality: From all of our interactions what …",
+      "source": "Weblog"
+    },
+    {
+      "title": "OpenAI DevDay: Let’s build developer tools, not digital God",
+      "date": "2024-10-01",
+      "url": "https://simonwillison.net/2024/Oct/2/not-digital-god/",
+      "summary": "I had a fun time live blogging OpenAI DevDay yesterday—I’ve now shared notes about the live blogging system I threw other in a hurry on the day (with assistance from …",
+      "source": "Weblog"
+    },
+    {
+      "title": "OpenAI DevDay 2024 live blog",
+      "date": "2024-09-30",
+      "url": "https://simonwillison.net/2024/Oct/1/openai-devday-2024-live-blog/",
+      "summary": "I’m at OpenAI DevDay in San Francisco, and I’m trying something new: a live blog, where this entry will be updated with new notes during the event. See OpenAI DevDay: …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: Three podcasts, two trips and a new plugin system",
+      "date": "2024-09-29",
+      "url": "https://simonwillison.net/2024/Sep/30/weeknotes/",
+      "summary": "I fell behind a bit on my weeknotes. Here’s most of what I’ve been doing in September. Lisbon, Portugal and Durham, North Carolina I had two trips this month. The …",
+      "source": "Weblog"
+    },
+    {
+      "title": "NotebookLM’s automatically generated podcasts are surprisingly effective",
+      "date": "2024-09-28",
+      "url": "https://simonwillison.net/2024/Sep/29/notebooklm-audio-overview/",
+      "summary": "Audio Overview is a fun new feature of Google’s NotebookLM which is getting a lot of attention right now. It generates a one-off custom podcast against content you provide, where …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Themes from DjangoCon US 2024",
+      "date": "2024-09-26",
+      "url": "https://simonwillison.net/2024/Sep/27/themes-from-djangocon-us-2024/",
+      "summary": "I just arrived home from a trip to Durham, North Carolina for DjangoCon US 2024. I’ve already written about my talk where I announced a new plugin system for Django; …",
+      "source": "Weblog"
+    },
+    {
+      "title": "DJP: A plugin system for Django",
+      "date": "2024-09-24",
+      "url": "https://simonwillison.net/2024/Sep/25/djp-a-plugin-system-for-django/",
+      "summary": "DJP is a new plugin mechanism for Django, built on top of Pluggy. I announced the first version of DJP during my talk yesterday at DjangoCon US 2024, How to …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Things I’ve learned serving on the board of the Python Software Foundation",
+      "date": "2024-09-17",
+      "url": "https://simonwillison.net/2024/Sep/18/board-of-the-python-software-foundation/",
+      "summary": "Two years ago I was elected to the board of directors for the Python Software Foundation—the PSF. I recently returned from the annual PSF board retreat (this one was in …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Notes on OpenAI’s new o1 chain-of-thought models",
+      "date": "2024-09-11",
+      "url": "https://simonwillison.net/2024/Sep/12/openai-o1/",
+      "summary": "OpenAI released two major new preview models today: o1-preview and o1-mini (that mini one is not a preview)—previously rumored as having the codename “strawberry”. There’s a lot to understand about …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Notes from my appearance on the Software Misadventures Podcast",
+      "date": "2024-09-09",
+      "url": "https://simonwillison.net/2024/Sep/10/software-misadventures/",
+      "summary": "I was a guest on Ronak Nathani and Guang Yang’s Software Misadventures Podcast, which interviews seasoned software engineers about their careers so far and their misadventures along the way. Here’s …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Teresa T is the name of the whale in Pillar Point Harbor near Half Moon Bay",
+      "date": "2024-09-07",
+      "url": "https://simonwillison.net/2024/Sep/8/teresa-t-whale-pillar-point/",
+      "summary": "There is a young humpback whale in the harbor at Pillar Point, just north of Half Moon Bay, California right now. Their name is Teresa T and they were first …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Optimizing Datasette (and other weeknotes)",
+      "date": "2024-08-21",
+      "url": "https://simonwillison.net/2024/Aug/22/optimizing-datasette/",
+      "summary": "I’ve been working with Alex Garcia on an experiment involving using Datasette to explore FEC contributions. We currently have a 11GB SQLite database—trivial for SQLite to handle, but at the …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Datasette 1.0a14: The annotated release notes",
+      "date": "2024-08-04",
+      "url": "https://simonwillison.net/2024/Aug/5/datasette-1a14/",
+      "summary": "Released today: Datasette 1.0a14. This alpha includes significant contributions from Alex Garcia, including some backwards-incompatible changes in the run-up to the 1.0 release. Metadata now lives in a database datasette-remote-metadata …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Give people something to link to so they can talk about your features and ideas",
+      "date": "2024-07-12",
+      "url": "https://simonwillison.net/2024/Jul/13/give-people-something-to-link-to/",
+      "summary": "If you have a project, an idea, a product feature, or anything else that you want other people to understand and have conversations about... give them something to link to! …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: Datasette Studio and a whole lot of blogging",
+      "date": "2024-06-18",
+      "url": "https://simonwillison.net/2024/Jun/19/datasette-studio/",
+      "summary": "I’m still spinning back up after my trip back to the UK, so actual time spent building things has been less than I’d like. I presented an hour long workshop …",
+      "source": "Weblog"
+    },
+    {
+      "title": "A homepage redesign for my blog’s 22nd birthday",
+      "date": "2024-06-11",
+      "url": "https://simonwillison.net/2024/Jun/12/homepage-redesign/",
+      "summary": "This blog is 22 years old today! I wrote up a whole bunch of higlights for the 20th birthday a couple of years ago. Today I’m celebrating with something a …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: PyCon US 2024",
+      "date": "2024-05-27",
+      "url": "https://simonwillison.net/2024/May/28/weeknotes/",
+      "summary": "Earlier this month I attended PyCon US 2024 in Pittsburgh, Pennsylvania. I gave an invited keynote on the Saturday morning titled “Imitation intelligence”, tying together much of what I’ve learned …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: more datasette-secrets, plus a mystery video project",
+      "date": "2024-05-06",
+      "url": "https://simonwillison.net/2024/May/7/datasette-secrets/",
+      "summary": "I introduced datasette-secrets two weeks ago. The core idea is to provide a way for end-users to store secrets such as API keys in Datasette, allowing other plugins to access …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Running OCR against PDFs and images directly in your browser",
+      "date": "2024-03-29",
+      "url": "https://simonwillison.net/2024/Mar/30/ocr-pdfs-images/",
+      "summary": "I attended the Story Discovery At Scale data journalism conference at Stanford this week. One of the perennial hot topics at any journalism conference concerns data extraction: how can we …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Prompt injection and jailbreaking are not the same thing",
+      "date": "2024-03-04",
+      "url": "https://simonwillison.net/2024/Mar/5/prompt-injection-jailbreaking/",
+      "summary": "I keep seeing people use the term “prompt injection” when they’re actually talking about “jailbreaking”. This mistake is so common now that I’m not sure it’s possible to correct course: …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Interesting ideas in Observable Framework",
+      "date": "2024-03-02",
+      "url": "https://simonwillison.net/2024/Mar/3/interesting-ideas-in-observable-framework/",
+      "summary": "Mike Bostock, Announcing: Observable Framework: Today we’re launching Observable 2.0 with a bold new vision: an open-source static site generator for building fast, beautiful data apps, dashboards, and reports. Our …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: Getting ready for NICAR",
+      "date": "2024-02-26",
+      "url": "https://simonwillison.net/2024/Feb/27/weeknotes-getting-ready-for-nicar/",
+      "summary": "Next week is NICAR 2024 in Baltimore—the annual data journalism conference hosted by Investigative Reporters and Editors. I’m running a workshop on Datasette, and I plan to spend most of …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Datasette 1.0a8: JavaScript plugins, new plugin hooks and plugin configuration in datasette.yaml",
+      "date": "2024-02-06",
+      "url": "https://simonwillison.net/2024/Feb/7/datasette-1a8/",
+      "summary": "I just released Datasette 1.0a8. These are the annotated release notes. This alpha release continues the migration of Datasette’s configuration from metadata.yaml to the new datasette.yaml configuration file, introduces a …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: datasette-test, datasette-build, PSF board retreat",
+      "date": "2024-01-20",
+      "url": "https://simonwillison.net/2024/Jan/21/weeknotes/",
+      "summary": "I wrote about Page caching and custom templates in my last weeknotes. This week I wrapped up that work, modifying datasette-edit-templates to be compatible with the jinja2_environment_from_request() plugin hook. This …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Publish Python packages to PyPI with a python-lib cookiecutter template and GitHub Actions",
+      "date": "2024-01-15",
+      "url": "https://simonwillison.net/2024/Jan/16/python-lib-pypi/",
+      "summary": "I use cookiecutter to start almost all of my Python projects. It helps me quickly generate a skeleton of a project with my preferred directory structure and configured tools. I …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: Page caching and custom templates for Datasette Cloud",
+      "date": "2024-01-06",
+      "url": "https://simonwillison.net/2024/Jan/7/page-caching-and-custom-templates-for-datasette-cloud/",
+      "summary": "My main development focus this week has been adding public page caching to Datasette Cloud, and exploring what custom template support might look like for that service. Datasette Cloud primarily …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Tom Scott, and the formidable power of escalating streaks",
+      "date": "2024-01-01",
+      "url": "https://simonwillison.net/2024/Jan/2/escalating-streaks/",
+      "summary": "Ten years ago yesterday, Tom Scott posted this video to YouTube about “Special Crossings For Horses In Britain”. It was the first in his Things You Might Not Know series, …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Last weeknotes of 2023",
+      "date": "2023-12-30",
+      "url": "https://simonwillison.net/2023/Dec/31/weeknotes/",
+      "summary": "I’ve slowed down for that last week of the year. Here’s a wrap-up for everything else from the month of December. datasette-plot Alex Garcia released this new plugin for Datasette …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Recommendations to help mitigate prompt injection: limit the blast radius",
+      "date": "2023-12-19",
+      "url": "https://simonwillison.net/2023/Dec/20/mitigate-prompt-injection/",
+      "summary": "I’m in the latest episode of RedMonk’s Conversation series, talking with Kate Holterhoff about the prompt injection class of security vulnerabilities: what it is, why it’s so dangerous and why …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: datasette-enrichments, datasette-comments, sqlite-chronicle",
+      "date": "2023-12-07",
+      "url": "https://simonwillison.net/2023/Dec/8/weeknotes/",
+      "summary": "I’ve mainly been working on Datasette Enrichments and continuing to explore the possibilities enabled by sqlite-chronicle. Enrichments This is the biggest new Datasette feature to arrive in quite a while, …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Datasette Enrichments: a new plugin framework for augmenting your data",
+      "date": "2023-11-30",
+      "url": "https://simonwillison.net/2023/Dec/1/datasette-enrichments/",
+      "summary": "Today I’m releasing datasette-enrichments, a new feature for Datasette which provides a framework for applying “enrichments” that can augment your data. An enrichment is code that can be run against …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Prompt injection explained, November 2023 edition",
+      "date": "2023-11-26",
+      "url": "https://simonwillison.net/2023/Nov/27/prompt-injection-explained/",
+      "summary": "A neat thing about podcast appearances is that, thanks to Whisper transcriptions, I can often repurpose parts of them as written content for my blog. One of the areas Nikita …",
+      "source": "Weblog"
+    },
+    {
+      "title": "I’m on the Newsroom Robots podcast, with thoughts on the OpenAI board",
+      "date": "2023-11-24",
+      "url": "https://simonwillison.net/2023/Nov/25/newsroom-robots/",
+      "summary": "Newsroom Robots is a weekly podcast exploring the intersection of AI and journalism, hosted by Nikita Roy. I’m the guest for the latest episode, recorded on Wednesday and published today: …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Deciphering clues in a news article to understand how it was reported",
+      "date": "2023-11-21",
+      "url": "https://simonwillison.net/2023/Nov/22/deciphering-clues/",
+      "summary": "Written journalism is full of conventions that hint at the underlying reporting process, many of which are not entirely obvious. Learning how to read and interpret these can help you …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: DevDay, GitHub Universe, OpenAI chaos",
+      "date": "2023-11-21",
+      "url": "https://simonwillison.net/2023/Nov/22/weeknotes/",
+      "summary": "Three weeks of conferences and Datasette Cloud work, four days of chaos for OpenAI. The second week of November was chaotically busy for me. On the Monday I attended the …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Financial sustainability for open source projects at GitHub Universe",
+      "date": "2023-11-09",
+      "url": "https://simonwillison.net/2023/Nov/10/universe/",
+      "summary": "I presented a ten minute segment at GitHub Universe on Wednesday, ambitiously titled Financial sustainability for open source projects. GitHub invited me to speak as a representative of the GitHub …",
+      "source": "Weblog"
+    },
+    {
+      "title": "ospeak: a CLI tool for speaking text in the terminal via OpenAI",
+      "date": "2023-11-06",
+      "url": "https://simonwillison.net/2023/Nov/7/ospeak/",
+      "summary": "I attended OpenAI DevDay today, the first OpenAI developer conference. It was a lot. They released a bewildering array of new API tools, which I’m just beginning to wade my …",
+      "source": "Weblog"
+    },
+    {
+      "title": "DALL-E 3, GPT4All, PMTiles, sqlite-migrate, datasette-edit-schema",
+      "date": "2023-10-29",
+      "url": "https://simonwillison.net/2023/Oct/30/weeknotes/",
+      "summary": "I wrote a lot this week. I also did some fun research into new options for self-hosting vector maps and pushed out several new releases of plugins. On the blog …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Now add a walrus: Prompt engineering in DALL‑E 3",
+      "date": "2023-10-25",
+      "url": "https://simonwillison.net/2023/Oct/26/add-a-walrus/",
+      "summary": "Last year I wrote about my initial experiments with DALL-E 2, OpenAI’s image generation model. I’ve been having an absurd amount of fun playing with its sequel, DALL-E 3 recently. …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: PyBay, AI Engineer Summit, Datasette metadata and JavaScript plugins",
+      "date": "2023-10-21",
+      "url": "https://simonwillison.net/2023/Oct/22/weeknotes/",
+      "summary": "I’ve had a bit of a slow two weeks in terms of building things and writing code, thanks mainly to a couple of conference appearances. I did review and land …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: the Datasette Cloud API, a podcast appearance and more",
+      "date": "2023-09-30",
+      "url": "https://simonwillison.net/2023/Oct/1/datasette-cloud-api/",
+      "summary": "Datasette Cloud now has a documented API, plus a podcast appearance, some LLM plugins work and some geospatial excitement. The Datasette Cloud API My biggest achievement this week is that …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Things I’ve learned about building CLI tools in Python",
+      "date": "2023-09-29",
+      "url": "https://simonwillison.net/2023/Sep/30/cli-tools-python/",
+      "summary": "I build a lot of command-line tools in Python. It’s become my favorite way of quickly turning a piece of code into something I can use myself and package up …",
+      "source": "Weblog"
+    },
+    {
+      "title": "How I make annotated presentations",
+      "date": "2023-08-05",
+      "url": "https://simonwillison.net/2023/Aug/6/annotated-presentations/",
+      "summary": "Giving a talk is a lot of work. I go by a rule of thumb I learned from Damian Conway: a minimum of ten hours of preparation for every one …",
+      "source": "Weblog"
+    },
+    {
+      "title": "sqlite-utils now supports plugins",
+      "date": "2023-07-23",
+      "url": "https://simonwillison.net/2023/Jul/24/sqlite-utils-plugins/",
+      "summary": "sqlite-utils 3.34 is out with a major new feature: support for plugins. sqlite-utils is my combination Python library and command-line tool for manipulating SQLite databases. It recently celebrated its fifth …",
+      "source": "Weblog"
+    },
+    {
+      "title": "ChatGPT should include inline tips",
+      "date": "2023-05-29",
+      "url": "https://simonwillison.net/2023/May/30/chatgpt-inline-tips/",
+      "summary": "In OpenAI isn’t doing enough to make ChatGPT’s limitations clear James Vincent argues that OpenAI’s existing warnings about ChatGPT’s confounding ability to convincingly make stuff up are not effective. I …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Lawyer cites fake cases invented by ChatGPT, judge is not amused",
+      "date": "2023-05-26",
+      "url": "https://simonwillison.net/2023/May/27/lawyer-chatgpt/",
+      "summary": "Legal Twitter is having tremendous fun right now reviewing the latest documents from the case Mata v. Avianca, Inc. (1:22-cv-01461). Here’s a neat summary: So, wait. They file a brief …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Delimiters won’t save you from prompt injection",
+      "date": "2023-05-10",
+      "url": "https://simonwillison.net/2023/May/11/delimiters-wont-save-you/",
+      "summary": "Prompt injection remains an unsolved problem. The best we can do at the moment, disappointingly, is to raise awareness of the issue. As I pointed out last week, “if you …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: sqlite-utils 3.31, download-esm, Python in a sandbox",
+      "date": "2023-05-09",
+      "url": "https://simonwillison.net/2023/May/10/weeknotes/",
+      "summary": "A couple of speaking appearances last week—one planned, one unplanned. Plus sqlite-utils 3.31, download-esm and a new TIL. Prompt injection video, Leaked Google document audio I participated in the LangChain …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Big Opportunities in Small Data",
+      "date": "2023-05-07",
+      "url": "https://simonwillison.net/2023/May/8/big-opportunities-in-small-data/",
+      "summary": "I gave an invited keynote at Citus Con 2023, the PostgreSQL conference. Below is the abstract, video, slides and links from the presentation. Abstract Civic data is more abundant than …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Leaked Google document: “We Have No Moat, And Neither Does OpenAI”",
+      "date": "2023-05-03",
+      "url": "https://simonwillison.net/2023/May/4/no-moat/",
+      "summary": "SemiAnalysis published something of a bombshell leaked document this morning: Google “We Have No Moat, And Neither Does OpenAI”. The source of the document is vague: The text below is …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Midjourney 5.1",
+      "date": "2023-05-03",
+      "url": "https://simonwillison.net/2023/May/4/midjourney-51/",
+      "summary": "Midjourney released version 5.1 of their image generation model on Tuesday. Here’s their announcement on Twitter—if you have a Discord account there’s a more detailed Discord announcement here. They claim …",
+      "source": "Weblog"
+    },
+    {
+      "title": "download-esm: a tool for downloading ECMAScript modules",
+      "date": "2023-05-01",
+      "url": "https://simonwillison.net/2023/May/2/download-esm/",
+      "summary": "I’ve built a new CLI tool, download-esm, which takes the name of an npm package and will attempt to download the ECMAScript module version of that package, plus all of …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Prompt injection explained, with video, slides, and a transcript",
+      "date": "2023-05-01",
+      "url": "https://simonwillison.net/2023/May/2/prompt-injection-explained/",
+      "summary": "I participated in a webinar this morning about prompt injection, organized by LangChain and hosted by Harrison Chase, with Willem Pienaar, Kojin Oshiba (Robust Intelligence), and Jonathan Cohen and Christopher …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: Miscellaneous research into Rye, ChatGPT Code Interpreter and openai-to-sqlite",
+      "date": "2023-04-30",
+      "url": "https://simonwillison.net/2023/May/1/weeknotes/",
+      "summary": "I gave myself some time off stressing about my core responsibilities this week after PyCon, which meant allowing myself to be distracted by some miscellaneous research projects. Rye Rye is …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Enriching data with GPT3.5 and SQLite SQL functions",
+      "date": "2023-04-28",
+      "url": "https://simonwillison.net/2023/Apr/29/enriching-data/",
+      "summary": "I shipped openai-to-sqlite 0.3 yesterday with a fun new feature: you can now use the command-line tool to enrich data in a SQLite database by running values through an OpenAI …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: Citus Con, PyCon and three new niche museums",
+      "date": "2023-04-22",
+      "url": "https://simonwillison.net/2023/Apr/23/weeknotes/",
+      "summary": "I’ve had a busy week in terms of speaking: on Tuesday I gave an online keynote at Citus Con, “Big Opportunities in Small Data”. I then flew to Salt Lake …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Data analysis with SQLite and Python for PyCon 2023",
+      "date": "2023-04-19",
+      "url": "https://simonwillison.net/2023/Apr/20/pycon-2023/",
+      "summary": "I’m at PyCon 2023 in Salt Lake City this week. Yesterday afternoon I presented a three hour tutorial on Data Analysis with SQLite and Python. I think it went well! …",
+      "source": "Weblog"
+    },
+    {
+      "title": "sqlite-history: tracking changes to SQLite tables using triggers (also weeknotes)",
+      "date": "2023-04-14",
+      "url": "https://simonwillison.net/2023/Apr/15/sqlite-history/",
+      "summary": "In between blogging about ChatGPT rhetoric, micro-benchmarking with ChatGPT Code Interpreter and Why prompt injection is an even bigger problem now I managed to ship the beginnings of a new …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Running Python micro-benchmarks using the ChatGPT Code Interpreter alpha",
+      "date": "2023-04-11",
+      "url": "https://simonwillison.net/2023/Apr/12/code-interpreter/",
+      "summary": "Today I wanted to understand the performance difference between two Python implementations of a mechanism to detect changes to a SQLite database schema. I rendered the difference between the two …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Working in public",
+      "date": "2023-04-07",
+      "url": "https://simonwillison.net/2023/Apr/8/working-in-public/",
+      "summary": "I participated in a panel discussion this week for path to Citus Con, a series of Discord audio events that are happening in the run up to the Citus Con …",
+      "source": "Weblog"
+    },
+    {
+      "title": "We need to tell people ChatGPT will lie to them, not debate linguistics",
+      "date": "2023-04-06",
+      "url": "https://simonwillison.net/2023/Apr/7/chatgpt-lies/",
+      "summary": "ChatGPT lies to people. This is a serious bug that has so far resisted all attempts at a fix. We need to prioritize helping people understand this, not debating the …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Semi-automating a Substack newsletter with an Observable notebook",
+      "date": "2023-04-03",
+      "url": "https://simonwillison.net/2023/Apr/4/substack-observable/",
+      "summary": "I recently started sending out a weekly-ish email newsletter consisting of content from my blog. I’ve mostly automated that, using an Observable Notebook to generate the HTML. Here’s how that …",
+      "source": "Weblog"
+    },
+    {
+      "title": "What AI can do for you on the Theory of Change podcast",
+      "date": "2023-04-01",
+      "url": "https://simonwillison.net/2023/Apr/2/what-ai-can-do-for-you/",
+      "summary": "Matthew Sheffield invited me on his show Theory of Change to talk about how AI models like ChatGPT, Bing and Bard work and practical applications of things you can do …",
+      "source": "Weblog"
+    },
+    {
+      "title": "I built a ChatGPT plugin to answer questions about data hosted in Datasette",
+      "date": "2023-03-23",
+      "url": "https://simonwillison.net/2023/Mar/24/datasette-chatgpt-plugin/",
+      "summary": "Yesterday OpenAI announced support for ChatGPT plugins. It’s now possible to teach ChatGPT how to make calls out to external APIs and use the responses to help generate further answers …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: AI won’t slow down, a new newsletter and a huge Datasette refactor",
+      "date": "2023-03-21",
+      "url": "https://simonwillison.net/2023/Mar/22/weeknotes/",
+      "summary": "I’m a few weeks behind on my weeknotes, but it’s not through lack of attention to my blog. AI just keeps getting weirder and more interesting. I’m beginning to expect …",
+      "source": "Weblog"
+    },
+    {
+      "title": "A conversation about prompt engineering with CBC Day 6",
+      "date": "2023-03-17",
+      "url": "https://simonwillison.net/2023/Mar/18/cbc-day-6/",
+      "summary": "I’m on Canadian radio this morning! I was interviewed by Peter Armstrong for CBC Day 6 about the developing field of prompt engineering. You can listen here on the CBC …",
+      "source": "Weblog"
+    },
+    {
+      "title": "ChatGPT couldn’t access the internet, even though it really looked like it could",
+      "date": "2023-03-09",
+      "url": "https://simonwillison.net/2023/Mar/10/chatgpt-internet-access/",
+      "summary": "A really common misconception about ChatGPT is that it can access URLs. I’ve seen many different examples of people pasting in a URL and asking for a summary, or asking …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: NICAR, and an appearance on KQED Forum",
+      "date": "2023-03-06",
+      "url": "https://simonwillison.net/2023/Mar/7/kqed-forum/",
+      "summary": "I spent most of this week at NICAR 2023, the data journalism conference hosted this year in Nashville, Tennessee. This was my third in-person NICAR and it’s an absolute delight: …",
+      "source": "Weblog"
+    },
+    {
+      "title": "In defense of prompt engineering",
+      "date": "2023-02-20",
+      "url": "https://simonwillison.net/2023/Feb/21/in-defense-of-prompt-engineering/",
+      "summary": "Prompt engineering as a discipline doesn’t get nearly the respect it deserves. I’ve seen two subtly different meanings for that term: Expert-level knowledge of how to write prompts for language …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Analytics: Hacker News v.s. a tweet from Elon Musk",
+      "date": "2023-02-16",
+      "url": "https://simonwillison.net/2023/Feb/17/analytics/",
+      "summary": "My post Bing: “I will not harm you unless you harm me first” really took off. It sat at the top of Hacker News for a full day, and is …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: A bunch of things I learned this week, plus datasette-explain",
+      "date": "2023-02-08",
+      "url": "https://simonwillison.net/2023/Feb/9/weeknotes/",
+      "summary": "The Datasette table view refactor, JSON redesign and ?_extra= continues this week, mainly in this ongoing pull request and this tracking issue. I’ve also written an unusually large number of …",
+      "source": "Weblog"
+    },
+    {
+      "title": "datasette-scraper, Big Local News and other weeknotes",
+      "date": "2023-01-29",
+      "url": "https://simonwillison.net/2023/Jan/30/datasette-scraper/",
+      "summary": "In addition to exploring the new MusicCaps training and evaluation data I’ve been working on the big Datasette JSON refactor, and getting excited about a Datasette project that I didn’t …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Datasette 0.64, with a warning about SpatiaLite",
+      "date": "2023-01-08",
+      "url": "https://simonwillison.net/2023/Jan/9/datasette-064/",
+      "summary": "I release Datasette 0.64 this morning. This release is mainly a response to the realization that it’s not safe to run Datasette with the SpatiaLite extension loaded if that Datasette …",
+      "source": "Weblog"
+    },
+    {
+      "title": "2022 in projects and blogging",
+      "date": "2022-12-30",
+      "url": "https://simonwillison.net/2022/Dec/31/2022-in-projects/",
+      "summary": "In lieu of my regular weeknotes (I took two weeks off for the holidays) here’s a look back at 2022, mainly in terms of projects and things I’ve written about. …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: Datasette 0.63.3, datasette-ripgrep",
+      "date": "2022-12-19",
+      "url": "https://simonwillison.net/2022/Dec/20/weeknotes/",
+      "summary": "We’re back in the UK to see family over Christmas (our first trip back since 2019). Here are a few notes from the past couple of weeks. Datasette 0.63.3 In …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Datasette 1.0a2: Upserts and finely grained permissions",
+      "date": "2022-12-14",
+      "url": "https://simonwillison.net/2022/Dec/15/datasette-1a2/",
+      "summary": "I’ve released the third alpha of Datasette 1.0. The 1.0a2 release introduces upsert support to the new JSON API and makes some major improvements to the Datasette permissions system. Here …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Over-engineering Secret Santa with Python cryptography and Datasette",
+      "date": "2022-12-10",
+      "url": "https://simonwillison.net/2022/Dec/11/over-engineering-secret-santa/",
+      "summary": "We’re doing a family Secret Santa this year, and we needed a way to randomly assign people to each other without anyone knowing who was assigned to who. I offered …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Datasette’s new JSON write API: The first alpha of Datasette 1.0",
+      "date": "2022-12-01",
+      "url": "https://simonwillison.net/2022/Dec/2/datasette-write-api/",
+      "summary": "This week I published the first alpha release of Datasette 1.0, with a significant new feature: Datasette core now includes a JSON API for creating and dropping tables and inserting, …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Coping strategies for the serial project hoarder",
+      "date": "2022-11-25",
+      "url": "https://simonwillison.net/2022/Nov/26/productivity/",
+      "summary": "I gave a talk at DjangoCon US 2022 in San Diego last month about productivity on personal projects, titled “Massively increase your productivity on personal projects with comprehensive documentation and …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: Implementing a write API, Mastodon distractions",
+      "date": "2022-11-22",
+      "url": "https://simonwillison.net/2022/Nov/23/weeknotes/",
+      "summary": "Everything is so distracting at the moment. The ongoing Twitter catastrophe, the great migration (at least amongst most of the people I pay attention to) to Mastodon, the FTX calamity. …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Tracking Mastodon user numbers over time with a bucket of tricks",
+      "date": "2022-11-19",
+      "url": "https://simonwillison.net/2022/Nov/20/tracking-mastodon/",
+      "summary": "Mastodon is definitely having a moment. User growth is skyrocketing as more and more people migrate over from Twitter. I’ve set up a new git scraper to track the number …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Datasette is 5 today: a call for birthday presents",
+      "date": "2022-11-12",
+      "url": "https://simonwillison.net/2022/Nov/13/datasette-birthday/",
+      "summary": "Five years ago today I published the first release of Datasette, in Datasette: instantly create and publish an API for your SQLite databases. Five years, 117 releases, 69 contributors, 2,123 …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Designing a write API for Datasette",
+      "date": "2022-11-08",
+      "url": "https://simonwillison.net/2022/Nov/9/designing-a-write-api-for-datasette/",
+      "summary": "Building out Datasette Cloud has made one thing clear to me: Datasette needs a write API for ingesting new data into its attached SQLite databases. I had originally thought that …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Mastodon is just blogs",
+      "date": "2022-11-07",
+      "url": "https://simonwillison.net/2022/Nov/8/mastodon-is-just-blogs/",
+      "summary": "And that’s great. It’s also the return of Google Reader! Mastodon is really confusing for newcomers. There are memes about it. If you’re an internet user of a certain age, …",
+      "source": "Weblog"
+    },
+    {
+      "title": "What to blog about",
+      "date": "2022-11-05",
+      "url": "https://simonwillison.net/2022/Nov/6/what-to-blog-about/",
+      "summary": "You should start a blog. Having your own little corner of the internet is good for the soul! But what should you write about? It’s easy to get hung up …",
+      "source": "Weblog"
+    },
+    {
+      "title": "It looks like I’m moving to Mastodon",
+      "date": "2022-11-04",
+      "url": "https://simonwillison.net/2022/Nov/5/mastodon/",
+      "summary": "Elon Musk laid off about half of Twitter this morning. There are many terrible stories emerging about how this went down, but one that particularly struck me was that he …",
+      "source": "Weblog"
+    },
+    {
+      "title": "The Perfect Commit",
+      "date": "2022-10-28",
+      "url": "https://simonwillison.net/2022/Oct/29/the-perfect-commit/",
+      "summary": "For the last few years I’ve been trying to center my work around creating what I consider to be the Perfect Commit. This is a single commit that contains all …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Datasette 0.63: The annotated release notes",
+      "date": "2022-10-26",
+      "url": "https://simonwillison.net/2022/Oct/27/datasette-0-63/",
+      "summary": "I released Datasette 0.63 today. These are the annotated release notes. Features Now tested against Python 3.11. Docker containers used by datasette publish and datasette package both now use that …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: DjangoCon, SQLite in Django, datasette-gunicorn",
+      "date": "2022-10-22",
+      "url": "https://simonwillison.net/2022/Oct/23/datasette-gunicorn/",
+      "summary": "I spent most of this week at DjangoCon in San Diego—my first outside-of-the-Bay-Area conference since the before-times. It was a most excellent event. I spent a lot of time in …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Measuring traffic during the Half Moon Bay Pumpkin Festival",
+      "date": "2022-10-18",
+      "url": "https://simonwillison.net/2022/Oct/19/measuring-traffic/",
+      "summary": "This weekend was the 50th annual Half Moon Bay Pumpkin Festival. We live in El Granada, a tiny town 8 minutes drive from Half Moon Bay. There is a single …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Automating screenshots for the Datasette documentation using shot-scraper",
+      "date": "2022-10-13",
+      "url": "https://simonwillison.net/2022/Oct/14/automating-screenshots/",
+      "summary": "I released shot-scraper back in March as a tool for keeping screenshots in documentation up-to-date. It’s very easy for feature screenshots in documentation for a web application to drift out-of-date …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: Publishing data using Datasette Cloud",
+      "date": "2022-10-11",
+      "url": "https://simonwillison.net/2022/Oct/12/publishing-data/",
+      "summary": "My initial preview releases of Datasette Cloud (the SaaS version of my Datasette open source project) have focused on private data collaboration. Users can create private spaces for their data, …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Software engineering practices",
+      "date": "2022-09-30",
+      "url": "https://simonwillison.net/2022/Oct/1/software-engineering-practices/",
+      "summary": "Gergely Orosz started a Twitter conversation asking about recommended “software engineering practices” for development teams. (I really like his rejection of the term “best practices” here: I always feel it’s …",
+      "source": "Weblog"
+    },
+    {
+      "title": "A tool to run caption extraction against online videos using Whisper and GitHub Issues/Actions",
+      "date": "2022-09-29",
+      "url": "https://simonwillison.net/2022/Sep/30/action-transcription/",
+      "summary": "I released a new project this weekend, built during the Bellingcat Hackathon (I came second!) It’s called Action Transcription and it’s a tool for caturing captions and transcripts from online …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: Datasette Cloud preview invitations",
+      "date": "2022-09-29",
+      "url": "https://simonwillison.net/2022/Sep/30/datasette-cloud/",
+      "summary": "This week I finally started sending out invitations for people to try out the preview of the new Datasette Cloud, my SaaS offering for Datasette. The preview release includes the …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Notes on the SQLite DuckDB paper",
+      "date": "2022-08-31",
+      "url": "https://simonwillison.net/2022/Sep/1/sqlite-duckdb-paper/",
+      "summary": "SQLite: Past, Present, and Future is a newly published paper authored by Kevin P. Gaffney, Martin Prammer and Jignesh M. Patel from the University of Wisconsin-Madison and D. Richard Hipp, …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Stable Diffusion is a really big deal",
+      "date": "2022-08-28",
+      "url": "https://simonwillison.net/2022/Aug/29/stable-diffusion/",
+      "summary": "If you haven’t been paying attention to what’s going on with Stable Diffusion, you really should be. Stable Diffusion is a new “text-to-image diffusion model” that was released to the …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Building a searchable archive for the San Francisco Microscopical Society",
+      "date": "2022-08-24",
+      "url": "https://simonwillison.net/2022/Aug/25/sfms-archive/",
+      "summary": "The San Francisco Microscopical Society was founded in 1870 by a group of scientists dedicated to advancing the field of microscopy. Today the society is a non-profit run entirely by …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Analyzing ScotRail audio announcements with Datasette—from prototype to production",
+      "date": "2022-08-20",
+      "url": "https://simonwillison.net/2022/Aug/21/scotrail/",
+      "summary": "Scottish train operator ScotRail released a two-hour long MP3 file containing all of the components of its automated station announcements. Messing around with them is proving to be a huge …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Plugin support for Datasette Lite",
+      "date": "2022-08-16",
+      "url": "https://simonwillison.net/2022/Aug/17/datasette-lite-plugins/",
+      "summary": "I’ve added a new feature to Datasette Lite, my distribution of Datasette that runs entirely in the browser using Python and SQLite compiled to WebAssembly. You can now install additional …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Litestream backups for Datasette Cloud (and weeknotes)",
+      "date": "2022-08-10",
+      "url": "https://simonwillison.net/2022/Aug/11/litestream-backups/",
+      "summary": "My main focus this week has been adding robust backups to the forthcoming Datasette Cloud. Datasette Cloud is a SaaS service for Datasette. It allows people to create a private …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: Joining the board of the Python Software Foundation",
+      "date": "2022-07-29",
+      "url": "https://simonwillison.net/2022/Jul/30/psf-board/",
+      "summary": "A few weeks ago I was elected to the board of directors for the Python Software Foundation. I put myself up for election partly because I’ve found myself saying “I …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: Datasette, sqlite-utils, Datasette Desktop",
+      "date": "2022-07-19",
+      "url": "https://simonwillison.net/2022/Jul/20/weeknotes/",
+      "summary": "A flurry of releases this week, including a new Datasette alpha and a fixed Datasette Desktop. datasette 0.62a1 Work on Datasette Cloud continues—the last 10% of the work needed for …",
+      "source": "Weblog"
+    },
+    {
+      "title": "sqlite-comprehend: run AWS entity extraction against content in a SQLite database",
+      "date": "2022-07-10",
+      "url": "https://simonwillison.net/2022/Jul/11/sqlite-comprehend/",
+      "summary": "I built a new tool this week: sqlite-comprehend, which passes text from a SQLite database through the AWS Comprehend entity extraction service and stores the returned entities. I created this …",
+      "source": "Weblog"
+    },
+    {
+      "title": "s3-ocr: Extract text from PDF files stored in an S3 bucket",
+      "date": "2022-06-29",
+      "url": "https://simonwillison.net/2022/Jun/30/s3-ocr/",
+      "summary": "I’ve released s3-ocr, a new tool that runs Amazon’s Textract OCR text extraction against PDF files in an S3 bucket, then writes the resulting text out to a SQLite database …",
+      "source": "Weblog"
+    },
+    {
+      "title": "First impressions of DALL-E, generating images from text",
+      "date": "2022-06-22",
+      "url": "https://simonwillison.net/2022/Jun/23/dall-e/",
+      "summary": "I made it off the DALL-E waiting list a few days ago and I’ve been having an enormous amount of fun experimenting with it. Here are some notes on what …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Joining CSV files in your browser using Datasette Lite",
+      "date": "2022-06-19",
+      "url": "https://simonwillison.net/2022/Jun/20/datasette-lite-csvs/",
+      "summary": "I added a new feature to Datasette Lite—my version of Datasette that runs entirely in your browser using WebAssembly (previously): you can now use it to load one or more …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: datasette-socrata, and the last 10%...",
+      "date": "2022-06-18",
+      "url": "https://simonwillison.net/2022/Jun/19/weeknotes/",
+      "summary": "... takes 90% of the work. I continue to work towards a preview of the new Datasette Cloud, and keep finding new “just one more things” to delay inviting in …",
+      "source": "Weblog"
+    },
+    {
+      "title": "A tiny web app to create images from OpenStreetMap maps",
+      "date": "2022-06-11",
+      "url": "https://simonwillison.net/2022/Jun/12/url-map/",
+      "summary": "Earlier today I found myself wanting to programmatically generate some images of maps. I wanted to create a map centered around a location, at a specific zoom level, and with …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Twenty years of my blog",
+      "date": "2022-06-11",
+      "url": "https://simonwillison.net/2022/Jun/12/twenty-years/",
+      "summary": "I started this blog on June 12th 2002—twenty years ago today! To celebrate two decades of blogging, I decided to pull together some highlights and dive down a self-indulgent nostalgia …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: Building Datasette Cloud on Fly Machines, Furo for documentation",
+      "date": "2022-05-25",
+      "url": "https://simonwillison.net/2022/May/26/weeknotes-building-datasette-cloud/",
+      "summary": "Hosting provider Fly released Fly Machines this week. I got an early preview and I’ve been working with it for a few days—it’s a fascinating new piece of technology. I’m …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Bundling binary tools in Python wheels",
+      "date": "2022-05-22",
+      "url": "https://simonwillison.net/2022/May/23/bundling-binary-tools-in-python-wheels/",
+      "summary": "I spotted a new (to me) pattern which I think is pretty interesting: projects are bundling compiled binary applications as part of their Python packaging wheels. I think it’s really …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: Camping, a road trip and two new museums",
+      "date": "2022-05-15",
+      "url": "https://simonwillison.net/2022/May/16/weeknotes/",
+      "summary": "Natalie and I took a week-long road trip and camping holiday. The plan was to camp on Santa Rosa Island in the California Channel Islands, but the boat to the …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: Datasette Lite, nogil Python, HYTRADBOI",
+      "date": "2022-05-05",
+      "url": "https://simonwillison.net/2022/May/6/weeknotes/",
+      "summary": "My big project this week was Datasette Lite, a new way to run Datasette directly in a browser, powered by WebAssembly and Pyodide. I also continued my research into running …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Datasette Lite: a server-side Python web application running in a browser",
+      "date": "2022-05-03",
+      "url": "https://simonwillison.net/2022/May/4/datasette-lite/",
+      "summary": "Datasette Lite is a new way to run Datasette: entirely in a browser, taking advantage of the incredible Pyodide project which provides Python compiled to WebAssembly plus a whole suite …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Automatically opening issues when tracked file content changes",
+      "date": "2022-04-27",
+      "url": "https://simonwillison.net/2022/Apr/28/issue-on-changes/",
+      "summary": "I figured out a GitHub Actions pattern to keep track of a file published somewhere on the internet and automatically open a new repository issue any time the contents of …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: Parallel SQL queries for Datasette, plus some middleware tricks",
+      "date": "2022-04-26",
+      "url": "https://simonwillison.net/2022/Apr/27/parallel-queries/",
+      "summary": "A promising new performance optimization for Datasette, plus new datasette-gzip and datasette-total-page-time plugins. Parallel SQL queries in Datasette From the start of the project, Datasette has been built on top …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Useful tricks with pip install URL and GitHub",
+      "date": "2022-04-23",
+      "url": "https://simonwillison.net/2022/Apr/24/pip-install-github/",
+      "summary": "The pip install command can accept a URL to a zip file or tarball. GitHub provides URLs that can create a zip file of any branch, tag or commit in …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Building a Covid sewage Twitter bot (and other weeknotes)",
+      "date": "2022-04-17",
+      "url": "https://simonwillison.net/2022/Apr/18/covid-sewage/",
+      "summary": "I built a new Twitter bot today: @covidsewage. It tweets a daily screenshot of the latest Covid sewage monitoring data published by Santa Clara county. I’m increasingly distrustful of Covid …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Pillar Point Stewards, pypi-to-sqlite, improvements to shot-scraper and appreciating datasette-dashboards",
+      "date": "2022-04-07",
+      "url": "https://simonwillison.net/2022/Apr/8/weeknotes/",
+      "summary": "This week I helped Natalie launch the Pillar Point Stewards website and built a new tool for loading PyPI package data into SQLite, in order to help promote the excellent …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: datasette-auth0",
+      "date": "2022-03-27",
+      "url": "https://simonwillison.net/2022/Mar/28/datasette-auth0/",
+      "summary": "Datasette 0.61, a Twitter Space and a new Datasette plugin for authenticating against Auth0. datasette-auth0 I’ve been figuring out how best to integrate with Auth0 for account management and sign-in, …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Datasette 0.61: The annotated release notes",
+      "date": "2022-03-23",
+      "url": "https://simonwillison.net/2022/Mar/24/datasette-061/",
+      "summary": "I released Datasette 0.61 this morning—closely followed by 0.61.1 to fix a minor bug. Here are the annotated release notes. In preparation for Datasette 1.0, this release includes two potentially …",
+      "source": "Weblog"
+    },
+    {
+      "title": "SQLite Happy Hour—a Twitter Spaces conversation about three interesting projects building on SQLite",
+      "date": "2022-03-22",
+      "url": "https://simonwillison.net/2022/Mar/23/sqlite-happy-hour/",
+      "summary": "Yesterday I hosted SQLite Happy Hour. my first conversation using Twitter Spaces. The idea was to dig into three different projects that were doing interesting things on top of SQLite. …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: Tildes not dashes, and the big refactor",
+      "date": "2022-03-18",
+      "url": "https://simonwillison.net/2022/Mar/19/weeknotes/",
+      "summary": "After last week’s shot-scraper distractions with Playwright, this week I finally managed to make some concrete progress on the path towards Datasette 1.0. shot-scraper for scraping, and GitHub template repository …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Instantly create a GitHub repository to take screenshots of a web page",
+      "date": "2022-03-13",
+      "url": "https://simonwillison.net/2022/Mar/14/shot-scraper-template/",
+      "summary": "I just released shot-scraper-template, a GitHub repository template that helps you start taking automated screenshots of a web page by filling out a form. shot-scraper is my command line tool …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Scraping web pages from the command line with shot-scraper",
+      "date": "2022-03-13",
+      "url": "https://simonwillison.net/2022/Mar/14/scraping-web-pages-shot-scraper/",
+      "summary": "I’ve added a powerful new capability to my shot-scraper command line browser automation tool: you can now use it to load a web page in a headless browser, execute JavaScript …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: Distracted by Playwright",
+      "date": "2022-03-11",
+      "url": "https://simonwillison.net/2022/Mar/12/weeknotes-playwright/",
+      "summary": "My goal for this week was to unblock progress on Datasette by finally finishing the dash encoding implementation I described last week. I was getting close, and then I got …",
+      "source": "Weblog"
+    },
+    {
+      "title": "shot-scraper: automated screenshots for documentation, built on Playwright",
+      "date": "2022-03-09",
+      "url": "https://simonwillison.net/2022/Mar/10/shot-scraper/",
+      "summary": "shot-scraper is a new tool that I’ve built to help automate the process of keeping screenshots up-to-date in my documentation. It also doubles as a scraping tool—hence the name—which I …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Why I invented “dash encoding”, a new encoding scheme for URL paths",
+      "date": "2022-03-04",
+      "url": "https://simonwillison.net/2022/Mar/5/dash-encoding/",
+      "summary": "Datasette now includes its own custom string encoding scheme, which I’ve called dash encoding. I really didn’t want to have to invent something new here, but unfortunately I think this …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: Datasette Tutorials",
+      "date": "2022-02-26",
+      "url": "https://simonwillison.net/2022/Feb/27/datasette-tutorials/",
+      "summary": "I published two new tutorials for Datasette this week, both focused at end-users of the web application. Exploring a database with Datasette shows how to use Datasette as an exploratory …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Support open source that you use by paying the maintainers to talk to your team",
+      "date": "2022-02-22",
+      "url": "https://simonwillison.net/2022/Feb/23/support-open-source/",
+      "summary": "I think I’ve come up with a novel hack for the challenge of getting your company to financially support the open source projects that it uses: reach out to the …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Google Drive to SQLite",
+      "date": "2022-02-19",
+      "url": "https://simonwillison.net/2022/Feb/20/google-drive-to-sqlite/",
+      "summary": "I released a new tool this week: google-drive-to-sqlite. It’s a CLI utility for fetching metadata about files in your Google Drive and writing them to a local SQLite database. It’s …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Using SQLite and Datasette with Fly Volumes",
+      "date": "2022-02-14",
+      "url": "https://simonwillison.net/2022/Feb/15/fly-volumes/",
+      "summary": "A few weeks ago, Fly announced Free Postgres Databases as part of the free tier of their hosting product. Their announcement included this snippet: The lede is “free Postgres” because …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Help scraping: track changes to CLI tools by recording their --help using Git",
+      "date": "2022-02-01",
+      "url": "https://simonwillison.net/2022/Feb/2/help-scraping/",
+      "summary": "I’ve been experimenting with a new variant of Git scraping this week which I’m calling Help scraping. The key idea is to track changes made to CLI tools over time …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Writing better release notes",
+      "date": "2022-01-30",
+      "url": "https://simonwillison.net/2022/Jan/31/release-notes/",
+      "summary": "Release notes are an important part of the open source process. I’ve been thinking about these a lot recently, and I’ve assembled some thoughts on how to do a better …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: python_requires, documentation SEO",
+      "date": "2022-01-24",
+      "url": "https://simonwillison.net/2022/Jan/25/weeknotes/",
+      "summary": "Fixed Datasette on Python 3.6 for the last time. Worked on documentation infrastructure improvements. Spent some time with Fly Volumes. Datasette 0.60.1 for Python 3.6 I got a report that …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: s3-credentials prefix and Datasette 0.60",
+      "date": "2022-01-17",
+      "url": "https://simonwillison.net/2022/Jan/18/weeknotes/",
+      "summary": "A new release of s3-credentials with support for restricting access to keys that start with a prefix, Datasette 0.60 and a write-up of my process for shipping a feature. s3-credentials …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Datasette 0.60: The annotated release notes",
+      "date": "2022-01-13",
+      "url": "https://simonwillison.net/2022/Jan/14/datasette-060/",
+      "summary": "I released Datasette 0.60 today. It’s a big release, incorporating 61 commits and 18 issues. Here are the annotated release notes. filters_from_request plugin hook New plugin hook: filters_from_request(request, database, table, …",
+      "source": "Weblog"
+    },
+    {
+      "title": "How I build a feature",
+      "date": "2022-01-11",
+      "url": "https://simonwillison.net/2022/Jan/12/how-i-build-a-feature/",
+      "summary": "I’m maintaining a lot of different projects at the moment. I thought it would be useful to describe the process I use for adding a new feature to one of …",
+      "source": "Weblog"
+    },
+    {
+      "title": "What’s new in sqlite-utils 3.20 and 3.21: --lines, --text, --convert",
+      "date": "2022-01-10",
+      "url": "https://simonwillison.net/2022/Jan/11/sqlite-utils/",
+      "summary": "sqlite-utils is my combined CLI tool and Python library for manipulating SQLite databases. Consider this the annotated release notes for sqlite-utils 3.20 and 3.21, both released in the past week. …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: Taking a break in Moss Landing",
+      "date": "2022-01-03",
+      "url": "https://simonwillison.net/2022/Jan/4/moss-landing/",
+      "summary": "Took some time off. Saw some whales and sea otters. Added a new spot to Niche Museums. Natalie took me to Moss Landing for a few days for my birthday. …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: datasette-tiddlywiki, filters_from_request",
+      "date": "2021-12-23",
+      "url": "https://simonwillison.net/2021/Dec/24/datasette-tiddlywiki/",
+      "summary": "I made some good progress on the big refactor this week, including extracting some core logic out into a new Datasette plugin hook. I also got distracted by TiddlyWiki and …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: Trapped in an eternal refactor",
+      "date": "2021-12-15",
+      "url": "https://simonwillison.net/2021/Dec/16/eternal-refactor/",
+      "summary": "I’m still working on refactoring Datasette’s table view. In doing so I spun out a new plugin, datasette-pretty-traces, which improves Datasette’s tooling for seeing the SQL that was executed to …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: git-history, bug magnets and s3-credentials --public",
+      "date": "2021-12-07",
+      "url": "https://simonwillison.net/2021/Dec/8/weeknotes/",
+      "summary": "I’ve stopped considering my projects “shipped” until I’ve written a proper blog entry about them, so yesterday I finally shipped git-history, coinciding with the release of version 0.6—a full 27 …",
+      "source": "Weblog"
+    },
+    {
+      "title": "git-history: a tool for analyzing scraped data collected using Git and SQLite",
+      "date": "2021-12-06",
+      "url": "https://simonwillison.net/2021/Dec/7/git-history/",
+      "summary": "I described Git scraping last year: a technique for writing scrapers where you periodically snapshot a source of data to a Git repository in order to record changes to that …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: Shaving some beautiful yaks",
+      "date": "2021-11-30",
+      "url": "https://simonwillison.net/2021/Dec/1/beautiful-yaks/",
+      "summary": "I’ve been mostly shaving yaks this week—two in particular: the Datasette table refactor and the next release of git-history. I also built and released my first Web Component! A Web …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: Apache proxies in Docker containers, refactoring Datasette",
+      "date": "2021-11-21",
+      "url": "https://simonwillison.net/2021/Nov/22/apache-proxies-datasette/",
+      "summary": "Updates to six major projects this week, plus finally some concrete progress towards Datasette 1.0. Fixing Datasette’s proxy bugs Now that Datasette has had its fourth birthday I’ve decided to …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: git-history, created for a Git scraping workshop",
+      "date": "2021-11-14",
+      "url": "https://simonwillison.net/2021/Nov/15/weeknotes-git-history/",
+      "summary": "My main project this week was a 90 minute workshop I delivered about Git scraping at Coda.Br 2021, a Brazilian data journalism conference, on Friday. This inspired the creation of …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: datasette-jupyterlite, s3-credentials and a Python packaging talk",
+      "date": "2021-11-04",
+      "url": "https://simonwillison.net/2021/Nov/5/datasette-jupyterlite/",
+      "summary": "My big project this week was s3-credentials, described yesterday—but I also put together a fun expermiental Datasette plugin bundling JupyterLite and wrote up my PyGotham talk on Python packaging. datasette-jupyterlite …",
+      "source": "Weblog"
+    },
+    {
+      "title": "How to build, test and publish an open source Python library",
+      "date": "2021-11-03",
+      "url": "https://simonwillison.net/2021/Nov/4/publish-open-source-python-library/",
+      "summary": "At PyGotham this year I presented a ten minute workshop on how to package up a new open source Python library and publish it to the Python Package Index. Here …",
+      "source": "Weblog"
+    },
+    {
+      "title": "s3-credentials: a tool for creating credentials for S3 buckets",
+      "date": "2021-11-02",
+      "url": "https://simonwillison.net/2021/Nov/3/s3-credentials/",
+      "summary": "I’ve built a command-line tool called s3-credentials to solve a problem that’s been frustrating me for ages: how to quickly and easily create AWS credentials (an access key and secret …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: Learning Kubernetes, learning Web Components",
+      "date": "2021-10-27",
+      "url": "https://simonwillison.net/2021/Oct/28/weeknotes-kubernetes-web-components/",
+      "summary": "I’ve been mainly climbing the learning curve for Kubernetes and Web Components this week. I also released Datasette 0.59.1 with Python 3.10 compatibility and an updated Docker image. Datasette 0.59.1 …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Datasette 0.59: The annotated release notes",
+      "date": "2021-10-18",
+      "url": "https://simonwillison.net/2021/Oct/19/datasette-059/",
+      "summary": "Datasette 0.59 is out, with a miscellaneous grab-bag of improvements. Here are the annotated release notes. Column metadata Columns can now have associated metadata descriptions in metadata.json, see Column descriptions. …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Finding and reporting an asyncio bug in Python 3.10",
+      "date": "2021-10-08",
+      "url": "https://simonwillison.net/2021/Oct/9/finding-and-reporting-a-bug/",
+      "summary": "I found a bug in Python 3.10 today! Some notes on how I found it and my process for handling it once I figured out what was going on. Testing …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: CDC vaccination history fixes, developing in GitHub Codespaces",
+      "date": "2021-09-27",
+      "url": "https://simonwillison.net/2021/Sep/28/weeknotes/",
+      "summary": "I spent the last week mostly surrounded by boxes: we’re completing our move to the new place and life is mostly unpacking now. I did find some time to fix …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes number 100",
+      "date": "2021-09-18",
+      "url": "https://simonwillison.net/2021/Sep/19/weeknotes/",
+      "summary": "This entry marks my 100th weeknotes, which I’ve managed to post once a week (plus or minus a few days) consistently since 13th September 2019. I started writing weeknotes to …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Datasette Desktop 0.2.0: The annotated release notes",
+      "date": "2021-09-12",
+      "url": "https://simonwillison.net/2021/Sep/13/datasette-desktop-2/",
+      "summary": "Datasette Desktop is a new macOS desktop application version of Datasette, an “open source multi-tool for exploring and publishing data” built on top of SQLite. I released the first version …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Datasette Desktop—a macOS desktop application for Datasette",
+      "date": "2021-09-07",
+      "url": "https://simonwillison.net/2021/Sep/8/datasette-desktop/",
+      "summary": "I just released version 0.1.0 of the new Datasette macOS desktop application, the first version that end-users can easily install. I would very much appreciate your help testing it out! …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Building a desktop application for Datasette (and weeknotes)",
+      "date": "2021-08-29",
+      "url": "https://simonwillison.net/2021/Aug/30/datasette-app/",
+      "summary": "This week I started experimenting with a desktop application version of Datasette—with the goal of providing people who aren’t comfortable with the command-line the ability to get Datasette up and …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Dynamic content for GitHub repository templates using cookiecutter and GitHub Actions",
+      "date": "2021-08-27",
+      "url": "https://simonwillison.net/2021/Aug/28/dynamic-github-repository-templates/",
+      "summary": "GitHub repository templates were introduced a couple of years ago to provide a mechanism for creating a brand new GitHub repository starting with an initial set of files. They have …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: Getting my personal Dogsheep up and running again",
+      "date": "2021-08-21",
+      "url": "https://simonwillison.net/2021/Aug/22/weeknotes-dogsheep/",
+      "summary": "I gave a talk about Dogsheep at Noisebridge’s Five Minutes of Fame on Thursday. Just one problem: my regular Dogsheep demo was broken, so I ended up building it from …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Datasette on Codespaces, sqlite-utils API reference documentation and other weeknotes",
+      "date": "2021-08-13",
+      "url": "https://simonwillison.net/2021/Aug/14/datasette-on-codespaces/",
+      "summary": "This week I broke my streak of not sending out the Datasette newsletter, figured out how to use Sphinx for Python class documentation, worked out how to run Datasette on …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Apply conversion functions to data in SQLite columns with the sqlite-utils CLI tool",
+      "date": "2021-08-05",
+      "url": "https://simonwillison.net/2021/Aug/6/sqlite-utils-convert/",
+      "summary": "Earlier this week I released sqlite-utils 3.14 with a powerful new command-line tool: sqlite-utils convert, which applies a conversion function to data stored in a SQLite column. Anyone who works …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Exploring the SameSite cookie attribute for preventing CSRF",
+      "date": "2021-08-02",
+      "url": "https://simonwillison.net/2021/Aug/3/samesite/",
+      "summary": "In reading Yan Zhu’s excellent write-up of the JSON CSRF vulnerability she found in OkCupid one thing puzzled me: I was under the impression that browsers these days default to …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: datasette-remote-metadata, sqlite-transform --multi",
+      "date": "2021-07-28",
+      "url": "https://simonwillison.net/2021/Jul/29/datasette-remote-metadata/",
+      "summary": "I mentioned Project Pelican (still a codename until the end of the embargo) last week. This week it inspired a new plugin, datasette-remote-metadata. I also published an article describing the …",
+      "source": "Weblog"
+    },
+    {
+      "title": "The Baked Data architectural pattern",
+      "date": "2021-07-27",
+      "url": "https://simonwillison.net/2021/Jul/28/baked-data/",
+      "summary": "I’ve been exploring an architectural pattern for publishing websites over the past few years that I call the “Baked Data” pattern. It provides many of the advantages of static site …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Datasette—an ecosystem of tools for working with small data",
+      "date": "2021-07-21",
+      "url": "https://simonwillison.net/2021/Jul/22/small-data/",
+      "summary": "This is the transcript and video from a talk I gave at PyGotham 2020 about using SQLite, Datasette and Dogsheep to work with small data. I really like the term …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: sqlite-transform 1.1, Datasette 0.58.1, datasette-graphql 1.5",
+      "date": "2021-07-20",
+      "url": "https://simonwillison.net/2021/Jul/21/weeknotes/",
+      "summary": "Work on Project Pelican inspires new features and improvements across a number of different projects. Project Pelican is an upcoming collaborative data release I’m working on with an embargo—hence the …",
+      "source": "Weblog"
+    },
+    {
+      "title": "It doesn’t take much public creativity to stand out as a job candidate",
+      "date": "2021-07-16",
+      "url": "https://simonwillison.net/2021/Jul/17/standing-out/",
+      "summary": "I’ve spent nearly twenty years blogging, giving talks and releasing open source code. It’s been fantastic for my career, and a huge amount of work. But here’s a useful secret: …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Datasette 0.58: The annotated release notes",
+      "date": "2021-07-15",
+      "url": "https://simonwillison.net/2021/Jul/16/datasette-058/",
+      "summary": "I released Datasette 0.58 last night, with new plugin hooks, Unix domain socket support, a major faceting performance fix and a few other improvements. Here are the annotated release notes. …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: Fun with Unix domain sockets",
+      "date": "2021-07-12",
+      "url": "https://simonwillison.net/2021/Jul/13/unix-domain-sockets/",
+      "summary": "A small enhancement to Datasette this week: I’ve added support for proxying via Unix domain sockets. This started out as a feature request from Aslak Raanes: #1388: Serve using UNIX …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Django SQL Dashboard 1.0",
+      "date": "2021-07-05",
+      "url": "https://simonwillison.net/2021/Jul/6/django-sql-dashboard/",
+      "summary": "Earlier this week I released Django SQL Dashboard 1.0. I also just released 1.0.1, with a bug fix for PostgreSQL 10 contributed by Ryan Cheley. Django SQL Dashboard is my …",
+      "source": "Weblog"
+    },
+    {
+      "title": "PAGNIs: Probably Are Gonna Need Its",
+      "date": "2021-06-30",
+      "url": "https://simonwillison.net/2021/Jul/1/pagnis/",
+      "summary": "Luke Page has a great post up with his list of YAGNI exceptions. YAGNI—You Ain’t Gonna Need It—is a rule that says you shouldn’t add a feature just because it …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: sqlite-utils updates, Datasette and asgi-csrf, open-sourcing VIAL",
+      "date": "2021-06-27",
+      "url": "https://simonwillison.net/2021/Jun/28/weeknotes/",
+      "summary": "Some work on sqlite-utils, asgi-csrf, a Datasette alpha and we open-sourced VIAL. sqlite-utils Last week’s sqlite-utils 3.10 introduced a huge new feature: the ability to run joins directly against CSV …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Notes on streaming large API responses",
+      "date": "2021-06-24",
+      "url": "https://simonwillison.net/2021/Jun/25/streaming-large-api-responses/",
+      "summary": "I started a Twitter conversation last week about API endpoints that stream large amounts of data as an alternative to APIs that return 100 results at a time and require …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Joining CSV and JSON data with an in-memory SQLite database",
+      "date": "2021-06-18",
+      "url": "https://simonwillison.net/2021/Jun/19/sqlite-utils-memory/",
+      "summary": "The new sqlite-utils memory command can import CSV and JSON data directly into an in-memory SQLite database, combine and query it using SQL and output the results as CSV, JSON …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: New releases across nine different projects",
+      "date": "2021-06-11",
+      "url": "https://simonwillison.net/2021/Jun/12/weeknotes/",
+      "summary": "A new release and security patch for Datasette, plus releases of sqlite-utils, datasette-auth-passwords, django-sql-dashboard, datasette-upload-csvs, xml-analyser, datasette-placekey, datasette-mask-columns and db-to-sqlite. Datasette 0.57 with a security fix I started the week …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: Docker architectures, sqlite-utils 3.7, nearly there with Datasette 0.57",
+      "date": "2021-06-02",
+      "url": "https://simonwillison.net/2021/Jun/3/weeknotes/",
+      "summary": "This week I learned a whole bunch about using Docker to emulate different architectures, released sqlite-utils 3.7 and made a ton of progress towards the almost-ready-to-ship Datasette 0.57. Development environments …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: Spinning back up on Datasette",
+      "date": "2021-05-24",
+      "url": "https://simonwillison.net/2021/May/25/weeknotes-spinning-back-up-on-datasette/",
+      "summary": "I’ve been somewhat distracted from Datasette for the past couple of months, thanks to my work on VIAL and the accompanying open source project django-sql-dashboard. This week I scraped back …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: Velma, more Django SQL Dashboard",
+      "date": "2021-05-17",
+      "url": "https://simonwillison.net/2021/May/18/weeknotes-velma/",
+      "summary": "Matching locations for Vaccinate The States, fun with GeoJSON and more improvements to Django SQL Dashboard. Velma I described a few weeks ago part of the process we’ve been using …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Django SQL Dashboard",
+      "date": "2021-05-09",
+      "url": "https://simonwillison.net/2021/May/10/django-sql-dashboard/",
+      "summary": "I’ve released the first non-alpha version of Django SQL Dashboard, which provides an interface for running arbitrary read-only SQL queries directly against a PostgreSQL database, protected by the Django authentication …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Adding GeoDjango to an existing Django project",
+      "date": "2021-05-02",
+      "url": "https://simonwillison.net/2021/May/3/adding-geodjango-to-an-existing-django-project/",
+      "summary": "Work on VIAL for Vaccinate The States continues. I talked about matching last week. I’ve been building more features to support figuring out if a newly detected location is already …",
+      "source": "Weblog"
+    },
+    {
+      "title": "One year of TILs",
+      "date": "2021-05-01",
+      "url": "https://simonwillison.net/2021/May/2/one-year-of-tils/",
+      "summary": "Just over a year ago I started tracking TILs, inspired by Josh Branchaud’s collection. I’ve since published 148 TILs across 43 different topics. It’s a great format! TIL stands for …",
+      "source": "Weblog"
+    },
+    {
+      "title": "A CSV export, JSON import workflow for bulk updating our data",
+      "date": "2021-04-27",
+      "url": "https://simonwillison.net/2021/Apr/28/vaccinateca-2021-04-28/",
+      "summary": "I just added missing counties to around 1200 of our locations using a combination of tricks, and I thought they’d make a good blog post. County is an optional field …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: Vaccinate The States, and how I learned that returning dozens of MB of JSON works just fine these days",
+      "date": "2021-04-25",
+      "url": "https://simonwillison.net/2021/Apr/26/vaccinate-the-states/",
+      "summary": "On Friday VaccinateCA grew in scope, a lot: we launched a new website called Vaccinate The States. Patrick McKenzie wrote more about the project here—the short version is that we’re …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: The Aftermath",
+      "date": "2021-04-17",
+      "url": "https://simonwillison.net/2021/Apr/18/weeknotes-the-aftermath/",
+      "summary": "Some tweets that effectively illustrate my week: “... and nothing broke!”—several days later I can confirm that a few things did indeed break, but thankfully nothing catastrophically so!— Simon Willison …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Porting VaccinateCA to Django",
+      "date": "2021-04-11",
+      "url": "https://simonwillison.net/2021/Apr/12/porting-vaccinateca-to-django/",
+      "summary": "As I mentioned back in February, I’ve been working with the VaccinateCA project to try to bring the pandemic to an end a little earlier by helping gather as accurate …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Animated choropleth of vaccinations by US county",
+      "date": "2021-04-03",
+      "url": "https://simonwillison.net/2021/Apr/4/animated-choropleth-of-vaccinations-by-us-county/",
+      "summary": "Last week I mentioned that I’ve recently started scraping and storing the CDC’s per-county vaccination numbers in my cdc-vaccination-history GitHub repository. This week I used an Observable notebook and d3’s …",
+      "source": "Weblog"
+    },
+    {
+      "title": "VIAL: Preparing for some collaborative testing",
+      "date": "2021-03-31",
+      "url": "https://simonwillison.net/2021/Apr/1/vaccinateca-2021-04-01/",
+      "summary": "With the Airtable limits fast approaching, I’m going to start leaning heavily on people to help verify that VIAL can do the jobs that it needs to do. I have …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: SpatiaLite 5, Datasette on Azure, more CDC vaccination history",
+      "date": "2021-03-27",
+      "url": "https://simonwillison.net/2021/Mar/28/weeknotes/",
+      "summary": "This week I got SpatiaLite 5 working in the Datasette Docker image, improved the CDC vaccination history git scraper, figured out Datasette on Azure and we closed on a new …",
+      "source": "Weblog"
+    },
+    {
+      "title": "The Airtable formulas at the heart of everything",
+      "date": "2021-03-22",
+      "url": "https://simonwillison.net/2021/Mar/23/vaccinateca-2021-03-23/",
+      "summary": "While working on building a Counties.json API endpoint for VIAL I realized I wasn’t entirely sure how the “Total reports” and “Yeses” numbers in this piece of JSON were calculated: …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: django-sql-dashboard widgets",
+      "date": "2021-03-20",
+      "url": "https://simonwillison.net/2021/Mar/21/django-sql-dashboard-widgets/",
+      "summary": "A few small releases this week, for django-sql-dashboard, datasette-auth-passwords and datasette-publish-vercel. django-sql-dashboard widgets and permissions django-sql-dashboard, my subset-of-Datasette-for-Django-and-PostgreSQL continues to come together. New this week: widgets and permissions. To recap: …",
+      "source": "Weblog"
+    },
+    {
+      "title": "VIAL is now live, plus django-sql-dashboard",
+      "date": "2021-03-14",
+      "url": "https://simonwillison.net/2021/Mar/15/vaccinateca-2021-03-15/",
+      "summary": "Our new Django backend has now officially graduated from preview mode! We’ve been running it to collect caller reports for Oregon for over a week now, and today we finally …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: tableau-to-sqlite, django-sql-dashboard",
+      "date": "2021-03-13",
+      "url": "https://simonwillison.net/2021/Mar/14/weeknotes/",
+      "summary": "This week I started a limited production run of my new backend for Vaccinate CA calling, built a tableau-to-sqlite import tool and started working on a subset of Datasette for …",
+      "source": "Weblog"
+    },
+    {
+      "title": "APIs for importing locations",
+      "date": "2021-03-08",
+      "url": "https://simonwillison.net/2021/Mar/9/vaccinateca-2021-03-09/",
+      "summary": "An important aspect of the new backend is the ability to import new locations. These can come from a bunch of different sources. I’ve previously written Django management command scripts …",
+      "source": "Weblog"
+    },
+    {
+      "title": "New call queue ready to test. Also geography.",
+      "date": "2021-03-06",
+      "url": "https://simonwillison.net/2021/Mar/7/vaccinateca-2021-03-07/",
+      "summary": "I just shipped the first working preview version of the new /api/requestCall API [#54]—the API that our caller app uses to get the next location that the caller should be …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: Datasette and Git scraping at NICAR, VaccinateCA",
+      "date": "2021-03-06",
+      "url": "https://simonwillison.net/2021/Mar/7/weeknotes/",
+      "summary": "This week I virtually attended the NICAR data journalism conference and made a ton of progress on the Django backend for VaccinateCA (see last week). NICAR 2021 NICAR stands for …",
+      "source": "Weblog"
+    },
+    {
+      "title": "The simplest possible call queue",
+      "date": "2021-03-05",
+      "url": "https://simonwillison.net/2021/Mar/6/vaccinateca-2021-03-06/",
+      "summary": "Today I’ve been working on the queue calling mechanism for the new Django backend. We want to do a trial run of the system as soon as possible, so I …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Git scraping, the five minute lightning talk",
+      "date": "2021-03-04",
+      "url": "https://simonwillison.net/2021/Mar/5/git-scraping/",
+      "summary": "I prepared a lightning talk about Git scraping for the NICAR 2021 data journalism conference. In the talk I explain the idea of running scheduled scrapers in GitHub Actions, show …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Replaying logs to exercise the new API",
+      "date": "2021-03-02",
+      "url": "https://simonwillison.net/2021/Mar/3/vaccinateca-2021-03-03/",
+      "summary": "22 days ago n1mmy pushed a change to help.vaccinate which logged full details of inoming Netlify function API traffic to an Airtable database. What an asset that is! The Airtable …",
+      "source": "Weblog"
+    },
+    {
+      "title": "API ready for testing, first video status update",
+      "date": "2021-03-01",
+      "url": "https://simonwillison.net/2021/Mar/2/vaccinateca-2021-03-02/",
+      "summary": "To celebrate GitHub’s new support for drag-and-dropping mp4 files into Markdown, I decided to switch things around a little and include a video update with today’s blog entry. Here’s a …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Drawing the rest of the owl",
+      "date": "2021-02-28",
+      "url": "https://simonwillison.net/2021/Mar/1/vaccinateca-2021-03-01/",
+      "summary": "My ambitious goal for the day was to get the new Django/PostgreSQL preview into a state where we could start sending example API requests to it from the help.vaccinate app. …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Trying to end the pandemic a little earlier with VaccinateCA",
+      "date": "2021-02-27",
+      "url": "https://simonwillison.net/2021/Feb/28/vaccinateca/",
+      "summary": "This week I got involved with the VaccinateCA effort. We are trying to end the pandemic a little earlier, by building the most accurate database possible of vaccination locations and …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Django admin customization, JSON in our PostgreSQL",
+      "date": "2021-02-24",
+      "url": "https://simonwillison.net/2021/Feb/25/vaccinateca-2021-02-25/",
+      "summary": "My progress slowed a bit today as I started digging into some things I’m less familiar with—but I’ve found some tricks that I think will help us out a lot. …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Importing data from Airtable into Django, plus a search engine for all our code",
+      "date": "2021-02-23",
+      "url": "https://simonwillison.net/2021/Feb/24/vaccinateca-2021-02-24/",
+      "summary": "I made a bunch of progress on the Django backend prototype-that-soon-won’t-be-a-prototype today. Importing data from Airtable My goal for the day was to get some real data into the prototype, …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Spinning up a new Django app to act as a backend for VaccinateCA",
+      "date": "2021-02-22",
+      "url": "https://simonwillison.net/2021/Feb/23/vaccinateca-2021-02-23/",
+      "summary": "My goal by the end of this week is to have a working proof of concept for a Django + PostgreSQL app that can replace Airtable as the principle backend …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Getting started",
+      "date": "2021-02-21",
+      "url": "https://simonwillison.net/2021/Feb/22/vaccinateca-2021-02-22/",
+      "summary": "Here we go then... I’ve signed up to work on this project full-time, four days a week! Several years into my time at Eventbrite I started an internal engineering blog, …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Cross-database queries in SQLite (and weeknotes)",
+      "date": "2021-02-20",
+      "url": "https://simonwillison.net/2021/Feb/21/cross-database-queries/",
+      "summary": "I released Datasette 0.55 and sqlite-utils 3.6 this week with a common theme across both releases: supporting cross-database joins. Cross-database queries in Datasette SQLite databases are single files on disk. …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Open source projects: consider running office hours",
+      "date": "2021-02-18",
+      "url": "https://simonwillison.net/2021/Feb/19/office-hours/",
+      "summary": "Back in December I decided to try something new for my Datasette open source project: Datasette Office Hours. The idea is simple: anyone can book a 25 minute conversation with …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: Finally, an intro video for Datasette",
+      "date": "2021-02-13",
+      "url": "https://simonwillison.net/2021/Feb/14/weeknotes/",
+      "summary": "My big project this week was this Video introduction to Datasette and sqlite-utils. I recorded the video a few weeks ago in advance of FOSDEM, but this week I put …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Video introduction to Datasette and sqlite-utils",
+      "date": "2021-02-06",
+      "url": "https://simonwillison.net/2021/Feb/7/video/",
+      "summary": "I put together a 17 minute video introduction to Datasette and sqlite-utils for FOSDEM 2021, showing how you can use Datasette to explore data, and demonstrating using the sqlite-utils command-line …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: Mostly messing around with map tiles",
+      "date": "2021-02-06",
+      "url": "https://simonwillison.net/2021/Feb/7/weeknotes/",
+      "summary": "Most of what I worked on this week was covered in Serving map tiles from SQLite with MBTiles and datasette-tiles. I built two new plugins: datasette-tiles for serving map tiles, …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Serving map tiles from SQLite with MBTiles and datasette-tiles",
+      "date": "2021-02-03",
+      "url": "https://simonwillison.net/2021/Feb/4/datasette-tiles/",
+      "summary": "Working on datasette-leaflet last week re-kindled my interest in using Datasette as a GIS (Geographic Information System) platform. SQLite already has strong GIS functionality in the form of SpatiaLite and …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: datasette-leaflet, datasette-plugin cookiecutter upgrades",
+      "date": "2021-01-30",
+      "url": "https://simonwillison.net/2021/Jan/31/weeknotes/",
+      "summary": "This week I shipped Datasette 0.54, sent out the latest Datasette Newsletter and then mostly worked on follow-up projects. datasette-leaflet Datasette 0.54 introduced support for JavaScript modules. datasette-leaflet aims to …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Datasette 0.54: The annotated release notes",
+      "date": "2021-01-24",
+      "url": "https://simonwillison.net/2021/Jan/25/datasette/",
+      "summary": "Datasette 0.54 is out today, with a number of foundational new features. As I’ve done for previous releases, here are the annotated release notes with some additional commentary. The _internal …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Drawing shapes on a map to query a SpatiaLite database (and other weeknotes)",
+      "date": "2021-01-23",
+      "url": "https://simonwillison.net/2021/Jan/24/drawing-shapes-spatialite/",
+      "summary": "This week I built a Datasette plugin that lets you query a database by drawing shapes on a map! datasette-leaflet-freedraw SpatiaLite is a SQLite extension that adds a plethora of …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: Still pretty distracted",
+      "date": "2021-01-16",
+      "url": "https://simonwillison.net/2021/Jan/17/weeknotes-still-pretty-distracted/",
+      "summary": "Not a lot to report this week. U.S. politics continues to make it extremely difficult to focus on anything substantial. Ongoing Datasette projects I have a lot of balls in …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: datasette-export-notebook, PyInstaller packaged Datasette, CBSAs",
+      "date": "2021-01-09",
+      "url": "https://simonwillison.net/2021/Jan/10/weeknotes/",
+      "summary": "What a terrible week. I’ve found it hard to concentrate on anything substantial. In a mostly futile attempt to distract myself from doomscrolling I’ve mainly been building some experimental output …",
+      "source": "Weblog"
+    },
+    {
+      "title": "APIs from CSS without JavaScript: the datasette-css-properties plugin",
+      "date": "2021-01-06",
+      "url": "https://simonwillison.net/2021/Jan/7/css-apis-no-javascript/",
+      "summary": "I built a new Datasette plugin called datasette-css-properties. It’s very, very weird—it adds a .css output extension to Datasette which outputs the result of a SQL query using CSS custom …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: A flurry of not-quite-finished features",
+      "date": "2021-01-02",
+      "url": "https://simonwillison.net/2021/Jan/3/weeknotes/",
+      "summary": "My Christmas present to myself this year was to allow myself to spend a week working on stuff I found interesting, rather than sticking to the most important things. This …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: Datasette internals",
+      "date": "2020-12-26",
+      "url": "https://simonwillison.net/2020/Dec/27/weeknotes-datasette-internals/",
+      "summary": "I’ve been working on some fundamental changes to Datasette’s internal workings—they’re not quite ready for a release yet, but they’re shaping up in an interesting direction. One of my goals …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Building a search engine for datasette.io",
+      "date": "2020-12-18",
+      "url": "https://simonwillison.net/2020/Dec/19/dogsheep-beta/",
+      "summary": "This week I added a search engine to datasette.io, using the search indexing tool I’ve been building for Dogsheep. Project search for Datasette The Datasette project has a lot of …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Build v.s. buy: how billing models affect your internal culture",
+      "date": "2020-12-12",
+      "url": "https://simonwillison.net/2020/Dec/13/build-vs-buy/",
+      "summary": "Something to pay attention to when making a build v.s. buy decision is the impact that billing models will have on your usage of a tool. Take logging for example. …",
+      "source": "Weblog"
+    },
+    {
+      "title": "datasette.io, an official project website for Datasette",
+      "date": "2020-12-12",
+      "url": "https://simonwillison.net/2020/Dec/13/datasette-io/",
+      "summary": "This week I launched datasette.io—the new official project website for Datasette. Datasette’s first open source release was just over three years ago, but until now the official site duties have …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: github-to-sqlite workflows, datasette-ripgrep enhancements, Datasette 0.52",
+      "date": "2020-12-05",
+      "url": "https://simonwillison.net/2020/Dec/6/weeknotes/",
+      "summary": "This week: Improvements to datasette-ripgrep, github-to-sqlite and datasette-graphql, plus Datasette 0.52 and a flurry of dot-releases. datasette-ripgrep 0.5 and 0.6 datasette-ripgrep (introduced last week) landed on Hacker News, and the …",
+      "source": "Weblog"
+    },
+    {
+      "title": "datasette-ripgrep: deploy a regular expression search engine for your source code",
+      "date": "2020-11-27",
+      "url": "https://simonwillison.net/2020/Nov/28/datasette-ripgrep/",
+      "summary": "This week I built datasette-ripgrep—a web application for running regular expression searches against source code, built on top of the amazing ripgrep command-line tool. datasette-ripgrep demo I’ve deployed a demo …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: datasette-indieauth, datasette-graphql, PyCon Argentina",
+      "date": "2020-11-21",
+      "url": "https://simonwillison.net/2020/Nov/22/weeknotes/",
+      "summary": "Last week’s weeknotes took the form of my Personal Data Warehouses: Reclaiming Your Data talk write-up, which represented most of what I got done that week. This week I mainly …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Implementing IndieAuth for Datasette",
+      "date": "2020-11-17",
+      "url": "https://simonwillison.net/2020/Nov/18/indieauth/",
+      "summary": "IndieAuth is a spiritual successor to OpenID, developed and maintained by the IndieWeb community and based on OAuth 2. This weekend I attended IndieWebCamp East Coast and was inspired to …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Personal Data Warehouses: Reclaiming Your Data",
+      "date": "2020-11-13",
+      "url": "https://simonwillison.net/2020/Nov/14/personal-data-warehouses/",
+      "summary": "I gave a talk yesterday about personal data warehouses for GitHub’s OCTO Speaker Series, focusing on my Datasette and Dogsheep projects. The video of the talk is now available, and …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: sqlite-utils 3.0 alpha, Git scraping in the zeitgeist",
+      "date": "2020-11-06",
+      "url": "https://simonwillison.net/2020/Nov/7/weeknotes-sqlite-utils-git-scraping/",
+      "summary": "Natalie and I decided to escape San Francisco for election week, and have been holed up in Fort Bragg on the Northern California coast. I’ve mostly been on vacation, but …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Datasette 0.51 (plus weeknotes)",
+      "date": "2020-10-31",
+      "url": "https://simonwillison.net/2020/Nov/1/datasette-0-51/",
+      "summary": "I shipped Datasette 0.51 today, with a new visual design, plugin hooks for adding navigation options, better handling of binary data, URL building utility methods and better support for running …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: incremental improvements",
+      "date": "2020-10-23",
+      "url": "https://simonwillison.net/2020/Oct/24/weeknotes-incremental-improvements/",
+      "summary": "I’ve been writing my talk for PyCon Argentina this week, which has proved surprisingly time consuming. I hope to have that wrapped up soon—I’m pre-recording it, which it turns out …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Building an Evernote to SQLite exporter",
+      "date": "2020-10-15",
+      "url": "https://simonwillison.net/2020/Oct/16/building-evernote-sqlite-exporter/",
+      "summary": "I’ve been using Evernote for over a decade, and I’ve long wanted to export my data from it so I can do interesting things with it. Ideally I’d use their …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: evernote-to-sqlite, Datasette Weekly, scrapers, csv-diff, sqlite-utils",
+      "date": "2020-10-15",
+      "url": "https://simonwillison.net/2020/Oct/16/weeknotes-evernote-datasette-weekly/",
+      "summary": "This week I built evernote-to-sqlite (see Building an Evernote to SQLite exporter), launched the Datasette Weekly newsletter, worked on some scrapers and pushed out some small improvements to several other …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: Mainly Datasette 0.50",
+      "date": "2020-10-09",
+      "url": "https://simonwillison.net/2020/Oct/10/weeknotes-mainly-datasette-050/",
+      "summary": "Most of what I’ve been up to this week is covered in Datasette 0.50: The annotated release notes and Git scraping: track changes over time by scraping to a Git …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Datasette 0.50: The annotated release notes",
+      "date": "2020-10-08",
+      "url": "https://simonwillison.net/2020/Oct/9/datasette-0-50/",
+      "summary": "I released Datasette 0.50 this morning, with a new user-facing column actions menu feature and a way for plugins to make internal HTTP requests to consume the JSON API of …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Git scraping: track changes over time by scraping to a Git repository",
+      "date": "2020-10-08",
+      "url": "https://simonwillison.net/2020/Oct/9/git-scraping/",
+      "summary": "Git scraping is the name I’ve given a scraping technique that I’ve been experimenting with for a few years now. It’s really effective, and more people should use it. Update …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: Datasette column actions, plus three new plugins",
+      "date": "2020-10-01",
+      "url": "https://simonwillison.net/2020/Oct/2/datasette-column-actions/",
+      "summary": "A renewed emphasis on building out Datasette Cloud has produced three new plugins this week: datasette-dateutil, datasette-import-table and datasette-edit-schema, plus a major improvement to Datasette’s default interface for browsing tables. …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: software carpentry, compiling modules for SQLite",
+      "date": "2020-09-25",
+      "url": "https://simonwillison.net/2020/Sep/26/weeknotes-software-carpentry-sqlite/",
+      "summary": "This week I completed the Software Carpentry instructor training course, added two foundational features to sqlite-utils and learned how to compile modules for SQLite. Software Carpentry This week I took …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Executing advanced ALTER TABLE operations in SQLite",
+      "date": "2020-09-22",
+      "url": "https://simonwillison.net/2020/Sep/23/sqlite-advanced-alter-table/",
+      "summary": "SQLite’s ALTER TABLE has some significant limitations: it can’t drop columns (UPDATE: that was fixed in SQLite 3.35.0 in March 2021), it can’t alter NOT NULL status, it can’t change …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Refactoring databases with sqlite-utils extract",
+      "date": "2020-09-22",
+      "url": "https://simonwillison.net/2020/Sep/23/sqlite-utils-extract/",
+      "summary": "Yesterday I described the new sqlite-utils transform mechanism for applying SQLite table transformations that go beyond those supported by ALTER TABLE. The other new feature in sqlite-utils 2.20 builds on …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: datasette-seaborn, fivethirtyeight-polls",
+      "date": "2020-09-17",
+      "url": "https://simonwillison.net/2020/Sep/18/weeknotes-datasette-seaborn/",
+      "summary": "This week I released Datasette 0.49 and tinkered with datasette-seaborn, dogsheep-beta and polling data from FiveThirtyEight. datasette-seaborn Datasette currently has two key plugins for data visualization: datasette-vega for line, bar …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Datasette 0.49: The annotated release notes",
+      "date": "2020-09-14",
+      "url": "https://simonwillison.net/2020/Sep/15/datasette-0-49/",
+      "summary": "Datasette 0.49 is out. Some notes on what’s new. API for writable canned queries Writable canned queries now expose a JSON API, see JSON API for writable canned queries. (#880) …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: datasette-dump, sqlite-backup, talks",
+      "date": "2020-09-10",
+      "url": "https://simonwillison.net/2020/Sep/11/weeknotes-sqlite-dump/",
+      "summary": "I spent some time this week digging into Python’s sqlite3 internals. I also gave two talks and recorded a third, due to air at PyGotham in October. sqlite-dump and datasette-backup …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: airtable-export, generating screenshots in GitHub Actions, Dogsheep!",
+      "date": "2020-09-02",
+      "url": "https://simonwillison.net/2020/Sep/3/weeknotes-airtable-screenshots-dogsheep/",
+      "summary": "This week I figured out how to populate Datasette from Airtable, wrote code to generate social media preview card page screenshots using Puppeteer, and made a big breakthrough with my …",
+      "source": "Weblog"
+    },
+    {
+      "title": "The “await me maybe” pattern for Python asyncio",
+      "date": "2020-09-01",
+      "url": "https://simonwillison.net/2020/Sep/2/await-me-maybe/",
+      "summary": "I’ve identified a pattern for handling potentially-asynchronous callback functions in Python which I’m calling the “await me maybe” pattern. It works by letting you return a value, a callable function …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Mexican bean shakshuka",
+      "date": "2020-08-27",
+      "url": "https://simonwillison.net/2020/Aug/28/mexican-bean-shakshuka/",
+      "summary": "The first time I ever tried a shakshuka I cooked it from this recipe by J. Kenji López-Alt. It quickly became my favourite breakfast. The only good thing about this …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: California Protected Areas in Datasette",
+      "date": "2020-08-27",
+      "url": "https://simonwillison.net/2020/Aug/28/weeknotes-cpad/",
+      "summary": "This week I built a geospatial search engine for protected areas in California, shipped datasette-graphql 1.0 and started working towards the next milestone for Datasette Cloud. California Protected Areas in …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: Rocky Beaches, Datasette 0.48, a commit history of my database",
+      "date": "2020-08-20",
+      "url": "https://simonwillison.net/2020/Aug/21/weeknotes-rocky-beaches/",
+      "summary": "This week I helped Natalie launch Rocky Beaches, shipped Datasette 0.48 and several releases of datasette-graphql, upgraded the CSRF protection for datasette-upload-csvs and figured out how to get a commit …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: Installing Datasette with Homebrew, more GraphQL, WAL in SQLite",
+      "date": "2020-08-12",
+      "url": "https://simonwillison.net/2020/Aug/13/weeknotes-datasette-homebrew-graphql/",
+      "summary": "This week I’ve been working on making Datasette easier to install, plus wide-ranging improvements to the Datasette GraphQL plugin. Datasette and Homebrew Datasette is now part of the GitHub Discussions …",
+      "source": "Weblog"
+    },
+    {
+      "title": "GraphQL in Datasette with the new datasette-graphql plugin",
+      "date": "2020-08-06",
+      "url": "https://simonwillison.net/2020/Aug/7/datasette-graphql/",
+      "summary": "This week I’ve mostly been building datasette-graphql, a plugin that adds GraphQL query support to Datasette. I’ve been mulling this over for a couple of years now. I wasn’t at …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Fun with binary data and SQLite",
+      "date": "2020-07-29",
+      "url": "https://simonwillison.net/2020/Jul/30/fun-binary-data-and-sqlite/",
+      "summary": "This week I’ve been mainly experimenting with binary data storage in SQLite. sqlite-utils can now insert data from binary files, and datasette-media can serve content over HTTP that originated as …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: datasette-copyable, datasette-insert-api",
+      "date": "2020-07-22",
+      "url": "https://simonwillison.net/2020/Jul/23/datasette-copyable-datasette-insert-api/",
+      "summary": "Two new Datasette plugins this week: datasette-copyable, helping users copy-and-paste data from Datasette into other places, and datasette-insert-api, providing a JSON API for inserting and updating data and creating tables. …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: datasette-auth-passwords, a Datasette logo and a whole lot more",
+      "date": "2020-07-16",
+      "url": "https://simonwillison.net/2020/Jul/17/weeknotes-datasette-logo/",
+      "summary": "All sorts of project updates this week. datasette-auth-passwords Datasette 0.44 added authentication support as a core concept, but left the actual implementation details up to the plugins. I released datasette-auth-passwords …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Building a self-updating profile README for GitHub",
+      "date": "2020-07-09",
+      "url": "https://simonwillison.net/2020/Jul/10/self-updating-profile-readme/",
+      "summary": "GitHub quietly released a new feature at some point in the past few days: profile READMEs. Create a repository with the same name as your GitHub account (in my case …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: SBA Covid-19 PPP loans, Datasette talks, Datasette plugin upgrades",
+      "date": "2020-07-08",
+      "url": "https://simonwillison.net/2020/Jul/9/sba-covid-19-ppp-loans/",
+      "summary": "This week I’ve mainly been exploring Small Business Administration Covid-19 loans data, pitching some talks and upgrading some plugins for compatibility with Datasette 0.44+. SBA PPP Covid-19 loan data On …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Datasette 0.45: The annotated release notes",
+      "date": "2020-06-30",
+      "url": "https://simonwillison.net/2020/Jul/1/datasette-045/",
+      "summary": "Datasette 0.45, out today, features magic parameters for canned queries, a log out feature, improved plugin documentation and four new plugin hooks. As I did for Datasette 0.44, I’m going …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: cookiecutter templates, better plugin documentation, sqlite-generate",
+      "date": "2020-06-25",
+      "url": "https://simonwillison.net/2020/Jun/26/weeknotes-plugins-sqlite-generate/",
+      "summary": "I spent this week spreading myself between a bunch of smaller projects, and finally getting familiar with cookiecutter. I wrote about my datasette-plugin cookiecutter template earlier in the week; here’s …",
+      "source": "Weblog"
+    },
+    {
+      "title": "A cookiecutter template for writing Datasette plugins",
+      "date": "2020-06-19",
+      "url": "https://simonwillison.net/2020/Jun/20/cookiecutter-plugins/",
+      "summary": "Datasette’s plugin system is one of the most interesting parts of the entire project. As I explained to Matt Asay in this interview, the great thing about plugins is that …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: Datasette alphas for testing new plugin hooks",
+      "date": "2020-06-18",
+      "url": "https://simonwillison.net/2020/Jun/19/datasette-alphas/",
+      "summary": "A relatively quiet week this week, compared to last week’s massive push to ship Datasette 0.44 with authentication, permissions and writable canned queries. I can now ship alpha releases, such …",
+      "source": "Weblog"
+    },
+    {
+      "title": "How much can you learn from just two columns?",
+      "date": "2020-06-14",
+      "url": "https://simonwillison.net/2020/Jun/15/how-much-can-you-learn-just-two-columns/",
+      "summary": "Derek Willis shared an intriguing dataset this morning: a table showing every Twitter account followed by an official GOP congressional Twitter account. He published it here using Datasette. It’s a …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Datasette 0.44: The annotated release notes",
+      "date": "2020-06-11",
+      "url": "https://simonwillison.net/2020/Jun/12/annotated-release-notes/",
+      "summary": "I just released Datasette 0.44 to PyPI. With 128 commits since 0.43 this is the biggest release in a long time—and likely the last major release of new features before …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes, I guess",
+      "date": "2020-06-03",
+      "url": "https://simonwillison.net/2020/Jun/4/weeknotes-i-guess/",
+      "summary": "What a week. Hard to work up the enthusiasm to write about what I’ve been working on. I’ve mainly been pushing towards shipping a Datasette release with writeable canned queries. …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: Datasette 0.43",
+      "date": "2020-05-28",
+      "url": "https://simonwillison.net/2020/May/29/weeknotes-datasette-043/",
+      "summary": "My main achievement this week was shipping Datasette 0.43, with a collection of smaller improvements and one big one: a redesign of the register_output_renderer plugin hook. Generating Atom and iCal …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Using SQL to find my best photo of a pelican according to Apple Photos",
+      "date": "2020-05-20",
+      "url": "https://simonwillison.net/2020/May/21/dogsheep-photos/",
+      "summary": "According to the Apple Photos internal SQLite database, this is the most aesthetically pleasing photograph I have ever taken of a pelican: Here’s the SQL query that found me my …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: Working on my screenplay",
+      "date": "2020-05-13",
+      "url": "https://simonwillison.net/2020/May/14/weeknotes-working-my-screenplay/",
+      "summary": "I’m taking an Introduction to Screenwriting course with Adam Tobin at Stanford, and my partial screenplay is due this week. I’m pulling together some scenes that tell the story of …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: Datasette 0.41, photos breakthroughs",
+      "date": "2020-05-06",
+      "url": "https://simonwillison.net/2020/May/7/weeknotes/",
+      "summary": "Shorter weeknotes this week, because my main project for the week warrants a detailed write-up on its own (coming soon... update 21st May here it is). Datasette 0.41 I released …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: Archiving coronavirus.data.gov.uk, custom pages and directory configuration in Datasette, photos-to-sqlite",
+      "date": "2020-04-28",
+      "url": "https://simonwillison.net/2020/Apr/29/weeknotes/",
+      "summary": "I mainly made progress on three projects this week: Datasette, photos-to-sqlite and a cleaner way of archiving data to a git repository. Archiving coronavirus.data.gov.uk The UK goverment have a new …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: Datasette 0.40, various projects, Dogsheep photos",
+      "date": "2020-04-21",
+      "url": "https://simonwillison.net/2020/Apr/22/weeknotes/",
+      "summary": "A new release of Datasette, two new projects and progress towards a Dogsheep photos solution. Datasette 0.40 I released Datasette 0.40 last night. Full release notes are here, but the …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Using a self-rewriting README powered by GitHub Actions to track TILs",
+      "date": "2020-04-19",
+      "url": "https://simonwillison.net/2020/Apr/20/self-rewriting-readme/",
+      "summary": "I’ve started tracking TILs—Today I Learneds—inspired by this five-year-and-counting collection by Josh Branchaud on GitHub (found via Hacker News). I’m keeping mine in GitHub too, and using GitHub Actions to …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: Hacking on 23 different projects",
+      "date": "2020-04-15",
+      "url": "https://simonwillison.net/2020/Apr/16/weeknotes-hacking-23-different-projects/",
+      "summary": "I wrote a lot of code this week: 184 commits over 23 repositories! I’ve also started falling for Zeit Now v2, having found workarounds for some of my biggest problems …",
+      "source": "Weblog"
+    },
+    {
+      "title": "datasette-clone",
+      "date": "2020-04-13",
+      "url": "https://simonwillison.net/2020/Apr/14/datasette-clone/",
+      "summary": "I released a fun little Datasette utility today: datasette-clone. It’s a command-line tool for cloning a Datasette instance down to your local hard drive—the name is inspired by the git …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Goodbye Zeit Now v1, hello datasette-publish-now—and talking to myself in GitHub issues",
+      "date": "2020-04-07",
+      "url": "https://simonwillison.net/2020/Apr/8/weeknotes-zeit-now-v2/",
+      "summary": "This week I’ve been mostly dealing with the finally announced shutdown of Zeit Now v1. And having long-winded conversations with myself in GitHub issues. How Zeit Now inspired Datasette I …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: Covid-19, First Python Notebook, more Dogsheep, Tailscale",
+      "date": "2020-03-31",
+      "url": "https://simonwillison.net/2020/Apr/1/weeknotes/",
+      "summary": "My covid-19.datasettes.com project publishes information on COVID-19 cases around the world. The project started out using data from Johns Hopkins CSSE, but last week the New York Times started publishing …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: Datasette 0.39 and many other projects",
+      "date": "2020-03-24",
+      "url": "https://simonwillison.net/2020/Mar/25/weeknotes/",
+      "summary": "This week’s theme: Well, I’m not going anywhere. So a ton of progress to report on various projects. Datasette 0.39 This evening I shipped Datasette 0.39. The two big features …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: this week was absurd",
+      "date": "2020-03-17",
+      "url": "https://simonwillison.net/2020/Mar/18/weeknotes-absurd/",
+      "summary": "As of this morning, San Francisco is in a legally mandated shelter-in-place. I can hardly remember what life was like seven days ago. It’s been a very long, very crazy …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: COVID-19 numbers in Datasette",
+      "date": "2020-03-10",
+      "url": "https://simonwillison.net/2020/Mar/11/covid-19/",
+      "summary": "COVID-19, the disease caused by the novel coronavirus, gets more terrifying every day. Johns Hopkins Center for Systems Science and Engineering (CSSE) have been collating data about the spread of …",
+      "source": "Weblog"
+    },
+    {
+      "title": "datasette-search-all: a new plugin for searching multiple Datasette tables at once",
+      "date": "2020-03-08",
+      "url": "https://simonwillison.net/2020/Mar/9/datasette-search-all/",
+      "summary": "I just released a new plugin for Datasette, and it’s pretty fun. datasette-search-all is a plugin written mostly in JavaScript that executes the same search query against every searchable table …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: datasette-ics, datasette-upload-csvs, datasette-configure-fts, asgi-csrf",
+      "date": "2020-03-03",
+      "url": "https://simonwillison.net/2020/Mar/4/weeknotes-plethora/",
+      "summary": "I’ve been preparing for the NICAR 2020 Data Journalism conference this week which has lead me into a flurry of activity across a plethora of different projects and plugins. datasette-ics …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: Datasette Writes",
+      "date": "2020-02-25",
+      "url": "https://simonwillison.net/2020/Feb/26/weeknotes-datasette-writes/",
+      "summary": "As discussed previously, the biggest hole in Datasette’s feature set at the moment involves writing to the database. Datasette was born as a hack to abuse serverless, stateless hosting by …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Things I learned about shapefiles building shapefile-to-sqlite",
+      "date": "2020-02-18",
+      "url": "https://simonwillison.net/2020/Feb/19/shapefile-to-sqlite/",
+      "summary": "The latest in my series of x-to-sqlite tools is shapefile-to-sqlite. I learned a whole bunch of things about the ESRI shapefile format while building it. Governments really love ESRI shapefiles. …",
+      "source": "Weblog"
+    },
+    {
+      "title": "How to cheat at unit tests with pytest and Black",
+      "date": "2020-02-10",
+      "url": "https://simonwillison.net/2020/Feb/11/cheating-at-unit-tests-pytest-black/",
+      "summary": "I’ve been making a lot of progress on Datasette Cloud this week. As an application that provides private hosted Datasette instances (initially targeted at data journalists and newsrooms) the majority …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: Shaving yaks for Datasette Cloud",
+      "date": "2020-02-04",
+      "url": "https://simonwillison.net/2020/Feb/5/weeknotes-shaving-yaks/",
+      "summary": "I’ve been shaving a lot of yaks, but I’m finally ready to for other people to start kicking the tires on the MVP of Datasette Cloud. I’ve started by inviting …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: datasette-auth-existing-cookies and datasette-sentry",
+      "date": "2020-01-28",
+      "url": "https://simonwillison.net/2020/Jan/29/weeknotes-datasette-cookies-sentry/",
+      "summary": "Work on Datasette Cloud continues—I’m tantalizingly close to having a MVP I can start to invite people to try out. I’m trying to get as much work as possible done …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Tracking FARA by deploying a data API using GitHub Actions and Cloud Run",
+      "date": "2020-01-20",
+      "url": "https://simonwillison.net/2020/Jan/21/github-actions-cloud-run/",
+      "summary": "I’m using the combination of GitHub Actions and Google Cloud Run to retrieve data from the U.S. Department of Justice FARA website and deploy it as a queryable API using …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: Datasette Cloud and zero downtime deployments",
+      "date": "2020-01-20",
+      "url": "https://simonwillison.net/2020/Jan/21/weeknotes-datasette-cloud-and-zero-downtime-deployments/",
+      "summary": "Yesterday’s piece on Tracking FARA by deploying a data API using GitHub Actions and Cloud Run was originally intended to be my weeknotes, but ended up getting a bit too …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: Improv at Stanford, planning Datasette Cloud",
+      "date": "2020-01-13",
+      "url": "https://simonwillison.net/2020/Jan/14/stanford-planning-datasette-cloud/",
+      "summary": "Last week was the first week of the quarter at Stanford—which is called “shopping week” here because students are expected to try different classes to see which ones they are …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Building a sitemap.xml with a one-off Datasette plugin",
+      "date": "2020-01-05",
+      "url": "https://simonwillison.net/2020/Jan/6/sitemap-xml/",
+      "summary": "One of the fun things about launching a new website is re-learning what it takes to promote a website from scratch on the modern web. I’ve been thoroughly enjoying using …",
+      "source": "Weblog"
+    },
+    {
+      "title": "sqlite-utils 2.0: real upserts",
+      "date": "2019-12-29",
+      "url": "https://simonwillison.net/2019/Dec/30/sqlite-utils-2/",
+      "summary": "I just released version 2.0 of my sqlite-utils library/CLI tool to PyPI. It’s 2.0 because this is my first backwards compatibility breaking version of the library. I was hoping to …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: Datasette 0.33",
+      "date": "2019-12-22",
+      "url": "https://simonwillison.net/2019/Dec/23/weeknotes-datasette-033/",
+      "summary": "I released Datasette 0.33 yesterday. The release represents an accumulation of small changes and features since Datasette 0.32 back in November. Duplicating the release notes: rowid is now included in …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Logging to SQLite using ASGI middleware",
+      "date": "2019-12-15",
+      "url": "https://simonwillison.net/2019/Dec/16/logging-sqlite-asgi-middleware/",
+      "summary": "I had some fun playing around with ASGI middleware and logging during our flight back to England for the holidays. asgi-log-to-sqlite I decided to experiment with SQLite as a logging …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Better presentations through storytelling and STAR moments",
+      "date": "2019-12-09",
+      "url": "https://simonwillison.net/2019/Dec/10/better-presentations/",
+      "summary": "Last week I completed GSBGEN 315: Strategic Communication at the Stanford Graduate School of Business. The course has a stellar, well deserved reputation. It’s principally about public speaking, and I …",
+      "source": "Weblog"
+    },
+    {
+      "title": "datasette-atom: Define an Atom feed using a custom SQL query",
+      "date": "2019-12-02",
+      "url": "https://simonwillison.net/2019/Dec/3/datasette-atom/",
+      "summary": "I’ve been having a ton of fun iterating on www.niche-museums.com. I put together some notes on how the site works last week, and I’ve been taking advantage of the Thanksgiving …",
+      "source": "Weblog"
+    },
+    {
+      "title": "niche-museums.com, powered by Datasette",
+      "date": "2019-11-24",
+      "url": "https://simonwillison.net/2019/Nov/25/niche-museums/",
+      "summary": "I just released a major upgrade to my www.niche-museums.com website (launched last month). The site is now rendered server-side. The previous version used lit-html to render content using JavaScript. Each …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: datasette-template-sql",
+      "date": "2019-11-17",
+      "url": "https://simonwillison.net/2019/Nov/18/datasette-template-sql/",
+      "summary": "Last week I talked about wanting to take ona a larger Datasette project, and listed some candidates. I ended up pushing a big project that I hadn’t listed there: the …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: Python 3.7 on Glitch, datasette-render-markdown",
+      "date": "2019-11-10",
+      "url": "https://simonwillison.net/2019/Nov/11/weeknotes-8/",
+      "summary": "Streaks is really working well for me. I’m at 12 days of commits to Datasette, 16 posting a daily Niche Museum, 19 of actually reviewing my email inbox and 14 …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: More releases, more museums",
+      "date": "2019-11-03",
+      "url": "https://simonwillison.net/2019/Nov/4/weeknotes-more-releases-more-museums/",
+      "summary": "Lots of small releases this week. Datasette I released two bug fix releases for Datasette—0.30.1 and 0.30.2. Changelog here. My Dogsheep personal analytics project means I’m using Datasette for my …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: Niche Museums, Kepler, Trees and Streaks",
+      "date": "2019-10-27",
+      "url": "https://simonwillison.net/2019/Oct/28/niche-museums-kepler/",
+      "summary": "Niche Museums Every now and then someone will ask “so when are you going to build Museums Near Me then?”, based on my obsession with niche museums and websites like …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: The Squirrel Census, Genome SQL query",
+      "date": "2019-10-20",
+      "url": "https://simonwillison.net/2019/Oct/21/weeknotes-squirrels-genome/",
+      "summary": "This week was mostly about incremental improvements. And squirrels. The Squirrel Census Last October a team of 323 volunteer Squirrel Sighters got together to attempt the first ever comprehensive census …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: PG&E outages, and Open Source works!",
+      "date": "2019-10-13",
+      "url": "https://simonwillison.net/2019/Oct/14/weeknotes/",
+      "summary": "My big focus this week was the PG&amp;E outages project. I’m really pleased with how this turned out: the San Francisco Chronicle used data from it for their excellent PG&amp;E …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Tracking PG&E outages by scraping to a git repo",
+      "date": "2019-10-09",
+      "url": "https://simonwillison.net/2019/Oct/10/pge-outages/",
+      "summary": "PG&amp;E have cut off power to several million people in northern California, supposedly as a precaution against wildfires. As it happens, I’ve been scraping and recording PG&amp;E’s outage data every …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: Dogsheep",
+      "date": "2019-10-06",
+      "url": "https://simonwillison.net/2019/Oct/7/dogsheep/",
+      "summary": "Having figured out my Stanford schedule, this week I started getting back into the habit of writing some code. Dogsheep Dogsheep is the collective name I’ve given to a suite …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: first week of Stanford classes",
+      "date": "2019-09-29",
+      "url": "https://simonwillison.net/2019/Sep/30/weeknotes-first-week-stanford/",
+      "summary": "One of the benefits of the JSK fellowship is that I can take classes and lectures at Stanford, on a somewhat ad-hoc basis (I don’t take exams or earn credits). …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: Design thinking for journalists, genome-to-sqlite, datasette-atom",
+      "date": "2019-09-19",
+      "url": "https://simonwillison.net/2019/Sep/20/weeknotes-design-thinking-genome-sqlite/",
+      "summary": "I haven’t had much time for code this week: we’ve had a full five day workshop at JSK with Tran Ha (a JSK alumni) learning how to apply Design Thinking …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Weeknotes: ONA19, twitter-to-sqlite, datasette-rure",
+      "date": "2019-09-12",
+      "url": "https://simonwillison.net/2019/Sep/13/weeknotestwitter-sqlite-datasette-rure/",
+      "summary": "I’ve decided to start writing weeknotes for the duration of my JSK fellowship. Here goes! I started the fellowship last week, and this week I’ve been attending the Online News …",
+      "source": "Weblog"
+    },
+    {
+      "title": "My JSK Fellowship: Building an open source ecosystem of tools for data journalism",
+      "date": "2019-09-09",
+      "url": "https://simonwillison.net/2019/Sep/10/jsk-fellowship/",
+      "summary": "I started a new chapter of my career last week: I began a year long fellowship with the John S. Knight Journalism Fellowships program at Stanford. I’m going to spend …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Single sign-on against GitHub using ASGI middleware",
+      "date": "2019-07-13",
+      "url": "https://simonwillison.net/2019/Jul/14/sso-asgi/",
+      "summary": "I released Datasette 0.29 last weekend, the first version of Datasette to be built on top of ASGI (discussed previously in Porting Datasette to ASGI, and Turtles all the way …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Porting Datasette to ASGI, and Turtles all the way down",
+      "date": "2019-06-22",
+      "url": "https://simonwillison.net/2019/Jun/23/datasette-asgi/",
+      "summary": "This evening I finally closed a Datasette issue that I opened more than 13 months ago: #272: Port Datasette to ASGI. A few notes on why this is such an …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Datasette 0.28—and why master should always be releasable",
+      "date": "2019-05-18",
+      "url": "https://simonwillison.net/2019/May/19/datasette-0-28/",
+      "summary": "It’s been quite a while since the last substantial release of Datasette. Datasette 0.27 came out all the way back in January. This isn’t because development has slowed down. In …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Running Datasette on Glitch",
+      "date": "2019-04-22",
+      "url": "https://simonwillison.net/2019/Apr/23/datasette-glitch/",
+      "summary": "Update 28th May 2025: Sadly Glitch is shutting down user project hosting, so this tutorial is no longer relevant. The worst part of any software project is setting up a …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Generating a commit log for San Francisco’s official list of trees",
+      "date": "2019-03-12",
+      "url": "https://simonwillison.net/2019/Mar/13/tree-history/",
+      "summary": "San Francisco has a neat open data portal (as do an increasingly large number of cities these days). For a few years my favourite file on there has been Street …",
+      "source": "Weblog"
+    },
+    {
+      "title": "I commissioned an oil painting of Barbra Streisand’s cloned dogs",
+      "date": "2019-03-06",
+      "url": "https://simonwillison.net/2019/Mar/7/oil-painting/",
+      "summary": "Last year, Barbra Streisand cloned her dog, Sammie. Two identical puffs of white fur, gazing at the tombstone of the dog they are The story is fascinating, as is the …",
+      "source": "Weblog"
+    },
+    {
+      "title": "sqlite-utils: a Python library and CLI tool for building SQLite databases",
+      "date": "2019-02-24",
+      "url": "https://simonwillison.net/2019/Feb/25/sqlite-utils/",
+      "summary": "sqlite-utils is a combination Python library and command-line tool I’ve been building over the past six months which aims to make creating new SQLite databases as quick and easy as …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Exploring search relevance algorithms with SQLite",
+      "date": "2019-01-06",
+      "url": "https://simonwillison.net/2019/Jan/7/exploring-search-relevance-algorithms-sqlite/",
+      "summary": "SQLite isn’t just a fast, high quality embedded database: it also incorporates a powerful full-text search engine in the form of the FTS4 and FTS5 extensions. You’ve probably used these …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Fast Autocomplete Search for Your Website",
+      "date": "2018-12-18",
+      "url": "https://simonwillison.net/2018/Dec/19/fast-autocomplete-search/",
+      "summary": "Every website deserves a great search engine—but building a search engine can be a lot of work, and hosting it can quickly get expensive. I’m going to build a search …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Building smaller Python Docker images",
+      "date": "2018-11-18",
+      "url": "https://simonwillison.net/2018/Nov/19/smaller-python-docker-images/",
+      "summary": "Changes are afoot at Zeit Now, my preferred hosting provider for the past year (see previous posts). They have announced Now 2.0, an intriguing new approach to providing auto-scaling immutable …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Automatically playing science communication games with transfer learning and fastai",
+      "date": "2018-10-28",
+      "url": "https://simonwillison.net/2018/Oct/29/transfer-learning/",
+      "summary": "This weekend was the 9th annual Science Hack Day San Francisco, which was also the 100th Science Hack Day held worldwide. Natalie and I decided to combine our interests and …",
+      "source": "Weblog"
+    },
+    {
+      "title": "How to Instantly Publish Data to the Internet with Datasette",
+      "date": "2018-10-24",
+      "url": "https://simonwillison.net/2018/Oct/25/how-instantly-publish-data-internet-datasette/",
+      "summary": "I spoke about my Datasette project at PyBay in August and they’ve just posted the video of my talk. I’ve also published the annotated slides from the talk, using a …",
+      "source": "Weblog"
+    },
+    {
+      "title": "How I moderated the State of Django panel at DjangoCon US.",
+      "date": "2018-10-21",
+      "url": "https://simonwillison.net/2018/Oct/22/moderating-the-state-of-django/",
+      "summary": "On Wednesday last week I moderated the State of Django panel as the closing session for DjangoCon US 2018. I think it went well, so I’m writing some notes on …",
+      "source": "Weblog"
+    },
+    {
+      "title": "The interesting ideas in Datasette",
+      "date": "2018-10-03",
+      "url": "https://simonwillison.net/2018/Oct/4/datasette-ideas/",
+      "summary": "Datasette (previously) is my open source tool for exploring and publishing structured data. There are a lot of ideas embedded in Datasette. I realized that I haven’t put many of …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Letterboxing on Lundy",
+      "date": "2018-09-17",
+      "url": "https://simonwillison.net/2018/Sep/18/letterboxing-lundy/",
+      "summary": "Last week Natalie and I spent a delightful two days with our friends Hannah and Adam on the beautiful island of Lundy in the Bristol Channel, 12 miles off the …",
+      "source": "Weblog"
+    },
+    {
+      "title": "The subset of reStructuredText worth committing to memory",
+      "date": "2018-08-24",
+      "url": "https://simonwillison.net/2018/Aug/25/restructuredtext/",
+      "summary": "reStructuredText is the standard for documentation in the Python world. It’s a bit weird. It’s like Markdown but older, more feature-filled and in my experience significantly harder to remember. There …",
+      "source": "Weblog"
+    },
+    {
+      "title": "How to Instantly Publish Data to the Internet with Datasette",
+      "date": "2018-08-18",
+      "url": "https://simonwillison.net/2018/Aug/19/instantly-publish-datasette/",
+      "summary": "I presented a session about Datasette at the PyBay 2018 conference in San Francisco. I talked about the project itself and demonstrated ways of creating and publishing databases using csvs-to-sqlite, …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Analyzing US Election Russian Facebook Ads",
+      "date": "2018-08-05",
+      "url": "https://simonwillison.net/2018/Aug/6/russian-facebook-ads/",
+      "summary": "Two interesting data sources have emerged in the past few weeks concerning the Russian impact on the 2016 US elections. FiveThirtyEight published nearly 3 million tweets from accounts associated with …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Analyzing US Election troll tweets with Datasette",
+      "date": "2018-08-05",
+      "url": "https://simonwillison.net/2018/Aug/6/troll-tweets/",
+      "summary": "FiveThirtyEight published nearly 3 million tweets from accounts associated with the Russian “Internet Research Agency”, based on research by Darren Linvill and Patrick Warren at at Clemson University. FiveThirtyEight’s tweets …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Documentation unit tests",
+      "date": "2018-07-27",
+      "url": "https://simonwillison.net/2018/Jul/28/documentation-unit-tests/",
+      "summary": "Or: Test-driven documentation. Keeping documentation synchronized with an evolving codebase is difficult. Without extreme discipline, it’s easy for documentation to get out-of-date as new features are added. One thing that …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Datasette Facets",
+      "date": "2018-05-19",
+      "url": "https://simonwillison.net/2018/May/20/datasette-facets/",
+      "summary": "Datasette 0.22 is out with the most significant new feature I’ve added since the initial release: faceted browse. Datasette lets you deploy an instant web UI and JSON API for …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Notes from my appearance on the Changelog podcast",
+      "date": "2018-05-08",
+      "url": "https://simonwillison.net/2018/May/9/changelog/",
+      "summary": "After I spoke at Zeit Day SF last weekend I sat down with Adam Stacoviak to record a 25 minute segment for episode 296 of the Changelog podcast, talking about …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Exploring the UK Register of Members Interests with SQL and Datasette",
+      "date": "2018-04-24",
+      "url": "https://simonwillison.net/2018/Apr/25/register-members-interests/",
+      "summary": "Ever wondered which UK Members of Parliament get gifted the most helicopter rides? How about which MPs have been given Christmas hampers by the Sultan of Brunei? (David Cameron, William …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Datasette plugins, and building a clustered map visualization",
+      "date": "2018-04-19",
+      "url": "https://simonwillison.net/2018/Apr/20/datasette-plugins/",
+      "summary": "Datasette now supports plugins! Last Saturday I asked Twitter for examples of Python projects with successful plugin ecosystems. pytest was the clear winner: the pytest plugin compatibility table (an ingenious …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Building a combined stream of recent additions using the Django ORM",
+      "date": "2018-03-24",
+      "url": "https://simonwillison.net/2018/Mar/25/combined-recent-additions/",
+      "summary": "I’m a big believer in the importance of a “recent additions” feed. Any time you’re building an application that involves users adding and editing records it’s useful to have a …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Datasette Demo (video) from the SF Python Meetup",
+      "date": "2018-01-28",
+      "url": "https://simonwillison.net/2018/Jan/29/datasette-demo/",
+      "summary": "I gave a short talk about Datasette last month at the SF Python Meetup Holiday Party. They’ve just posted the video, so here it is: I showed how I built …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Analyzing my Twitter followers with Datasette",
+      "date": "2018-01-27",
+      "url": "https://simonwillison.net/2018/Jan/28/analyzing-my-twitter-followers/",
+      "summary": "I decided to do some ad-hoc analsis of my social network on Twitter this afternoon… and since everything is more fun if you bundle it up into a SQLite database …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Datasette Publish: a web app for publishing CSV files as an online database",
+      "date": "2018-01-16",
+      "url": "https://simonwillison.net/2018/Jan/17/datasette-publish/",
+      "summary": "I’ve just released Datasette Publish, a web tool for turning one or more CSV files into an online database with a JSON API. Here’s a demo application I built using …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Building a location to time zone API with SpatiaLite, OpenStreetMap and Datasette",
+      "date": "2017-12-11",
+      "url": "https://simonwillison.net/2017/Dec/12/location-time-zone-api/",
+      "summary": "Given a latitude and longitude, how can we tell what time zone that point lies within? Here’s how I built a simple JSON API to answer that question, using a …",
+      "source": "Weblog"
+    },
+    {
+      "title": "New in Datasette: filters, foreign keys and search",
+      "date": "2017-11-24",
+      "url": "https://simonwillison.net/2017/Nov/25/new-in-datasette/",
+      "summary": "I’ve released Datasette 0.13 with a number of exciting new features (Datasette previously). Filters Datasette’s table view supports query-string based filtering. 0.13 introduces a new user interface for constructing those …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Datasette: instantly create and publish an API for your SQLite databases",
+      "date": "2017-11-12",
+      "url": "https://simonwillison.net/2017/Nov/13/datasette/",
+      "summary": "I just shipped the first public version of datasette, a new tool for creating and publishing JSON APIs for SQLite databases. You can try out out right now at fivethirtyeight.datasettes.com, …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Running a load testing Go utility using Docker for Mac",
+      "date": "2017-11-04",
+      "url": "https://simonwillison.net/2017/Nov/5/golang-docker-for-mac/",
+      "summary": "I’m playing around with Zeit Now at the moment (see my previous entry) and decided to hit it with some traffic using Apache Bench. I got this SSL handshake error: …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Using “import refs” to iteratively import data into Django",
+      "date": "2017-11-03",
+      "url": "https://simonwillison.net/2017/Nov/4/import-refs/",
+      "summary": "I’ve been writing a few scripts to backfill my blog with content I originally posted elsewhere. So far I’ve imported answers I posted on Quora (background), answers I posted on …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Late night dining near Great American Music Hall",
+      "date": "2017-10-26",
+      "url": "https://simonwillison.net/2017/Oct/27/late-night-dining-near-great/",
+      "summary": "Tommy’s Joynt is a couple of blocks away and is a San Francisco institution—great comfort food, inexpensive, crammed with personality and open late.",
+      "source": "Weblog"
+    },
+    {
+      "title": "Porting my blog to Python 3",
+      "date": "2017-10-20",
+      "url": "https://simonwillison.net/2017/Oct/21/python3/",
+      "summary": "This blog is now running on Python 3! Admittedly this is nearly nine years after the first release of Python 3.0, but it’s the first Python 3 project I’ve deployed …",
+      "source": "Weblog"
+    },
+    {
+      "title": "How to set up world-class continuous deployment using free hosted tools",
+      "date": "2017-10-16",
+      "url": "https://simonwillison.net/2017/Oct/17/free-continuous-deployment/",
+      "summary": "I’m going to describe a way to put together a world-class continuous deployment infrastructure for your side-project without spending any money. With continuous deployment every code commit is tested against …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Deploying an asynchronous Python microservice with Sanic and Zeit Now",
+      "date": "2017-10-13",
+      "url": "https://simonwillison.net/2017/Oct/14/async-python-sanic-now/",
+      "summary": "Back in 2008 Natalie Downe and I deployed what today we would call a microservice: json-head, a tiny Google App Engine app that allowed you to make an HTTP head …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Changelogs to help understand the fires in the North Bay",
+      "date": "2017-10-09",
+      "url": "https://simonwillison.net/2017/Oct/10/fires-in-the-north-bay/",
+      "summary": "The situation in the counties north of San Francisco is horrifying right now. I’ve repurposed some of the tools I built to for the Irma Response project last month to …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Recovering missing content from the Internet Archive",
+      "date": "2017-10-07",
+      "url": "https://simonwillison.net/2017/Oct/8/missing-content/",
+      "summary": "When I restored my blog last weekend I used the most recent SQL backup of my blog’s database from back in 2010. I thought it had all of my content …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Should I build my startup’s web-based product as if it’s going to one day be widely adopted and experience high-volume, or instead focus on quick delivery over scalability?",
+      "date": "2017-10-06",
+      "url": "https://simonwillison.net/2017/Oct/7/scalability-or-quick-delivery/",
+      "summary": "Absolutely the second: build for rapid learning, not for eventual scalability. The vast majority of startups fail, and the number one reason they fail is that they didn’t achieve product-market …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Implementing faceted search with Django and PostgreSQL",
+      "date": "2017-10-04",
+      "url": "https://simonwillison.net/2017/Oct/5/django-postgresql-faceted-search/",
+      "summary": "I’ve added a faceted search engine to this blog, powered by PostgreSQL. It supports regular text search (proper search, not just SQL“like” queries), filter by tag, filter by date, filter …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Running gunicorn behind nginx on Heroku for buffering and logging",
+      "date": "2017-10-01",
+      "url": "https://simonwillison.net/2017/Oct/2/nginx-heroku/",
+      "summary": "Heroku’s default setup for Django uses the gunicorn application server. Each Heroku dyno can only run a limited number of gunicorn workers, which means a limited number of requests can …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Getting the blog back together",
+      "date": "2017-09-30",
+      "url": "https://simonwillison.net/2017/Oct/1/ship/",
+      "summary": "Getting this blog up and running again has turned out to be one of those side-projects that keeps threatening to fall down a rabbit hole. I kicked off the work …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Scraping hurricane Irma",
+      "date": "2017-09-09",
+      "url": "https://simonwillison.net/2017/Sep/10/scraping-irma/",
+      "summary": "The Irma Response project is a team of volunteers working together to make information available during and after the storm. There is a huge amount of information out there, on …",
+      "source": "Weblog"
+    },
+    {
+      "title": "The denormalized query engine design pattern",
+      "date": "2017-08-15",
+      "url": "https://simonwillison.net/2017/Aug/16/denormalized-query-engine/",
+      "summary": "I presented this talk at DjangoCon 2017 in Spokane, Washington. Below is the abstract, the slides and the YouTube video of the talk. Abstract Most web applications need to offer …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Doc of docs",
+      "date": "2017-07-06",
+      "url": "https://simonwillison.net/2017/Jul/7/doc-of-docs/",
+      "summary": "Here’s a low-tech, high-impact trick I recently learned at work that’s amazingly useful: create a doc-of-docs. This is a Google Docs document containing links to all of the other documents, …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Software or project management technique for DIY home renovations?",
+      "date": "2017-07-02",
+      "url": "https://simonwillison.net/2017/Jul/3/software-or-project-management-technique/",
+      "summary": "We’ve been using a Trello board for this. Free, flexible, fun to use and has good mobile as well as desktop support. You can model “this task requires this task …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Free Afternoon in San Francisco with no car",
+      "date": "2017-06-21",
+      "url": "https://simonwillison.net/2017/Jun/22/free-afternoon-in-san-francisco/",
+      "summary": "My absolute favorite thing to do in SF is to walk up a hill. My favourite hill in the city is Corona Heights over in the Castro—it’s beautiful and the …",
+      "source": "Weblog"
+    },
+    {
+      "title": "A thing to do in London that is special, unusual and fun",
+      "date": "2017-06-07",
+      "url": "https://simonwillison.net/2017/Jun/8/a-thing-to-do-in/",
+      "summary": "London has some of the best cocktail bars in the world. I’m a big fan of this top 50 list, which is updated every year based on an international panel …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Podcasts for commuting to",
+      "date": "2017-05-02",
+      "url": "https://simonwillison.net/2017/May/3/podcasts-for-commuting-to/",
+      "summary": "The BBC world service Documentary podcast features “the best of BBC World Service documentaries and other factual programmes” and is absolutely spectacular. The quality is uniformly high. Just one example: …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Looking for a modern day wiki for a group project",
+      "date": "2017-04-10",
+      "url": "https://simonwillison.net/2017/Apr/11/looking-for-a-modern-day/",
+      "summary": "GitHub offers a wiki for each repository. It’s free for public projects (no need to upload any code, just create a repo and ignore the other tabs) of you can …",
+      "source": "Weblog"
+    },
+    {
+      "title": "How do I receive automatic updates from a Facebook group by email?",
+      "date": "2017-03-04",
+      "url": "https://simonwillison.net/2017/Mar/5/how-do-i-receive-automatic/",
+      "summary": "Facebook’s API does provide a feed of recent posts to a group: https://developers.facebook.com/docs/graph-api/reference/v2.8/group/feed It doesn’t look like IFTTT knows how to pull that at the moment—you could send them a …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Where do you like to eat in London?",
+      "date": "2017-02-28",
+      "url": "https://simonwillison.net/2017/Mar/1/where-do-you-like-to/",
+      "summary": "I adore Ya Hala next to Paddington station—Lebanese food (so lots of veggie options), open until midnight, really good tea as well. It’s my first stop in London whenever I’m …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Work process vs technology",
+      "date": "2017-02-28",
+      "url": "https://simonwillison.net/2017/Mar/1/work-process-vs-technology/",
+      "summary": "Do you have a plan for what happens if you lose your hard drive, or someone steals it? I understand your need for offline access, but personally I’m terrified of …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Podcasts to love and fall asleep to",
+      "date": "2017-01-29",
+      "url": "https://simonwillison.net/2017/Jan/30/podcasts-to-love-and-fall/",
+      "summary": "Not technically podcasts but the BBC’s radio output is still free to listen to from anywhere in the world (no ads!) and helps me get to sleep most nights. I …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Where to find well-balanced rationals behind Trump policies?",
+      "date": "2017-01-28",
+      "url": "https://simonwillison.net/2017/Jan/29/where-to-find-wellbalanced-rationals/",
+      "summary": "Reddit’s NeutralPolitics is a reasonably well moderated community that may be relevant for this.",
+      "source": "Weblog"
+    },
+    {
+      "title": "San Francisco Recommendations: comics, fashion, food, and more",
+      "date": "2017-01-26",
+      "url": "https://simonwillison.net/2017/Jan/27/san-francisco-recommendations-comics-fashion/",
+      "summary": "I’m not a huge comics person, but that said I strongly recommend a trip to Isotope Comics in Hayes Valley on a weekday. Go on a weekday when the owner …",
+      "source": "Weblog"
+    },
+    {
+      "title": "A guide to the guides to Paris",
+      "date": "2017-01-24",
+      "url": "https://simonwillison.net/2017/Jan/25/a-guide-to-the-guides/",
+      "summary": "You can’t go wrong with Atlas Obscura. I haven’t used it in Paris (I’ve used it successfully in many other places though, including Mexico City) but from glancing over their …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Help us plan a trip to the English countryside",
+      "date": "2017-01-09",
+      "url": "https://simonwillison.net/2017/Jan/10/help-us-plan-a-trip/",
+      "summary": "The Mechanical Music Museum in Northleach in the Cotswolds is a hidden gem—definitely worth dropping in for their tour.",
+      "source": "Weblog"
+    },
+    {
+      "title": "Simple, delicious eating during long weekend in the mountains",
+      "date": "2017-01-07",
+      "url": "https://simonwillison.net/2017/Jan/8/simple-delicious-eating-during-long/",
+      "summary": "My wife has had great success with this vegan 5 ingredient sweet potato black bean chili recipe—its pretty straight forward to make, scales up extremely well (we’ve fed 15 people …",
+      "source": "Weblog"
+    },
+    {
+      "title": "Wireless access points or mesh networking?",
+      "date": "2017-01-04",
+      "url": "https://simonwillison.net/2017/Jan/5/wireless-access-points-or-mesh/",
+      "summary": "I recently acquired the Netgear Orbi based on this recommendation in the wirecutter and it provides excellent fast wifi across our whole apartment where our previous non-mesh router failed to …",
+      "source": "Weblog"
+    }
+  ],
+  "ignored": [],
+  "aliases": {},
+  "archives": [
+    "https://simonwillison.net/atom/entries/",
+    "https://simonwillison.net/{year}/"
+  ]
+}

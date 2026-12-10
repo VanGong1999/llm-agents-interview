@@ -1,0 +1,539 @@
+{
+  "id": "mistral",
+  "fetchedAt": "2026-12-10",
+  "posts": [
+    {
+      "title": "Content authenticity and detection tools for generative AI transparency",
+      "date": "2026-12-02",
+      "url": "https://mistral.ai/news/content-authenticity/",
+      "summary": "",
+      "source": "News",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "GLM 5.4 is now available on Mistral Cloud",
+      "date": "2026-12-02",
+      "url": "https://mistral.ai/news/glm-5-4/",
+      "summary": "Mistral Cloud now offers GLM-5.4 featuring advanced reasoning, image input support, and a 1M-token context window.",
+      "source": "News",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
+      "date": "2026-12-02",
+      "url": "https://mistral.ai/news/keyrings-textorca-watermark/",
+      "summary": "",
+      "source": "News",
+      "topics": [
+        "推理工程",
+        "对齐与安全",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Voxtral Transcribe 3: Under the hood.",
+      "date": "2026-12-01",
+      "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
+      "summary": "Voxtral Transcribe 3 achieves state-of-the-art transcription and diarization with support for more than 50 languages. It provides fast, accurate and realtime transcriptions to a global audience.",
+      "source": "News",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Mistral Multimodal Embed, aka Clipstral",
+      "date": "2026-11-30",
+      "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+      "summary": "Clipstral is Mistral's 1.2B open-weight multimodal embedding model unifying images, videos and multilingual text, with fast, flexible deployment.",
+      "source": "News",
+      "topics": [
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Build Enterprise Agents, Workflows & Apps in Mistral Studio",
+      "date": "2026-11-05",
+      "url": "https://mistral.ai/news/build-with-studio/",
+      "summary": "Build and deploy enterprise agents, workflows and apps faster with Mistral Studio and Le Chonk full control over your models, data and infrastructure.",
+      "source": "News",
+      "topics": [
+        "Agent",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Mistral Large 4 (Le Chonk) is now open weight",
+      "date": "2026-10-29",
+      "url": "https://mistral.ai/news/mistral-large-4-oss/",
+      "summary": "The weights of Mistral Large 4 (Le Chonk) are now open. A 1T parameter multimodal model, and best open-weight model for coding, trained in Europe.",
+      "source": "News",
+      "topics": [
+        "Agent",
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Voxtral 3: Speech-to-Text, TTS & Voice Agents",
+      "date": "2026-10-22",
+      "url": "https://mistral.ai/news/voxtral-3/",
+      "summary": "Voxtral 3: Mistral's voice agent SDK for real-time speech in 50+ languages, accurate transcription, emotional TTS, deep tool use.",
+      "source": "News",
+      "topics": [
+        "Agent",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Mistral Advances AI for Engineering with NVIDIA",
+      "date": "2026-10-21",
+      "url": "https://mistral.ai/news/mistral-nvidia-ai-for-industrial-engineering/",
+      "summary": "Mistral is collaborating with NVIDIA to develop a new generation of AI-native engineering workflows powered by NVIDIA accelerated computing.",
+      "source": "News",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Introducing Mistral Large 4",
+      "date": "2026-10-06",
+      "url": "https://mistral.ai/news/mistral-large-4/",
+      "summary": "",
+      "source": "News",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Modernizing complex legacy code with AI agents",
+      "date": "2026-09-09",
+      "url": "https://mistral.ai/news/legacy-code-modernization/",
+      "summary": "Mistral helped a European energy operator migrate 40,000 lines of Fortran 77 to C++. Learn how it was done, and the lessons to carry forward.",
+      "source": "News",
+      "topics": [
+        "Agent",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Introducing Agentic Search",
+      "date": "2026-08-20",
+      "url": "https://mistral.ai/news/agentic-search/",
+      "summary": "The retrieval layer that helps AI systems navigate, read, and verify information inside even the most complex documents",
+      "source": "News",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "In-region inference, open models, and new European infrastructure for sovereign AI.",
+      "date": "2026-08-11",
+      "url": "https://mistral.ai/news/regional-inference-open-models-new-compute/",
+      "summary": "Mistral is bringing together the inference infrastructure, open models, and long-term commitments Europe needs to control its AI future, and setting a roadmap for the world.",
+      "source": "News",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Introducing Shieldstral.",
+      "date": "2026-08-04",
+      "url": "https://mistral.ai/news/shieldstral/",
+      "summary": "Shieldstral introduces a 3B open-weights multimodal safety classifier that outperforms models up to 7x its size.",
+      "source": "News",
+      "topics": [
+        "模型发布",
+        "对齐与安全",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Timestral: Mistral's time-series foundation models",
+      "date": "2026-07-15",
+      "url": "https://mistral.ai/news/timestral/",
+      "summary": "State-of-the-art probabilistic forecasting in four sizes (5M–209M params), CPU-efficient, zero-shot ready.",
+      "source": "News",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Version control for prompts & skills in Studio",
+      "date": "2026-07-09",
+      "url": "https://mistral.ai/news/manage-prompts-and-skills-in-studio/",
+      "summary": "Studio provides a system of record for AI prompts and skills—versioned, owned, and traceable. Iterate fast, ship with control, and ensure consistent AI behavior.",
+      "source": "News",
+      "topics": [
+        "Agent",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Leanstral 1.5: Proof Abundance for All",
+      "date": "2026-07-02",
+      "url": "https://mistral.ai/news/leanstral-1-5/",
+      "summary": "",
+      "source": "News",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Bringing more control over your connectors",
+      "date": "2026-06-24",
+      "url": "https://mistral.ai/news/more-control-over-connectors/",
+      "summary": "",
+      "source": "News",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Mistral OCR 4 : SOTA OCR for Document Intelligence",
+      "date": "2026-06-23",
+      "url": "https://mistral.ai/news/ocr-4/",
+      "summary": "Mistral OCR 4 delivers enterprise document AI with 170-language support, bounding boxes, and self-hosted deployment.",
+      "source": "News",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Vibe gets to work.",
+      "date": "2026-05-28",
+      "url": "https://mistral.ai/news/vibe-agent/",
+      "summary": "The unified agent for long-horizon productivity and coding, launching with Work and Code modes. Plus, a new Vibe VS Code extension.",
+      "source": "News",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Introducing physics AI at Mistral: the foundation for engineering acceleration.",
+      "date": "2026-05-27",
+      "url": "https://mistral.ai/news/introducing-physics-ai-at-mistral/",
+      "summary": "A new class of AI models that predict the behavior of physical systems, powering the engineers and hardware products of tomorrow.",
+      "source": "News",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Connect the dots: Build with built-in and custom MCPs in Studio",
+      "date": "2026-05-22",
+      "url": "https://mistral.ai/news/connectors/",
+      "summary": "Connect enterprise data to your AI applications with reusable connectors, direct tool calling, and human-in-the-loop approval controls.",
+      "source": "News",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Remote agents in Vibe. Powered by Mistral Medium 3.5.",
+      "date": "2026-05-22",
+      "url": "https://mistral.ai/news/vibe-remote-agents-mistral-medium-3-5/",
+      "summary": "Introducing Mistral Medium 3.5, remote coding agents in Vibe, plus new Work mode in Le Chat for complex tasks.",
+      "source": "News",
+      "topics": [
+        "Agent",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Speaking of Voxtral",
+      "date": "2026-03-23",
+      "url": "https://mistral.ai/news/voxtral-tts/",
+      "summary": "Voxtral TTS: A frontier, open-weights text-to-speech model that’s fast, instantly adaptable, and produces lifelike speech for voice agents.",
+      "source": "News",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introducing Forge",
+      "date": "2026-03-17",
+      "url": "https://mistral.ai/news/forge/",
+      "summary": "Today, we’re introducing Forge, a system for enterprises to build frontier-grade AI models grounded in their proprietary knowledge.",
+      "source": "News",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introducing Mistral Small 4",
+      "date": "2026-03-16",
+      "url": "https://mistral.ai/news/mistral-small-4/",
+      "summary": "",
+      "source": "News",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Leanstral: Open-Source foundation for trustworthy vibe-coding",
+      "date": "2026-03-16",
+      "url": "https://mistral.ai/news/leanstral/",
+      "summary": "",
+      "source": "News",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Mistral AI partners with NVIDIA to accelerate open frontier models",
+      "date": "2026-03-16",
+      "url": "https://mistral.ai/news/mistral-ai-and-nvidia-partner-to-accelerate-open-frontier-models/",
+      "summary": "",
+      "source": "News",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Rails testing on autopilot: Building an agent that writes what developers won't",
+      "date": "2026-03-11",
+      "url": "https://mistral.ai/news/rails-testing-on-autopilot-building-an-agent-that-writes-what-developers-wont/",
+      "summary": "",
+      "source": "News",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Heaps do lie: debugging a memory leak in vLLM.",
+      "date": "2026-01-21",
+      "url": "https://mistral.ai/news/debugging-memory-leak-in-vllm/",
+      "summary": "",
+      "source": "News",
+      "topics": [
+        "推理工程",
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Introducing Mistral OCR 3",
+      "date": "2025-12-17",
+      "url": "https://mistral.ai/news/mistral-ocr-3/",
+      "summary": "",
+      "source": "News",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Introducing: Devstral 2 and Mistral Vibe CLI.",
+      "date": "2025-12-09",
+      "url": "https://mistral.ai/news/devstral-2-vibe-cli/",
+      "summary": "",
+      "source": "News",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Introducing Mistral 3",
+      "date": "2025-12-02",
+      "url": "https://mistral.ai/news/mistral-3/",
+      "summary": "",
+      "source": "News",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Le Chat. Custom MCP connectors. Memories.",
+      "date": "2025-09-02",
+      "url": "https://mistral.ai/news/le-chat-mcp-connectors-memories/",
+      "summary": "",
+      "source": "News",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Make Memory work for you.",
+      "date": "2025-09-02",
+      "url": "https://mistral.ai/news/memory/",
+      "summary": "",
+      "source": "News",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Unlocking the potential of vision language models on satellite imagery through fine-tuning",
+      "date": "2025-08-01",
+      "url": "https://mistral.ai/news/unlocking-potential-vision-language-models-satellite-imagery-fine-tuning/",
+      "summary": "",
+      "source": "News",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Announcing Codestral 25.08 and the Complete Mistral Coding Stack for Enterprise",
+      "date": "2025-07-30",
+      "url": "https://mistral.ai/news/codestral-25-08/",
+      "summary": "",
+      "source": "News",
+      "topics": [
+        "Agent",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Upgrading agentic coding capabilities with the new Devstral models",
+      "date": "2025-07-10",
+      "url": "https://mistral.ai/news/devstral-2507/",
+      "summary": "",
+      "source": "News",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Mistral Compute",
+      "date": "2025-06-11",
+      "url": "https://mistral.ai/news/mistral-compute/",
+      "summary": "",
+      "source": "News",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Build AI agents with the Mistral Agents API",
+      "date": "2025-05-27",
+      "url": "https://mistral.ai/news/agents-api/",
+      "summary": "",
+      "source": "News",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Evaluating RAG with LLM as a Judge",
+      "date": "2025-04-09",
+      "url": "https://mistral.ai/news/llm-as-rag-judge/",
+      "summary": "",
+      "source": "News",
+      "topics": [
+        "评测",
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Mistral Small 3.1",
+      "date": "2025-03-17",
+      "url": "https://mistral.ai/news/mistral-small-3-1/",
+      "summary": "",
+      "source": "News",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Empowering product development with an agentic workflow",
+      "date": "2025-03-04",
+      "url": "https://mistral.ai/news/agentic-workflows-from-meetings-to-dev-tickets/",
+      "summary": "",
+      "source": "News",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Mistral Small 3",
+      "date": "2025-01-30",
+      "url": "https://mistral.ai/news/mistral-small-3/",
+      "summary": "",
+      "source": "News",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Codestral 25.01",
+      "date": "2025-01-13",
+      "url": "https://mistral.ai/news/codestral-2501/",
+      "summary": "",
+      "source": "News",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "[Deprecated] Pixtral Large",
+      "date": "2024-11-18",
+      "url": "https://mistral.ai/news/pixtral-large/",
+      "summary": "Pixtral Large is deprecated. Discover Mistral AI’s latest vision models and capabilities in our updated documentation.",
+      "source": "News",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Mistral batch API",
+      "date": "2024-11-07",
+      "url": "https://mistral.ai/news/batch-api/",
+      "summary": "Lower cost API for AI builders.",
+      "source": "News",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "[Deprecated] Pixtral 12B",
+      "date": "2024-09-17",
+      "url": "https://mistral.ai/news/pixtral-12b/",
+      "summary": "Pixtral 12B is deprecated. Discover Mistral AI’s latest vision models and capabilities in our updated documentation.",
+      "source": "News",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Mistral AI Fine-tuning Hackathon",
+      "date": "2024-06-05",
+      "url": "https://mistral.ai/news/2024-ft-hackathon/",
+      "summary": "We are thrilled to announce the Mistral AI fine-tuning hackathon, a virtual experience taking place from June 5 - 30, 2024.",
+      "source": "News",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Bringing open AI models to the frontier",
+      "date": "2023-09-27",
+      "url": "https://mistral.ai/news/about-mistral-ai/",
+      "summary": "Why we're building Mistral AI.",
+      "source": "News",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Mistral 7B",
+      "date": "2023-09-27",
+      "url": "https://mistral.ai/news/announcing-mistral-7b/",
+      "summary": "The best 7B model to date, Apache 2.0",
+      "source": "News",
+      "topics": [
+        "模型发布"
+      ]
+    }
+  ]
+}

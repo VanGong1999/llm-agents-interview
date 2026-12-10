@@ -1,0 +1,20 @@
+[
+  {
+    "date": "2026-12-10",
+    "hotPosts": [
+      "https://x.com/_philschmid/status/2130539342699667668",
+      "https://x.com/suraj_sharma14/status/2130626046584295546"
+    ],
+    "aiNews": [
+      "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+    ],
+    "engineeringArticles": [
+      "https://pub.sakana.ai/autosim/",
+      "https://vllm.ai/blog/2026-12-09-vllm-nvidia-nim-open-model-inference",
+      "https://huggingface.co/blog/recall-eval",
+      "https://modal.com/blog/reprogramming-rubin",
+      "https://www.langchain.com/blog/building-persistent-agents",
+      "https://github.com/MiniMax-AI/minimax-code/blob/main/docs/MiniMax_Code_Technical_Report.pdf"
+    ]
+  }
+]

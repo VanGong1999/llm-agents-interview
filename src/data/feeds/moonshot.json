@@ -1,0 +1,30 @@
+{
+  "id": "moonshot",
+  "fetchedAt": "2026-12-10",
+  "posts": [
+    {
+      "title": "Kimi K3.1 Pro Tech Blog: Advancing Open Intelligence",
+      "date": "2026-11-04",
+      "url": "https://www.kimi.com/en/blog/kimi-k3-1-pro",
+      "summary": "Introducing Kimi K3.1 Pro, our most capable 3T-class open-weight model with 1M-token context and major advances in coding, 3D modeling, and financial research.",
+      "source": "技术博客",
+      "topics": [
+        "Agent",
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Kimi K3 Tech Blog: Open Frontier Intelligence",
+      "date": "2026-07-27",
+      "url": "https://www.kimi.com/en/blog/kimi-k3",
+      "summary": "Kimi K3 is the world's first open 3T-class model — frontier performance across coding, knowledge work, and reasoning, with native multimodality and 1M context.",
+      "source": "技术博客",
+      "topics": [
+        "Agent",
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    }
+  ]
+}

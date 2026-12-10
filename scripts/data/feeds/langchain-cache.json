@@ -1,0 +1,433 @@
+{
+  "excluded": [
+    {
+      "title": "LangChain Raises $300M Series C at $3B Valuation",
+      "date": "2026-11-13",
+      "url": "https://www.langchain.com/blog/series-c",
+      "summary": "LangChain raises $300M Series C at a $3B valuation, led by CapitalG, to help every company own its intelligence with LangSmith, the agent engineering platform.",
+      "source": "Blog"
+    },
+    {
+      "title": "How Workday Built an Enterprise-Scale AI Agent Platform with LangGraph and LangSmith",
+      "date": "2026-11-10",
+      "url": "https://www.langchain.com/blog/how-workday-built-an-enterprise-scale-ai-agent-platform-with-langgraph-and-langsmith",
+      "summary": "See how Workday used LangGraph and LangSmith to build an internal AI agent platform that cut prototype time from months to less than a day and compliance needs.",
+      "source": "Blog"
+    },
+    {
+      "title": "How Numan Built an Eval-First AI Health Coach with LangGraph and LangSmith",
+      "date": "2026-10-19",
+      "url": "https://www.langchain.com/blog/how-numan-built-an-eval-first-ai-health-coach-with-langgraph-and-langsmith",
+      "summary": "How Numan built Nu, an AI health coach, on LangGraph and LangSmith with per-category evals, simulated conversations, and safety gates on a regulatory line.",
+      "source": "Blog"
+    },
+    {
+      "title": "October 2026 LangChain Newsletter: Everything we shipped at Interrupt NYC & London",
+      "date": "2026-10-15",
+      "url": "https://www.langchain.com/blog/october-2026-langchain-newsletter",
+      "summary": "What we shipped at Interrupt NYC and London: LangSmith AI Search, Engine v2, Trajectories, Custom Apps, Fine-Tuning, and Managed Deep Agents v0.9.",
+      "source": "Blog"
+    },
+    {
+      "title": "How Orange Business Built Live Intelligence with LangChain and LangSmith",
+      "date": "2026-10-13",
+      "url": "https://www.langchain.com/blog/how-orange-business-built-live-intelligence-on-langchain-and-langsmith",
+      "summary": "Learn how Orange Business used LangChain and LangSmith to build Live Intelligence, a governed AI platform for agents, evals, observability, and production scale.",
+      "source": "Blog"
+    },
+    {
+      "title": "How Snyk Turned an Internal Support Agent into a Customer Feature",
+      "date": "2026-10-08",
+      "url": "https://www.langchain.com/blog/how-snyk-turned-an-internal-support-agent-into-a-customer-feature",
+      "summary": "Discover how Snyk transformed an internal support agent into Snyk Assist, a customer-facing AI feature powered by LangChain, LangGraph, and LangSmith.",
+      "source": "Blog"
+    },
+    {
+      "title": "The Reliability Layer for Healthcare AI: Common LangSmith Use Cases",
+      "date": "2026-09-22",
+      "url": "https://www.langchain.com/blog/reliability-healthcare-ai-langsmith-use-cases",
+      "summary": "See how LangSmith helps healthcare AI teams turn clinical review into reusable evaluators, datasets, and release gates for safer AI in production.",
+      "source": "Blog"
+    },
+    {
+      "title": "How Included Health Built Federated Healthcare Agents with LangGraph and Deep Agents",
+      "date": "2026-09-17",
+      "url": "https://www.langchain.com/blog/how-included-health-built-federated-agents-for-healthcare-navigation-with-deep-agents-and-langgraph",
+      "summary": "See how Included Health used Deep Agents, LangGraph, and LangSmith to build Dot, a federated healthcare navigation agent with human handoff and clinical oversight.",
+      "source": "Blog"
+    },
+    {
+      "title": "How Stripe Built Kai on Deep Agents in 1 Week",
+      "date": "2026-08-03",
+      "url": "https://www.langchain.com/blog/how-stripe-built-their-knowledge-ai-platform-on-deep-agents",
+      "summary": "Learn how Stripe built Kai, a company-wide AI agent on LangChain, LangGraph, and Deep Agents, reaching 5,000 users in roughly 4 weeks.",
+      "source": "Blog"
+    },
+    {
+      "title": "July 2026: LangChain Newsletter — NemoClaw Blueprint, OpenWiki Brains, and More",
+      "date": "2026-07-23",
+      "url": "https://www.langchain.com/blog/july-2026-langchain-newsletter",
+      "summary": "NemoClaw Deep Agents blueprint, LangSmith Sandboxes free trial, Fleet Slack integration, voice tracing, OpenWiki Brains, and RLMs in Deep Agents. See what's new at LangChain",
+      "source": "Blog"
+    },
+    {
+      "title": "How Apollo Uses Deep Agents and LangSmith for GTM AI",
+      "date": "2026-07-21",
+      "url": "https://www.langchain.com/blog/how-apollo-rebuilt-its-ai-assistant-on-deep-agents-to-power-the-full-gtm-loop",
+      "summary": "Apollo uses Deep Agents and LangSmith to power an AI Assistant that handles prospecting, enrichment, outreach, analytics, and MCP integrations.",
+      "source": "Blog"
+    },
+    {
+      "title": "How Schneider Electric Built Their LLMOps Foundations With LangSmith",
+      "date": "2026-07-07",
+      "url": "https://www.langchain.com/blog/how-schneider-electric-built-their-llmops-foundations-at-enterprise-scale-with-langsmith",
+      "summary": "Learn how Schneider Electric built enterprise LLMOps foundations with LangSmith to improve observability, evaluation, and deployment for AI products at scale.",
+      "source": "Blog"
+    },
+    {
+      "title": "How Pendo uses LangSmith to trace Novus from user behavior to code fixes",
+      "date": "2026-07-01",
+      "url": "https://www.langchain.com/blog/how-pendo-used-langsmith-to-trace-novus-from-user-behavior-to-code-fixes",
+      "summary": "Pendo used LangSmith to debug, evaluate, and monitor Novus, its AI product agent that turns behavioral data and session replays into code fixes.",
+      "source": "Blog"
+    },
+    {
+      "title": "How Candidly Built State-Aware Agent Harnesses in LangSmith",
+      "date": "2026-06-29",
+      "url": "https://www.langchain.com/blog/how-candidly-built-state-aware-agent-harnesses-with-langsmith",
+      "summary": "Candidly's agent Cait reads partial traces to infer user state mid-conversation and steer replies, using a LangSmith labeling pipeline at 92.3% human agreement.",
+      "source": "Blog"
+    },
+    {
+      "title": "How Box AI built enterprise content agents with Deep Agents",
+      "date": "2026-06-12",
+      "url": "https://www.langchain.com/blog/building-box-ai-how-an-enterprise-content-platform-went-ai-native-with-deep-agents",
+      "summary": "See how Box built Box Agent on Deep Agents to search, analyze, and synthesize enterprise content while preserving security, permissions, and model flexibility.",
+      "source": "Blog"
+    },
+    {
+      "title": "How Benchling builds agents when the smartest AI isn't smart enough",
+      "date": "2026-06-11",
+      "url": "https://www.langchain.com/blog/benchling-max-agency-podcast",
+      "summary": "Discover how Benchling, the R&D data platform, leverages AI agents to accelerate scientific discovery. In this episode of Max Agency, Head of AI Nicholas Larus-Stone and host Harrison Chase discuss the complexities of building agents for life sciences, including the use of multi-model architectures, production trace…",
+      "source": "Blog"
+    },
+    {
+      "title": "How Rippling built production AI in 6 months with Deep Agents and LangSmith",
+      "date": "2026-06-01",
+      "url": "https://www.langchain.com/blog/how-rippling-went-ai-native-across-every-product-in-6-months-with-deep-agents-and-langsmith",
+      "summary": "Rippling uses LangChain Deep Agents and LangSmith to run cross-domain AI across HR, IT, finance, payroll, and global operations.",
+      "source": "Blog"
+    },
+    {
+      "title": "How Lyft Built a Self-Serve AI Agent Platform with LangGraph and LangSmith",
+      "date": "2026-05-27",
+      "url": "https://www.langchain.com/blog/lyft-built-a-self-serve-ai-agent-platform-for-customer-support-with-langgraph-and-langsmith",
+      "summary": "Lyft used LangGraph and LangSmith to build a self-serve AI agent platform for customer support, cutting agent development from months to weeks.",
+      "source": "Blog"
+    },
+    {
+      "title": "How Madrigal Built a Flexible and Scalable Multi-Agent Research and Intelligence Platform for Pharma with LangChain and LangSmith",
+      "date": "2026-04-29",
+      "url": "https://www.langchain.com/blog/customers-madrigal",
+      "summary": "See how Madrigal Pharmaceuticals built a modular, multi-agent research platform on LangChain and LangGraph. They deployed on LangSmith and went from prototype to enterprise deployment in weeks.",
+      "source": "Blog"
+    },
+    {
+      "title": "April 2026: LangChain Newsletter",
+      "date": "2026-04-27",
+      "url": "https://www.langchain.com/blog/april-2026-langchain-newsletter",
+      "summary": "April means we're officially counting down to Interrupt. We’ve got two more meetups on the agent improvement loop before April officially closes out in New York and San Francisco. RSVP while seats still last!",
+      "source": "Blog"
+    },
+    {
+      "title": "How Credit Genie used Insights Agent to improve their AI financial assistant",
+      "date": "2026-04-20",
+      "url": "https://www.langchain.com/blog/credit-genie-insights-agent-financial-assistant",
+      "summary": "Learn how Credit Genie leveraged LangSmith Insights Agent to improve AskGenie, their customer-facing AI financial assistant.",
+      "source": "Blog"
+    },
+    {
+      "title": "March 2026: LangChain Newsletter",
+      "date": "2026-04-01",
+      "url": "https://www.langchain.com/blog/march-2026-langchain-newsletter",
+      "summary": "It feels like spring has sprung here, and so has a new NVIDIA integration, ticket sales for Interrupt 2026, and announcing LangSmith Fleet (formerly Agent Builder).",
+      "source": "Blog"
+    },
+    {
+      "title": "How Kensho built a multi-agent framework with LangGraph to solve trusted financial data retrieval",
+      "date": "2026-03-26",
+      "url": "https://www.langchain.com/blog/customers-kensho",
+      "summary": "Discover how Kensho, S&P Global’s AI innovation engine, leveraged LangGraph to create its Grounding framework–a unified agentic access layer solving fragmented financial data retrieval at enterprise scale.",
+      "source": "Blog"
+    },
+    {
+      "title": "How Moda Builds Production-Grade AI Design Agents with Deep Agents",
+      "date": "2026-03-24",
+      "url": "https://www.langchain.com/blog/how-moda-builds-production-grade-ai-design-agents-with-deep-agents",
+      "summary": "Moda uses a multi-agent system built on Deep Agents and traced through LangSmith to let non-designers create and iterate on professional-grade visuals.",
+      "source": "Blog"
+    },
+    {
+      "title": "February 2026: LangChain Newsletter",
+      "date": "2026-03-04",
+      "url": "https://www.langchain.com/blog/febraury-2026-langchain-newsletter",
+      "summary": "February 2026 updates from LangChain: new Agent Builder features, production monitoring insights, Deep Agents v0.4, and Interrupt 2026 event details.",
+      "source": "Blog"
+    },
+    {
+      "title": "January 2026: LangChain Newsletter",
+      "date": "2026-01-30",
+      "url": "https://www.langchain.com/blog/january-2026-langchain-newsletter",
+      "summary": "Read about the latest product updates, events, and content from the LangChain team",
+      "source": "Blog"
+    },
+    {
+      "title": "How Remote uses LangChain and LangGraph to onboard thousands of customers with AI",
+      "date": "2026-01-19",
+      "url": "https://www.langchain.com/blog/customers-remote",
+      "summary": "Learn how Remote uses LangChain and LangGraph to build AI agents that automate customer onboarding and migrate HR and payroll data at scale.",
+      "source": "Blog"
+    },
+    {
+      "title": "How Jimdo empower solopreneurs with AI-powered business assistance",
+      "date": "2025-11-20",
+      "url": "https://www.langchain.com/blog/customers-jimdo",
+      "summary": "See how Jimdo uses LangChain.js, LangGraph.js, and LangSmith to deliver personalized business insights that drive 50% more first customer contacts and 40% more overall customer activity.",
+      "source": "Blog"
+    },
+    {
+      "title": "How ServiceNow uses LangSmith to get visibility into its customer success agents",
+      "date": "2025-11-17",
+      "url": "https://www.langchain.com/blog/customers-servicenow",
+      "summary": "See how ServiceNow uses LangChain's LangSmith to monitor and optimize AI customer success agents, gaining critical visibility into agent performance and interactions.",
+      "source": "Blog"
+    },
+    {
+      "title": "LangChain raises $125M to build the platform for agent engineering",
+      "date": "2025-10-20",
+      "url": "https://www.langchain.com/blog/series-b",
+      "summary": "We raised $125M at a $1.25B valuation to build the platform for agent engineering.",
+      "source": "Blog"
+    },
+    {
+      "title": "How Bertelsmann Built a Multi-Agent System to Empower Creatives",
+      "date": "2025-07-29",
+      "url": "https://www.langchain.com/blog/customer-bertelsmann",
+      "summary": "See how one of the world’s biggest media companies leveraged LangGraph from its earliest days to build and deploy a multi-agent system to production that empowers creativity.",
+      "source": "Blog"
+    },
+    {
+      "title": "How Exa built a Web Research Multi-Agent System with LangGraph and LangSmith",
+      "date": "2025-07-01",
+      "url": "https://www.langchain.com/blog/exa",
+      "summary": "See how Exa used LangGraph and LangSmith to build a multi-agent web research system to process research queries",
+      "source": "Blog"
+    },
+    {
+      "title": "How and when to build multi-agent systems",
+      "date": "2025-06-16",
+      "url": "https://www.langchain.com/blog/how-and-when-to-build-multi-agent-systems",
+      "summary": "Learn when to build multi-agent AI systems and when to avoid them. Context engineering best practices, reliability patterns, and production insights.",
+      "source": "Blog"
+    },
+    {
+      "title": "How Webtoon Entertainment built agentic workflows with LangGraph to scale story understanding",
+      "date": "2025-05-19",
+      "url": "https://www.langchain.com/blog/customers-webtoon",
+      "summary": "See how Webtoon is transforming storytelling with agent workflows built on LangGraph for content discovery to help marketing, transation, and recommendation teams.",
+      "source": "Blog"
+    },
+    {
+      "title": "How Outshift by Cisco achieved a 10x productivity boost with their Agentic AI Platform Engineer",
+      "date": "2025-05-04",
+      "url": "https://www.langchain.com/blog/cisco-outshift",
+      "summary": "See how Cisco Outshift built an AI Platform Engineer to boost productivity 10x, taking tasks like setting up CI/CD pipelines from a week to under an hour.",
+      "source": "Blog"
+    },
+    {
+      "title": "How DocentPro Built a Multi-Agent Travel Companion with LangGraph",
+      "date": "2025-04-29",
+      "url": "https://www.langchain.com/blog/customers-docentpro",
+      "summary": "See how DocentPro built a multi-agent system in LangGraph and traces and monitors interactions with LangSmith for their AI search itinerary agent",
+      "source": "Blog"
+    },
+    {
+      "title": "How Trellix cut log parsing time from days to minutes with LangGraph Studio and LangSmith",
+      "date": "2025-04-22",
+      "url": "https://www.langchain.com/blog/customers-trellix",
+      "summary": "See how cybersecurity company Trellix used LangGraph Studio to visualize and debug agent interactions, plus LangSmith for agent evaluations",
+      "source": "Blog"
+    },
+    {
+      "title": "How Harmonic built an investment agent with LangGraph and LangSmith— so VCs can focus on founders",
+      "date": "2025-04-13",
+      "url": "https://www.langchain.com/blog/customers-harmonic",
+      "summary": "See how Harmonic uses LangSmith and LangGraph products to streamline venture investing workflows.",
+      "source": "Blog"
+    },
+    {
+      "title": "How Lovable uses LangSmith to debug & monitor agents in production",
+      "date": "2025-03-25",
+      "url": "https://www.langchain.com/blog/customers-lovable",
+      "summary": "Discover how Lovable leveraged LangSmith to gain visibility into its agent’s interactions, rapidly scaling its AI software engineer agent to $25M ARR in just 4 months.",
+      "source": "Blog"
+    },
+    {
+      "title": "How Inconvo is improving customer-facing analytics with conversational AI built on LangGraph",
+      "date": "2025-03-19",
+      "url": "https://www.langchain.com/blog/customers-inconvo",
+      "summary": "See how Inconvo leverages LangGraph to empower non-technical users to conduct data analysis seamlessly through natural language queries.",
+      "source": "Blog"
+    },
+    {
+      "title": "How C.H. Robinson is transforming the logistics industry with LangChain",
+      "date": "2025-03-10",
+      "url": "https://www.langchain.com/blog/customers-chrobinson",
+      "summary": "Global logistics provider saves 600+ hours a day with tech they built using LangGraph, LangGraph Studio, and LangSmith developer tools.",
+      "source": "Blog"
+    },
+    {
+      "title": "How Build.inc used LangGraph to launch a Multi-Agent Architecture for automating critical CRE workflows for Data Center Development.",
+      "date": "2025-03-05",
+      "url": "https://www.langchain.com/blog/how-build-inc-used-langgraph-to-launch-a-multi-agent-architecture-for-automating-critical-cre-workflows-for-data-center-development",
+      "summary": "Learn how Build.inc used LangGraph to automate CRE workflows with 25+ agents, reducing land diligence from 4 weeks to 75 minutes for data center development.",
+      "source": "Blog"
+    },
+    {
+      "title": "How Klarna's AI assistant redefined customer support at scale for 85 million active users",
+      "date": "2025-02-12",
+      "url": "https://www.langchain.com/blog/customers-klarna",
+      "summary": "Klarna's AI assistant is revolutionizing the personal shopping experience, including customer service and productivity. See how they used LangGraph and LangSmith to achieve 80% faster customer resolution times.",
+      "source": "Blog"
+    },
+    {
+      "title": "How Vizient empowers healthcare providers with reliable GenAI insights using LangGraph and LangSmith",
+      "date": "2025-02-10",
+      "url": "https://www.langchain.com/blog/customers-vizient",
+      "summary": "Vizient's GenAI platform helps users manage data to query for information ranging from patient outcomes to clinical benchmarking. See how they used LangGraph and LangSmith for multi-agent system reliability and prompt management.",
+      "source": "Blog"
+    },
+    {
+      "title": "How Infor is Transforming Enterprise AI using LangGraph and LangSmith",
+      "date": "2025-02-06",
+      "url": "https://www.langchain.com/blog/customers-infor",
+      "summary": "See how Infor is using the full LangChain product suite — including LangChain, LangGraph, and LangSmith — to drive enterprise automation for the cloud.",
+      "source": "Blog"
+    },
+    {
+      "title": "How Minimal built a multi-agent customer support system with LangGraph & LangSmith",
+      "date": "2025-01-20",
+      "url": "https://www.langchain.com/blog/how-minimal-built-a-multi-agent-customer-support-system-with-langgraph-langsmith",
+      "summary": "Learn how Minimal built a multi-agent AI system with LangGraph & LangSmith to automate 90% of e-commerce support tickets, delivering 80%+ efficiency gains.",
+      "source": "Blog"
+    },
+    {
+      "title": "How AppFolio transformed property management workflows with Realm-X, built using LangGraph and LangSmith",
+      "date": "2024-12-16",
+      "url": "https://www.langchain.com/blog/customers-appfolio",
+      "summary": "See how AppFolio's AI-powered copilot Realm-X has saved property managers over 10 hours per week. Learn how they improved Realm-X's performance 2x using LangSmith and built an agent architecture with LangGraph.",
+      "source": "Blog"
+    },
+    {
+      "title": "How Airtop built web-automation for AI agents powered by the LangChain ecosystem",
+      "date": "2024-11-26",
+      "url": "https://www.langchain.com/blog/customers-airtop",
+      "summary": "See how Airtop, which provides browser automation for AI agents, built a flexible agent architecture with LangGraph and debugged and refined prompts in LangSmith.",
+      "source": "Blog"
+    },
+    {
+      "title": "How Dun & Bradstreet’s ChatD&B™ uses LangChain and LangSmith to deliver trusted, data-driven AI insights",
+      "date": "2024-11-18",
+      "url": "https://www.langchain.com/blog/customers-dun-bradstreet",
+      "summary": "Learn how Dun & Bradstreet, a leading financial data analytics company, empowers global clients with business data — from credit risk to ownership structures — to make better decisions using their AI assistant, Chat D&B. See how LangChain and LangSmith have helped Dun & Bradstreet on their journey.",
+      "source": "Blog"
+    },
+    {
+      "title": "How Chaos Labs built a multi-agent system for resolution in prediction markets",
+      "date": "2024-11-06",
+      "url": "https://www.langchain.com/blog/how-chaos-labs-built-a-multi-agent-system-for-resolution-in-prediction-markets",
+      "summary": "Learn how Chaos Labs built Edge AI Oracle with LangGraph's multi-agent system for objective, transparent prediction market resolutions.",
+      "source": "Blog"
+    },
+    {
+      "title": "How Tradestack launched their MVP in 6 weeks using LangGraph Cloud",
+      "date": "2024-09-25",
+      "url": "https://www.langchain.com/blog/customers-tradestack",
+      "summary": "See how Tradestack built and launched their MVP with LangGraph Cloud, adding reliability and improved performance to their agentic workflows.",
+      "source": "Blog"
+    },
+    {
+      "title": "How Podium optimized agent behavior and reduced engineering intervention by 90% with LangSmith",
+      "date": "2024-08-15",
+      "url": "https://www.langchain.com/blog/customers-podium",
+      "summary": "See how Podium tests across the lifecycle development of their AI employee agent, using LangSmith for dataset curation and finetuning. They improved agent F1 response quality to 98% and reduced the need for engineering intervention by 90%.",
+      "source": "Blog"
+    },
+    {
+      "title": "How Factory used LangSmith to automate their feedback loop and improve iteration speed by 2x",
+      "date": "2024-06-19",
+      "url": "https://www.langchain.com/blog/customers-factory",
+      "summary": "How Factory AI uses LangSmith to debug issues and close the product feedback loop, resulting in a 2x improvement in iteration speed.",
+      "source": "Blog"
+    },
+    {
+      "title": "How Dosu Used LangSmith to Achieve a 30% Accuracy Improvement with No Prompt Engineering",
+      "date": "2024-05-02",
+      "url": "https://www.langchain.com/blog/dosu-langsmith-no-prompt-eng",
+      "summary": "Dosu achieved 30% accuracy improvement with LangSmith's continual in-context learning—no prompt engineering needed. Discover the simple technique.",
+      "source": "Blog"
+    },
+    {
+      "title": "Announcing the General Availability of LangSmith and Our Series A Led By Sequoia Capital",
+      "date": "2024-02-15",
+      "url": "https://www.langchain.com/blog/langsmith-ga",
+      "summary": "LangSmith is now generally available. Build, test, and monitor LLM applications from prototyping to production with debugging and evaluations.",
+      "source": "Blog"
+    },
+    {
+      "title": "LangChain partners with Elastic to launch the Elastic AI Assistant",
+      "date": "2024-01-30",
+      "url": "https://www.langchain.com/blog/langchain-partners-with-elastic-to-launch-the-elastic-ai-assistant",
+      "summary": "How Elastic built an AI Assistant for security teams using LangChain and LangSmith to reduce response times and automate alert analysis.",
+      "source": "Blog"
+    },
+    {
+      "title": "How Rubric Labs and Graphite leveraged LLMs to create personalized videos at scale",
+      "date": "2023-12-19",
+      "url": "https://www.langchain.com/blog/rubric-labs-graphite-personalized-video-at-scale",
+      "summary": "How Rubric Labs and Graphite generated personalized, unique GitHub Wrapped 2023 videos for each user.",
+      "source": "Blog"
+    },
+    {
+      "title": "LangChain Expands Collaboration with Microsoft",
+      "date": "2023-11-15",
+      "url": "https://www.langchain.com/blog/langchain-expands-collaboration-with-microsoft",
+      "summary": "LangChain and Microsoft expand collaboration for deeper Azure integrations, streamlined LangSmith procurement, and enterprise AI application tools.",
+      "source": "Blog"
+    },
+    {
+      "title": "LangChain and Scrimba Partner to help Web Devs become AI Engineers",
+      "date": "2023-09-21",
+      "url": "https://www.langchain.com/blog/langchain-and-scrimba-partner-to-help-web-devs-become-ai-engineers",
+      "summary": "Learn AI engineering with LangChain and Scrimba's free interactive course. Build real-world LLM applications with hands-on challenges.",
+      "source": "Blog"
+    },
+    {
+      "title": "TED AI Hackathon Kickoff (and projects we’d love to see)",
+      "date": "2023-09-19",
+      "url": "https://www.langchain.com/blog/ted-ai-hackathon-kickoff",
+      "summary": "Join the TED AI Hackathon starting October 14. Get LangChain resources and tutorials to build your first LLM app and compete for prizes.",
+      "source": "Blog"
+    },
+    {
+      "title": "Lepton x LangChain: Earning Sage, How to Transform AI into a Savvy CFO",
+      "date": "2023-07-24",
+      "url": "https://www.langchain.com/blog/lepton-x-langchain-earning-sage",
+      "summary": "Learn how LeptonAI fine-tuned an open-source LLM to create an AI CFO that answers earnings call questions. Explore their journey using LangChain and LangSmith.",
+      "source": "Blog"
+    }
+  ],
+  "ignored": [],
+  "aliases": {}
+}

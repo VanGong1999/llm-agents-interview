@@ -1,0 +1,62 @@
+{
+  "excluded": [
+    {
+      "title": "Groq raises $650M to scale its AI inference cloud business",
+      "date": "2026-06-22",
+      "url": "https://groq.com/newsroom/groq-raises-usd650m-to-scale-its-ai-inference-cloud-business",
+      "summary": "",
+      "source": "Newsroom"
+    },
+    {
+      "title": "GroqCloud: expanding to meet demand",
+      "date": "2026-02-16",
+      "url": "https://groq.com/blog/groqcloud-expanding-to-meet-demand",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "Groq partners with Paytm: delivering real-time AI for payments and platform intelligence in India",
+      "date": "2025-11-05",
+      "url": "https://groq.com/newsroom/groq-partners-with-paytm-delivering-real-time-ai-for-payments-and-platform-intelligence-in-india",
+      "summary": "Groq, the leader in AI inference, today announced a partnership with Paytm, India’s leading digital payments and financial services distribution company in real-time AI inference, to bring fast, intelligent and low-cost AI to its platform, advancing India’s digital economy by making inference available to builders and…",
+      "source": "Newsroom"
+    },
+    {
+      "title": "McLaren Racing announces Groq as an official partner of the McLaren Formula 1 Team",
+      "date": "2025-09-26",
+      "url": "https://groq.com/newsroom/mclaren-racing-announces-groq-as-an-official-partner-of-the-mclaren-formula-1-team",
+      "summary": "",
+      "source": "Newsroom"
+    },
+    {
+      "title": "Groq applauds Trump’s AI Action Plan, accelerates global AI stack",
+      "date": "2025-07-23",
+      "url": "https://groq.com/newsroom/groq-applauds-trump-administration-ai-action-plan-accelerates-global-deployment-of-american-ai-stack",
+      "summary": "Groq enables global adoption of the American AI Stack with affordable, rapid inference. Empower your AI projects — see how Groq leads U.S. innovation today",
+      "source": "Newsroom"
+    },
+    {
+      "title": "Groq named top 10 national security tech company in U.S.",
+      "date": "2025-07-09",
+      "url": "https://groq.com/newsroom/groq-named-a-top-10-national-security-tech-company-as-it-scales-u-s-built-ai-infrastructure",
+      "summary": "Groq is ranked a Top 10 national security tech company for scaling secure, sovereign U.S. AI infrastructure. See why global leaders trust Groq—read more.",
+      "source": "Newsroom"
+    },
+    {
+      "title": "Saudi Arabia announces $1.5 billion expansion to fuel AI-powered economy with AI tech leader Groq",
+      "date": "2025-02-10",
+      "url": "https://groq.com/newsroom/saudi-arabia-announces-1-5-billion-expansion-to-fuel-ai-powered-economy-with-ai-tech-leader-groq",
+      "summary": "Mountain View, California & Riyadh, Saudi Arabia – February 10, 2025 – Silicon Valley AI pioneer Groq has secured a $1.5 billion commitment from the",
+      "source": "Newsroom"
+    },
+    {
+      "title": "Groq & Carahsoft host GroqDay – accelerating AI for government",
+      "date": "2024-04-23",
+      "url": "https://groq.com/newsroom/groq-and-carahsoft-co-host-first-groqday-for-public-sector-leaders-focused-on-ai-inference-solutions-for-the-government",
+      "summary": "Explore GroqDay co-hosted with Carahsoft—your public sector guide to AI inference solutions for government, live demos, and urgent mission efficiency. Register today.",
+      "source": "Newsroom"
+    }
+  ],
+  "ignored": [],
+  "aliases": {}
+}

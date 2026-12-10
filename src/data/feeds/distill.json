@@ -1,0 +1,530 @@
+{
+  "id": "distill",
+  "fetchedAt": "2026-12-10",
+  "posts": [
+    {
+      "title": "A Gentle Introduction to Graph Neural Networks",
+      "date": "2021-09-02",
+      "url": "https://distill.pub/2021/gnn-intro",
+      "summary": "What components are needed for building learning algorithms that leverage the structure and properties of graphs?",
+      "source": "Distill",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Understanding Convolutions on Graphs",
+      "date": "2021-09-02",
+      "url": "https://distill.pub/2021/understanding-gnns",
+      "summary": "Understanding the building blocks and design choices of graph neural networks.",
+      "source": "Distill",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Distill Hiatus",
+      "date": "2021-07-02",
+      "url": "https://distill.pub/2021/distill-hiatus",
+      "summary": "After five years, Distill will be taking a break.",
+      "source": "Distill",
+      "topics": [
+        "可解释性"
+      ]
+    },
+    {
+      "title": "Adversarial Reprogramming of Neural Cellular Automata",
+      "date": "2021-05-06",
+      "url": "https://distill.pub/selforg/2021/adversarial",
+      "summary": "Reprogramming Neural CA to exhibit novel behaviour, using adversarial attacks.",
+      "source": "Distill",
+      "topics": [
+        "可解释性"
+      ]
+    },
+    {
+      "title": "Weight Banding",
+      "date": "2021-04-08",
+      "url": "https://distill.pub/2020/circuits/weight-banding",
+      "summary": "Weights in the final layer of common visual models appear as horizontal bands. We investigate how and why.",
+      "source": "Distill",
+      "topics": [
+        "可解释性"
+      ]
+    },
+    {
+      "title": "Branch Specialization",
+      "date": "2021-04-05",
+      "url": "https://distill.pub/2020/circuits/branch-specialization",
+      "summary": "When a neural network layer is divided into multiple branches, neurons self-organize into coherent groupings.",
+      "source": "Distill",
+      "topics": [
+        "可解释性",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Multimodal Neurons in Artificial Neural Networks",
+      "date": "2021-03-04",
+      "url": "https://distill.pub/2021/multimodal-neurons",
+      "summary": "We report the existence of multimodal neurons in artificial neural networks, similar to those found in the human brain.",
+      "source": "Distill",
+      "topics": [
+        "可解释性",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Self-Organising Textures",
+      "date": "2021-02-11",
+      "url": "https://distill.pub/selforg/2021/textures",
+      "summary": "Neural Cellular Automata learn to generate textures, exhibiting surprising properties.",
+      "source": "Distill",
+      "topics": [
+        "可解释性"
+      ]
+    },
+    {
+      "title": "Visualizing Weights",
+      "date": "2021-02-04",
+      "url": "https://distill.pub/2020/circuits/visualizing-weights",
+      "summary": "We present techniques for visualizing, contextualizing, and understanding neural network weights.",
+      "source": "Distill",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Curve Circuits",
+      "date": "2021-01-30",
+      "url": "https://distill.pub/2020/circuits/curve-circuits",
+      "summary": "Reverse engineering the curve detection algorithm from InceptionV1 and reimplementing it from scratch.",
+      "source": "Distill",
+      "topics": [
+        "可解释性"
+      ]
+    },
+    {
+      "title": "High-Low Frequency Detectors",
+      "date": "2021-01-27",
+      "url": "https://distill.pub/2020/circuits/frequency-edges",
+      "summary": "A family of early-vision neurons reacting to directional transitions from high to low spatial frequency.",
+      "source": "Distill",
+      "topics": [
+        "可解释性"
+      ]
+    },
+    {
+      "title": "Naturally Occurring Equivariance in Neural Networks",
+      "date": "2020-12-08",
+      "url": "https://distill.pub/2020/circuits/equivariance",
+      "summary": "Neural networks naturally learn many transformed copies of the same feature, connected by symmetric weights.",
+      "source": "Distill",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Understanding RL Vision",
+      "date": "2020-11-17",
+      "url": "https://distill.pub/2020/understanding-rl-vision",
+      "summary": "With diverse environments, we can analyze, diagnose and edit deep reinforcement learning models using attribution.",
+      "source": "Distill",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Communicating with Interactive Articles",
+      "date": "2020-09-11",
+      "url": "https://distill.pub/2020/communicating-with-interactive-articles",
+      "summary": "Examining the design of interactive articles by synthesizing theory from disciplines such as education, journalism, and visualization.",
+      "source": "Distill",
+      "topics": [
+        "可解释性"
+      ]
+    },
+    {
+      "title": "Self-classifying MNIST Digits",
+      "date": "2020-08-27",
+      "url": "https://distill.pub/2020/selforg/mnist",
+      "summary": "Training an end-to-end differentiable, self-organising cellular automata for classifying MNIST digits.",
+      "source": "Distill",
+      "topics": [
+        "可解释性"
+      ]
+    },
+    {
+      "title": "Thread: Differentiable Self-organizing Systems",
+      "date": "2020-08-27",
+      "url": "https://distill.pub/2020/selforg",
+      "summary": "A collection of articles and comments with the goal of understanding how to design robust and general purpose self-organizing systems.",
+      "source": "Distill",
+      "topics": [
+        "可解释性"
+      ]
+    },
+    {
+      "title": "Curve Detectors",
+      "date": "2020-06-17",
+      "url": "https://distill.pub/2020/circuits/curve-detectors",
+      "summary": "Part one of a three part deep dive into the curve neuron family.",
+      "source": "Distill",
+      "topics": [
+        "可解释性"
+      ]
+    },
+    {
+      "title": "Exploring Bayesian Optimization",
+      "date": "2020-05-05",
+      "url": "https://distill.pub/2020/bayesian-optimization",
+      "summary": "How to tune hyperparameters for your machine learning model using Bayesian optimization.",
+      "source": "Distill",
+      "topics": [
+        "可解释性"
+      ]
+    },
+    {
+      "title": "An Overview of Early Vision in InceptionV1",
+      "date": "2020-04-01",
+      "url": "https://distill.pub/2020/circuits/early-vision",
+      "summary": "An overview of all the neurons in the first five layers of InceptionV1, organized into a taxonomy of 'neuron groups.'",
+      "source": "Distill",
+      "topics": [
+        "可解释性"
+      ]
+    },
+    {
+      "title": "Visualizing Neural Networks with the Grand Tour",
+      "date": "2020-03-16",
+      "url": "https://distill.pub/2020/grand-tour",
+      "summary": "By focusing on linear dimensionality reduction, we show how to visualize many dynamic phenomena in neural networks.",
+      "source": "Distill",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Thread: Circuits",
+      "date": "2020-03-10",
+      "url": "https://distill.pub/2020/circuits",
+      "summary": "What can we learn if we invest heavily in reverse engineering a single neural network?",
+      "source": "Distill",
+      "topics": [
+        "可解释性",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Zoom In: An Introduction to Circuits",
+      "date": "2020-03-10",
+      "url": "https://distill.pub/2020/circuits/zoom-in",
+      "summary": "By studying the connections between neurons, we can find meaningful algorithms in the weights of neural networks.",
+      "source": "Distill",
+      "topics": [
+        "可解释性",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Growing Neural Cellular Automata",
+      "date": "2020-02-11",
+      "url": "https://distill.pub/2020/growing-ca",
+      "summary": "Training an end-to-end differentiable, self-organising cellular automata model of morphogenesis, able to both grow and regenerate specific patterns.",
+      "source": "Distill",
+      "topics": [
+        "可解释性"
+      ]
+    },
+    {
+      "title": "Visualizing the Impact of Feature Attribution Baselines",
+      "date": "2020-01-10",
+      "url": "https://distill.pub/2020/attribution-baselines",
+      "summary": "Exploring the baseline input hyperparameter, and how it impacts interpretations of neural network behavior.",
+      "source": "Distill",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Computing Receptive Fields of Convolutional Neural Networks",
+      "date": "2019-11-04",
+      "url": "https://distill.pub/2019/computing-receptive-fields",
+      "summary": "Detailed derivations and open-source code to analyze the receptive fields of convnets.",
+      "source": "Distill",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The Paths Perspective on Value Learning",
+      "date": "2019-09-30",
+      "url": "https://distill.pub/2019/paths-perspective-on-value-learning",
+      "summary": "A closer look at how Temporal Difference Learning merges paths of experience for greater statistical efficiency",
+      "source": "Distill",
+      "topics": [
+        "可解释性"
+      ]
+    },
+    {
+      "title": "A Discussion of 'Adversarial Examples Are Not Bugs, They Are Features'",
+      "date": "2019-08-06",
+      "url": "https://distill.pub/2019/advex-bugs-discussion",
+      "summary": "Six comments from the community and responses from the original authors",
+      "source": "Distill",
+      "topics": [
+        "可解释性"
+      ]
+    },
+    {
+      "title": "A Discussion of 'Adversarial Examples Are Not Bugs, They Are Features': Adversarial Example Researchers Need to Expand What is Meant by 'Robustness'",
+      "date": "2019-08-06",
+      "url": "https://distill.pub/2019/advex-bugs-discussion/response-1",
+      "summary": "The main hypothesis in Ilyas et al. (2019) happens to be a special case of a more general principle that is commonly accepted in the robustness to distributional shift literature",
+      "source": "Distill",
+      "topics": [
+        "可解释性"
+      ]
+    },
+    {
+      "title": "A Discussion of 'Adversarial Examples Are Not Bugs, They Are Features': Adversarial Examples are Just Bugs, Too",
+      "date": "2019-08-06",
+      "url": "https://distill.pub/2019/advex-bugs-discussion/response-5",
+      "summary": "Refining the source of adversarial examples",
+      "source": "Distill",
+      "topics": [
+        "可解释性"
+      ]
+    },
+    {
+      "title": "A Discussion of 'Adversarial Examples Are Not Bugs, They Are Features': Adversarially Robust Neural Style Transfer",
+      "date": "2019-08-06",
+      "url": "https://distill.pub/2019/advex-bugs-discussion/response-4",
+      "summary": "An experiment showing adversarial robustness makes neural style transfer work on a non-VGG architecture",
+      "source": "Distill",
+      "topics": [
+        "可解释性"
+      ]
+    },
+    {
+      "title": "A Discussion of 'Adversarial Examples Are Not Bugs, They Are Features': Discussion and Author Responses",
+      "date": "2019-08-06",
+      "url": "https://distill.pub/2019/advex-bugs-discussion/original-authors",
+      "summary": "",
+      "source": "Distill",
+      "topics": [
+        "可解释性"
+      ]
+    },
+    {
+      "title": "A Discussion of 'Adversarial Examples Are Not Bugs, They Are Features': Learning from Incorrectly Labeled Data",
+      "date": "2019-08-06",
+      "url": "https://distill.pub/2019/advex-bugs-discussion/response-6",
+      "summary": "Section 3.2 of Ilyas et al. (2019) shows that training a model on only adversarial errors leads to non-trivial generalization on the original test set. We show that these experiments are a specific case of learning from errors.",
+      "source": "Distill",
+      "topics": [
+        "可解释性"
+      ]
+    },
+    {
+      "title": "A Discussion of 'Adversarial Examples Are Not Bugs, They Are Features': Robust Feature Leakage",
+      "date": "2019-08-06",
+      "url": "https://distill.pub/2019/advex-bugs-discussion/response-2",
+      "summary": "An example project using webpack and svelte-loader and ejs to inline SVGs",
+      "source": "Distill",
+      "topics": [
+        "可解释性"
+      ]
+    },
+    {
+      "title": "A Discussion of 'Adversarial Examples Are Not Bugs, They Are Features': Two Examples of Useful, Non-Robust Features",
+      "date": "2019-08-06",
+      "url": "https://distill.pub/2019/advex-bugs-discussion/response-3",
+      "summary": "An example project using webpack and svelte-loader and ejs to inline SVGs",
+      "source": "Distill",
+      "topics": [
+        "可解释性"
+      ]
+    },
+    {
+      "title": "Open Questions about Generative Adversarial Networks",
+      "date": "2019-04-09",
+      "url": "https://distill.pub/2019/gan-open-problems",
+      "summary": "What we'd like to find out about GANs that we don't know yet.",
+      "source": "Distill",
+      "topics": [
+        "可解释性"
+      ]
+    },
+    {
+      "title": "A Visual Exploration of Gaussian Processes",
+      "date": "2019-04-02",
+      "url": "https://distill.pub/2019/visual-exploration-gaussian-processes",
+      "summary": "How to turn a collection of small building blocks into a versatile tool for solving regression problems.",
+      "source": "Distill",
+      "topics": [
+        "可解释性"
+      ]
+    },
+    {
+      "title": "Visualizing memorization in RNNs",
+      "date": "2019-03-25",
+      "url": "https://distill.pub/2019/memorization-in-rnns",
+      "summary": "Inspecting gradient magnitudes in context can be a powerful tool to see when recurrent units use short-term or long-term contextual understanding.",
+      "source": "Distill",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Activation Atlas",
+      "date": "2019-03-06",
+      "url": "https://distill.pub/2019/activation-atlas",
+      "summary": "By using feature inversion to visualize millions of activations from an image classification network, we create an explorable activation atlas of features the network has learned and what concepts it typically represents.",
+      "source": "Distill",
+      "topics": [
+        "可解释性"
+      ]
+    },
+    {
+      "title": "AI Safety Needs Social Scientists",
+      "date": "2019-02-19",
+      "url": "https://distill.pub/2019/safety-needs-social-scientists",
+      "summary": "If we want to train AI to do what humans want, we need to study humans.",
+      "source": "Distill",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Distill Update 2018",
+      "date": "2018-08-14",
+      "url": "https://distill.pub/2018/editorial-update",
+      "summary": "An Update from the Editorial Team",
+      "source": "Distill",
+      "topics": [
+        "可解释性"
+      ]
+    },
+    {
+      "title": "Differentiable Image Parameterizations",
+      "date": "2018-07-25",
+      "url": "https://distill.pub/2018/differentiable-parameterizations",
+      "summary": "A powerful, under-explored tool for neural network visualizations and art.",
+      "source": "Distill",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Feature-wise transformations",
+      "date": "2018-07-09",
+      "url": "https://distill.pub/2018/feature-wise-transformations",
+      "summary": "A simple and surprisingly effective family of conditioning mechanisms.",
+      "source": "Distill",
+      "topics": [
+        "可解释性"
+      ]
+    },
+    {
+      "title": "The Building Blocks of Interpretability",
+      "date": "2018-03-06",
+      "url": "https://distill.pub/2018/building-blocks",
+      "summary": "Interpretability techniques are normally studied in isolation. We explore the powerful interfaces that arise when you combine them -- and the rich structure of this combinatorial space.",
+      "source": "Distill",
+      "topics": [
+        "可解释性"
+      ]
+    },
+    {
+      "title": "Using Artificial Intelligence to Augment Human Intelligence",
+      "date": "2017-12-04",
+      "url": "https://distill.pub/2017/aia",
+      "summary": "By creating user interfaces which let us work with the representations inside machine learning models, we can give people new tools for reasoning.",
+      "source": "Distill",
+      "topics": [
+        "可解释性"
+      ]
+    },
+    {
+      "title": "Sequence Modeling with CTC",
+      "date": "2017-11-27",
+      "url": "https://distill.pub/2017/ctc",
+      "summary": "A visual guide to Connectionist Temporal Classification, an algorithm used to train deep neural networks in speech recognition, handwriting recognition and other sequence problems.",
+      "source": "Distill",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Feature Visualization",
+      "date": "2017-11-07",
+      "url": "https://distill.pub/2017/feature-visualization",
+      "summary": "How neural networks build up their understanding of images",
+      "source": "Distill",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Why Momentum Really Works",
+      "date": "2017-04-04",
+      "url": "http://distill.pub/2017/momentum",
+      "summary": "We often think of optimization with momentum as a ball rolling down a hill. This isn't wrong, but there is much more to the story.",
+      "source": "Distill",
+      "topics": [
+        "可解释性"
+      ]
+    },
+    {
+      "title": "Research Debt",
+      "date": "2017-03-22",
+      "url": "https://distill.pub/2017/research-debt",
+      "summary": "Science is a human activity. When we fail to distill and explain research, we accumulate a kind of debt...",
+      "source": "Distill",
+      "topics": [
+        "可解释性"
+      ]
+    },
+    {
+      "title": "Experiments in Handwriting with a Neural Network",
+      "date": "2016-12-06",
+      "url": "http://distill.pub/2016/handwriting",
+      "summary": "Several interactive visualizations of a generative model of handwriting. Some are fun, some are serious.",
+      "source": "Distill",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Deconvolution and Checkerboard Artifacts",
+      "date": "2016-10-17",
+      "url": "http://distill.pub/2016/deconv-checkerboard",
+      "summary": "When we look very closely at images generated by neural networks, we often see a strange checkerboard pattern of artifacts.",
+      "source": "Distill",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How to Use t-SNE Effectively",
+      "date": "2016-10-13",
+      "url": "http://distill.pub/2016/misread-tsne",
+      "summary": "Although extremely useful for visualizing high-dimensional data, t-SNE plots can sometimes be mysterious or misleading.",
+      "source": "Distill",
+      "topics": [
+        "可解释性"
+      ]
+    },
+    {
+      "title": "Attention and Augmented Recurrent Neural Networks",
+      "date": "2016-09-08",
+      "url": "http://distill.pub/2016/augmented-rnns",
+      "summary": "A visual overview of neural attention, and the powerful extensions of neural networks being built on top of it.",
+      "source": "Distill",
+      "topics": [
+        "大模型研究"
+      ]
+    }
+  ]
+}

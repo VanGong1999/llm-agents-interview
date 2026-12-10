@@ -1,0 +1,148 @@
+{
+  "excluded": [
+    {
+      "title": "Announcing our Series G",
+      "date": "2026-12-03",
+      "url": "https://www.baseten.co/blog/announcing-our-series-g/",
+      "summary": "$3B to help companies build durable intelligence",
+      "source": "Blog"
+    },
+    {
+      "title": "Baseten joins the NVIDIA Nemotron Coalition to advance custom AI in production",
+      "date": "2026-11-05",
+      "url": "https://www.baseten.co/blog/baseten-joins-the-nvidia-nemotron-coalition-to-advance-custom-ai-in-production/",
+      "summary": "We're expanding our NVIDIA collaboration to help enterprises customize, deploy, and scale open models for production AI.",
+      "source": "Blog"
+    },
+    {
+      "title": "Announcing our partnership with OpenAI",
+      "date": "2026-09-29",
+      "url": "https://www.baseten.co/blog/baseten-openai-partnership/",
+      "summary": "Baseten is partnering with OpenAI to serve open models natively via Codex and the Responses API.",
+      "source": "Blog"
+    },
+    {
+      "title": "Sheila Vashee joins Baseten as CMO",
+      "date": "2026-09-25",
+      "url": "https://www.baseten.co/blog/sheila-vashee-joins-baseten-as-cmo/",
+      "summary": "Welcome Sheila Vashee!",
+      "source": "Blog"
+    },
+    {
+      "title": "Welcome, Mani Parkhe!",
+      "date": "2026-07-28",
+      "url": "https://www.baseten.co/blog/welcome-mani-parkhe/",
+      "summary": "We're excited to welcome Mani Parkhe to our engineering team.",
+      "source": "Blog"
+    },
+    {
+      "title": "Announcing our Series F",
+      "date": "2026-06-22",
+      "url": "https://www.baseten.co/blog/announcing-our-series-f/",
+      "summary": "Baseten raised a $1.5B Series F and achieved a $13B valuation",
+      "source": "Blog"
+    },
+    {
+      "title": "Welcome, Gabe Stern!",
+      "date": "2026-06-04",
+      "url": "https://www.baseten.co/blog/welcome-gabe-stern/",
+      "summary": "Gabe Stern joins Baseten to build out our legal foundation.",
+      "source": "Blog"
+    },
+    {
+      "title": "Welcome, Sameer Paranjpye!",
+      "date": "2026-03-23",
+      "url": "https://www.baseten.co/blog/welcome-sameer-paranjpye/",
+      "summary": "Sameer Paranjpye joins Baseten to lead our engineering organization.",
+      "source": "Blog"
+    },
+    {
+      "title": "Welcome, Matt Slagle!",
+      "date": "2026-03-12",
+      "url": "https://www.baseten.co/blog/welcome-matt-slagle/",
+      "summary": "We are thrilled to announce that Matt Slagle has joined Baseten to build and scale our global revenue organization.",
+      "source": "Blog"
+    },
+    {
+      "title": "Announcing Baseten's $300M Series E",
+      "date": "2026-01-23",
+      "url": "https://www.baseten.co/blog/announcing-baseten-s-300m-series-e/",
+      "summary": "Baseten raised a $300M Series E at a $5B valuation from IVP, CapitalG, NVIDIA, and more",
+      "source": "Blog"
+    },
+    {
+      "title": "Delivering GenAI solutions for healthcare with Baseten and Vultr",
+      "date": "2025-10-01",
+      "url": "https://www.baseten.co/blog/delivering-gen-ai-solutions-for-healthcare-baseten-vultr/",
+      "summary": "Healthcare AI teams deploy and fine-tune open-source models on Baseten and Vultr’s NVIDIA B200s, delivering secure, low-latency, HIPAA-compliant inference.",
+      "source": "Blog"
+    },
+    {
+      "title": "Announcing Baseten’s $150M Series D",
+      "date": "2025-09-05",
+      "url": "https://www.baseten.co/blog/announcing-baseten-150m-series-d/",
+      "summary": "Baseten raised a $150M Series D to push the boundaries of performant, reliable, and cost-efficient inference.",
+      "source": "Blog"
+    },
+    {
+      "title": "Welcoming Dannie Herzberg to Baseten",
+      "date": "2025-08-27",
+      "url": "https://www.baseten.co/blog/welcoming-dannie-herzberg-to-baseten/",
+      "summary": "Baseten welcomes Dannie Herzberg to Baseten as our new President to lead GTM and Operations.",
+      "source": "Blog"
+    },
+    {
+      "title": "Joey Zwicker joins Baseten as Head of FDE",
+      "date": "2025-08-11",
+      "url": "https://www.baseten.co/blog/joey-zwicker-joins-baseten-as-head-of-fde/",
+      "summary": "I'm excited to welcome Joey Zwicker as Baseten’s Head of Forward Deployed Engineering. We sat down to discuss the role, his vision, and why he’s joining now.",
+      "source": "Blog"
+    },
+    {
+      "title": "Announcing Baseten’s $75M Series C",
+      "date": "2025-02-19",
+      "url": "https://www.baseten.co/blog/announcing-baseten-75m-series-c/",
+      "summary": "Baseten raised a $75M Series C to power mission-critical AI inference for leading AI companies.",
+      "source": "Blog"
+    },
+    {
+      "title": "Driving model performance optimization: 2024 highlights",
+      "date": "2025-01-09",
+      "url": "https://www.baseten.co/blog/driving-model-performance-optimization-2024-highlights/",
+      "summary": "Baseten's model performance team works to optimize customer models for latency, throughput, quality, cost, features, and developer efficiency.",
+      "source": "Blog"
+    },
+    {
+      "title": "Announcing our Series B",
+      "date": "2024-03-04",
+      "url": "https://www.baseten.co/blog/announcing-our-series-b/",
+      "summary": "We’ve spent the last four and a half years building Baseten to be the most performant, scalable, and reliable way to run your machine learning workloads.",
+      "source": "Blog"
+    },
+    {
+      "title": "What I learned from my AI startup’s internal hackathon",
+      "date": "2023-06-12",
+      "url": "https://www.baseten.co/blog/what-i-learned-from-my-ai-startups-internal-hackathon/",
+      "summary": "See hackathon projects from Baseten for ML infrastructure, inference, user experience, and streaming",
+      "source": "Blog"
+    },
+    {
+      "title": "If You Build It, Devs will Come: How to Host an AI Meetup",
+      "date": "2023-04-06",
+      "url": "https://www.baseten.co/blog/how-to-host-an-ai-meetup/",
+      "summary": "Want to host an AI community meetup, but aren’t sure where to start? Julien shares his top 10 tips for successfully hosting an AI meetup.",
+      "source": "Blog"
+    },
+    {
+      "title": "Announcing our Series A",
+      "date": "2022-04-26",
+      "url": "https://www.baseten.co/blog/announcing-our-series-a/",
+      "summary": "In 2019, we founded Baseten to tackle challenges we faced in building ML models in various roles at big and small companies.",
+      "source": "Blog"
+    }
+  ],
+  "ignored": [
+    "https://www.baseten.co/blog/category/"
+  ],
+  "aliases": {}
+}

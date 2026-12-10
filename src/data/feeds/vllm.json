@@ -1,0 +1,2216 @@
+{
+  "id": "vllm",
+  "fetchedAt": "2026-12-10",
+  "posts": [
+    {
+      "title": "MixFusion in vLLM-Omni: Mixed-Resolution Batching for Diffusion Serving",
+      "date": "2026-12-07",
+      "url": "https://vllm.ai/blog/2026-12-07-mixfusion",
+      "summary": "MixFusion separates reusable mixed-resolution batching machinery from model adaptation in vLLM-Omni. We explain the shared abstractions and evaluate the current",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB",
+      "date": "2026-12-07",
+      "url": "https://vllm.ai/blog/2026-12-07-sleep-whole-gpu",
+      "summary": "A sleeping vLLM engine now leaves 3 MiB per GPU, down from 16,730 MiB, with sleep in 3–6 s and wake in 4–7 s after the first cycle and accuracy unchanged. Built",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Qwen4-35B-A3B on vLLM: Day-0 Support",
+      "date": "2026-12-04",
+      "url": "https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b",
+      "summary": "vLLM supports Qwen4-35B-A3B from day 0: hybrid Gated DeltaNet and Qwen Sparse Attention, an NVFP4 KV cache, N-gram embeddings in host memory and MTP, at 514 tok",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "vLLM Semantic Router v0.5 Ariadne: Routing the World's Intelligence",
+      "date": "2026-12-02",
+      "url": "https://vllm.ai/blog/2026-12-02-v0.5-vllm-sr-ariadne-release",
+      "summary": "vLLM Semantic Router v0.5 Ariadne: one decision model answers every routing judgment, the Router serves the API without Envoy, coding agents connect in one comm",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Day 0 support for Amazon Ergo on vLLM",
+      "date": "2026-12-01",
+      "url": "https://vllm.ai/blog/2026-12-01-amazon-ergo",
+      "summary": "vLLM supports Amazon Ergo (1.1T MoE, 55B active, 1M context) on day 0 across GB300, GB200, B300, and H200 with DeepGEMM MegaMoE, selective FP8 KV cache, DSpark",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Inferact and Red Hat AI bring speculative decoding to Kimi K3.1 Pro and Muse Spark Open",
+      "date": "2026-12-01",
+      "url": "https://vllm.ai/blog/2026-12-01-inferact-redhat-speculative-decoding",
+      "summary": "Inferact and Red Hat AI release DSpark and DFlash2 draft models for Kimi K3.1 Pro and Muse Spark Open, with evaluation results and vLLM KV cache improvements th",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "评测",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Suffix Decoding on the GPU: Draft-Model-Free Speculation in vLLM's Model Runner V2",
+      "date": "2026-11-30",
+      "url": "https://vllm.ai/blog/2026-11-30-suffix-decoding-mrv2",
+      "summary": "vLLM v0.34.0 runs suffix decoding on the GPU in Model Runner V2: a hash-indexed corpus of past responses, frequency voting, no host sync and adaptive verificati",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Announcing vLLM-GR: Efficient Inference for Generative Recommendation",
+      "date": "2026-11-24",
+      "url": "https://vllm.ai/blog/2026-11-24-vllm-gr-announcement",
+      "summary": "vLLM-GR extends vLLM to serve generative recommendation models with accelerator-side beam search, catalog constraints, and shared KV caching across candidate pa",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "vLLM Day-0 Support for ERNIE 5.5 Flash Preview: Plugin Deployment and E2E Inference Acceleration",
+      "date": "2026-11-24",
+      "url": "https://vllm.ai/blog/2026-11-24-ernie-5-5-flash-preview",
+      "summary": "vLLM supports Baidu's ERNIE 5.5 Flash Preview on day 0 through the vLLM-ERNIE plugin on the released vllm==0.32.0 wheel, with structure-aware kernel fusion, Fla",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Skip the DRAM Tier: MoRI UMBP Runs the Agentic KV Cache on NVMe",
+      "date": "2026-11-23",
+      "url": "https://vllm.ai/blog/2026-11-23-skip-the-dram-tier",
+      "summary": "On AMD Instinct™ MI355X GPUs, a MoRI UMBP KV pool on NVMe matched a DRAM pool of the same size within 1% for Kimi-K3 on vLLM, and drives that hold a day of agen",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Inkling 2 Mini on vLLM: Day-0 Support for a Looped Model",
+      "date": "2026-11-20",
+      "url": "https://vllm.ai/blog/2026-11-20-inkling2-mini",
+      "summary": "vLLM supports Thinking Machines' Inkling 2 Mini from day 0: a looped MoE that runs its middle layers three times, with per-pass KV caches, gated messages betwee",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Keeping Agents Fast: High-Interactivity Decode with FlyDSL MonoKernels in vLLM",
+      "date": "2026-11-18",
+      "url": "https://vllm.ai/blog/2026-11-18-flydsl-monokernels",
+      "summary": "How FlyDSL MonoKernels keep agents responsive with high-interactivity decode in vLLM on AMD Instinct GPUs, using model-specific fusion, data-ready handoffs, and",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "DeepSeek-V4.1-Flash on Vera Rubin NVL72: 58x Throughput vs. GB300 NVL72 at 387 tokens/s",
+      "date": "2026-11-12",
+      "url": "https://vllm.ai/blog/2026-11-12-deepseek-v41-flash-vera-rubin",
+      "summary": "On one NVIDIA Vera Rubin NVL72 rack, vLLM serves DeepSeek-V4.1-Flash on SemiAnalysis AgentX at 1.7M tokens/s per GPU at a P90 of 387 tokens/s per user, 58x GB30",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "H3-Image Day-0 Support: 4K in 0.87s with Vera Rubin",
+      "date": "2026-11-12",
+      "url": "https://vllm.ai/blog/2026-11-12-minimax-h3-image-rubin",
+      "summary": "H3-Image on Vera Rubin: 0.87-second 4K generation or 6,115 images/hour on four GPUs, with projected API revenue and support across consumer and data-center hard",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Inkling 2 Small on vLLM: Day-0 Support",
+      "date": "2026-11-12",
+      "url": "https://vllm.ai/blog/2026-11-12-inkling2-small",
+      "summary": "vLLM supports Thinking Machines' Inkling 2 Small from day 0: attention residuals, a new decode kernel for relative-bias attention, all-reduce fused with the ops",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Reinforcement Learning: Optimizing 0.6B Dense Models on TPU v7 via vLLM",
+      "date": "2026-11-12",
+      "url": "https://vllm.ai/blog/2026-11-12-rl-small-dense-tpu-v7",
+      "summary": "Co-designing RL for a Qwen3-0.6B dense policy on Google Cloud TPU v7 across vLLM, Tunix, MaxText, and Pallas, with a 107x end-to-end speedup from ~100 minutes t",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "推理工程",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Encoder Disaggregation in vLLM: Scaling Multimodal Serving with EPD",
+      "date": "2026-11-11",
+      "url": "https://vllm.ai/blog/2026-11-11-encoder-disaggregation-epd",
+      "summary": "Recent advances in vLLM encoder disaggregation: metadata-only multimodal requests, dedicated encoder execution, remote embedding transfer, cross-encoder caching",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "上下文与记忆",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Migrating vLLM to the LibTorch Stable ABI",
+      "date": "2026-11-06",
+      "url": "https://vllm.ai/blog/2026-11-06-stable-abi-cuda",
+      "summary": "How vLLM migrated its CUDA build and compiled dependencies to the LibTorch Stable ABI, enabling compatible PyTorch upgrades without rebuilding vLLM.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "VeRL-Omni v0.3.0: Async Training and Broader Multimodal Post-Training",
+      "date": "2026-11-06",
+      "url": "https://vllm.ai/blog/2026-11-06-verl-omni-v0-3-0",
+      "summary": "VeRL-Omni v0.3.0 expands async RL, makes the V1 trainer the default, and adds reproducible recipes for audio-video generation and multimodal understanding.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Zero Mismatch, Simple Async RL: REINFORCE Zero, DeepSeek-V4.1 and Kimi K3.1",
+      "date": "2026-11-06",
+      "url": "https://vllm.ai/blog/2026-11-06-zero-mismatch-async-rl",
+      "summary": "Asynchronous RL trains on stale weights. Align rollout and training kernels bit for bit, and unclipped importance sampling corrects that lag. Plus zero-mismatch",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Introducing Kinference: An Open Source Inference Control Plane for vLLM and Kubernetes",
+      "date": "2026-11-04",
+      "url": "https://vllm.ai/blog/2026-11-04-introducing-kinference",
+      "summary": "Kinference is a new open source inference control plane for building scalable inference platforms with vLLM and Kubernetes, providing token rate limiting, tenan",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "vLLM Delivers Day-0 Support for Kimi K3.1 Pro",
+      "date": "2026-11-04",
+      "url": "https://vllm.ai/blog/2026-11-04-kimi-k31-pro",
+      "summary": "vLLM supports Kimi K3.1 Pro on day 0: sparse attention on a KDA hybrid, a packed KV cache with FP8 or NVFP4 latents and MXFP4 index keys, token-sharded prefill,",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Day 0 support for Mistral Large 4 on vLLM",
+      "date": "2026-10-29",
+      "url": "https://vllm.ai/blog/2026-10-29-mistral-large-4",
+      "summary": "Day-0 vLLM support for Mistral Large 4 with sparse MLA, cross-layer KV sharing, DSpark speculative decoding, DCP/PCP long context and NIXL P/D on NVIDIA Blackwe",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "GLM-5.3 Optimizations, Part 2: PCP, DCP, and Hybrid HiSparse on 16 H200s",
+      "date": "2026-10-23",
+      "url": "https://vllm.ai/blog/2026-10-23-glm53-part2-pcp-dcp-hisparse",
+      "summary": "vLLM serves GLM-5.3 on 16 H200s with PCP and DCP prefill and Hybrid HiSparse decode, reaching 1M-token contexts and 1.7–3.2× the per-user speed of data-parallel",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Serving DeepSeek-V4.1-Flash at Scale: vLLM Matches DeepInfer and Scales to GB300 NVL72",
+      "date": "2026-10-23",
+      "url": "https://vllm.ai/blog/2026-10-23-deepseek-v41-flash-pd-wide-ep",
+      "summary": "With P/D disaggregation and Wide-EP on a GB300 NVL72 rack, vLLM serves DeepSeek-V4.1-Flash on SemiAnalysis AgentX at 954K tokens/s per GPU at a P90 of 196 token",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "vLLM Delivers Day-0 Support for MiniMax-M3.1-Flash",
+      "date": "2026-10-23",
+      "url": "https://vllm.ai/blog/2026-10-23-minimax-m31-flash",
+      "summary": "Day-0 vLLM support for MiniMax-M3.1-Flash on NVIDIA Blackwell, NVIDIA Rubin, and AMD MI350-series GPUs, with NVFP4 MSA kernels, NVFP4 MegaMoE, DSpark speculativ",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Announcing Humming: Fast, Flexible Kernels for Quantized Inference",
+      "date": "2026-10-21",
+      "url": "https://vllm.ai/blog/2026-10-21-humming",
+      "summary": "Introducing Humming, a quantized inference kernel library from Ant Group and the vLLM community, with broad GPU and quantization support, dense and MoE performa",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Day-0 Support for Flint on vLLM",
+      "date": "2026-10-21",
+      "url": "https://vllm.ai/blog/2026-10-21-flint",
+      "summary": "vLLM supports both Flint checkpoints (40B total, 2.5B active) from day 0, decoding a single request at about 500 tokens/s on one GPU.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Introducing vLLM TorchTPU",
+      "date": "2026-10-20",
+      "url": "https://vllm.ai/blog/2026-10-20-vllm-torchtpu",
+      "summary": "vllm-torchtpu is a new vLLM backend for Google Cloud TPUs built on TorchTPU, with Pallas kernels, multi-host parallelism, KV cache offloading, and disaggregated",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Achieving near-zero-downtime scaling in Elastic Expert Parallelism",
+      "date": "2026-10-19",
+      "url": "https://vllm.ai/blog/2026-10-19-elastic-ep-near-zero-downtime",
+      "summary": "How asynchronous preparation and NIXL EP enabled near-zero-downtime Elastic EP scaling in vLLM.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Hyper Optimizing Kimi K3 in vLLM: Moving Fast and Responsibly",
+      "date": "2026-10-16",
+      "url": "https://vllm.ai/blog/2026-10-16-kimi-k3-megakernel",
+      "summary": "How agent-assisted CuTe DSL optimizations accelerate Kimi K3 decode on NVIDIA GB300, and how scoped changes, correctness tests, and reproducible benchmarks help",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "评测",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Scaling Kimi K3 on AMD Instinct MI355X: Matching NVIDIA HGX B300 Throughput per GPU on AgentX",
+      "date": "2026-10-16",
+      "url": "https://vllm.ai/blog/2026-10-16-kimi-k3-mi355x",
+      "summary": "Inside the Kimi K3 optimization effort: understanding the bottlenecks and the decisions that made inference faster",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Serving Reflection Beam on vLLM from Day 0",
+      "date": "2026-10-16",
+      "url": "https://vllm.ai/blog/2026-10-16-reflection-beam",
+      "summary": "vLLM supports Reflection's Beam-1.0 (501B total, 23B active) from day 0, with agent-driven optimization that cut decode latency 2.71× and DFlash2 speculative de",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Announcing Day 0 Support for NVIDIA Nemotron 3.5 Super VL on vLLM",
+      "date": "2026-10-15",
+      "url": "https://vllm.ai/blog/2026-10-15-nemotron-3-5-super-vl-vllm",
+      "summary": "Run NVIDIA Nemotron 3.5 Super VL on vLLM for multimodal agent workflows with image, document, and video understanding, OpenAI-compatible serving, and multi-toke",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "模型发布",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Day 0 support for Muse Spark Open on vLLM",
+      "date": "2026-10-15",
+      "url": "https://vllm.ai/blog/2026-10-15-muse-spark-open",
+      "summary": "Day-0 vLLM support for Muse Spark Open: 816B MoE, 1M context, multimodal inputs, DSpark speculative decoding, NVIDIA and AMD serving, initial TPU support, and L",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "上下文与记忆",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Adaptive Verification Without a Confidence Head",
+      "date": "2026-10-14",
+      "url": "https://vllm.ai/blog/2026-10-14-adaptive-verification-online-estimator",
+      "summary": "An online-fitted acceptance estimator that lets every draft-model speculator use Adaptive Verification, by predicting the target's acceptance probability from t",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Finish RL Training Faster: Bitwise-Consistent, High-Performance, Agent-Driven",
+      "date": "2026-10-14",
+      "url": "https://vllm.ai/blog/2026-10-14-train-inference-consistency",
+      "summary": "We make vLLM rollout and the training forward give bitwise identical logprobs on DeepSeek-V4-Flash and Nemotron-3.5-Lightning-30B-A3B (NVFP4), keep 91% of rollo",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "推理工程",
+        "模型发布",
+        "AI Infra",
+        "Agentic RL"
+      ]
+    },
+    {
+      "title": "Push-Based KV Transfer to Improve TTFT and TPOT for Disaggregated Inference in vLLM",
+      "date": "2026-10-14",
+      "url": "https://vllm.ai/blog/2026-10-14-nixl-push-connector",
+      "summary": "A push-based NIXL connector for vLLM disaggregated serving: the prefill instance writes KV directly into decode memory over RDMA, taking the router relay, decod",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Improve TTFT for Multi-Turn Agentic Workloads with Bi-Directional KV Transfer in vLLM",
+      "date": "2026-10-12",
+      "url": "https://vllm.ai/blog/2026-10-12-bidirectional-kvxfer-multiturn-agentic-workload",
+      "summary": "Bi-directional KV transfer lets vLLM prefill nodes reuse previously computed KV from decode nodes on later conversation turns, cutting redundant prefill recompu",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "MAGI-2 Preview on vLLM-Omni: Bringing a 114B Audio-Video MoE DiT to Moore Threads MUSA with torchada",
+      "date": "2026-10-12",
+      "url": "https://vllm.ai/blog/2026-10-12-magi2-preview-musa",
+      "summary": "vLLM-Omni runs Sand AI's MAGI-2 Preview audio-video generation model on eight Moore Threads MTT S5000 GPUs through torchada's CUDA compatibility layer, then opt",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "vLLM Support for NVIDIA Vera Rubin NVL72: 7.8x Throughput over GB200 NVL72",
+      "date": "2026-10-09",
+      "url": "https://vllm.ai/blog/2026-10-09-vera-rubin-preview",
+      "summary": "vLLM now runs on NVIDIA Vera Rubin NVL72 with day-0 model support, Rubin-tuned FlashInfer kernels, and locality-aware MoE, delivering 7.8x the per-GPU throughpu",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "DeepSeek-V4.1-Flash on vLLM: 5x Agentic Throughput Since Day 0",
+      "date": "2026-10-07",
+      "url": "https://vllm.ai/blog/2026-10-07-deepseek-v41-flash",
+      "summary": "Within three weeks of release, vLLM made DeepSeek-V4.1-Flash 1.9x faster at low concurrency and lifted its throughput 5x on SemiAnalysis AgentX, with SWA bounde",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Taking vLLM Apart: A Practical Guide to Disaggregated Serving",
+      "date": "2026-09-29",
+      "url": "https://vllm.ai/blog/2026-09-29-disaggregated-serving-guide",
+      "summary": "What disaggregated serving actually buys you, how to run it end to end in vLLM today with prefill/decode plus the new GPU-less frontend and the things we're sti",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Watermarking in vLLM",
+      "date": "2026-09-24",
+      "url": "https://vllm.ai/blog/2026-09-24-watermarking-in-vllm",
+      "summary": "How vLLM implements distribution-preserving Gumbel-max text watermarking with efficient GPU kernels, statistical detection, speculative decoding, and repeated-c",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "对齐与安全",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Announcing vllm-metal: Concurrent Serving on Apple Silicon",
+      "date": "2026-09-22",
+      "url": "https://vllm.ai/blog/2026-09-22-vllm-metal-v0-28-0",
+      "summary": "vllm-metal brings vLLM's paged, continuously batched serving stack to Apple Silicon, with flatter TTFT under concurrent agent load, batched MTP, and automatic M",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Reducing vLLM startup time with one uv flag",
+      "date": "2026-09-22",
+      "url": "https://vllm.ai/blog/2026-09-22-python-bytecode-startup",
+      "summary": "Shipping Python bytecode saved about 18 seconds per startup in H100 server benchmarks, with images and models already local.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "评测",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "PD Serving of Qwen3.8-2.4T",
+      "date": "2026-09-21",
+      "url": "https://vllm.ai/blog/2026-09-21-qwen38-pd-serving",
+      "summary": "How vLLM reaches 5K throughput and 180 interactivity on Qwen3.8-2.4T with GB300 NVL72 PD serving and how to reproduce results yourself.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Scaling Multi-GPU Video Captioning with PyNvVideoCodec and vLLM",
+      "date": "2026-09-18",
+      "url": "https://vllm.ai/blog/2026-09-18-pynvvideocodec",
+      "summary": "How to leverage NVIDIA Hardware Video Decoders to Achieve Multi-GPU Scaling in Video Captioning and Description tasks.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "How we trained the fastest DSpark for Kimi-K3 using GB300 NVL72",
+      "date": "2026-09-15",
+      "url": "https://vllm.ai/blog/2026-09-15-kimi-k3-dspark",
+      "summary": "How Speculators and Mooncake enabled multi-node DSpark training for Kimi K3.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "vLLM x Novita AI: Chord, Faster INT4 MoE for Kimi K2.x. Up to 1.3x on H200, 2.15x on Untuned B300",
+      "date": "2026-09-15",
+      "url": "https://vllm.ai/blog/2026-09-15-novita-chord-w4a16-moe",
+      "summary": "Novita AI has open-sourced Chord, a high-performance W4A16 MoE CUDA kernel for Kimi K2.x serving shapes, with a Humming-compatible indexed path and grouped SM90",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "vime × RL-Kernel × AMD: Bitwise Train–Rollout Consistency on ROCm",
+      "date": "2026-09-14",
+      "url": "https://vllm.ai/blog/2026-09-14-rl-kernel-v0-1-0-train-rollout-bitwise-consistency",
+      "summary": "vime and RL-Kernel align selected-token logprobs bit for bit across Megatron training and vLLM rollout on AMD Instinct MI300X, with zero mismatches across 200 G",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Kimi K3 Performance Optimizations in vLLM: The Road to 2.8× Throughput",
+      "date": "2026-09-13",
+      "url": "https://vllm.ai/blog/2026-09-13-kimi-k3-performance-optimization",
+      "summary": "Kimi K3 serving optimizations across scheduling, KDA prefix caching, ReplaySSM state recovery, PD disaggregation and state offload, parallelism, MoE, and GPU ke",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Following the Bottleneck: Optimizing MiniMax M3 on AMD Instinct MI355X",
+      "date": "2026-09-10",
+      "url": "https://vllm.ai/blog/2026-09-10-minimax-m3-mi355x",
+      "summary": "A performance model for LLM serving: inspect local shapes, remove repeated work, verify data movement and dispatch, then follow the queue.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Tiered KV Cache Offloading in vLLM",
+      "date": "2026-09-10",
+      "url": "https://vllm.ai/blog/2026-09-10-tiered-kv-offloading",
+      "summary": "A host-centric framework for scaling KV cache across host memory, filesystems, object stores, and remote peers — reducing recomputation and increasing serving c",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "GLM 5.3 Optimizations, Part 1: Hybrid HiSparse Offloading in vLLM",
+      "date": "2026-09-08",
+      "url": "https://vllm.ai/blog/2026-09-08-glm53-part1-hybrid-sparse-offloading",
+      "summary": "vLLM integrates HiSparse as a pressure-driven memory tier that composes with the Hybrid Memory Allocator and KV offloading, letting GLM 5.3 requests keep decodi",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "vLLM x AgentX: Optimizing for Real-World Agentic Serving",
+      "date": "2026-09-08",
+      "url": "https://vllm.ai/blog/2026-09-08-vllm-agentx",
+      "summary": "How vLLM optimizes KV cache management, parallelism, scheduling, and P/D disaggregation for agentic workloads, validated on SemiAnalysis AgentX with up to 130K",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Serving LLMs on Tenstorrent Hardware: Inside the vLLM TT Plugin",
+      "date": "2026-09-07",
+      "url": "https://vllm.ai/blog/2026-09-07-vllm-tt-plugin",
+      "summary": "Tenstorrent accelerators join vLLM as an out-of-tree platform plugin, driven by mesh-architecture choices: phase-based scheduling, single-process data paralleli",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "MiniMax H3 on vLLM-Omni: From System-Wide Optimization to Real-Time Serving with FastVideo’s FastH3",
+      "date": "2026-09-01",
+      "url": "https://vllm.ai/blog/2026-09-01-minimax-h3-production-serving",
+      "summary": "How vLLM-Omni optimizes and scales the complete MiniMax H3 stack, then integrates FastVideo’s four-step FastH3 for generation faster than playback.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Exploring Speculative Decoding in vLLM on AMD GPUs",
+      "date": "2026-08-23",
+      "url": "https://vllm.ai/blog/2026-08-23-speculative-decoding-amd-gpus",
+      "summary": "A practical guide to speculative decoding in vLLM on AMD GPUs, covering draft-and-verify mechanics, MTP, EAGLE-3, DFlash, DSpark, configuration, tuning, and ben",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Large-Scale Sharded Weight Transfer with Ray Direct Transport (RDT) in vLLM",
+      "date": "2026-08-22",
+      "url": "https://vllm.ai/blog/2026-08-22-rdt-weight-transfer",
+      "summary": "We implement a native sharded weight transfer engine in vLLM utilizing Ray Direct Transport (RDT), achieving weight transfer for the Kimi K2 model in BF16 on 48",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "IsoExec: Unified Execution to Eliminate Trainer-Inference Mismatch in SkyRL",
+      "date": "2026-08-21",
+      "url": "https://vllm.ai/blog/2026-08-21-isoexec",
+      "summary": "IsoExec unifies numerical execution across SkyRL's vLLM and Megatron runtimes, reducing the average rollout-versus-training logprob difference below 1e-6 on Qwe",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "VeRL-Omni v0.2.0: Faster Diffusion RL and Stable Omni Training",
+      "date": "2026-08-20",
+      "url": "https://vllm.ai/blog/2026-08-20-verl-omni-v0-2-0",
+      "summary": "A release focused on higher-throughput diffusion rollout, reusable omni adapters, and broader recipe coverage.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Distributed Layerwise Offload: Scaling Toward 200B+ DiT Models Efficiently in vLLM-Omni",
+      "date": "2026-08-17",
+      "url": "https://vllm.ai/blog/2026-08-17-distributed-layerwise-offload",
+      "summary": "Distributed Layerwise Offload shards and streams DiT weights across devices, serving a measured 124 GB Cosmos3 model on 64 GB HBM and estimating a path toward 2",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Adaptive Verification in vLLM: DSpark confidence-scheduled verification",
+      "date": "2026-08-14",
+      "url": "https://vllm.ai/blog/2026-08-14-dspark-adaptive-verification",
+      "summary": "Sizing the DSpark draft-verification budget from per-request confidence instead of verifying every drafted token, so one configuration holds the throughput/late",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Day 0 Support for Qwen3.8-2.4T-A95B on vLLM",
+      "date": "2026-08-12",
+      "url": "https://vllm.ai/blog/2026-08-12-qwen3.8",
+      "summary": "Day-0 vLLM support for Qwen3.8-2.4T-A95B: a 2.4-trillion-parameter hybrid MoE model served out of the box, with FP8/BF16 checkpoints plus NVFP4 and MXFP4 quanti",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Announcing Day-0 Support for NVIDIA Nemotron 3.5 Lightning on vLLM",
+      "date": "2026-08-10",
+      "url": "https://vllm.ai/blog/2026-08-10-nemotron-3-5-lightning-vllm",
+      "summary": "How vLLM serves NVIDIA Nemotron 3.5 Lightning with OpenAI-compatible APIs, speculative decoding, and BF16/NVFP4 checkpoints across NVIDIA GPUs and edge systems.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Efficient Decode Context Parallelism with vLLM for Long Context Workloads",
+      "date": "2026-08-07",
+      "url": "https://vllm.ai/blog/2026-08-07-decode-context-parallelism",
+      "summary": "Decode Context Parallelism (DCP) in vLLM shards KV cache across GPUs by sequence dimension, enabling 3× higher throughput on long-context agentic workloads comp",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "vLLM Reaches 25K Total TPS/GPU on Qwen3.5",
+      "date": "2026-08-06",
+      "url": "https://vllm.ai/blog/2026-08-06-qwen35-25k-tps",
+      "summary": "How vLLM reaches 25K total TPS/GPU on Qwen3.5-397B-A17B-NVFP4 with GB200 NVL72 disaggregated serving, Blackwell GDN kernels, HMA cache transfer, async schedulin",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Optimizing vLLM on Arm CPUs",
+      "date": "2026-07-29",
+      "url": "https://vllm.ai/blog/2026-07-29-optimizing-vllm-on-arm-cpus",
+      "summary": "An overview of Arm CPU enablement and inference performance optimizations in vLLM.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Parallel All the Way Down: Beyond Single-Token Generation with Speculative Decoding",
+      "date": "2026-07-28",
+      "url": "https://vllm.ai/blog/2026-07-28-speculators-parallel-drafting",
+      "summary": "Speculators and vLLM now support P-EAGLE, DFlash, and DSpark — three parallel drafting algorithms that move beyond sequential token generation to deliver faster",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Kimi K3 Is Here: Efficient Day-0 Support on vLLM",
+      "date": "2026-07-27",
+      "url": "https://vllm.ai/blog/2026-07-27-k3",
+      "summary": "vLLM delivers day-0 Kimi K3 serving with hybrid KDA prefix caching, DSpark speculative decoding, production-scale disaggregation, and optimized kernels across N",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Announcing vLLM AFD Plugin: Disaggregating Attention and FFN for Flexible MoE Serving",
+      "date": "2026-07-23",
+      "url": "https://vllm.ai/blog/2026-07-23-vllm-afd-plugin",
+      "summary": "What vLLM AFD Plugin adds to the vLLM ecosystem: Attention–FFN disaggregation for MoE serving, GPU and Ascend NPU backends, connector-based execution, and graph",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "From Day 0 to Production SLAs: Serving GLM-5.2 on 24 NVIDIA B300 GPUs with vLLM",
+      "date": "2026-07-23",
+      "url": "https://vllm.ai/blog/2026-07-23-glm-5.2-nvfp4-b300-pd",
+      "summary": "How we took GLM-5.2-NVFP4 from 40 ms to 17 ms mean TPOT on 24 B300 GPUs with vLLM: P/D disaggregation, MTP speculative decoding, Model Runner V2, and the SLA-fi",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "A Preview of Production-Scale Kimi K3 Support on vLLM",
+      "date": "2026-07-22",
+      "url": "https://vllm.ai/blog/2026-07-22-kimi-k3-preview",
+      "summary": "A preview of production-scale Kimi K3 support in vLLM, including KDA-aware prefix caching, fused kernels, optimized MXFP4 MoE, multimodal integration, and initi",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Beyond a Single Model: Building Mixture-of-Models Systems with vLLM Semantic Router",
+      "date": "2026-07-21",
+      "url": "https://vllm.ai/blog/2026-07-21-vllm-sr-new-chapter-mom",
+      "summary": "vLLM Semantic Router is expanding from intelligent routing into a system for building, evaluating, and running Mixture-of-Models.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "评测",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Keeping vLLM Production Quality: A Look Inside CI, Benchmarking, and the Release Process",
+      "date": "2026-07-16",
+      "url": "https://vllm.ai/blog/2026-07-16-keeping-vllm-production-quality",
+      "summary": "How vLLM maintains production quality with extensive CI across diverse accelerators, nightly performance benchmark and accuracy evaluation, and a two-week relea",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "评测",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "TML Inkling on vLLM: Day-0 Support with Optimized Performance",
+      "date": "2026-07-15",
+      "url": "https://vllm.ai/blog/2026-07-15-inkling",
+      "summary": "vLLM brings day-0 support to TML Inkling, a 1T-parameter multimodal model, with MTP, long-context serving, parallelism, and up to 380 tokens per second per user",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "上下文与记忆",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "vLLM x TileRT: Specialized Decode for Latency-Critical Serving",
+      "date": "2026-07-14",
+      "url": "https://vllm.ai/blog/2026-07-14-vllm-tilert-pd",
+      "summary": "vLLM prefill paired with TileRT decode through vLLM V1's connector interface: a specialized, latency-optimized decode engine that coexists with native vLLM deco",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "EAGLE3 Speculative Decoding on AMD Instinct GPUs: Training and Serving with vLLM and AMD Quark",
+      "date": "2026-07-13",
+      "url": "https://vllm.ai/blog/2026-07-13-eagle-3-amd-instinct",
+      "summary": "How AMD Quark trains, quantizes, and serves EAGLE3 speculative-decoding drafts with vLLM on AMD Instinct GPUs, delivering up to 2.00x throughput gains for Kimi-",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "vime + ROCm: End-to-End RL Post-Training on AMD Instinct™ GPUs",
+      "date": "2026-07-10",
+      "url": "https://vllm.ai/blog/2026-07-10-vime-rocm",
+      "summary": "Announcing ROCm support for vime, now running end-to-end on AMD Instinct MI355X GPUs with prebuilt container.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "vLLM × HPC-Ops: High-Performance Attention and MoE Backends from Tencent Hunyuan",
+      "date": "2026-07-06",
+      "url": "https://vllm.ai/blog/2026-07-06-vllm-hpc-ops",
+      "summary": "How HPC-Ops integrates Hopper-optimized attention and FP8 MoE backends into vLLM for Tencent Hunyuan Hy3, improving mixed-length decode, MoE latency, TTFT, and",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Experience and Lessons Learned from Serving Multi-Stage Qwen3-Omni in vLLM-Omni",
+      "date": "2026-07-01",
+      "url": "https://vllm.ai/blog/2026-07-01-qwen3-omni-optimization",
+      "summary": "How vLLM-Omni serves and optimizes Qwen3-Omni with staged Thinker-Talker-Code2Wav execution, batching, CUDA Graphs, async chunk, async output, replicas, hot-pat",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Micro-Agent: Beat Frontier Models with Collaboration inside Model API",
+      "date": "2026-06-29",
+      "url": "https://vllm.ai/blog/2026-06-29-micro-agent-frontier-models",
+      "summary": "How vLLM Semantic Router turns vllm-sr/auto into a bounded micro-agent runtime for Confidence, Ratings, ReMoM, Fusion, Workflows, and benchmark-shaped collabora",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "评测",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Engineering TTS Inference in vLLM-Omni",
+      "date": "2026-06-23",
+      "url": "https://vllm.ai/blog/2026-06-23-vllm-omni-tts",
+      "summary": "How vLLM-Omni supports and optimizes Qwen3-TTS, VoxCPM2, Higgs Audio V3, and Fish Speech S2 Pro with staged serving, batching, CUDA Graphs, and model-specific k",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Beyond One Model: Fusion in vLLM Semantic Router",
+      "date": "2026-06-16",
+      "url": "https://vllm.ai/blog/2026-06-16-vllm-sr-fusion-api",
+      "summary": "How vLLM Semantic Router Fusion runs a panel of models, uses a judge to analyze agreement and gaps, and synthesizes one answer while preserving routing policy,",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "MiniMax M3 in vLLM: Day-0 Serving for 1M-Token Multimodal Reasoning",
+      "date": "2026-06-12",
+      "url": "https://vllm.ai/blog/2026-06-12-minimax-m3-vllm",
+      "summary": "How vLLM serves MiniMax M3 with MiniMax Sparse Attention, multimodal and reasoning parsers, MXFP8 weights, and long-context deployment recipes.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "上下文与记忆",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "DiffusionGemma: The First Diffusion LLM (dLLM) Natively Supported in vLLM",
+      "date": "2026-06-10",
+      "url": "https://vllm.ai/blog/2026-06-10-diffusion-gemma",
+      "summary": "How vLLM supports DiffusionGemma, the first native diffusion language model in vLLM, using Model Runner V2 state hooks, iterative denoising, bidirectional atten",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Announcing vime: A Simple, Stable, and Efficient RL Framework for LLMs",
+      "date": "2026-06-09",
+      "url": "https://vllm.ai/blog/2026-06-09-announcing-vime",
+      "summary": "vime connects slime's training stack with vLLM rollouts to provide a simple, stable, and efficient RL post-training pipeline.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "vLLM Semantic Router v0.3 Themis: From Signals to Stateful Production Routing",
+      "date": "2026-06-05",
+      "url": "https://vllm.ai/blog/2026-06-05-v0.3-vllm-sr-themis-release",
+      "summary": "What vLLM Semantic Router v0.3 Themis adds for production routing: canonical config, inspectable signal-decision-policy flows, safer operations, CLI/dashboard/K",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Announcing Day-0 Support for NVIDIA Nemotron 3 Ultra on vLLM",
+      "date": "2026-06-04",
+      "url": "https://vllm.ai/blog/2026-06-04-nemotron-3-ultra-vllm",
+      "summary": "How to serve NVIDIA Nemotron 3 Ultra with vLLM for long-running agentic reasoning, including BF16 and NVFP4 checkpoints, supported GPU configurations, OpenAI-co",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Fast & Efficient LLM Inference with vLLM: A New Course with DeepLearning.AI",
+      "date": "2026-06-03",
+      "url": "https://vllm.ai/blog/2026-06-03-deeplearning-ai-vllm-course",
+      "summary": "What the DeepLearning.AI vLLM course teaches: optimizing, deploying, and benchmarking LLM inference with LLM Compressor quantization, GuideLLM, KV cache sizing,",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "评测",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Accelerating vLLM-Omni Inference with AutoRound Quantization",
+      "date": "2026-06-02",
+      "url": "https://vllm.ai/blog/2026-06-02-vllm-omni-autoround",
+      "summary": "How AutoRound integrates with vLLM-Omni to serve W4A16 quantized multimodal, diffusion, image, and video models with smaller checkpoints, preserved quality, Int",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Session-Aware Agentic Routing: Continuity-Aware Model Selection for Long-Horizon LLM Agents",
+      "date": "2026-06-02",
+      "url": "https://vllm.ai/blog/2026-06-02-session-aware-agentic-routing",
+      "summary": "How Session-Aware Agentic Routing in vLLM Semantic Router preserves long-horizon agent continuity with session memory, safe model-switch boundaries, prefix-cach",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "上下文与记忆",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "vLLM on the DGX Spark: Architecture, Configuration, and Local Evaluation",
+      "date": "2026-06-01",
+      "url": "https://vllm.ai/blog/2026-06-01-vllm-dgx-spark",
+      "summary": "How to run vLLM on NVIDIA DGX Spark and GB10 systems, including unified memory behavior, NVFP4 Nemotron-3-Super serving, Docker deployment, Prometheus metrics,",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "评测",
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Accelerating Laguna XS.2 Inference with vLLM, Speculators, and LLM Compressor",
+      "date": "2026-05-28",
+      "url": "https://vllm.ai/blog/2026-05-28-laguna-xs2-dflash-llm-compressor",
+      "summary": "How Laguna XS.2 is served and optimized in vLLM using first-class model integration, a DFlash speculator trained with Speculators, and FP8, NVFP4, INT4, and INT",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "From Text to Multimodal Routing: Hardening Vision Signals in vLLM Semantic Router",
+      "date": "2026-05-28",
+      "url": "https://vllm.ai/blog/2026-05-28-vllm-sr-vision-encoder-hardening",
+      "summary": "How vLLM Semantic Router hardens multimodal routing by turning visual evidence into trustworthy signals, debugging a Rust/Candle vision-encoder parity issue, an",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Native RL APIs in vLLM",
+      "date": "2026-05-28",
+      "url": "https://vllm.ai/blog/2026-05-28-native-rl-apis",
+      "summary": "How vLLM native RL APIs standardize weight syncing and asynchronous RL serving with NCCL and CUDA IPC transfer backends, pause mode, and fixes for fragile DPEP",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Speculators v0.5.0: DFlash Support and Online Training",
+      "date": "2026-05-28",
+      "url": "https://vllm.ai/blog/2026-05-28-speculators-v050",
+      "summary": "What Speculators v0.5.0 adds for vLLM speculative decoding: DFlash block-diffusion draft models, unified online and offline training, native hidden-state extrac",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "EAGLE 3.1: Advancing Speculative Decoding Through Collaboration Between the EAGLE Team, vLLM, and TorchSpec",
+      "date": "2026-05-26",
+      "url": "https://vllm.ai/blog/2026-05-26-eagle-3-1",
+      "summary": "How EAGLE 3.1 improves speculative decoding robustness in vLLM with FC normalization, post-norm hidden-state feedback, TorchSpec training support, and config-dr",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "vLLM x Novita AI: PegaFlow for Production-Grade External KV Cache",
+      "date": "2026-05-18",
+      "url": "https://vllm.ai/blog/2026-05-18-pegaflow",
+      "summary": "How PegaFlow integrates with vLLM as an external KV cache service, using a Rust daemon, CUDA IPC, RDMA, SSD caching, and the external KV connector to improve st",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Announcing VeRL-Omni: Easy, Fast, and Stable RL Training for Diffusion and Omni-Modality Models",
+      "date": "2026-05-14",
+      "url": "https://vllm.ai/blog/2026-05-14-verl-omni",
+      "summary": "How VeRL-Omni extends verl with vLLM-Omni for reinforcement learning post-training of diffusion and multimodal generative models, including efficient rollouts,",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "推理工程",
+        "模型发布",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Elastic Expert Parallelism in vLLM",
+      "date": "2026-05-14",
+      "url": "https://vllm.ai/blog/2026-05-14-elastic-expert-parallelism",
+      "summary": "How Elastic Expert Parallelism lets vLLM scale Mixture-of-Experts serving up or down at runtime by changing data-parallel workers, redistributing experts, and c",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "A First Comprehensive Study of TurboQuant: Accuracy and Performance",
+      "date": "2026-05-11",
+      "url": "https://vllm.ai/blog/2026-05-11-turboquant",
+      "summary": "A vLLM study comparing TurboQuant KV-cache quantization with BF16 and FP8 across long-context and reasoning workloads, showing where 4-bit variants help, where",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "vLLM Tops the Artificial Analysis Leaderboard",
+      "date": "2026-05-11",
+      "url": "https://vllm.ai/blog/2026-05-11-vllm-tops-artificial-analysis",
+      "summary": "How vLLM achieved leading Artificial Analysis results for DeepSeek V3.2, MiniMax-M2.5, and Qwen 3.5 397B using open-source kernel fusion, speculative decoding,",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "评测",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Serving Agentic Workloads at Scale with vLLM x Mooncake",
+      "date": "2026-05-06",
+      "url": "https://vllm.ai/blog/2026-05-06-mooncake-store",
+      "summary": "How vLLM integrates Mooncake Store as a distributed KV cache for agentic workloads, reusing shared prefixes across turns and instances to improve throughput, TT",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Run Highly Efficient Multimodal Agentic AI with NVIDIA Nemotron 3 Nano Omni Using vLLM",
+      "date": "2026-04-28",
+      "url": "https://vllm.ai/blog/2026-04-28-nemotron-omni",
+      "summary": "How to serve NVIDIA Nemotron 3 Nano Omni with vLLM for multimodal agentic AI, including BF16, FP8, and NVFP4 checkpoints, vision/audio/video inputs, supported G",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "模型发布",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "DeepSeek V4 in vLLM: Efficient Long-context Attention",
+      "date": "2026-04-24",
+      "url": "https://vllm.ai/blog/2026-04-24-deepseek-v4",
+      "summary": "A first-principles walkthrough of DeepSeek V4's long-context attention, and how we implemented it in vLLM.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "The State of FP8 KV-Cache and Attention Quantization in vLLM",
+      "date": "2026-04-22",
+      "url": "https://vllm.ai/blog/2026-04-22-fp8-kvcache",
+      "summary": "What vLLM FP8 KV-cache validation found across Hopper and Blackwell, covering attention quantization, Flash Attention 3 fixes, memory savings, decode speedups,",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Disaggregated Serving for Hybrid SSM Models in vLLM",
+      "date": "2026-04-21",
+      "url": "https://vllm.ai/blog/2026-04-21-hybrid-ssm-disagg",
+      "summary": "How vLLM extends NIXL prefill/decode disaggregation to hybrid SSM-attention models with dual descriptor views, physical-logical block bridging, and Mamba conv-s",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "vLLM Korea Meetup 2026 Wrap-Up",
+      "date": "2026-04-14",
+      "url": "https://vllm.ai/blog/2026-04-14-vllm-korea-meetup-2026",
+      "summary": "What the vLLM Korea Meetup 2026 covered: community growth, vLLM V1 updates, production stack adoption, accelerator integration, vllm-playground, and real-world",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Next-Level Inference: Why Your Single-Node vLLM Setup Needs Prefill-Decode Disaggregation",
+      "date": "2026-04-07",
+      "url": "https://vllm.ai/blog/2026-04-07-moriio-kv-connector",
+      "summary": "How single-node prefill/decode disaggregation in vLLM uses AMD MORI-IO on an 8-GPU MI300X node to separate prefill and decode, transfer KV cache efficiently, st",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Announcing Gemma 4 on vLLM: Byte for byte, the most capable open models",
+      "date": "2026-04-02",
+      "url": "https://vllm.ai/blog/2026-04-02-gemma4",
+      "summary": "How vLLM supports Google's Gemma 4 open models across NVIDIA, AMD, Intel, and TPU backends, with multimodal inputs, agentic workflows, long context, function ca",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "模型发布",
+        "上下文与记忆",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Extracting hidden states from vLLM",
+      "date": "2026-03-30",
+      "url": "https://vllm.ai/blog/2026-03-30-extract-hidden-states",
+      "summary": "How vLLM extracts verifier hidden states through dummy draft models and KV Connector APIs for speculative decoding, enabling offline and online Speculators trai",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Model Runner V2: A Modular and Faster Core for vLLM",
+      "date": "2026-03-24",
+      "url": "https://vllm.ai/blog/2026-03-24-mrv2",
+      "summary": "How Model Runner V2 reworks vLLM's execution core with modular model logic, GPU-native input preparation, stable persistent batching, async-first scheduling, an",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "P-EAGLE: Faster LLM inference with Parallel Speculative Decoding in vLLM",
+      "date": "2026-03-13",
+      "url": "https://vllm.ai/blog/2026-03-13-p-eagle",
+      "summary": "How P-EAGLE brings parallel speculative decoding to vLLM by generating multiple draft tokens in one forward pass, with pre-trained drafter heads, config support",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "预训练与数据",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Run Highly Efficient and Accurate Multi-Agent AI with NVIDIA Nemotron 3 Super Using vLLM",
+      "date": "2026-03-11",
+      "url": "https://vllm.ai/blog/2026-03-11-nemotron-3-super",
+      "summary": "How to serve NVIDIA Nemotron 3 Super with vLLM for multi-agent AI, including BF16, FP8, and NVFP4 checkpoints, 1M-token context, Thinking Budget, MTP, supported",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "模型发布",
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "vLLM Semantic Router v0.2 Athena: ClawOS, Model Refresh, and the System Brain",
+      "date": "2026-03-10",
+      "url": "https://vllm.ai/blog/2026-03-10-v0.2-vllm-sr-athena-release",
+      "summary": "What vLLM Semantic Router v0.2 Athena adds: refreshed multilingual and multimodal routing models, ONNX and ROCm acceleration, safety and memory signals, long-co",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "对齐与安全",
+        "上下文与记忆",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "vLLM Triton Attention Backend Deep Dive",
+      "date": "2026-03-04",
+      "url": "https://vllm.ai/blog/2026-03-04-vllm-triton-backend-deep-dive",
+      "summary": "A technical walkthrough of the vLLM Triton attention backend, covering performance-portable paged attention kernels, backend selection, autotuning, CUDA graph b",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Beyond Porting: How vLLM Orchestrates High-Performance Inference on AMD ROCm",
+      "date": "2026-02-27",
+      "url": "https://vllm.ai/blog/2026-02-27-rocm-attention-backend",
+      "summary": "How vLLM orchestrates high-performance inference on AMD ROCm with multiple attention backends, workload-aware prefill, extend, and decode routing, AITER primiti",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Efficiently serve dozens of fine-tuned models with vLLM on Amazon SageMaker AI and Amazon Bedrock",
+      "date": "2026-02-26",
+      "url": "https://vllm.ai/blog/2026-02-26-multi-lora",
+      "summary": "How vLLM serves many fine-tuned MoE and dense models with Multi-LoRA, including fused MoE LoRA kernels, Triton compiler fixes, Split-K and CTA swizzling optimiz",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "DeepSeek-V3.2 on GB300: Performance Breakthrough",
+      "date": "2026-02-13",
+      "url": "https://vllm.ai/blog/2026-02-13-gb300-deepseek",
+      "summary": "What DeepSeek-V3.2 and DeepSeek-R1 benchmark results show on NVIDIA GB300 with vLLM, covering NVFP4 quantization, TP and EP deployment, throughput, and reproduc",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "评测",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Driving vLLM WideEP and Large-Scale Serving Toward Maturity on Blackwell (Part I)",
+      "date": "2026-02-03",
+      "url": "https://vllm.ai/blog/2026-02-03-dsr1-gb200-part1",
+      "summary": "How vLLM improves WideEP and large-scale DeepSeek-style MoE serving on NVIDIA GB200 with NVFP4 and FP8 kernels, fusion, prefill/decode disaggregation, weight of",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "GPT-OSS Performance Optimizations on NVIDIA Blackwell: Pushing the Pareto Frontier",
+      "date": "2026-02-01",
+      "url": "https://vllm.ai/blog/2026-02-01-gpt-oss-optimizations",
+      "summary": "How vLLM and NVIDIA optimized GPT-OSS on Blackwell with FlashInfer, torch.compile fusion, FP8 KV cache, async scheduling, stream interval tuning, and deployment",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Streaming Requests & Realtime API in vLLM",
+      "date": "2026-01-31",
+      "url": "https://vllm.ai/blog/2026-01-31-streaming-realtime",
+      "summary": "How vLLM supports streamable inputs and a Realtime WebSocket API for audio, video, robotics, and low-latency applications that need incremental input processing",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Building Mixture-of-Models on AMD GPUs with vLLM-SR",
+      "date": "2026-01-23",
+      "url": "https://vllm.ai/blog/2026-01-23-mom-on-amd-gpu",
+      "summary": "How vLLM Semantic Router builds a Mixture-of-Models system on AMD MI300X and MI355X GPUs, routing across specialized models with signals, decisions, safety chec",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "对齐与安全",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Inside vLLM’s New KV Offloading Connector: Smarter Memory Transfer for Maximizing Inference Throughput",
+      "date": "2026-01-08",
+      "url": "https://vllm.ai/blog/2026-01-08-kv-offloading-connector",
+      "summary": "How vLLM's asynchronous KV offloading connector stores KV cache in CPU memory to reduce recomputation, improve throughput under memory pressure, and support plu",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "vLLM Semantic Router v0.1 Iris: The First Major Release",
+      "date": "2026-01-05",
+      "url": "https://vllm.ai/blog/2026-01-05-vllm-sr-iris",
+      "summary": "What vLLM Semantic Router v0.1 Iris introduces: signal-decision plugin architecture, model selection, safety filtering, semantic caching, hallucination detectio",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "对齐与安全",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Introducing vLLM Playground: A Modern Web Interface for Managing and Interacting with vLLM Servers",
+      "date": "2026-01-02",
+      "url": "https://vllm.ai/blog/2026-01-02-introducing-vllm-playground",
+      "summary": "How vLLM Playground provides a web UI for starting, configuring, testing, and monitoring vLLM servers across local macOS, Linux GPU or CPU, Kubernetes, and Open",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Announcing vllm.ai Website and Some Community Updates",
+      "date": "2025-12-27",
+      "url": "https://vllm.ai/blog/2025-12-27-vllm-ai-website",
+      "summary": "What changed on the new vllm.ai website for vLLM users: installation guidance, events pages, Slack and X community channels, vLLM Daily updates, and a clearer p",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "vLLM-Omni Diffusion Cache Acceleration",
+      "date": "2025-12-19",
+      "url": "https://vllm.ai/blog/2025-12-19-vllm-omni-diffusion-cache-acceleration",
+      "summary": "How vLLM-Omni speeds up diffusion model inference with Cache-DiT and TeaCache, reusing intermediate computations across timesteps to deliver 1.5x to 2x image ge",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "vLLM Large Scale Serving: DeepSeek @ 2.2k tok/s/H200 with Wide-EP",
+      "date": "2025-12-17",
+      "url": "https://vllm.ai/blog/2025-12-17-large-scale-serving",
+      "summary": "How vLLM reaches 2.2k tokens per second per H200 for DeepSeek-style MoE serving with Wide-EP, async scheduling, dual-batch overlap, disaggregated serving, CUDA",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "AMD × vLLM Semantic Router: Building the System Intelligence Together",
+      "date": "2025-12-16",
+      "url": "https://vllm.ai/blog/2025-12-16-vllm-sr-amd",
+      "summary": "How AMD and vLLM Semantic Router build GPU-accelerated Mixture-of-Models routing with signals, semantic caching, response storage, PII, jailbreak, and hallucina",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "对齐与安全",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Encoder Disaggregation for Scalable Multimodal Model Serving",
+      "date": "2025-12-15",
+      "url": "https://vllm.ai/blog/2025-12-15-vllm-epd",
+      "summary": "How vLLM EPD separates visual encoders from text prefill and decode, covering LMM serving, GPU resource scaling, multimodal interference, and pipelined executio",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Run Highly Efficient and Accurate AI Agents with NVIDIA Nemotron 3 Nano on vLLM",
+      "date": "2025-12-15",
+      "url": "https://vllm.ai/blog/2025-12-15-run-nvidia-nemotron-3-nano",
+      "summary": "How to serve NVIDIA Nemotron 3 Nano with vLLM for efficient agentic AI, including BF16, FP8, and NVFP4 checkpoints, 1M-token context, hybrid MoE architecture, T",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "模型发布",
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Token-Level Truth: Real-Time Hallucination Detection for Production LLMs",
+      "date": "2025-12-14",
+      "url": "https://vllm.ai/blog/2025-12-14-halugate",
+      "summary": "How HaluGate adds token-level hallucination detection to vLLM Semantic Router by verifying assistant claims against tool outputs and grounding context in real t",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "上下文与记忆",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Diving into speculative decoding training support for vLLM with Speculators v0.3.0",
+      "date": "2025-12-13",
+      "url": "https://vllm.ai/blog/2025-12-13-speculators-v030",
+      "summary": "How Speculators v0.3.0 supports end-to-end Eagle3 draft model training for vLLM, including hidden-state data generation, MoE and non-MoE verifiers, offline work",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "vLLM Router: A High-Performance and Prefill/Decode Aware Load Balancer for Large-scale Serving",
+      "date": "2025-12-13",
+      "url": "https://vllm.ai/blog/2025-12-13-vllm-router-release",
+      "summary": "What vLLM Router provides for large-scale serving: Rust-based state-aware load balancing, KV-cache affinity, prefill/decode disaggregation orchestration, Kubern",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Advancing Low‑Bit Quantization for LLMs: AutoRound x LLM Compressor",
+      "date": "2025-12-09",
+      "url": "https://vllm.ai/blog/2025-12-09-intel-autoround-llmc",
+      "summary": "How Intel AutoRound integrates with LLM Compressor to produce low-bit quantized checkpoints for vLLM, using tuning-based PTQ, W4A16 and related formats, compres",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Tracing Hanging and Complicated GPU Kernels Down To The Source Code",
+      "date": "2025-12-03",
+      "url": "https://vllm.ai/blog/2025-12-03-improved-cuda-debugging",
+      "summary": "How vLLM developers debug hanging and complex CUDA kernels by triggering GPU core dumps, identifying stuck kernels, and mapping failures back to source code lin",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Announcing vLLM-Omni: Easy, Fast, and Cheap Omni-Modality Model Serving",
+      "date": "2025-11-30",
+      "url": "https://vllm.ai/blog/2025-11-30-vllm-omni",
+      "summary": "What vLLM-Omni adds to the vLLM ecosystem: omni-modality serving for text, image, video, and audio, diffusion and non-autoregressive generation support, disaggr",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Streamlined multi-node serving with Ray symmetric-run",
+      "date": "2025-11-22",
+      "url": "https://vllm.ai/blog/2025-11-22-ray-symmetric-run",
+      "summary": "How Ray symmetric-run simplifies multi-node vLLM serving by launching the same entrypoint on every Ray cluster node, matching HPC and parallel SSH workflows for",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Building Clean, Maintainable vLLM Modifications Using the Plugin System",
+      "date": "2025-11-20",
+      "url": "https://vllm.ai/blog/2025-11-20-vllm-plugin-system",
+      "summary": "How the vLLM plugin system helps teams customize scheduling, KV-cache behavior, hardware integrations, and model execution without long-lived forks, monkey patc",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Docker Model Runner Integrates vLLM for High-Throughput Inferencing",
+      "date": "2025-11-19",
+      "url": "https://vllm.ai/blog/2025-11-19-docker-model-runner-vllm",
+      "summary": "How Docker Model Runner integrates vLLM as an inference backend, letting developers run safetensors models with high-throughput serving, PagedAttention, streami",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Signal-Decision Driven Architecture: Reshaping Semantic Routing at Scale",
+      "date": "2025-11-19",
+      "url": "https://vllm.ai/blog/2025-11-19-signal-decision",
+      "summary": "How vLLM Semantic Router replaces fixed domain classification with signal-decision architecture, combining multi-dimensional signals, AND/OR decision logic, mod",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Shared Memory IPC Caching: Accelerating Data Transfer in LLM Inference Systems",
+      "date": "2025-11-13",
+      "url": "https://vllm.ai/blog/2025-11-13-shm-ipc-cache",
+      "summary": "How shared memory IPC caching in vLLM reduces redundant data transfers for multimodal and multi-process inference, improving prefill throughput and TTFT by shar",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "上下文与记忆",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Fast and Affordable LLMs serving on Intel Arc Pro B-Series GPUs with vLLM",
+      "date": "2025-11-11",
+      "url": "https://vllm.ai/blog/2025-11-11-intel-arc-pro-b",
+      "summary": "How vLLM serves LLMs on Intel Arc Pro B-Series GPUs with MoE optimizations, persistent kernels, multi-GPU scaling, LoRA, speculative decoding, structured output",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "No More Train-Inference Mismatch: Bitwise Consistent On-Policy Reinforcement Learning with vLLM and TorchTitan",
+      "date": "2025-11-10",
+      "url": "https://vllm.ai/blog/2025-11-10-bitwise-consistent-train-inference",
+      "summary": "How vLLM and TorchTitan demonstrate bitwise consistent on-policy RL by matching training and inference numerics, using batch-invariant kernels to reduce train-i",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Run Multimodal Reasoning Agents with NVIDIA Nemotron on vLLM",
+      "date": "2025-10-31",
+      "url": "https://vllm.ai/blog/2025-10-31-run-multimodal-reasoning-agents-nvidia-nemotron",
+      "summary": "How to serve NVIDIA Nemotron Nano 2 VL with vLLM for multimodal reasoning agents, including video understanding, document intelligence, Efficient Video Sampling",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "模型发布",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Chasing 100% Accuracy: A Deep Dive into Debugging Kimi K2's Tool-Calling on vLLM",
+      "date": "2025-10-28",
+      "url": "https://vllm.ai/blog/2025-10-28-kimi-k2-accuracy",
+      "summary": "How vLLM debugged Kimi K2 tool-calling accuracy, covering chat-template compatibility, add_generation_prompt handling, schema validation failures, benchmark fix",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "评测",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "From Monolithic to Modular: Scaling Semantic Routing with Extensible LoRA",
+      "date": "2025-10-27",
+      "url": "https://vllm.ai/blog/2025-10-27-semantic-router-modular",
+      "summary": "How vLLM Semantic Router refactors its Rust classification layer with modular model support, Qwen3-Embedding, EmbeddingGemma, LoRA-based multi-task classificati",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "推理工程",
+        "模型发布",
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Zero-Reload Model Switching with vLLM Sleep Mode",
+      "date": "2025-10-26",
+      "url": "https://vllm.ai/blog/2025-10-26-sleep-mode",
+      "summary": "How vLLM Sleep Mode enables fast model switching by hibernating weights to CPU RAM or discarding them while preserving process state, CUDA graphs, allocators, a",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Now Serving NVIDIA Nemotron with vLLM",
+      "date": "2025-10-23",
+      "url": "https://vllm.ai/blog/2025-10-23-now_serving_nvidia_nemotron_with_vllm",
+      "summary": "How vLLM serves NVIDIA Nemotron Nano 2 for agentic reasoning, including hybrid Transformer-Mamba architecture, thinking budget control, open weights and data, t",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "模型发布",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "No More Retokenization Drift: Returning Token IDs via the OpenAI Compatible API Matters in Agent RL",
+      "date": "2025-10-22",
+      "url": "https://vllm.ai/blog/2025-10-22-agent-lightning",
+      "summary": "How vLLM's OpenAI-compatible API can return prompt and response token IDs to prevent retokenization drift in agent reinforcement learning, preserving exact samp",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "Agentic RL",
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "vLLM TPU: A New Unified Backend Supporting PyTorch and JAX on TPU",
+      "date": "2025-10-16",
+      "url": "https://vllm.ai/blog/2025-10-16-vllm-tpu",
+      "summary": "How the redesigned vLLM TPU backend uses tpu-inference, JAX-to-XLA lowering, Torchax, ragged paged attention, and unified PyTorch and JAX support to improve TPU",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "SemiAnalysis InferenceMAX: vLLM and NVIDIA Accelerate Blackwell Inference",
+      "date": "2025-10-09",
+      "url": "https://vllm.ai/blog/2025-10-09-blackwell-inferencemax",
+      "summary": "How vLLM and NVIDIA optimize Blackwell inference for SemiAnalysis InferenceMAX, improving gpt-oss 120B and Llama 3.3 70B throughput with FP4 kernels, scheduling",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "DeepSeek-V3.2-Exp in vLLM: Fine-Grained Sparse Attention in Action",
+      "date": "2025-09-29",
+      "url": "https://vllm.ai/blog/2025-09-29-deepseek-v3-2",
+      "summary": "How vLLM supports DeepSeek-V3.2-Exp with DeepSeek Sparse Attention, lightning indexer caches, separate prefill and decode paths, FlashMLA sparse attention, Deep",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "The First vLLM Meetup in Korea",
+      "date": "2025-09-16",
+      "url": "https://vllm.ai/blog/2025-09-16-vllm-meetup",
+      "summary": "What the first vLLM Korea meetup covered: community adoption, llm-d, TPU integration, contribution workflows, hardware plugin architecture, Rebellions NPU work,",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "vLLM Now Supports Qwen3-Next: Hybrid Architecture with Extreme Efficiency",
+      "date": "2025-09-11",
+      "url": "https://vllm.ai/blog/2025-09-11-qwen3-next",
+      "summary": "How vLLM supports Qwen3-Next with hybrid attention, Gated DeltaNet, full attention, high-sparsity MoE, multi-token prediction, hybrid KV cache management, Trito",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "vLLM Semantic Router: Next Phase in LLM inference",
+      "date": "2025-09-11",
+      "url": "https://vllm.ai/blog/2025-09-11-semantic-router",
+      "summary": "How vLLM Semantic Router routes requests by intent, covering semantic classification, smart reasoning-path selection, Rust and Candle execution, and Kubernetes",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Inside vLLM: Anatomy of a High-Throughput LLM Inference System",
+      "date": "2025-09-05",
+      "url": "https://vllm.ai/blog/2025-09-05-anatomy-of-vllm",
+      "summary": "How vLLM's inference engine works, covering PagedAttention, continuous batching, prefix caching, speculative decoding, multi-GPU serving, scheduling, and benchm",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Serving Geospatial, Vision, and Beyond: Enabling Multimodal Output Processing in vLLM",
+      "date": "2025-09-05",
+      "url": "https://vllm.ai/blog/2025-09-05-beyond-text-generation",
+      "summary": "How vLLM expands beyond text generation to serve geospatial, vision, and other non-autoregressive models with pooling-model support, TerraTorch integration, raw",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introduction to torch.compile and How It Works with vLLM",
+      "date": "2025-08-20",
+      "url": "https://vllm.ai/blog/2025-08-20-torch-compile",
+      "summary": "How torch.compile works inside vLLM, including TorchDynamo graph capture, TorchInductor code generation, custom compiler passes, graph breaks, model compilation",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "GLM-4.5 Meets vLLM: Built for Intelligent Agents",
+      "date": "2025-08-19",
+      "url": "https://vllm.ai/blog/2025-08-19-glm45-vllm",
+      "summary": "How to run GLM-4.5 and GLM-4.5V with vLLM for intelligent agents, including hybrid reasoning modes, FP8 and BF16 serving, multimodal support, and NVIDIA Blackwe",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "CUDA Core Dump: An Effective Tool to Debug Memory Access Issues and Beyond",
+      "date": "2025-08-11",
+      "url": "https://vllm.ai/blog/2025-08-11-cuda-debugging",
+      "summary": "How to debug vLLM CUDA illegal memory access errors with CUDA core dumps, environment variables, cuda-gdb, and GPU state inspection when Python stack traces or",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "vLLM Now Supports gpt-oss",
+      "date": "2025-08-05",
+      "url": "https://vllm.ai/blog/2025-08-05-gpt-oss",
+      "summary": "How vLLM supports gpt-oss 20B and 120B on NVIDIA Blackwell, Hopper, and AMD GPUs, with MXFP4 MoE kernels, efficient attention, hybrid KV cache allocation, and b",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "MiniMax-M1 Hybrid Architecture Meets vLLM: Long Context, Fast Inference",
+      "date": "2025-06-30",
+      "url": "https://vllm.ai/blog/2025-06-30-minimax-m1",
+      "summary": "How vLLM serves MiniMax-M1's hybrid MoE architecture for long-context inference, covering model deployment, memory management, batched serving, backend optimiza",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Introducing vLLM Hardware Plugin, Best Practice from Ascend NPU",
+      "date": "2025-05-12",
+      "url": "https://vllm.ai/blog/2025-05-12-hardware-plugin",
+      "summary": "How vLLM hardware plugins decouple backend integrations from core vLLM, using Platform, Executor, Worker, ModelRunner, AttentionBackend, and Communicator hooks",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Accelerating RLHF with vLLM, Best Practice from OpenRLHF",
+      "date": "2025-04-23",
+      "url": "https://vllm.ai/blog/2025-04-23-openrlhf-vllm",
+      "summary": "How OpenRLHF uses vLLM, Ray, ZeRO-3, AutoTP, Ray placement groups, and weight synchronization to accelerate PPO and RLHF sample generation for reasoning models",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Transformers modeling backend integration in vLLM",
+      "date": "2025-04-11",
+      "url": "https://vllm.ai/blog/2025-04-11-transformers-backend",
+      "summary": "How vLLM integrates the Hugging Face Transformers modeling backend to serve more model architectures efficiently, including text and vision-language models thro",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Llama 4 in vLLM",
+      "date": "2025-04-05",
+      "url": "https://vllm.ai/blog/2025-04-05-llama4",
+      "summary": "How vLLM serves Meta Llama 4 Scout and Maverick multimodal MoE models with long-context support, tensor parallel deployment, H100 and H200 guidance, FP8 variant",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "上下文与记忆",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "PTPC-FP8: Boosting vLLM Performance on AMD ROCm",
+      "date": "2025-02-24",
+      "url": "https://vllm.ai/blog/2025-02-24-ptpc-fp8-rocm",
+      "summary": "How PTPC-FP8 quantization improves vLLM performance on AMD ROCm by combining per-token activation scaling and per-channel weight scaling for near-BF16 accuracy",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Introducing AIBrix: A Scalable, Cost-Effective Control Plane for vLLM",
+      "date": "2025-02-21",
+      "url": "https://vllm.ai/blog/2025-02-21-aibrix-release",
+      "summary": "What AIBrix adds as a Kubernetes control plane for vLLM: LoRA management, LLM gateway routing, autoscaling, unified runtime, distributed inference, distributed",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Distributed Inference with vLLM",
+      "date": "2025-02-17",
+      "url": "https://vllm.ai/blog/2025-02-17-distributed-inference",
+      "summary": "A guide to distributed inference in vLLM, covering tensor parallelism, pipeline parallelism, multi-GPU and multi-node serving, KV cache challenges, speculative",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Introducing vLLM Inference Provider in Llama Stack",
+      "date": "2025-01-27",
+      "url": "https://vllm.ai/blog/2025-01-27-intro-to-llama-stack-with-vllm",
+      "summary": "How Llama Stack integrates vLLM as an inference provider through remote and inline providers, enabling OpenAI-compatible vLLM serving for local and Kubernetes g",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "vLLM V1: A Major Upgrade to vLLM's Core Architecture",
+      "date": "2025-01-27",
+      "url": "https://vllm.ai/blog/2025-01-27-v1-alpha-release",
+      "summary": "What changed in vLLM V1: a re-architected engine with a simpler scheduler, near-zero-overhead prefix caching, cleaner tensor parallelism, multiprocessing API se",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "High Performance and Easy Deployment of vLLM in K8S with vLLM production-stack",
+      "date": "2025-01-21",
+      "url": "https://vllm.ai/blog/2025-01-21-stack-release",
+      "summary": "What vLLM production-stack adds for Kubernetes serving: prefix-aware routing, LMCache-backed KV cache sharing, autoscaling, observability, fault tolerance, and",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Structured Decoding in vLLM: a gentle introduction",
+      "date": "2025-01-14",
+      "url": "https://vllm.ai/blog/2025-01-14-struct-decode-intro",
+      "summary": "How structured decoding works in vLLM, covering JSON outputs, grammar-guided generation, outlines, XGrammar, TPOT improvements, constrained decoding, and agenti",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Installing and Developing vLLM with Ease",
+      "date": "2025-01-10",
+      "url": "https://vllm.ai/blog/2025-01-10-dev-experience",
+      "summary": "How to install and develop vLLM using stable releases, nightly wheels, uv, source builds, Python and C++/CUDA workflows, and version tracking for production dep",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "vLLM 2024 Retrospective and 2025 Vision",
+      "date": "2025-01-10",
+      "url": "https://vllm.ai/blog/2025-01-10-vllm-2024-wrapped-2025-vision",
+      "summary": "A vLLM 2024 retrospective and 2025 roadmap covering community growth, model and hardware support, production adoption, office hours, ecosystem partnerships, and",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Serving LLMs on AMD MI300X: Best Practices",
+      "date": "2024-10-23",
+      "url": "https://vllm.ai/blog/2024-10-23-vllm-serving-amd",
+      "summary": "Best practices for serving LLMs with vLLM on AMD MI300X, covering ROCm setup, Llama 3.1 70B and 405B benchmarks, chunked prefill, multi-step scheduling, prefix",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "评测",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How Speculative Decoding Boosts vLLM Performance by up to 2.8x",
+      "date": "2024-10-17",
+      "url": "https://vllm.ai/blog/2024-10-17-spec-decode",
+      "summary": "How speculative decoding works in vLLM, covering EAGLE, Medusa, n-gram proposals, draft and target runners, scheduler and memory-manager changes, and continuous",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "vLLM v0.6.0: 2.7x Throughput Improvement and 5x Latency Reduction",
+      "date": "2024-09-05",
+      "url": "https://vllm.ai/blog/2024-09-05-perf-update",
+      "summary": "What changed in vLLM v0.6.0 to improve throughput and latency, including API server isolation, reduced CPU overhead, multi-step scheduling, async execution, and",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "vLLM’s Open Governance and Performance Roadmap",
+      "date": "2024-07-25",
+      "url": "https://vllm.ai/blog/2024-07-25-lfai-perf",
+      "summary": "vLLM's open governance and performance roadmap, covering LF AI and Data incubation, public benchmarks, optimized kernels, async scheduling, API frontend overhea",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "评测",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Announcing Llama 3.1 Support in vLLM",
+      "date": "2024-07-23",
+      "url": "https://vllm.ai/blog/2024-07-23-llama31",
+      "summary": "How vLLM supports Meta Llama 3.1 models, including 128K context, Llama 3.1 405B serving, chunked prefill, FP8 quantization, tensor and pipeline parallelism, CPU",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Notes on vLLM v.s. DeepSpeed-FastGen",
+      "date": "2023-11-14",
+      "url": "https://vllm.ai/blog/2023-11-14-notes-vllm-vs-deepspeed",
+      "summary": "A performance comparison of vLLM and DeepSpeed-FastGen, explaining when Dynamic SplitFuse helps, where vLLM is faster, and how memory allocation, output length,",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "vLLM: Easy, Fast, and Cheap LLM Serving with PagedAttention",
+      "date": "2023-06-20",
+      "url": "https://vllm.ai/blog/2023-06-20-vllm",
+      "summary": "What the original vLLM launch announced: PagedAttention for KV cache management, up to 24x throughput over Hugging Face Transformers, and lower-cost high-throug",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    }
+  ]
+}

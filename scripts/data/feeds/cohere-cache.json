@@ -1,0 +1,725 @@
+{
+  "excluded": [
+    {
+      "title": "Cohere Blog",
+      "date": "2026-12-07",
+      "url": "https://cohere.com/blog/tag/research",
+      "summary": "Explore Research articles on the Cohere blog.",
+      "source": "Blog"
+    },
+    {
+      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+      "date": "2026-12-07",
+      "url": "https://cohere.com/blog/transcribe-2",
+      "summary": "Cohere Transcribe 2 has the lowest English word error rate of any open-weight model as of December 2026. It now comes with a 450M Nano model and word-level timestamps.",
+      "source": "Blog"
+    },
+    {
+      "title": "Introducing Video Intelligence in Compass",
+      "date": "2026-11-16",
+      "url": "https://cohere.com/blog/video-intelligence-preview",
+      "summary": "Make recorded meetings, training videos, and media archives searchable with Video Intelligence in Compass, now available in Private Preview.",
+      "source": "Blog"
+    },
+    {
+      "title": "Cohere Expands Sovereign AI Platform with AISLE and cubic",
+      "date": "2026-11-13",
+      "url": "https://cohere.com/blog/cohere-expands-its-sovereign-ai-platform-with-aisle-and-cubic",
+      "summary": "Cohere expands its sovereign AI platform with AISLE acquisition for cyber defense and cubic integration for secure enterprise AI adoption.",
+      "source": "Blog"
+    },
+    {
+      "title": "Welcoming Jaya Baloo as Cohere’s First CISO",
+      "date": "2026-11-12",
+      "url": "https://cohere.com/blog/cohere-welcomes-jaya-baloo-as-first-ciso",
+      "summary": "Jaya Baloo joins Cohere as its first Chief Information Security Officer (CISO), bringing decades of cybersecurity leadership to advance trusted, sovereign AI.",
+      "source": "Blog"
+    },
+    {
+      "title": "Cohere retrieval models on OpenRouter",
+      "date": "2026-11-04",
+      "url": "https://cohere.com/blog/embed-rerank-5-openrouter",
+      "summary": "Access Cohere’s state-of-the-art retrieval models through a single API, with unified billing and no additional SDKs.",
+      "source": "Blog"
+    },
+    {
+      "title": "Financial Research Assistant on AWS",
+      "date": "2026-10-29",
+      "url": "https://cohere.com/blog/financial-research-assistant-cohere-aws",
+      "summary": "Build a financial research assistant with Cohere Embed, Rerank, and Parse on AWS. Improve document search, retrieval accuracy, and citation-backed answers.",
+      "source": "Blog"
+    },
+    {
+      "title": "PitchBook in North: Private market intelligence for enterprise teams",
+      "date": "2026-10-26",
+      "url": "https://cohere.com/blog/pitchbook-integration",
+      "summary": "Connect PitchBook to North to access private markets intelligence, company profiles, investor information, and deal details into your workflows.",
+      "source": "Blog"
+    },
+    {
+      "title": "Rethinking Confidence in Reasoning Models",
+      "date": "2026-10-20",
+      "url": "https://cohere.com/blog/rethinking-confidence-in-reasoning-models",
+      "summary": "How confident are reasoning models? CALIBER reports initial and final confidence, cutting Expected Calibration Error on BigMathDigits while boosting AUROC.",
+      "source": "Blog"
+    },
+    {
+      "title": "Scaling agent teams: reach the frontier at 30% of the cost",
+      "date": "2026-10-14",
+      "url": "https://cohere.com/blog/lessons-from-scaling-teams-of-frontier-coding-agents",
+      "summary": "Teams of coding agents are already building large-scale software, but how should they be organized to work most effectively?",
+      "source": "Blog"
+    },
+    {
+      "title": "Cohere Expands Canadian Footprint with New Ottawa Office",
+      "date": "2026-10-08",
+      "url": "https://cohere.com/blog/cohere-expands-canadian-footprint-with-new-ottawa-office",
+      "summary": "New space deepens Cohere’s commitment to Canada’s capital and growing AI ecosystem Today, we’re announcing Cohere’s first office in Ottawa, expanding our…",
+      "source": "Blog"
+    },
+    {
+      "title": "In-Language Reasoning: Data Mixing Bridges",
+      "date": "2026-10-06",
+      "url": "https://cohere.com/blog/building-multilingual-bridges",
+      "summary": "Discover how data mixing enables in-language reasoning, boosting accuracy and accessibility across 60 languages globally, empowering users everywhere",
+      "source": "Blog"
+    },
+    {
+      "title": "Cohere and PwC partnership announcement",
+      "date": "2026-10-05",
+      "url": "https://cohere.com/blog/cohere-and-pwc-partner-to-accelerate-secure-enterprise-ai-adoption",
+      "summary": "PwC and Cohere announced a global alliance, launching first in Canada, to help organizations deploy secure enterprise AI and turn AI investment into measurable business value.",
+      "source": "Blog"
+    },
+    {
+      "title": "Compass is coming to the cloud",
+      "date": "2026-09-25",
+      "url": "https://cohere.com/blog/compass-cloud-beta",
+      "summary": "Read how Compass as a SaaS offering is entering private beta - and how it can help teams build state-of-the-art enterprise search experiences.",
+      "source": "Blog"
+    },
+    {
+      "title": "Cohere and OpenText partnership announcement",
+      "date": "2026-09-16",
+      "url": "https://cohere.com/blog/cohere-and-open-text-partner-to-bring-trusted-ai",
+      "summary": "Cohere and OpenText partner to bring trusted agentic AI to governments and regulated industries",
+      "source": "Blog"
+    },
+    {
+      "title": "Introducing North Small Translate: A leading sovereign open-weight machine translation model",
+      "date": "2026-09-10",
+      "url": "https://cohere.com/blog/north-small-translate",
+      "summary": "Outsized performance, right-sized footprint — translation built for speed and cost efficiency.",
+      "source": "Blog"
+    },
+    {
+      "title": "Cohere and University of Waterloo Partner to build Canada’s AI talent pipeline",
+      "date": "2026-08-06",
+      "url": "https://cohere.com/blog/cohere-university-of-waterloo-announcement",
+      "summary": "Cohere and the University of Waterloo launch partnership to strengthen Canada’s AI talent pipeline.",
+      "source": "Blog"
+    },
+    {
+      "title": "Hardware-Aware, Dynamic Speculative Decoding (DSD)",
+      "date": "2026-07-10",
+      "url": "https://cohere.com/blog/hardware-aware-dynamic-speculative-decoding",
+      "summary": "See how DSD overcomes the limitations of standard SD by controlling the optimal K based on hardware constraints.",
+      "source": "Blog"
+    },
+    {
+      "title": "Cohere Triples UK Footprint with London Office",
+      "date": "2026-06-15",
+      "url": "https://cohere.com/blog/cohere-triples-uk-footprint-with-new-london-office-to-support-r-and-d-growth",
+      "summary": "The new office places Cohere at the centre of London’s AI growth story with a growing global research hub based out of the city.",
+      "source": "Blog"
+    },
+    {
+      "title": "Co/plot: Visualization for the Research Process",
+      "date": "2026-06-03",
+      "url": "https://cohere.com/blog/coplot",
+      "summary": "See how Cohere Labs built co/plot, a data-visualization tool that speeds up both its model releases and its research process.",
+      "source": "Blog"
+    },
+    {
+      "title": "Cohere and Mila Partner on Quebec French AI",
+      "date": "2026-05-27",
+      "url": "https://cohere.com/blog/cohere-and-mila-partner-to-advance-quebec-french-language-and-cultural-context-in-ai",
+      "summary": "Cohere and Mila launch a research collaboration to improve AI evaluation across languages and cultures, starting with Quebec French.",
+      "source": "Blog"
+    },
+    {
+      "title": "Our 2026 Summer Merch Collection Is Here",
+      "date": "2026-05-26",
+      "url": "https://cohere.com/blog/2026-summer-merch-collection",
+      "summary": "Browse the new Cohere Merch Store and view the latest collection for sale, along with an archive of our merch and swag history.",
+      "source": "Blog"
+    },
+    {
+      "title": "Cohere Acquires Reliant AI to Expand Sovereign AI",
+      "date": "2026-05-19",
+      "url": "https://cohere.com/blog/cohere-acquires-reliant-ai-expand-sovereign-enterprise-ai",
+      "summary": "This acquisition helps advance Cohere's global sovereign AI strategy in the highly regulated global healthcare and life sciences industry.",
+      "source": "Blog"
+    },
+    {
+      "title": "Why MoE Models Get More From Speculative Decoding",
+      "date": "2026-04-21",
+      "url": "https://cohere.com/blog/mixture-of-experts-models-get-more-from-speculative-decoding",
+      "summary": "Discover why Mixture-of-Experts models gain more from speculative decoding, from bandwidth-bound sweet spots to expert-routing correlation.",
+      "source": "Blog"
+    },
+    {
+      "title": "Cohere Transcribe: Open-Source Speech Recognition",
+      "date": "2026-03-26",
+      "url": "https://cohere.com/blog/transcribe",
+      "summary": "Unmatched accuracy and speed. Transcribe converts your business’ audio data into precise text for search, analytics, and automation.",
+      "source": "Blog"
+    },
+    {
+      "title": "Cohere Joins Aston Martin F1 as AI Partner",
+      "date": "2026-03-04",
+      "url": "https://cohere.com/blog/cohere-aston-martin-formula-one-generative-ai-partner",
+      "summary": "Cohere becomes the official Generative AI Partner of the Aston Martin Aramco Formula One Team, bringing secure AI to its operations.",
+      "source": "Blog"
+    },
+    {
+      "title": "Cohere Signs Chess Champion Magnus Carlsen",
+      "date": "2026-02-13",
+      "url": "https://cohere.com/blog/cohere-signs-world-chess-champion-magnus-carlsen",
+      "summary": "World chess champion Magnus Carlsen joins Cohere as brand ambassador, lending his strategic thinking to the company's brand and mission.",
+      "source": "Blog"
+    },
+    {
+      "title": "Rerank 4: Cohere's Most Powerful Reranker Yet",
+      "date": "2025-12-11",
+      "url": "https://cohere.com/blog/rerank-4",
+      "summary": "Rerank 4 is Cohere's most powerful reranker yet, bringing new accuracy and speed to enterprise search and retrieval.",
+      "source": "Blog"
+    },
+    {
+      "title": "Cohere Expands SAP Partnership for Sovereign AI",
+      "date": "2025-11-27",
+      "url": "https://cohere.com/blog/cohere-expands-partnership-with-sap",
+      "summary": "SAP brings North to its Sovereign Cloud, bringing European enterprises and governments efficient, secure and powerful agentic AI.",
+      "source": "Blog"
+    },
+    {
+      "title": "HIPAA Business Associate Agreements (BAAs)",
+      "date": "2025-11-13",
+      "url": "https://cohere.com/blog/hipaa-business-associate-agreements-for-custom-model-development",
+      "summary": "Cohere now offers a HIPAA-compliant Business Associate Agreement (BAA) so healthcare customers can build secure custom models with us.",
+      "source": "Blog"
+    },
+    {
+      "title": "The Cohere Partner Program: Boosting Enterprise AI",
+      "date": "2025-10-07",
+      "url": "https://cohere.com/blog/cohere-partner-program-boosting-enterprise-ai",
+      "summary": "The Cohere Partner Program is a new initiative designed to help our partners expand market impact and lead the next wave of enterprise AI.",
+      "source": "Blog"
+    },
+    {
+      "title": "Exploring AI in Education with Cohere Grants",
+      "date": "2025-09-23",
+      "url": "https://cohere.com/blog/exploring-ai-in-education",
+      "summary": "See how Cohere's Catalyst Grants are helping students become AI builders and explore the future of AI in education.",
+      "source": "Blog"
+    },
+    {
+      "title": "Cohere Opens Paris Office as EMEA Hub",
+      "date": "2025-09-15",
+      "url": "https://cohere.com/blog/paris-office",
+      "summary": "Cohere strengthens presence in Paris with additions of VP of EMEA and Head of EMEA Public Policy.",
+      "source": "Blog"
+    },
+    {
+      "title": "AI Adoption for National Security",
+      "date": "2025-09-09",
+      "url": "https://cohere.com/blog/ai-for-national-security",
+      "summary": "Second Front’s chief data scientist sees data security and AI explainability as fundamental to overcoming government caution over AI adoption.",
+      "source": "Blog"
+    },
+    {
+      "title": "Command A Translate: Secure Enterprise Translation",
+      "date": "2025-08-28",
+      "url": "https://cohere.com/blog/command-a-translate",
+      "summary": "Meet Command A Translate, Cohere's new standard for secure, enterprise-ready machine translation across global languages.",
+      "source": "Blog"
+    },
+    {
+      "title": "Cohere Deepens Partnership with Government of Canada",
+      "date": "2025-08-19",
+      "url": "https://cohere.com/blog/cohere-partnership-canada-government",
+      "summary": "Cohere and the Government of Canada sign an agreement to advance sovereign AI and transform public-sector services.",
+      "source": "Blog"
+    },
+    {
+      "title": "Cohere Raises $500M to Accelerate Enterprise AI",
+      "date": "2025-08-14",
+      "url": "https://cohere.com/blog/august-2025-funding-round",
+      "summary": "Cohere raises $500M at a $6.8B valuation to expand secure enterprise and sovereign AI solutions and accelerate global growth.",
+      "source": "Blog"
+    },
+    {
+      "title": "코히어, 서울에 APAC 허브 설립 발표",
+      "date": "2025-07-14",
+      "url": "https://cohere.com/blog/seoul-office",
+      "summary": "새로운 서울 허브를 바탕으로 아시아 태평양 지역으로 확장",
+      "source": "Blog"
+    },
+    {
+      "title": "Cohere ouvre un bureau à Montréal",
+      "date": "2025-07-03",
+      "url": "https://cohere.com/blog/montreal-office",
+      "summary": "Aujourd'hui, nous étendons notre présence au Canada avec l'ouverture d'un nouveau bureau de Cohere à Montréal.",
+      "source": "Blog"
+    },
+    {
+      "title": "Enterprise AI Security Challenges: Watch the Webinar",
+      "date": "2025-06-19",
+      "url": "https://cohere.com/blog/ai-security-challenges-and-solutions-webinar",
+      "summary": "Enterprises face the dual challenge of maintaining innovation while ensuring the security and safety of their AI deployments. Explore best practices.",
+      "source": "Blog"
+    },
+    {
+      "title": "Cohere Partners with Canada and UK Governments on Secure AI",
+      "date": "2025-06-15",
+      "url": "https://cohere.com/blog/canada-uk-government-partnerships",
+      "summary": "Canada and the UK will leverage Cohere's secure AI technology to enhance government services and national sovereignty.",
+      "source": "Blog"
+    },
+    {
+      "title": "AI for Financial Institutions: Watch the webinar",
+      "date": "2025-06-03",
+      "url": "https://cohere.com/blog/ai-for-financial-institutions-webinar",
+      "summary": "Discover how AI can drive innovation, efficiency, and value creation in your financial institution.",
+      "source": "Blog"
+    },
+    {
+      "title": "AI Customer Experience: Shaping Engagement With Businesses",
+      "date": "2025-06-02",
+      "url": "https://cohere.com/blog/ai-customer-experience",
+      "summary": "Discover how different AI solutions help enhance customer interactions by improving personalization, automation, and proactive services.",
+      "source": "Blog"
+    },
+    {
+      "title": "Cohere files motion to dismiss in Advance Local Media suit",
+      "date": "2025-05-22",
+      "url": "https://cohere.com/blog/publisher-response",
+      "summary": "Cohere is purpose-built for enterprise. We build models tailored for secure, business use cases — tools that help organizations search proprietary data…",
+      "source": "Blog"
+    },
+    {
+      "title": "Government AI challenges and solutions",
+      "date": "2025-05-07",
+      "url": "https://cohere.com/blog/government-ai-challenges",
+      "summary": "Most government AI is stuck in pilot mode. Here's how privacy, performance, and earned trust can unlock real public sector value.",
+      "source": "Blog"
+    },
+    {
+      "title": "Secure AI in Government: Top uses cases and benefits",
+      "date": "2025-04-04",
+      "url": "https://cohere.com/blog/secure-ai-in-government-use-cases",
+      "summary": "Secure AI promises to help governments deliver more and better services. Explore the top use cases and benefits.",
+      "source": "Blog"
+    },
+    {
+      "title": "What is Predictive Modeling? A Deep Dive",
+      "date": "2025-03-12",
+      "url": "https://cohere.com/blog/predictive-modeling",
+      "summary": "Learn the basics of predictive models, from their components and functionalities to how they are changing industries including healthcare and energy.",
+      "source": "Blog"
+    },
+    {
+      "title": "A Business Guide to Data Provenance",
+      "date": "2025-03-10",
+      "url": "https://cohere.com/blog/data-provenance",
+      "summary": "What you need to know about data provenance: what it is, why it matters, and how it supports data integrity, trust, and compliance in business.",
+      "source": "Blog"
+    },
+    {
+      "title": "Cohere and LG CNS partner for Korean enterprise AI services",
+      "date": "2025-03-10",
+      "url": "https://cohere.com/blog/lg-cns-partnership",
+      "summary": "Cohere and LG CNS are collaborating to develop industry-leading secure agentic AI solutions for Korean enterprises.",
+      "source": "Blog"
+    },
+    {
+      "title": "What Is Vector Search? How It Works, Use Cases, and More",
+      "date": "2025-02-28",
+      "url": "https://cohere.com/blog/vector-search",
+      "summary": "Vector search is a technique used to find similar items or points in large collections of data. Learn more, including how it works and what it's used for.",
+      "source": "Blog"
+    },
+    {
+      "title": "AI Customer Service: Everything You Need to Know",
+      "date": "2025-02-25",
+      "url": "https://cohere.com/blog/ai-customer-service",
+      "summary": "AI customer service is the use of artificial intelligence technology for better customer experience. Learn about its business benefits, and more",
+      "source": "Blog"
+    },
+    {
+      "title": "More access, better outcomes – GenAI is coming to healthcare",
+      "date": "2025-01-22",
+      "url": "https://cohere.com/blog/genai-is-coming-to-healthcare",
+      "summary": "Generative AI can raise productivity and improve patient outcomes in the healthcare industry.",
+      "source": "Blog"
+    },
+    {
+      "title": "Predictive Maintenance: Everything You Need to Know",
+      "date": "2025-01-05",
+      "url": "https://cohere.com/blog/predictive-maintenance",
+      "summary": "Discover how industries are using predictive maintenance and big data to stay ahead of equipment failures and make operations more efficient.",
+      "source": "Blog"
+    },
+    {
+      "title": "Anomaly Detection: Techniques, Applications, Future Trends",
+      "date": "2024-12-18",
+      "url": "https://cohere.com/blog/anomaly-detection",
+      "summary": "Explore how anomaly detection methods can help businesses identify outliers earlier in production processes, and to help prevent disruptions.",
+      "source": "Blog"
+    },
+    {
+      "title": "AI in the Healthcare Sector",
+      "date": "2024-11-05",
+      "url": "https://cohere.com/blog/ai-and-healthcare",
+      "summary": "Explore how AI is used in healthcare, including applications, benefits, and the challenges providers must address for successful implementation.",
+      "source": "Blog"
+    },
+    {
+      "title": "Introducing updated APIs",
+      "date": "2024-09-27",
+      "url": "https://cohere.com/blog/new-api-v2",
+      "summary": "Cohere’s latest APIs offer new features and improvements for developers.",
+      "source": "Blog"
+    },
+    {
+      "title": "Expedition Aya: empowering exploration of the next frontier",
+      "date": "2024-09-10",
+      "url": "https://cohere.com/blog/empowering-others-to-explore-the-next-frontier-expedition-aya",
+      "summary": "Celebrating the winners of Cohere's six-week, global open-build challenge to connect researchers worldwide and support new multilingual research initiatives.",
+      "source": "Blog"
+    },
+    {
+      "title": "Introducing Safety Modes",
+      "date": "2024-08-30",
+      "url": "https://cohere.com/blog/intro-safety-modes",
+      "summary": "Cohere Safety Modes provides enterprise customers with greater control over model guardrails.",
+      "source": "Blog"
+    },
+    {
+      "title": "Updates to the Command R Series",
+      "date": "2024-08-30",
+      "url": "https://cohere.com/blog/command-series-0824",
+      "summary": "The latest versions of the Command R model series offer improvements across coding, math, reasoning, and latency.",
+      "source": "Blog"
+    },
+    {
+      "title": "Introducing Cohere Prompt Tuner: Prompt Optimization at Your Fingertips",
+      "date": "2024-07-30",
+      "url": "https://cohere.com/blog/intro-prompt-tuner",
+      "summary": "Automatically improve your prompts with Cohere’s new Prompt Tuner, available in beta today.",
+      "source": "Blog"
+    },
+    {
+      "title": "Introducing structured outputs with JSON response format",
+      "date": "2024-07-19",
+      "url": "https://cohere.com/blog/introducing-structured-outputs",
+      "summary": "Structured Outputs improves accuracy of JSON generations and is 80x faster than open source implementations.",
+      "source": "Blog"
+    },
+    {
+      "title": "New Cohere Toolkit Features: Authentication, HTML and More",
+      "date": "2024-07-16",
+      "url": "https://cohere.com/blog/toolkit-features-july-2024",
+      "summary": "Cohere expands its open source Cohere Toolkit features, introducing HTML rendering, configurable authentication, and multi-step tool use.",
+      "source": "Blog"
+    },
+    {
+      "title": "Cohere & Fujitsu Partner on Japanese Enterprise AI Services",
+      "date": "2024-07-15",
+      "url": "https://cohere.com/blog/fujitsu-partnership",
+      "summary": "Fujitsu and Cohere partner to develop Japanese AI models for global enterprises with secure and private deployment options.",
+      "source": "Blog"
+    },
+    {
+      "title": "Elevate Retail Customer Experience with GenAI",
+      "date": "2024-05-17",
+      "url": "https://cohere.com/blog/game-on-retailers-elevate-your-customer-experience-with-genai",
+      "summary": "Discover how generative AI transforms retail, offering personalized and engaging customer experiences.",
+      "source": "Blog"
+    },
+    {
+      "title": "Cohere & MongoDB Partner on Enterprise AI Program",
+      "date": "2024-05-01",
+      "url": "https://cohere.com/blog/cohere-partners-with-mongodb",
+      "summary": "Explore Cohere's partnership with MongoDB, offering AI-enhanced database solutions for developers.",
+      "source": "Blog"
+    },
+    {
+      "title": "Automating Complex Workflows with Cohere Tools",
+      "date": "2024-04-16",
+      "url": "https://cohere.com/blog/multi-step-tool-use",
+      "summary": "Learn about Cohere models' ability to perform multi-step tasks, enhancing productivity and efficiency.",
+      "source": "Blog"
+    },
+    {
+      "title": "Rerank 3: Efficient Enterprise Search & Retrieval",
+      "date": "2024-04-11",
+      "url": "https://cohere.com/blog/rerank-3",
+      "summary": "Discover the latest advancements in Cohere's Rerank model, offering improved search capabilities and precision.",
+      "source": "Blog"
+    },
+    {
+      "title": "Cohere Recognized as AWS Generative AI Competency Partner",
+      "date": "2024-03-06",
+      "url": "https://cohere.com/blog/cohere-aws-genai",
+      "summary": "Cohere achieved the AWS Generative AI Competency in several categories, including Generative AI applications, Foundational Models and App Development.",
+      "source": "Blog"
+    },
+    {
+      "title": "Cohere and Accenture Partner to Accelerate Enterprise AI Adoption",
+      "date": "2024-03-04",
+      "url": "https://cohere.com/blog/cohere-accenture-collaborate",
+      "summary": "Accenture's collaboration with Cohere will help to scale the use of generative AI across its entire organization.",
+      "source": "Blog"
+    },
+    {
+      "title": "Cohere Opens New York Office",
+      "date": "2024-03-01",
+      "url": "https://cohere.com/blog/cohere-new-york-office",
+      "summary": "Enterprise AI company Cohere opens an office in New York City to serve as a hub where the team can connect with its many partners on the US east coast.",
+      "source": "Blog"
+    },
+    {
+      "title": "Cohere Outlines Enhanced Intellectual Property Protections for Customers",
+      "date": "2024-02-29",
+      "url": "https://cohere.com/blog/cohere-intellectual-property",
+      "summary": "Learn about Cohere's commitment to protecting intellectual property rights and protecting their customers against infringement claims.",
+      "source": "Blog"
+    },
+    {
+      "title": "UK Government Announces Major AI Policy Update at Cohere’s London Office",
+      "date": "2024-02-06",
+      "url": "https://cohere.com/blog/uk-government-ai-policy-announcement",
+      "summary": "Read about the UK government's AI policy announcement, which will shape the future of AI regulation and innovation within the UK.",
+      "source": "Blog"
+    },
+    {
+      "title": "Our Research Discord Community Highlights the Top Papers of September 2023",
+      "date": "2023-11-03",
+      "url": "https://cohere.com/blog/top-nlp-papers-september-2023",
+      "summary": "Stay at the forefront of NLP advances with Cohere For AI's community-curated research in September 2023 🔍🧠",
+      "source": "Blog"
+    },
+    {
+      "title": "Introducing Embed v3",
+      "date": "2023-11-02",
+      "url": "https://cohere.com/blog/introducing-embed-v3",
+      "summary": "Embed v3 offers state-of-the-art performance per trusted MTEB and BEIR benchmarks.",
+      "source": "Blog"
+    },
+    {
+      "title": "Data Provenance Explorer Launches to Tackle Data Transparency Crisis",
+      "date": "2023-10-25",
+      "url": "https://cohere.com/blog/data-provenance-explorer-launches-tackle-data-transparency-crisis",
+      "summary": "Researchers launched the free Data Provenance Explorer platform to track and filter audited datasets for ethical, legal, and transparency considerations.",
+      "source": "Blog"
+    },
+    {
+      "title": "Cohere Joins Enterprise-Focused Cohort on White House AI Commitments",
+      "date": "2023-09-12",
+      "url": "https://cohere.com/blog/cohere-ai-white-house-commitments",
+      "summary": "Explore Cohere's commitment to AI ethics and responsible innovation, as outlined in its White House commitments.",
+      "source": "Blog"
+    },
+    {
+      "title": "Sherlock AI Won AI Tinkerers Hackathon Using Cohere Rerank",
+      "date": "2023-07-31",
+      "url": "https://cohere.com/blog/sherlock-ai-won-ai-tinkerers-hackathon-using-cohere-rerank",
+      "summary": "Sherlock AI, which uses Cohere's Rerank model to provide quick answers to employees’ questions, was awarded the top prize at the AI Tinkerers Hackathon.",
+      "source": "Blog"
+    },
+    {
+      "title": "Cohere and McKinsey Announce Strategic Partnership on Generative AI",
+      "date": "2023-07-18",
+      "url": "https://cohere.com/blog/cohere-and-mckinsey",
+      "summary": "Cohere's strategic partnership with McKinsey will help organizations integrate generative AI into their enterprise operations.",
+      "source": "Blog"
+    },
+    {
+      "title": "Cohere Announces The Cohere for AI Research Grant Program",
+      "date": "2023-07-11",
+      "url": "https://cohere.com/blog/c4ai-research-grants",
+      "summary": "Cohere aims to foster greater coordination between academic researchers and industry through the launch of the C4AI Research Grant Program.",
+      "source": "Blog"
+    },
+    {
+      "title": "How to Boost Wikipedia Search with Rerank",
+      "date": "2023-07-05",
+      "url": "https://cohere.com/blog/wikipedia-rerank",
+      "summary": "Improving the Wikipedia API's search results using the Rerank endpoint as a reranker.",
+      "source": "Blog"
+    },
+    {
+      "title": "Intriguing Properties of Quantization at Scale",
+      "date": "2023-06-29",
+      "url": "https://cohere.com/blog/intriguing-properties-of-quantization-at-scale",
+      "summary": "Are emerging properties that lead to quantization difficulties truly inherent to scale, or can they be altered and conditioned by optimization choices?",
+      "source": "Blog"
+    },
+    {
+      "title": "Using the Command Model in Amazon SageMaker Studio",
+      "date": "2023-06-29",
+      "url": "https://cohere.com/blog/command-sagemaker-studio",
+      "summary": "Cohere's Command model is now available on Amazon SageMaker JumpStart.",
+      "source": "Blog"
+    },
+    {
+      "title": "Cohere Secures $270M Series C to Scale Enterprise Generative AI",
+      "date": "2023-06-08",
+      "url": "https://cohere.com/blog/announcement",
+      "summary": "Cohere announces a $270M Series C funding round from Inovia Capital, NVIDIA, Oracle, Salesforce Ventures and others to bring generative AI to enterprises.",
+      "source": "Blog"
+    },
+    {
+      "title": "Semantic Search with OpenSearch and Cohere: A Comprehensive Demo",
+      "date": "2023-06-02",
+      "url": "https://cohere.com/blog/semantic-search-open-search-demo",
+      "summary": "Explore Cohere's semantic search demo, showcasing advanced search capabilities and natural language understanding.",
+      "source": "Blog"
+    },
+    {
+      "title": "No More Irrelevant Search Results with Rerank",
+      "date": "2023-05-01",
+      "url": "https://cohere.com/blog/rerank",
+      "summary": "Cohere's Rerank model can enhance search results with precision and relevance, revolutionizing information retrieval.",
+      "source": "Blog"
+    },
+    {
+      "title": "Co:lab Fridays Community Demos – March Recap",
+      "date": "2023-04-21",
+      "url": "https://cohere.com/blog/co-lab-fridays-community-demos-march-recap",
+      "summary": "Cohere's co:lab Fridays meetup was hosted by Jay Alammar and Luis Serrano, and featured outstanding and award winning community demos.",
+      "source": "Blog"
+    },
+    {
+      "title": "Multilingual Semantic Search with Cohere and Langchain",
+      "date": "2023-03-10",
+      "url": "https://cohere.com/blog/search-cohere-langchain",
+      "summary": "How to use Langchain to efficiently build semantic search applications on top of Cohere’s multilingual model.",
+      "source": "Blog"
+    },
+    {
+      "title": "What's the big deal with Generative AI? Is it the future or the present?",
+      "date": "2023-02-23",
+      "url": "https://cohere.com/blog/generative-ai-future-or-present",
+      "summary": "Explore the potential and impact of generative AI, and understand its role in shaping the future of technology.",
+      "source": "Blog"
+    },
+    {
+      "title": "Co:lab Fridays Community Demos — January 23 Recap",
+      "date": "2023-02-16",
+      "url": "https://cohere.com/blog/co-lab-fridays-community-demos-january-23-recap",
+      "summary": "See the highlights of Cohere's January 23rd Co-Lab Fridays community demos, showcasing AI innovations and collaborative efforts.",
+      "source": "Blog"
+    },
+    {
+      "title": "EMNLP 2022 Conference Recap - Talking Language AI Ep#4",
+      "date": "2023-02-09",
+      "url": "https://cohere.com/blog/emnlp-2022-conference-recap",
+      "summary": "EMNLP 2022 took place in Abu Dhabi, UAE, and featured 24 workshops and a whopping 828 papers about AI. See a few of the highlights from the conference.",
+      "source": "Blog"
+    },
+    {
+      "title": "Co:lab Fridays Community Demos – December Recap",
+      "date": "2023-01-27",
+      "url": "https://cohere.com/blog/colab-fridays-community-demos-december-recap",
+      "summary": "Review the highlights of Cohere's December community demos, showcasing AI innovations and collaborative efforts.",
+      "source": "Blog"
+    },
+    {
+      "title": "Co:lab Fridays Community Demos – November Recap",
+      "date": "2023-01-20",
+      "url": "https://cohere.com/blog/co-lab-fridays-community-demos-november-recap",
+      "summary": "Cohere's November community demos showcase the best in AI innovations and celebrate highly collaborative efforts.",
+      "source": "Blog"
+    },
+    {
+      "title": "Year in Review: CEO & Co-founder Aidan Gomez Reflects on 2022",
+      "date": "2023-01-13",
+      "url": "https://cohere.com/blog/reflecting-on-2022-aidan-gomez",
+      "summary": "CEO & Co-founder Aidan Gomez reflects on Cohere's journey, the company's achievements, and AI's impact in 2022.",
+      "source": "Blog"
+    },
+    {
+      "title": "Cohere Welcomes Martin Kon as President & COO",
+      "date": "2022-12-13",
+      "url": "https://cohere.com/blog/martin-kon",
+      "summary": "Martin Kon, who led global strategy, finance, business operations and commercial data analytics functions at YouTube, joins Cohere as President & COO.",
+      "source": "Blog"
+    },
+    {
+      "title": "Cohere Multilingual Model is Now Available",
+      "date": "2022-12-12",
+      "url": "https://cohere.com/blog/multilingual",
+      "summary": "Now you can develop, test, and experiment with the industry’s first multilingual text understanding model that supports 100+ languages.",
+      "source": "Blog"
+    },
+    {
+      "title": "10 Must-Read Papers on Text Classification",
+      "date": "2022-09-01",
+      "url": "https://cohere.com/blog/10-must-read-text-classification-papers",
+      "summary": "Text classification is the process of arranging text into specific groups by assigning a label or class. Read these 10 research papers to learn more.",
+      "source": "Blog"
+    },
+    {
+      "title": "Building a Toxicity Detection SMS Bot with Cohere and Twilio",
+      "date": "2022-07-19",
+      "url": "https://cohere.com/blog/toxicity-sms",
+      "summary": "See how Cohere integrated Twilio's communications platform to build a simple SMS bot for detecting and mitigating toxic language in text messages.",
+      "source": "Blog"
+    },
+    {
+      "title": "Building Co:mmunity 🥰",
+      "date": "2022-05-19",
+      "url": "https://cohere.com/blog/building-community",
+      "summary": "Cohere's Discord server gives developers a place to share discoveries, talk about what they’re working on, and chat with the team at Cohere.",
+      "source": "Blog"
+    },
+    {
+      "title": "Combing For Insight in 10,000 Hacker News Posts With Text Clustering",
+      "date": "2022-05-09",
+      "url": "https://cohere.com/blog/combing-for-insight-in-10-000-hacker-news-posts-with-text-clustering",
+      "summary": "Discover how text clustering enhances insights from large datasets, as demonstrated by our analysis of Hacker News posts.",
+      "source": "Blog"
+    },
+    {
+      "title": "Cohere launches Extremely Large (beta)",
+      "date": "2022-02-28",
+      "url": "https://cohere.com/blog/cohere-launches-extremely-large-beta-2",
+      "summary": "Cohere's Extremely Large model lives up to its name, as it outperforms the previous models on tasks like sentiment analysis, and common sense reasoning.",
+      "source": "Blog"
+    }
+  ],
+  "ignored": [
+    "https://cohere.com/blog/notion-enhances-workspace-search-with-cohere-rerank"
+  ],
+  "aliases": {
+    "https://cohere.com/blog/agentic-ai-deployment": "https://cohere.com/blog/building-ai-agents",
+    "https://cohere.com/blog/ai-agents-are-coming": "https://cohere.com/blog/what-is-agentic-ai",
+    "https://cohere.com/blog/c4ai-scholars-program": "https://cohere.com/blog/tag/research",
+    "https://cohere.com/blog/cohere-for-ai-scholars-program-2025": "https://cohere.com/blog/tag/research",
+    "https://cohere.com/blog/command-r": "https://cohere.com/blog",
+    "https://cohere.com/blog/command-r7b": "https://cohere.com/command",
+    "https://cohere.com/blog/free-developer-tier-announcement": "https://cohere.com/blog",
+    "https://cohere.com/blog/get-started-with-ai-agents": "https://cohere.com/blog/building-ai-agents",
+    "https://cohere.com/blog/how-do-we-measure-the-roi-of-generative-ai-2": "https://cohere.com/blog/ai-roi",
+    "https://cohere.com/blog/how-enterprises-can-start-building-agentic-ai": "https://cohere.com/blog/building-ai-agents",
+    "https://cohere.com/blog/introducing-the-cohere-for-ai-scholars-program-your-research-journey-starts-here": "https://cohere.com/blog/tag/research",
+    "https://cohere.com/blog/the-ai-shift-in-healthcare": "https://cohere.com/blog/ai-and-healthcare",
+    "https://cohere.com/blog/the-promise-of-secure-ai-agents-2": "https://cohere.com/blog/what-is-agentic-ai"
+  },
+  "archives": [
+    "https://cohere.com/sitemap.xml"
+  ]
+}

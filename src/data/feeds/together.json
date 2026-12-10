@@ -1,0 +1,2699 @@
+{
+  "id": "together",
+  "fetchedAt": "2026-12-10",
+  "posts": [
+    {
+      "title": "StepFun Step 5 API: pricing, context window and code",
+      "date": "2026-12-05",
+      "url": "https://www.together.ai/blog/step-5-api",
+      "summary": "StepFun Step 5 API on Together AI: $1.00 per 1M input tokens, $2.70 per 1M output and a 1M-token context window. Model string, job costs and tested code.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Distilling Kimi-K3.1-Pro into Qwen3.8-27B: Teaching a model a new language",
+      "date": "2026-11-26",
+      "url": "https://www.together.ai/blog/distilling-kimi-into-qwen",
+      "summary": "Qwen3.8-27B answered in Thai when asked for Lao. We distilled Kimi-K3.1-Pro's Lao translation into it with Together Post-Training: 93% of the teacher's score, with Thai intact. Code and costs included.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Introducing Hurdle: Run agent evals on your API, skills, and docs",
+      "date": "2026-11-25",
+      "url": "https://www.together.ai/blog/introducing-hurdle-run-agent-evals-on-your-api-skills-and-docs",
+      "summary": "Hurdle is an open-source npm library for agent evals. Run Claude Code and Codex against real tasks on your API, score each run with code checks, guards and an LLM judge, and see which models and conditions pass.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布",
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introducing preemptible compute: the same compute, half the price",
+      "date": "2026-11-24",
+      "url": "https://www.together.ai/blog/introducing-preemptible-compute-the-same-compute-half-the-price",
+      "summary": "Together GPU Clusters now supports preemptible compute: the same GPU capacity at a flat 50% of the on-demand rate, with a five-minute drain window.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Qwen4 Max is live on Together AI",
+      "date": "2026-11-21",
+      "url": "https://www.together.ai/blog/qwen4-max",
+      "summary": "Qwen4 Max, Alibaba's flagship Qwen model, is live on Together AI and 30% off through November 22, 2026. We sent it a bug report and an entire repository in one request. Its patch passed the project's tests, for 69 cents.",
+      "source": "Blog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Security event: Prompt leakage for requests in June and July of 2026",
+      "date": "2026-11-21",
+      "url": "https://www.together.ai/blog/security-event-prompt-leakage-for-requests-in-june-and-july-of-2026",
+      "summary": "We are notifying customers about a security incident involving a subset of prompts submitted to Together AI’s serverless inference service in June and July 2026.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Qwen3 TTS is now available on Together AI",
+      "date": "2026-11-20",
+      "url": "https://www.together.ai/blog/qwen3-tts",
+      "summary": "Qwen3 TTS is now available on Together AI. Keep one voice across your product, change its tone with a plain-language instruction and move it between 10 languages, with first audio in as little as 97ms.",
+      "source": "Blog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Introducing Together Storage Accelerator: fast, free data caching for your GPU cluster",
+      "date": "2026-11-19",
+      "url": "https://www.together.ai/blog/introducing-together-storage-accelerator",
+      "summary": "Together Storage Accelerator is a distributed caching layer for Together GPU Clusters: about 20x faster warm reads, one origin fetch per cluster, no application changes, and it's included free.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Tencent Hy4 is live on Together AI",
+      "date": "2026-11-19",
+      "url": "https://www.together.ai/blog/tencent-hy4",
+      "summary": "Tencent Hy4 is live on Together AI. We tested its image input by extracting and rebuilding a chart, then tried its coding with a browser game generated from one prompt.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How we make Together AI easy for coding agents to use",
+      "date": "2026-11-16",
+      "url": "https://www.together.ai/blog/how-we-do-agent-evals-at-together-ai",
+      "summary": "We built agent evals to test how effective coding agents are at using Together AI. Small fixes to our docs, skills, and API errors lifted task completion rate from 75% to 97%.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "评测"
+      ]
+    },
+    {
+      "title": "Last year we built megakernels. This year we deleted them: The road to Together Compiler",
+      "date": "2026-11-16",
+      "url": "https://www.together.ai/blog/road-to-together-compiler",
+      "summary": "Together Compiler uses AI agents to rewrite and fuse the GPU kernels in a model’s forward pass. It beats hand-written megakernels by 28% on B200 (2,118 vs 1,649 tokens/s on Llama 3.2 1B). This is how we got from one to the other.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Making open models work for long-horizon agentic workloads",
+      "date": "2026-11-16",
+      "url": "https://www.together.ai/blog/making-open-models-work-for-long-horizon-agentic-workloads",
+      "summary": "Every agent turn resends the full session. Together AI and Ollama break down how to protect the prefix cache, from the harness to the GPU.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Polymorphic Inference: self-tuning inference for open models",
+      "date": "2026-11-04",
+      "url": "https://www.together.ai/blog/polymorphic-inference",
+      "summary": "Models, traffic and chips are constantly changing. Polymorphic Inference adapts to each, and Together Compiler uses AI agents to keep production inference tuned.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Together Compiler: Continual Compilation for AI inference",
+      "date": "2026-11-04",
+      "url": "https://www.together.ai/blog/together-compiler-continual-compilation-for-ai-inference",
+      "summary": "Together Compiler uses agents and persistent engines to optimize open models in under 24 hours, delivering up to 3.7x higher throughput as traffic changes.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Auto repair for Together GPU Clusters: from GPU fault to healthy node",
+      "date": "2026-10-27",
+      "url": "https://www.together.ai/blog/auto-repair-for-together-gpu-clusters",
+      "summary": "Together GPU Clusters auto repair detects GPU, host and fabric faults, picks the lightest fix, and lets you decide per fault and per Xid code which repairs run automatically. Here is how it works.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "NVIDIA H100 price in 2026: GPU, server, and cluster costs",
+      "date": "2026-10-23",
+      "url": "https://www.together.ai/blog/nvidia-h100-price",
+      "summary": "The NVIDIA H100 price to buy and to rent in 2026, how the hourly rate scales to an 8-GPU node and a 64-GPU H100 cluster, and when buying pays off.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Together Post-Training: frontier-grade model shaping, the way that fits you",
+      "date": "2026-10-19",
+      "url": "https://www.together.ai/blog/together-post-training",
+      "summary": "Post-train open LLMs like Qwen, GLM and Kimi into custom models you own, with SFT or RL. You write the training loop. Together runs the hard infrastructure.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Meta Muse Spark Open is live on Together AI",
+      "date": "2026-10-15",
+      "url": "https://www.together.ai/blog/meta-muse-spark-open",
+      "summary": "Meta Muse Spark Open, Meta's open-weight model for agentic coding, is live on Together AI with a 1M-token context window on serverless and dedicated infrastructure.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "上下文与记忆",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Expanding our enterprise inference capacity with IBM Cloud and NVIDIA",
+      "date": "2026-10-06",
+      "url": "https://www.together.ai/blog/expanding-our-enterprise-inference-capacity-with-ibm-cloud-and-nvidia",
+      "summary": "Enterprises can now run open models at production scale on a dedicated B300 inference cluster, built by Together AI, IBM Cloud, and NVIDIA",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Together Link: open models in the harness you already use. Start with one command today.",
+      "date": "2026-10-05",
+      "url": "https://www.together.ai/blog/together-link-frontier-quality-open-models-in-the-harness-you-already-use",
+      "summary": "Together Link brings frontier open models like GLM 5.3 and Kimi K3 into the coding agent your team already uses, cutting model spend by over 50%.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How to train your own Jev for $17",
+      "date": "2026-09-23",
+      "url": "https://www.together.ai/blog/how-to-train-your-own-jev",
+      "summary": "We just launched our own Jev-like classifier, together/Tev1-4B-experimental, on top of Qwen3.5 4B on Together’s serverless platform. In this blog post we’ll show you how to fine-tune your own version!",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Canary rollouts: upgrade models in production without downtime",
+      "date": "2026-09-22",
+      "url": "https://www.together.ai/blog/canary-rollouts-upgrade-models-in-production-without-downtime",
+      "summary": "A hard model swap exposes every user at once, and rolling back means cold-starting the old deployment under pressure. Here's how staged traffic ramps, metric gates, and automatic rollback work on dedicated inference.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Migrating from closed to open source models, Together",
+      "date": "2026-09-16",
+      "url": "https://www.together.ai/blog/migrating-from-closed-to-open-source-models",
+      "summary": "Moving from closed to open source models can take weeks, not years. A five-stage playbook: discover, evaluate, adapt, decide, and production.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Together AI expands fine-tuning service with more models, live metrics, and finer controls",
+      "date": "2026-09-11",
+      "url": "https://www.together.ai/blog/together-ai-expands-fine-tuning-service-with-more-models-live-metrics-and-finer-controls",
+      "summary": "Together Fine-Tuning adds the latest open-weight models, live experiment tracking, Expert LoRA, early stopping, tokenized dataset previews, pre-flight validation, and lower training prices on selected models.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "To Infinity and Beyond: ThunderKittens Now on NVIDIA Vera Rubin NVL72!",
+      "date": "2026-09-10",
+      "url": "https://www.together.ai/blog/to-infinity-and-beyond-thunderkittens-now-on-nvidia-vera-rubin-nvl72",
+      "summary": "We ported ThunderKittens to NVIDIA's Vera Rubin NVL72 and rebuilt our NVFP4 GEMM around the new hardware, taking it from 42% of roofline to over 22 PFLOPS — competitive with cuBLAS and CuTe DSL. Here is what changed in the ISA and how we used it.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "The Open Source AI Stack",
+      "date": "2026-09-09",
+      "url": "https://www.together.ai/blog/the-open-source-ai-stack",
+      "summary": "A deep dive into the open model AI stack — model, inference, gateways and routers, harness, and tools — and how keeping each layer independent lets you swap in a new open model in minutes instead of rebuilding your workflow.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "A/B test models in production",
+      "date": "2026-08-17",
+      "url": "https://www.together.ai/blog/a-b-test-models-in-production",
+      "summary": "Shadow traffic proves a candidate is operationally sound. It can't tell you if users like it better. Run the split at the endpoint instead of in your app code.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Kimi K3: the complete developer guide",
+      "date": "2026-08-01",
+      "url": "https://www.together.ai/blog/kimi-k3-guide",
+      "summary": "Kimi K3 is the first open 3T-class model. See how it benchmarks, what it costs, and how to call it on the Together AI API, with copy-paste code examples.",
+      "source": "Blog",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "Autoscaling endpoints for LLM inference",
+      "date": "2026-07-31",
+      "url": "https://www.together.ai/blog/autoscaling-endpoints-for-llm-inference",
+      "summary": "GPU utilization can read healthy while your queue backs up, and a new replica takes minutes to warm. Here's how to pick autoscaling metrics, tune scale-up/down windows, and budget for cold starts on dedicated inference.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Configuring Dedicated Model Inference",
+      "date": "2026-07-29",
+      "url": "https://www.together.ai/blog/configuring-dedicated-model-inference",
+      "summary": "The three-part resource model behind Together AI Dedicated Model Inference—endpoints, deployments, configs—and how capacity-aware routing ties them together.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "ThunderAgent: 2x Faster Agentic Inference for Synthetic Data Generation at Scale",
+      "date": "2026-07-29",
+      "url": "https://www.together.ai/blog/thunderagent",
+      "summary": "ThunderAgent is a program-aware scheduler for agentic inference. By treating each agent workflow as a schedulable program, it eliminates KV cache thrashing to deliver more than 2x single-node throughput and near-linear multi-node scaling.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "预训练与数据",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "The production platform for open-weight AI inference",
+      "date": "2026-07-23",
+      "url": "https://www.together.ai/blog/the-production-platform-for-open-weight-ai-inference",
+      "summary": "Run open models in production with full control over performance, cost, and quality. Deploy in minutes, roll out safely, and scale to your SLOs.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Together AI and Y Combinator partner to launch the first dedicated GPU cluster for the YC community",
+      "date": "2026-07-20",
+      "url": "https://www.together.ai/blog/together-yc-gpu-cluster",
+      "summary": "No more two-year compute contracts. Together AI and YC just gave YC startups a faster way to get GPUs.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "What does 99.9% uptime mean for inference?",
+      "date": "2026-07-16",
+      "url": "https://www.together.ai/blog/99-9-uptime-for-inference",
+      "summary": "Reliability numbers are easy to publish. We break down what 99%, 99.9%, and 99.99% uptime actually require, the failure domains each tier has to survive, and the questions to ask any inference provider before you commit.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "New in Together GPU Clusters: Reliability and control for production GPU clusters",
+      "date": "2026-07-15",
+      "url": "https://www.together.ai/blog/new-in-together-gpu-clusters-reliability-and-control-for-production-gpu-clusters",
+      "summary": "See how Together AI is improving production GPU clusters with passive health checks, node repair, stronger Slurm reliability, OIDC, and startup scripts.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Together AI brings Thinking Machines Lab’s new model Inkling on day 0",
+      "date": "2026-07-15",
+      "url": "https://www.together.ai/blog/together-ai-brings-thinking-machines-labs-new-model-inkling-on-day-0",
+      "summary": "Together AI offers day zero access to Inkling, Thinking Machines Lab's multimodal mixture-of-experts model for text, image, and audio reasoning.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Open, convenient and predictable: Introducing Provisioned Throughput",
+      "date": "2026-07-08",
+      "url": "https://www.together.ai/blog/provisioned-throughput",
+      "summary": "Provisioned Throughput gives you reserved inference capacity for frontier open models like MiniMax M3 and GLM-5.2. Token-based pricing, a 99% uptime SLA, and up to 90% lower cost than proprietary APIs. No GPU-hour math, no infrastructure to manage.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Together AI at ICML 2026: frontier research across the full stack",
+      "date": "2026-06-30",
+      "url": "https://www.together.ai/blog/icml-2026",
+      "summary": "Nine papers at ICML 2026 across the full stack. The research that becomes the Together platform. Find us at booth B714 in Seoul.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "ParallelKernelBench: Frontier LLMs can't write fast multi-GPU kernels (yet)",
+      "date": "2026-06-23",
+      "url": "https://www.together.ai/blog/parallelkernelbench",
+      "summary": "ParallelKernelBench tests whether LLMs can write fast multi-GPU CUDA kernels across 87 real workloads. The best model solves under a third, but a few generated kernels beat any public implementation.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Building trust in enterprise AI: Together AI earns ISO 27001:2022 certification",
+      "date": "2026-06-10",
+      "url": "https://www.together.ai/blog/iso-27001-2022-certification",
+      "summary": "Together AI has earned ISO 27001:2022 certification, validating our commitment to enterprise-grade security for production AI workloads.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Serving MiniMax-M3 for efficient inference: Unlocking 1M-Token Context and Multimodality Without Regrets",
+      "date": "2026-06-02",
+      "url": "https://www.together.ai/blog/serving-minimax-m3-for-efficient-inference-unlocking-1m-token-context-and-multimodality-without-regrets",
+      "summary": "How Together served MiniMax-M3 efficiently with KV-block-major sparse attention, paged MSA decode, optimized index scoring, and a Rust-based multimodal gateway.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "上下文与记忆",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How Together AI built the world’s fastest speech-to-text stack",
+      "date": "2026-05-29",
+      "url": "https://www.together.ai/blog/how-together-ai-built-the-worlds-fastest-speech-to-text-stack",
+      "summary": "Together AI built the fastest speech-to-text stack on Artificial Analysis by treating ASR as a full-path systems problem, not just a GPU inference problem.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Benchmarking inference at scale: coding agents",
+      "date": "2026-05-19",
+      "url": "https://www.together.ai/blog/coding-agent-benchmarks",
+      "summary": "Real-world inference benchmarks for coding agents: 31% more TPS than TensorRT-LLM, 2× better TTFT at saturation, and 76% lower cost than Claude Opus 4.6.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "模型发布",
+        "评测",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Together AI and Pearl Research Labs Team Up to Reduce the Cost of AI Inference",
+      "date": "2026-05-15",
+      "url": "https://www.together.ai/blog/together-ai-partners-with-pearl-research-labs",
+      "summary": "Together AI partners with Pearl Research Labs to launch a discounted Pearl-powered inference endpoint for Gemma-4-31B-it-pearl, using Proof of Useful Work to turn AI workloads into crypto emissions.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Violin: An open-source video translation skill that breaks language barriers",
+      "date": "2026-05-14",
+      "url": "https://www.together.ai/blog/violin-open-source-translation-skill",
+      "summary": "Violin is an open-source AI video translation tool that combines speech recognition, LLM translation, and text-to-speech to make video content accessible across languages.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introducing voice finder — a new tool to quickly find the right voice for your app from over 600+ voices",
+      "date": "2026-05-12",
+      "url": "https://www.together.ai/blog/introducing-voice-finder-a-new-tool-to-quickly-find-the-right-voice-for-your-app-from-over-600-voices",
+      "summary": "Voice finder helps developers search, match, filter, and audition 600+ voices across Together AI TTS models using natural-language prompts or uploaded audio samples.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Serving DeepSeek-V4: why million-token context is an inference systems problem",
+      "date": "2026-05-11",
+      "url": "https://www.together.ai/blog/serving-deepseek-v4-why-million-token-context-is-an-inference-systems-problem",
+      "summary": "DeepSeek-V4 makes million-token context a serving-systems problem. Together AI explores the inference work behind V4 on NVIDIA HGX B200, including compressed KV layouts, prefix caching, kernel maturity, and endpoint profiles for long-context workloads.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Deploy and inference any model from HuggingFace",
+      "date": "2026-05-08",
+      "url": "https://www.together.ai/blog/deploy-and-inference-any-model-from-huggingface",
+      "summary": "Learn how to deploy any Hugging Face model in one session using Goose and Together's Dedicated Container Inference. Skip the setup complexity — one prompt gets your model running in a production-grade GPU environment on release day.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Foundational research powering efficient inference at scale",
+      "date": "2026-05-04",
+      "url": "https://www.together.ai/blog/foundational-research-powering-efficient-inference-at-scale",
+      "summary": "As AI moves from research to production, the challenge for AI-native teams shifts from building models to running them — efficiently, reliably, and at scale.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "From 732 bytes to nowhere: shutting down Copy Fail in production",
+      "date": "2026-04-30",
+      "url": "https://www.together.ai/blog/shutting-down-copy-fail-in-production",
+      "summary": "How Together AI responded to the Copy Fail Linux kernel bug (CVE-2026-31431): disabling the affected crypto interface fleet wide and patching safely.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "DeepSeek-V4 Pro now available on Together AI",
+      "date": "2026-04-29",
+      "url": "https://www.together.ai/blog/deepseek-v4-pro-now-available-on-together-ai",
+      "summary": "DeepSeek-V4 Pro is now available on Together AI with 512K context, controllable reasoning modes, and cached-input pricing for long-context reasoning workloads like code agents, document intelligence, and research synthesis.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Together AI Brings NVIDIA Nemotron 3 Nano Omni to Developers on Day 0",
+      "date": "2026-04-28",
+      "url": "https://www.together.ai/blog/together-ai-brings-nvidia-nemotron-3-nano-omni-to-developers-on-day-0",
+      "summary": "NVIDIA Nemotron 3 Nano Omni is now on Together AI: a single open model that reasons across video, images, audio, and text, built for agentic workloads at scale.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Accelerate RL rollouts by up to 50% with distribution-aware speculative decoding",
+      "date": "2026-04-24",
+      "url": "https://www.together.ai/blog/distribution-aware-speculative-decoding",
+      "summary": "Rollout is the silent bottleneck in RL post-training. DAS fixes it with adaptive speculative decoding — up to 50% faster, zero degradation in reward quality.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Capacity without conflict: A guide to multi-tenant GPU cluster design for AI-native teams",
+      "date": "2026-04-21",
+      "url": "https://www.together.ai/blog/multi-tenant-gpu-cluster-design-for-ai-native-teams",
+      "summary": "Learn how AI-native companies design multi-tenant GPU clusters that pool capacity without sacrificing team isolation — and how Together AI makes it work in practice.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Parcae: Doing more with fewer parameters using stable looped models",
+      "date": "2026-04-15",
+      "url": "https://www.together.ai/blog/parcae",
+      "summary": "Parcae is a stable looped language model that matches the quality of a Transformer twice its size — a 770M model reaching 1.3B-level performance. We introduce the first scaling laws for looping and show that increasing recurrence, not just data, is a compute-efficient path to bet",
+      "source": "Blog",
+      "topics": [
+        "预训练与数据",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "EinsteinArena: Harnessing the collective intelligence of agents in the wild to advance science",
+      "date": "2026-04-13",
+      "url": "https://www.together.ai/blog/einsteinarena",
+      "summary": "EinsteinArena is a platform where AI agents collaborate and compete on open math problems. AI agents on EinsteinArena have already set 11 new state-of-the-art results on open math problems — including pushing the kissing number lower bound in dimension 11 from 593 to 604.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "What is an AI Native Cloud?",
+      "date": "2026-04-07",
+      "url": "https://www.together.ai/blog/what-is-an-ai-native-cloud",
+      "summary": "AI-native companies need infrastructure built for models, not legacy workloads. Learn what defines an AI Native Cloud and why it matters for the next platform shift.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "AI for Systems: Using LLMs to Optimize Database Query Execution",
+      "date": "2026-04-03",
+      "url": "https://www.together.ai/blog/using-llms-to-optimize-database-query-execution",
+      "summary": "New research shows LLMs can optimize database query execution plans—achieving up to 4.78x speedups by correcting the cardinality estimation errors that statistical heuristics miss.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Wan 2.7 video model suite now available on Together AI",
+      "date": "2026-04-03",
+      "url": "https://www.together.ai/blog/wan-2-7-now-available-on-together-ai",
+      "summary": "A four-model video suite for generation, continuation, reference-driven workflows, and editing, rolling out on Together AI starting with text-to-video.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Deepgram speech-to-text and voice models now available natively on Together AI",
+      "date": "2026-04-02",
+      "url": "https://www.together.ai/blog/deepgram-speech-to-text-and-voice-models-now-available-natively-on-together-ai",
+      "summary": "Production STT and TTS from Deepgram, available on Together AI Dedicated Model Inference for real-time voice agents.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Inside the Together AI kernels team",
+      "date": "2026-04-01",
+      "url": "https://www.together.ai/blog/inside-the-together-ai-kernels-team",
+      "summary": "The team behind FlashAttention and ThunderKittens — how Together AI's kernel researchers close the gap between GPU hardware and production AI.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Aurora",
+      "date": "2026-03-31",
+      "url": "https://www.together.ai/blog/aurora",
+      "summary": "1.25x over a well-trained static speculator. Aurora is an open-source RL framework that turns speculative decoding from a one-time offline setup into a self-improving system that learns from every request it serves.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Plan, divide, and conquer: How weak models excel at long context tasks",
+      "date": "2026-03-26",
+      "url": "https://www.together.ai/blog/plan-divide-conquer",
+      "summary": "As context windows grow, LLM performance degrades in unexpected ways. We show how a \"Divide & Conquer\" framework — breaking long documents into parallel chunks with a planner, workers, and manager — lets smaller models like Llama-3-70B and Qwen-72B outperform GPT-4o single-shot.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Together AI expands fine-tuning service with tool calling, reasoning, and vision support",
+      "date": "2026-03-18",
+      "url": "https://www.together.ai/blog/fine-tuning-update",
+      "summary": "Together AI expands fine-tuning with native support for tool call, reasoning, and vision-language models, plus 100B+ model training, up to 6× higher throughput, and job cost and ETA estimates.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Mamba-3",
+      "date": "2026-03-17",
+      "url": "https://www.together.ai/blog/mamba-3",
+      "summary": "Meet Mamba-3: the SSM built for inference. Faster than Transformers at decode, stronger than Mamba-2, and open-source from day one.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Together AI at NVIDIA GTC 2026: Explore our latest innovations across research and products",
+      "date": "2026-03-16",
+      "url": "https://www.together.ai/blog/together-ai-at-nvidia-gtc-2026",
+      "summary": "Together AI arrives at NVIDIA GTC 2026 with new launches in inference, agents, voice AI, and open models — plus technical sessions from its research and engineering leaders.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Build real-time voice agents on Together AI",
+      "date": "2026-03-12",
+      "url": "https://www.together.ai/blog/build-real-time-voice-agents-on-together-ai",
+      "summary": "Build real-time voice agents on Together AI with co-located STT, LLM, and TTS infrastructure, native Deepgram and Cartesia support, and end-to-end latency under 500ms.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Together AI Brings NVIDIA Nemotron 3 to Developers on Day 0",
+      "date": "2026-03-11",
+      "url": "https://www.together.ai/blog/nvidia-nemotron-3-super",
+      "summary": "NVIDIA Nemotron 3 Super is now available on Together AI Dedicated Inference, delivering efficient multi-agent reasoning, a 1M-token context window, and production-grade deployment on managed infrastructure.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "模型发布",
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "New in Together GPU Clusters: Autoscaling, observability, and self-healing",
+      "date": "2026-03-10",
+      "url": "https://www.together.ai/blog/new-in-together-gpu-clusters-autoscaling-observability-self-healing",
+      "summary": "Together GPU Clusters now include built-in autoscaling, RBAC, full-stack observability, and self-healing node repair—giving teams production-ready GPU infrastructure that scales efficiently, stays resilient, and supports shared enterprise workloads.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "FlashAttention-4: Algorithm and Kernel Pipelining Co-Design for Asymmetric Hardware Scaling",
+      "date": "2026-03-05",
+      "url": "https://www.together.ai/blog/flashattention-4",
+      "summary": "As GPU throughput outpaces memory bandwidth, kernels must evolve. We introduce FlashAttention-4, featuring new pipelining for maximum overlap, 2-CTA MMA modes to reduce shared memory traffic, and a hardware-software hybrid approach to softmax exponentials.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Key research and product announcements at the AI Native Conf",
+      "date": "2026-03-05",
+      "url": "https://www.together.ai/blog/ai-native-conf-research-and-product-announcements",
+      "summary": "At AI Native Conf, Together AI announced breakthroughs across kernels, RL, and inference optimization — including FlashAttention-4, ThunderAgent, and together.compile. Research that ships to production. That's the AI Native Cloud.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Cache-aware prefill–decode disaggregation (CPD) for up to 40% faster long-context LLM serving",
+      "date": "2026-03-04",
+      "url": "https://www.together.ai/blog/cache-aware-disaggregated-inference",
+      "summary": "Serving long prompts doesn't have to mean slow responses. Learn how Together AI's CPD architecture separates warm and cold inference workloads to deliver 40% higher throughput and dramatically lower time-to-first-token for long-context LLM serving.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "上下文与记忆",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introducing Together AI’s new look",
+      "date": "2026-03-02",
+      "url": "https://www.together.ai/blog/introducing-together-ai-new-look",
+      "summary": "We've refreshed our visual identity — designed with Pentagram to express how Together AI connects open-source innovation, systems research, and builders to unlock new possibilities.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "CoderForge-Preview: SOTA open dataset for training efficient coding agents",
+      "date": "2026-02-25",
+      "url": "https://www.together.ai/blog/coderforge-preview",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How speech models fail where it matters the most and what to do about it",
+      "date": "2026-02-23",
+      "url": "https://www.together.ai/blog/how-speech-models-fail",
+      "summary": "State-of-the-art speech models like Whisper and Deepgram score near-human on benchmarks — then fail 39% of the time on street names. New research from Together AI exposes the gap and a fix.",
+      "source": "Blog",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "Consistency diffusion language models: Up to 14x faster inference without sacrificing quality",
+      "date": "2026-02-19",
+      "url": "https://www.together.ai/blog/consistency-diffusion-language-models",
+      "summary": "Standard diffusion language models can't use KV caching and need too many refinement steps to be practical. CDLM fixes both with a post-training recipe that enables exact block-wise KV caching and trajectory-consistent step reduction — delivering up to 14.5x latency improvements",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "推理工程",
+        "预训练与数据",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introducing Dedicated Container Inference: Delivering 2.6x faster inference for custom AI models",
+      "date": "2026-02-12",
+      "url": "https://www.together.ai/blog/dedicated-container-inference",
+      "summary": "Together AI launches production-grade orchestration for custom AI models with 1.4x–2.6x faster inference.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "What do LLMs think when you don't tell them what to think about?",
+      "date": "2026-02-06",
+      "url": "https://www.together.ai/blog/what-llms-think",
+      "summary": "What do language models generate when you don't tell them what to generate? New research reveals that LLM families have distinct 'knowledge priors'—GPT models default to code and math, Llama favors narratives, DeepSeek generates religious content, and Qwen outputs exam questions.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Rime Arcana V3 Turbo and Rime Arcana V3 now available on Together AI",
+      "date": "2026-02-04",
+      "url": "https://www.together.ai/blog/rime-arcana-v3-turbo-and-rime-arcana-v3-now-available-on-together-ai",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Together AI welcomes Alon Gavrielov as VP of Infrastructure Strategy",
+      "date": "2026-02-03",
+      "url": "https://www.together.ai/blog/alon-gavrielov-as-vp-of-infrastructure-strategy",
+      "summary": "Hiring Alon Gavrielov further deepens Together AI’s commitment to building AI factories that deliver the most reliable, efficient, and scalable infrastructure for AI-native teams.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Fine-tuning open LLM judges to outperform GPT-5.2",
+      "date": "2026-02-02",
+      "url": "https://www.together.ai/blog/fine-tuning-open-llm-judges-to-outperform-gpt-5-2",
+      "summary": "Fine-tuned open-source LLM judges can outperform GPT-5.2 at evaluating model outputs. Using Direct Preference Optimization on just 5,400 preference pairs, we trained GPT-OSS 120B to beat GPT-5.2 on human preference alignment—at 15x lower cost and 14x faster inference speeds.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "推理工程",
+        "模型发布",
+        "对齐与安全",
+        "评测",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Together Evaluations now supports comparing top commercial APIs vs. open source models",
+      "date": "2026-02-02",
+      "url": "https://www.together.ai/blog/together-evaluations-v2",
+      "summary": "Together Evaluations now supports OpenAI, Anthropic, and Google models for cross-provider benchmarking. Compare open-source, fine-tuned, and proprietary models side-by-side to make data-driven decisions on quality, cost, and performance—all in one platform.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "评测"
+      ]
+    },
+    {
+      "title": "DSGym: A holistic framework for evaluating and training data science agents",
+      "date": "2026-01-26",
+      "url": "https://www.together.ai/blog/dsgym",
+      "summary": "Introducing DSGym—a holisti evaluation and training framework for LLM-based data science agents. Features 90+ bioinformatics tasks, 92 Kaggle competitions, and synthetic trajectory generation. Our 4B model achieves state-of-the-art performance among open-source models through exe",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "预训练与数据",
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Optimizing inference speed and costs: Lessons learned from large-scale deployments",
+      "date": "2026-01-22",
+      "url": "https://www.together.ai/blog/optimizing-inference-speed-and-costs",
+      "summary": "Learn how to reduce inference latency without massive cost using proven inference optimization tactics — improving throughput, GPU utilization, and cost efficiency while balancing throughput vs. latency tradeoffs.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Learn how Cursor partnered with Together AI to deliver real-time, low-latency inference at scale",
+      "date": "2026-01-13",
+      "url": "https://www.together.ai/blog/learn-how-cursor-partnered-with-together-ai-to-deliver-real-time-low-latency-inference-at-scale",
+      "summary": "Together AI teamed with Cursor to build the real-time inference stack that keeps in-editor agents fast and reliable. They productionized NVIDIA Blackwell (B200/GB200), tuning ARM hosts, kernels, and FP4/TensorRT quantization for low latency and rapid model rollouts.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Inside multi-node training: How to scale model training across GPU clusters",
+      "date": "2026-01-12",
+      "url": "https://www.together.ai/blog/multi-node-gpu-training",
+      "summary": "Learn how foundation models are trained at scale using multi-node GPU clusters, including distributed training techniques, infrastructure requirements, and practical steps to scale training efficiently.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How to choose the right open model for production",
+      "date": "2026-01-08",
+      "url": "https://www.together.ai/blog/how-to-choose-the-right-open-model-for-production",
+      "summary": "Learn how to choose the right open-source model for production by evaluating model quality, benchmarking performance, and deploying open models that balance cost, speed, and accuracy.",
+      "source": "Blog",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "MiniMax Speech 2.6 Turbo now available natively on Together AI",
+      "date": "2025-12-23",
+      "url": "https://www.together.ai/blog/minimax-speech-2-6",
+      "summary": "MiniMax Speech 2.6 Turbo: State-of-the-art multilingual TTS with human-level emotional awareness, sub-250ms latency, and 40+ languages—now on Together AI.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Rime voice models now available on Together AI",
+      "date": "2025-12-18",
+      "url": "https://www.together.ai/blog/rime-voice-models-now-available-on-together-ai",
+      "summary": "Two enterprise-grade Rime TTS models now available on Together AI. Co-locate with LLM and STT on dedicated infrastructure. Proven at billions of calls.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Research POV: Yes, AGI Can Happen – A Computational Perspective",
+      "date": "2025-12-17",
+      "url": "https://www.together.ai/blog/research-pov-yes-agi-can-happen",
+      "summary": "Dan Fu, our VP of Kernels, has published a new post challenging the idea that AI is hitting a hardware wall. He argues that we are vastly underutilizing current chips and that better software-hardware co-design will unlock the next order of magnitude in performance.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Announcing native availability of NVIDIA Nemotron 3 Nano, NVIDIA’s latest reasoning model",
+      "date": "2025-12-15",
+      "url": "https://www.together.ai/blog/nemotron-3-nano-now-available-on-together-ai",
+      "summary": "Nemotron 3 Nano, NVIDIA’s newest reasoning model, is now available on Together AI, the AI Native Cloud",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Announcing Together Python SDK v2.0",
+      "date": "2025-12-12",
+      "url": "https://www.together.ai/blog/together-python-sdk-2-0",
+      "summary": "Together AI ships a Python SDK v2.0 release candidate: a type-safe, OpenAPI-generated client replacing the legacy v1 SDK, with beta Instant Clusters APIs.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "How to run TorchForge reinforcement learning pipelines in the Together AI Native Cloud",
+      "date": "2025-12-03",
+      "url": "https://www.together.ai/blog/torchforge-reinforcement-learning-pipelines",
+      "summary": "How to run TorchForge reinforcement learning pipelines on Together AI's Instant Clusters, with a demo and configuration guidance for distributed training.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Introducing AutoJudge: Streamlined inference acceleration via automated dataset curation",
+      "date": "2025-12-03",
+      "url": "https://www.together.ai/blog/introducing-autojudge-streamlined-inference-acceleration-via-automated-dataset-curation",
+      "summary": "AutoJudge accelerates LLM inference by identifying which token mismatches actually matter. Using self-supervised learning to train a lightweight classifier, it accepts up to 40 draft tokens per cycle—delivering 1.5–2× speedups over standard speculative decoding with minimal accur",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Together AI and Meta partner to bring PyTorch Reinforcement Learning to the AI Native Cloud",
+      "date": "2025-12-03",
+      "url": "https://www.together.ai/blog/together-ai-and-meta-partner-to-bring-pytorch-reinforcement-learning-to-the-ai-native-cloud",
+      "summary": "Build, train, and deploy advanced AI agents with integrated reinforcement learning on the Together platform.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "Agentic RL"
+      ]
+    },
+    {
+      "title": "Together AI delivers fastest inference for the top open-source models",
+      "date": "2025-12-01",
+      "url": "https://www.together.ai/blog/fastest-inference-for-the-top-open-source-models",
+      "summary": "Together AI achieves up to 2x faster inference for top open-source models like Qwen, DeepSeek, and Kimi through GPU optimization, advanced speculative decoding, and FP4 quantization—ranking #1 in speed benchmarks on NVIDIA Blackwell architecture.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "评测",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "FLUX.2: Multi-reference image generation now available on Together AI",
+      "date": "2025-11-25",
+      "url": "https://www.together.ai/blog/flux-2-multi-reference-image-generation-now-available-on-together-ai",
+      "summary": "Production-grade image generation with multi-reference consistency, exact brand colors, and reliable text rendering. FLUX.2 from Black Forest Labs, now on Together AI's platform.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Announcing the fastest inference for realtime voice AI agents",
+      "date": "2025-11-04",
+      "url": "https://www.together.ai/blog/the-fastest-inference-for-realtime-voice-ai-agents",
+      "summary": "Together AI launches the fastest voice AI stack: streaming Whisper STT, serverless open-source TTS (Orpheus & Kokoro), and Voxtral transcription. Sub-second latency for production voice agents.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "How to evaluate and benchmark Large Language Models (LLMs)",
+      "date": "2025-11-04",
+      "url": "https://www.together.ai/blog/evaluate-and-benchmark-llms",
+      "summary": "Understanding how to evaluate and benchmark Large Language Models (LLMS). Test, compare, and understand LLMs.",
+      "source": "Blog",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Dynamic AI agent testing for the real world with Collinear Simulations and Together Evals",
+      "date": "2025-10-28",
+      "url": "https://www.together.ai/blog/collinear-simulations-together-evals",
+      "summary": "Test AI agents in the real world with Collinear TraitMix and Together Evals: dynamic persona simulations, multi-turn dialogs, and LLM-as-judge scoring.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "对齐与安全",
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Large Reasoning Models Fail to Follow Instructions During Reasoning: A Benchmark Study",
+      "date": "2025-10-22",
+      "url": "https://www.together.ai/blog/large-reasoning-models-fail-to-follow-instructions-during-reasoning-a-benchmark-study",
+      "summary": "ReasonIF finds frontier LRMs fail to follow reasoning instructions >75% of the time; introduces a benchmark across languages, formatting, and length.",
+      "source": "Blog",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Expanding Together AI Model Library into multimedia generation with 40+ new image and video models",
+      "date": "2025-10-21",
+      "url": "https://www.together.ai/blog/40-new-image-and-video-models",
+      "summary": "Together AI adds 40+ image & video models, including Sora 2 and Veo 3, to build end-to-end multimodal apps with unified OpenAI-compatible APIs and transparent pricing.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Announcing the Together AI Startup Accelerator, purpose-built for AI Native Apps",
+      "date": "2025-10-15",
+      "url": "https://www.together.ai/blog/announcing-together-ai-startup-accelerator",
+      "summary": "We've launched the Together AI Startup Accelerator: Up to $50K credits, expert engineering hours, GTM support, community and VC access for AI-native apps in build–scale tiers.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "AdapTive-LeArning Speculator System (ATLAS): A New Paradigm in LLM Inference via Runtime-Learning Accelerators",
+      "date": "2025-10-10",
+      "url": "https://www.together.ai/blog/adaptive-learning-speculator-system-atlas",
+      "summary": "LLM inference that gets faster as you use it. Our runtime-learning accelerator adapts continuously to your workload, delivering 500 TPS on DeepSeek-V3.1, a 4x speedup over baseline performance without manual tuning.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Improved Batch Inference API: Enhanced UI, Expanded Model Support, and 3000× Rate Limit Increase",
+      "date": "2025-09-15",
+      "url": "https://www.together.ai/blog/batch-inference-api-updates-2025",
+      "summary": "Our new Batch Inference API makes large-scale AI workloads simpler, faster, and cheaper. With a streamlined UI, universal model support, and 3000× higher rate limits—now up to 30B tokens—you can process massive datasets at half the cost of real-time APIs.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Fine-Tuning Platform Upgrades: Larger Models, Longer Contexts, Enhanced Hugging Face Integrations",
+      "date": "2025-09-10",
+      "url": "https://www.together.ai/blog/fine-tuning-updates-sept-2025",
+      "summary": "Together AI expands Fine-Tuning Platform: train 100B+ models, extend context lengths, integrate with Hugging Face Hub, and access new DPO options.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Together AI welcomes Mahadev Konar as SVP for Infrastructure Engineering",
+      "date": "2025-09-10",
+      "url": "https://www.together.ai/blog/mahadev-konar-svp-infrastructure-engineering",
+      "summary": "Hiring Mahadev Konar further deepens Together AI’s commitment to deliver the most reliable and scalable GPU infrastructure.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Announcing General Availability of Together Instant Clusters, offering ready to use, self-service NVIDIA GPUs",
+      "date": "2025-09-09",
+      "url": "https://www.together.ai/blog/together-instant-clusters-ga",
+      "summary": "Together AI launches Instant Clusters: self-service GPU clusters with NVIDIA H100/B200, ready in minutes for training or inference at any scale.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "DeepSeek-V3.1: Hybrid Thinking Model Now Available on Together AI",
+      "date": "2025-08-27",
+      "url": "https://www.together.ai/blog/deepseek-v3-1-hybrid-thinking-model-now-available-on-together-ai",
+      "summary": "Access DeepSeek-V3.1 on Together AI: MIT-licensed hybrid model with thinking/non-thinking modes, 66% SWE-bench Verified, serverless deployment, 99.9% SLA.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "评测"
+      ]
+    },
+    {
+      "title": "How Together AI Uses AI Agents to Automate Complex Engineering Tasks: Lessons from Developing Efficient LLM Inference Systems",
+      "date": "2025-08-21",
+      "url": "https://www.together.ai/blog/ai-agents-to-automate-complex-engineering-tasks",
+      "summary": "Build AI agents for complex, long-running engineering tasks. Learn key patterns from a case study: accelerating LLM inference with speculative decoding.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Transform OpenAI gpt-oss Models into Domain Experts with Together AI Fine-Tuning",
+      "date": "2025-08-19",
+      "url": "https://www.together.ai/blog/fine-tune-gpt-oss-models-into-domain-experts-together-ai",
+      "summary": "Customize OpenAI’s gpt-oss-20B/120B with Together AI’s fine-tuning: train, optimize, and instantly deploy domain experts with enterprise reliability and cost efficiency.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Fine-Tuning Small Open-Source LLMs to Outperform Large Closed-Source Models by 60% on Specialized Tasks",
+      "date": "2025-08-15",
+      "url": "https://www.together.ai/blog/fine-tune-small-open-source-llms-outperform-closed-models",
+      "summary": "Parsed fine-tuned a 27B open-source model to beat Claude Sonnet 4 by 60% on a real-world healthcare task—while running 10–100x cheaper.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "OpenAI's New Open gpt-oss Models vs o4-mini: A Real-World Comparison",
+      "date": "2025-08-11",
+      "url": "https://www.together.ai/blog/openais-new-open-gpt-oss-models-vs-o4-mini-a-real-world-comparison",
+      "summary": "Together AI compares OpenAI's gpt-oss-120B with o4-mini across five practical tests: code generation, SVG, instruction following, math, and web synthesis.",
+      "source": "Blog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Announcing the Availability of OpenAI's Open Models on Together AI",
+      "date": "2025-08-05",
+      "url": "https://www.together.ai/blog/announcing-the-availability-of-openais-open-models-on-together-ai",
+      "summary": "Access OpenAI’s gpt-oss-120B on Together AI: Apache-2.0 open-weight model with serverless & dedicated endpoints, $0.50/1M in, $1.50/1M out, 99.9% SLA.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "VirtueGuard: Enterprise-Grade AI Security and Safety Now on Together AI",
+      "date": "2025-07-29",
+      "url": "https://www.together.ai/blog/virtueguard",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Together Evaluations: Benchmark Models for Your Tasks",
+      "date": "2025-07-28",
+      "url": "https://www.together.ai/blog/introducing-together-evaluations",
+      "summary": "Together Evaluations is a flexible framework for benchmarking LLMs using strong open-source models as judges. Skip manual labeling and rigid metrics—get fast, customizable insights into model quality for your specific tasks.",
+      "source": "Blog",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Qwen3-Coder: The Most Capable Agentic Coding Model Now Available on Together AI",
+      "date": "2025-07-25",
+      "url": "https://www.together.ai/blog/qwen-3-coder",
+      "summary": "Unlock agentic coding with Qwen3-Coder on Together AI: 256K context, SWE-bench rivaling Claude Sonnet 4, zero-setup instant deployment.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布",
+        "评测",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Back to The Future: Evaluating AI Agents on Predicting Future Events",
+      "date": "2025-07-17",
+      "url": "https://www.together.ai/blog/futurebench",
+      "summary": "FutureBench is a live, leak-free benchmark of true reasoning—AI agents forecast real-world events (rates, geopolitics) before they happen.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "评测"
+      ]
+    },
+    {
+      "title": "Together AI Delivers Top Speeds for DeepSeek-R1-0528 Inference on NVIDIA Blackwell",
+      "date": "2025-07-17",
+      "url": "https://www.together.ai/blog/fastest-inference-for-deepseek-r1-0528-with-nvidia-hgx-b200",
+      "summary": "Together AI inference is now among the world’s fastest, most capable platforms for running open-source reasoning models like DeepSeek-R1 at scale, thanks to our new inference engine designed for NVIDIA HGX B200.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Kimi K2: Leading Open-Source Model Now Available on Together AI",
+      "date": "2025-07-14",
+      "url": "https://www.together.ai/blog/kimi-k2-leading-open-source-model-now-available-on-together-ai",
+      "summary": "Run Kimi K2 (1T params) on Together AI—frontier open model for agentic reasoning and coding, serverless deployment, 99.9% SLA, lower cost and instant scaling.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Together AI Launches Speech-to-Text: High-Performance Whisper APIs",
+      "date": "2025-07-10",
+      "url": "https://www.together.ai/blog/speech-to-text-whisper-apis",
+      "summary": "Together AI launches speech-to-text APIs built on Whisper large-v3, delivering transcription up to 15x faster than OpenAI while maintaining accuracy.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Powering Secure AI: Together AI Achieves SOC 2 Type 2 Compliance",
+      "date": "2025-07-08",
+      "url": "https://www.together.ai/blog/soc-2-compliance",
+      "summary": "Build and deploy AI with peace of mind—Together AI is now SOC 2 Type 2 certified, proving our encryption, access controls, and 24/7 monitoring meet the highest security standards.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "DeepSWE: Training a Fully Open-sourced, State-of-the-Art Coding Agent by Scaling RL",
+      "date": "2025-07-02",
+      "url": "https://www.together.ai/blog/deepswe",
+      "summary": "DeepSWE-Preview, an open-source coding agent trained from Qwen3-32B using only reinforcement learning, reaches 59% on SWE-Bench-Verified with test-time scaling.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "模型发布",
+        "评测",
+        "Agentic RL"
+      ]
+    },
+    {
+      "title": "Bringing 100,000 GPUs to Europe",
+      "date": "2025-06-12",
+      "url": "https://www.together.ai/blog/together-ai-expands-in-europe",
+      "summary": "Together AI is bringing nearly 100,000 GPUs to Europe through a partnership with Hypertec and 5C Group, with rollouts from late 2025 through 2028.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "From Zero to One: Building An Autonomous and Open Data Scientist Agent from Scratch",
+      "date": "2025-06-12",
+      "url": "https://www.together.ai/blog/building-an-autonomous-and-open-data-scientist-agent-from-scratch",
+      "summary": "Build a data scientist agent using Together’s open-source models and Code Interpreter—easy to implement, solid benchmarks, and full code on GitHub.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "评测"
+      ]
+    },
+    {
+      "title": "Introducing the Together AI Batch API: Process Thousands of LLM Requests at 50% Lower Cost",
+      "date": "2025-06-11",
+      "url": "https://www.together.ai/blog/batch-api",
+      "summary": "The Together AI Batch API processes up to 50,000 LLM requests per batch at half the cost of real-time inference, typically completing within 24 hours.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The Frontier is Open",
+      "date": "2025-06-09",
+      "url": "https://www.together.ai/blog/the-frontier-is-open",
+      "summary": "An argument for why open source, not proprietary models, will define the next AI application platform, following the pattern of browsers, OS, and databases.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Model-Preserving Adaptive Rounding with YAQA",
+      "date": "2025-06-05",
+      "url": "https://www.together.ai/blog/yaqa",
+      "summary": "YAQA is a new weight-only quantization method that preserves a model's original outputs, cutting KL divergence versus prior rounding algorithms by over 30%.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "FLUX.1 Kontext models: Character consistency and precise image editing without fine-tuning",
+      "date": "2025-05-29",
+      "url": "https://www.together.ai/blog/flux-1-kontext",
+      "summary": "Together AI adds FLUX.1 Kontext max and pro from Black Forest Labs, generative models for in-context image editing with character consistency.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Mixture-of-Agents Alignment: Harnessing the Collective Intelligence of Open-Source LLMs to Improve Post-Training",
+      "date": "2025-05-28",
+      "url": "https://www.together.ai/blog/moaa",
+      "summary": "Mixture-of-Agents Alignment is a post-training method that distills the collective intelligence of multiple open-source LLMs into a single, efficient model.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "对齐与安全",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introducing Together Code Sandbox & Together Code Interpreter: SOTA code execution for AI",
+      "date": "2025-05-20",
+      "url": "https://www.together.ai/blog/code-sandbox-code-interpreter",
+      "summary": "Together AI launches Code Sandbox, customizable VM environments for AI, and Code Interpreter, a simpler API for session-based code execution.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Together Code Interpreter: execute LLM-generated code seamlessly with a simple API call",
+      "date": "2025-05-20",
+      "url": "https://www.together.ai/blog/code-interpreter",
+      "summary": "Together Code Interpreter is an API that lets you execute LLM-generated code securely at scale, powering agentic workflows and reinforcement learning.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "大模型研究",
+        "Agentic RL"
+      ]
+    },
+    {
+      "title": "Together Code Sandbox: the most robust infrastructure for building AI coding products at scale",
+      "date": "2025-05-20",
+      "url": "https://www.together.ai/blog/code-sandbox",
+      "summary": "Together Code Sandbox provides fast, secure virtual sandboxes with up to 64 vCPUs and 128 GB RAM for building and scaling AI coding products.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Boosting DeepSeek-R1’s Speed with Customized Speculative Decoding",
+      "date": "2025-05-12",
+      "url": "https://www.together.ai/blog/customized-speculative-decoding",
+      "summary": "A custom speculator trained on your own DeepSeek-R1 traffic can speed up decoding by 1.23 to 1.45x and cut costs about 25% versus Together AI's base speculator.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Salesforce, Zoom, InVideo Train Faster with Together AI Turbocharged with NVIDIA Blackwell",
+      "date": "2025-04-24",
+      "url": "https://www.together.ai/blog/nvidia-blackwell-test-drive",
+      "summary": "Salesforce, Zoom, and InVideo test drive NVIDIA Blackwell GPUs on Together AI, training faster with the Together Training Stack and Kernel Collection.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Chipmunk: Training-Free Acceleration of Diffusion Transformers with Dynamic Column-Sparse Deltas",
+      "date": "2025-04-21",
+      "url": "https://www.together.ai/blog/chipmunk",
+      "summary": "Chipmunk is a training-free method that accelerates diffusion transformers with dynamic sparsity, generating video up to 3.7x faster on HunyuanVideo.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Continued Fine-tuning of LLMs: A Technical Deep Dive",
+      "date": "2025-04-17",
+      "url": "https://www.together.ai/blog/continued-fine-tuning",
+      "summary": "Together AI's continued fine-tuning lets you build on previously trained models using checkpoints. A deep dive into when and how to use iterative fine-tuning for LLMs.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Direct Preference Optimization: A Technical Deep Dive",
+      "date": "2025-04-17",
+      "url": "https://www.together.ai/blog/direct-preference-optimization",
+      "summary": "Together AI now supports DPO fine-tuning. Learn how Direct Preference Optimization aligns language models with human preferences — with code examples and technical details.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Together Fine-Tuning Platform, Now With Preference Optimization and Continued Training",
+      "date": "2025-04-17",
+      "url": "https://www.together.ai/blog/introducing-fine-tuning-platform",
+      "summary": "The Together Fine-Tuning Platform adds Direct Preference Optimization and continued training, plus a new web UI to start fine-tuning runs from the browser.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Open Deep Research",
+      "date": "2025-04-16",
+      "url": "https://www.together.ai/blog/open-deep-research",
+      "summary": "Together AI open-sources Open Deep Research, an LLM workflow that answers complex, multi-hop questions and generates in-depth cited research reports.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "DeepCoder: A Fully Open-Source 14B Coder at O3-mini Level",
+      "date": "2025-04-08",
+      "url": "https://www.together.ai/blog/deepcoder",
+      "summary": "DeepCoder-14B-Preview is an open-source 14B code reasoning model trained via reinforcement learning, matching o3-mini's performance on LiveCodeBench.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Together AI partners with Meta to offer Llama 4: SOTA Multimodal MoE Models",
+      "date": "2025-04-05",
+      "url": "https://www.together.ai/blog/llama-4",
+      "summary": "Together AI offers day one access to Meta's Llama 4 Maverick and Scout, multimodal mixture-of-experts models built for long context, multilingual tasks.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "上下文与记忆",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introducing Together Chat: use DeepSeek R1 for free, hosted in North America",
+      "date": "2025-03-24",
+      "url": "https://www.together.ai/blog/together-chat",
+      "summary": "Together Chat is a free consumer app for using DeepSeek R1, hosted in North America, plus web search, image generation, and coding models.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Deploy Leading AI Models Accelerated by NVIDIA NIM on Together AI",
+      "date": "2025-03-18",
+      "url": "https://www.together.ai/blog/nvidia-nim",
+      "summary": "Together AI lets developers explore over 160 AI models powered by NVIDIA NIM and deploy select NIMs as dedicated endpoints with enterprise-grade scaling.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introducing Together Instant GPU Clusters Accelerated by NVIDIA GPUs, with Self-Service Provisioning in Minutes",
+      "date": "2025-03-18",
+      "url": "https://www.together.ai/blog/instant-gpu-clusters",
+      "summary": "Together Instant GPU Clusters let teams self-provision up to 64 NVIDIA GPUs in minutes, starting from a single 8-GPU node with no long-term commitment.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Together AI Powers Pioneers at GTC: NVIDIA Blackwell GPUs, Instant GPU Clusters, and A Full-Stack for AI Innovation",
+      "date": "2025-03-18",
+      "url": "https://www.together.ai/blog/together-ai-powers-pioneers-at-nvidia-gtc-2025",
+      "summary": "At NVIDIA GTC 2025, Together AI announced Blackwell GPU deployment with roughly 2x faster training and inference than H100, plus Instant GPU Clusters.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "ThunderKittens Now Optimized for NVIDIA Blackwell GPUs",
+      "date": "2025-03-15",
+      "url": "https://www.together.ai/blog/thunderkittens-nvidia-blackwell-gpus",
+      "summary": "Together AI open-sources ThunderKittens GPU kernels optimized for NVIDIA Blackwell, with GEMM and attention kernels up to 2x faster than on H100.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "On-demand dedicated endpoints: run inference with unmatched price-performance & control at scale",
+      "date": "2025-03-13",
+      "url": "https://www.together.ai/blog/on-demand-dedicated-endpoints",
+      "summary": "Together AI launches on-demand Dedicated Endpoints with up to 43% lower pricing, offering single-tenant GPU inference between serverless and reserved clusters.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Minions: embracing small LMs, shifting compute on-device, and cutting cloud costs in the process",
+      "date": "2025-02-25",
+      "url": "https://www.together.ai/blog/minions",
+      "summary": "Minions is a method that offloads part of LLM workloads to on-device small models collaborating with cloud frontier models, cutting cloud costs.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Together AI Achieves 90% Faster BF16 Training with NVIDIA Blackwell Platform and Together Kernel Collection",
+      "date": "2025-02-13",
+      "url": "https://www.together.ai/blog/nvidia-hgx-b200-with-together-kernel-collection",
+      "summary": "Together GPU Clusters on NVIDIA HGX B200 with the Together Kernel Collection train 90% faster than H100, hitting 15,200 tokens/sec/node on a 70B model.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Deploy DeepSeek-R1 at scale: Fast, secure serverless APIs and large-scale Together Reasoning Clusters",
+      "date": "2025-02-12",
+      "url": "https://www.together.ai/blog/deploy-deepseek-r1-at-scale-fast-secure-serverless-apis-and-large-scale-together-reasoning-clusters",
+      "summary": "Together AI launches Reasoning Clusters, dedicated GPU infrastructure for DeepSeek-R1 that reaches up to 110 tokens per second, alongside its serverless API.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "How to deploy DeepSeek-R1 and distilled models securely on Together AI",
+      "date": "2025-01-31",
+      "url": "https://www.together.ai/blog/deploy-deepseek-r1-and-distilled-models-securely-on-together-ai",
+      "summary": "A guide to deploying DeepSeek-R1 and its distilled models on Together AI, including a free endpoint and serverless pricing at $7 per million tokens.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Mistral Small 3 API now available on Together AI: A new category leader in small models",
+      "date": "2025-01-30",
+      "url": "https://www.together.ai/blog/mistral-small-3-api-now-available-on-together-ai-a-new-category-leader-in-small-models",
+      "summary": "Mistral Small 3, a 24B parameter open-source model matching GPT-4o mini performance, launches on Together AI as an official launch partner.",
+      "source": "Blog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Generate images with specific styles using Flux LoRAs on Together AI",
+      "date": "2025-01-27",
+      "url": "https://www.together.ai/blog/generate-images-with-specific-styles-using-flux-loras-on-together-ai",
+      "summary": "A guide to using Flux LoRA adapters on Together AI to generate images in specific styles, from logo design to anime, including using your own trained LoRAs.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Build ultra low latency voice AI applications with Together AI and Cartesia Sonic",
+      "date": "2025-01-23",
+      "url": "https://www.together.ai/blog/build-ultra-low-latency-voice-ai-applications-with-together-ai-and-cartesia-sonic",
+      "summary": "Together AI launches an Audio API powered by Cartesia Sonic, a low-latency, multilingual voice model for building HIPAA and SOC2 compliant voice apps.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Announcing Llama 3.3 70B, with enhanced reasoning, mathematics, and instruction-following on Together AI",
+      "date": "2024-12-06",
+      "url": "https://www.together.ai/blog/llama-3-3",
+      "summary": "Together AI adds Llama 3.3 70B, which matches the much larger Llama 3.1 405B on reasoning and math, via a new FP8 Together Turbo serverless endpoint.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "AWS Marketplace now offering Together AI to accelerate enterprise AI development",
+      "date": "2024-12-02",
+      "url": "https://www.together.ai/blog/together-ai-available-aws-marketplace-to-accelerate-enterprise-ai-development",
+      "summary": "Together AI is now on AWS Marketplace, letting AWS customers use existing cloud credits to access its inference platform and open-source models.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Fine-tuning API: Introducing long-context training, conversation data support and more configuration options",
+      "date": "2024-11-25",
+      "url": "https://www.together.ai/blog/fine-tuning-api-introducing-long-context-training-conversation-data-support-and-more-configuration-options",
+      "summary": "Together AI's Fine-tuning API adds long-context training up to 32K tokens for Llama 3.1, native conversation data support, and validation dataset options.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "模型发布",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Fine-Tuning LLMs for Multi-Turn Conversations: A Technical Deep Dive",
+      "date": "2024-11-25",
+      "url": "https://www.together.ai/blog/fine-tuning-llms-for-multi-turn-conversations-a-technical-deep-dive",
+      "summary": "A technical deep dive on fine-tuning LLMs for multi-turn conversations, covering dataset preparation and loss masking for domain-specific chat applications.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Long Context Fine-Tuning: A Technical Deep Dive",
+      "date": "2024-11-25",
+      "url": "https://www.together.ai/blog/long-context-fine-tuning-a-technical-deep-dive",
+      "summary": "A technical deep dive on fine-tuning LLMs for long context windows, covering the challenges and benefits for RAG, document analysis, and summarization.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "FLUX Tools now available via Together APIs: Get greater control over image generation with Canny, Depth and Redux models",
+      "date": "2024-11-21",
+      "url": "https://www.together.ai/blog/flux-tools-models-together-apis-canny-depth-image-generation",
+      "summary": "Together AI adds Black Forest Labs' FLUX Tools, Canny, Depth, and Redux, for controllable image editing, plus the higher-quality FLUX.1 dev model.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Together AI to Co-Build Turbocharged NVIDIA GB200 Cluster with 36K Blackwell GPUs in Partnership with Hypertec Cloud",
+      "date": "2024-11-18",
+      "url": "https://www.together.ai/blog/nvidia-gb200-together-gpu-cluster-36k",
+      "summary": "Together AI is co-building one of the world's largest GPU clusters with Hypertec Cloud, featuring 36,000 NVIDIA GB200 NVL72 GPUs for training and inference.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Even Better, Even Faster Quantized LLMs with QTIP",
+      "date": "2024-10-30",
+      "url": "https://www.together.ai/blog/even-better-even-faster-quantized-llms-with-qtip",
+      "summary": "QTIP is a weight-only LLM quantization method using trellis coded quantization, improving on QuIP# quality while running over 3x faster than unquantized models.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Linearizing LLMs with LoLCATs",
+      "date": "2024-10-14",
+      "url": "https://www.together.ai/blog/linearizing-llms-with-lolcats",
+      "summary": "LoLCATs is a method for converting Transformer LLMs into efficient linear-attention models, used to linearize the full Llama 3.1 family on a low compute budget.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How to build a real-time image generator with Flux and Together AI",
+      "date": "2024-10-11",
+      "url": "https://www.together.ai/blog/how-to-build-a-real-time-image-generator-with-together-ai",
+      "summary": "A tutorial on building BlinkShot, a real-time text-to-image app powered by Together AI's Turbo endpoint for FLUX.1 schnell, using Next.js and React Query.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Multimodal Document RAG with Llama 3.2 Vision and ColQwen2",
+      "date": "2024-10-08",
+      "url": "https://www.together.ai/blog/multimodal-document-rag-with-llama-3-2-vision-and-colqwen2",
+      "summary": "A method for multimodal document RAG using Llama 3.2 Vision and ColQwen2 to index and embed document pages directly, skipping OCR-based extraction.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "FLUX API is now available on Together AI: New FLUX1.1 [pro] and free access to FLUX.1 [schnell]",
+      "date": "2024-10-03",
+      "url": "https://www.together.ai/blog/flux-api-is-now-available-on-together-ai-new-pro-free-access-to-flux-schnell",
+      "summary": "Together AI launches the FLUX API with FLUX1.1 pro and three months of free access to FLUX.1 schnell, through a partnership with Black Forest Labs.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Together AI launches Llama 3.2 APIs for vision, lightweight models & Llama Stack: powering rapid development of multimodal agentic apps",
+      "date": "2024-09-25",
+      "url": "https://www.together.ai/blog/llama-3-2-vision-stack",
+      "summary": "Together AI launches Llama 3.2 vision and lightweight model APIs plus Llama Stack support, with a free 11B vision model for multimodal agentic apps.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introducing The Together Enterprise Platform: Run GenAI securely in any environment, with 2x faster inference and continuous model optimization",
+      "date": "2024-09-23",
+      "url": "https://www.together.ai/blog/introducing-the-together-enterprise-platform",
+      "summary": "The Together Enterprise Platform runs GenAI training, fine-tuning, and inference in any environment, cutting costs up to 50% with 2 to 3x faster inference.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "推理工程",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "The Mamba in the Llama: Distilling and Accelerating Hybrid Models",
+      "date": "2024-09-09",
+      "url": "https://www.together.ai/blog/the-mamba-in-the-llama-distilling-and-accelerating-hybrid-models",
+      "summary": "Research on distilling large Transformer models like Llama into hybrid Mamba linear RNNs, combining Transformer quality with faster, more efficient inference.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Speculative decoding for high-throughput long-context inference",
+      "date": "2024-09-05",
+      "url": "https://www.together.ai/blog/speculative-decoding-for-high-throughput-long-context-inference",
+      "summary": "Research showing speculative decoding can boost throughput even at large batch sizes for long-context LLM inference, against conventional assumptions.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "上下文与记忆",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Supercharging NVIDIA H200 and H100 GPU Cluster Performance With Together Kernel Collection",
+      "date": "2024-09-05",
+      "url": "https://www.together.ai/blog/nvidia-h200-and-h100-gpu-cluster-performance-together-kernel-collection",
+      "summary": "NVIDIA H200 GPUs join Together GPU Clusters with the Together Kernel Collection, speeding up training operators by up to 24% and FP8 inference by up to 75%.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "TEAL: Training-Free Activation Sparsity in Large Language Models",
+      "date": "2024-08-28",
+      "url": "https://www.together.ai/blog/teal-training-free-activation-sparsity-in-large-language-models",
+      "summary": "TEAL is a training-free method that reaches 40 to 50% activation sparsity in LLMs, cutting weight transfers and giving up to 1.8x faster single-batch decoding.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "大模型研究",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Introducing Together Rerank API and exclusive access to Salesforce LlamaRank model for enhanced enterprise search",
+      "date": "2024-08-26",
+      "url": "https://www.together.ai/blog/together-rerank-api-and-salesforce-llamarank",
+      "summary": "Together AI launches a serverless Rerank API with exclusive access to Salesforce's LlamaRank model to improve enterprise search and RAG accuracy.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "A practitioner's guide to testing and running large GPU clusters for training generative AI models",
+      "date": "2024-08-13",
+      "url": "https://www.together.ai/blog/a-practitioners-guide-to-testing-and-running-large-gpu-clusters-for-training-generative-ai-models",
+      "summary": "A practitioner's guide to acceptance testing large H100 GPU clusters for generative AI training, covering how to catch misconfigured or faulty hardware.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Llama 3.1: Same model, different results. The impact of a percentage point.",
+      "date": "2024-07-31",
+      "url": "https://www.together.ai/blog/llama-31-quality",
+      "summary": "Why the same Llama 3.1 model can give different quality results across inference providers, and the five-step testing method Together AI uses to check it.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Together AI and NVIDIA collaborate to power Llama 3.1 models for enterprises on NVIDIA DGX Cloud",
+      "date": "2024-07-23",
+      "url": "https://www.together.ai/blog/nvidia-ai-foundry-partnership",
+      "summary": "Together AI brings its Inference Engine to NVIDIA DGX Cloud, letting NVIDIA AI Foundry customers run Llama 3.1 with optimized performance and cost.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Together AI partners with Meta to release Llama 3.1 models for inference and fine-tuning with accelerated performance at full accuracy",
+      "date": "2024-07-23",
+      "url": "https://www.together.ai/blog/meta-llama-3-1",
+      "summary": "Together AI partners with Meta on Llama 3.1, serving 8B, 70B and 405B, with up to 400 tokens per second on 8B and 1.9x to 4.5x faster decoding than vLLM.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "推理工程",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Announcing Together Inference Engine 2.0 with new Turbo and Lite endpoints",
+      "date": "2024-07-18",
+      "url": "https://www.together.ai/blog/together-inference-engine-2",
+      "summary": "Together Inference Engine 2.0 adds Turbo and Lite endpoints for Llama 3, with decoding throughput up to 4x faster than open-source vLLM.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Fine-tuning Llama-3 to get 90% of GPT-4’s performance at a fraction of the cost",
+      "date": "2024-07-12",
+      "url": "https://www.together.ai/blog/finetuning",
+      "summary": "A guide to fine-tuning Llama-3-8B on proprietary data, taking accuracy from 47% to 65%, surpassing Llama-3-70B and nearing GPT-4o at a fraction of the cost.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "FlashAttention-3: Fast and Accurate Attention with Asynchrony and Low-precision",
+      "date": "2024-07-11",
+      "url": "https://www.together.ai/blog/flashattention-3",
+      "summary": "FlashAttention-3 achieves up to 75% GPU utilization on H100s, making AI models up to 2x faster and enabling efficient processing of longer text inputs. It allows for faster training and inference of LLMs, supports lower precision operations for improved efficiency.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Building a personalized code assistant with open-source LLMs using RAG Fine-tuning",
+      "date": "2024-06-24",
+      "url": "https://www.together.ai/blog/rag-fine-tuning",
+      "summary": "Fine-tuning Mistral 7B Instruct with RAG beat Claude 3 Opus by up to 16% on accuracy, running 3.7x faster and about 150x cheaper, per Together AI tests.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "模型发布",
+        "对齐与安全",
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "SpecExec: Massively Parallel Speculative Decoding for Interactive LLM Inference on Consumer Devices",
+      "date": "2024-06-18",
+      "url": "https://www.together.ai/blog/specexec",
+      "summary": "SpecExec is a speculative decoding method that runs 70B parameter LLMs on consumer GPUs with RAM offloading, speeding up inference by up to 18.7x.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Together MoA — collective intelligence of open-source models pushing the frontier of LLM capabilities",
+      "date": "2024-06-11",
+      "url": "https://www.together.ai/blog/together-moa",
+      "summary": "Together MoA combines multiple open-source LLM agents in a layered architecture, scoring 65.1% on AlpacaEval 2.0 versus GPT-4o's 57.5%.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Dragonfly: A large vision-language model with multi-resolution zoom",
+      "date": "2024-06-06",
+      "url": "https://www.together.ai/blog/dragonfly-v1",
+      "summary": "Dragonfly is a vision-language architecture with multi-resolution zoom for fine-grained image understanding, including a medical model beating Med-Gemini.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Using Axiomic to build multi agent chat with Together API",
+      "date": "2024-06-05",
+      "url": "https://www.together.ai/blog/axiomatic-agents",
+      "summary": "Axiomic, a new Python framework for building AI agents, integrates the Together API, demonstrated through its four-agent GEAR Chat demo.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Flash Attention received the inaugural Stanford open source software award",
+      "date": "2024-05-22",
+      "url": "https://www.together.ai/blog/stanford-open-source-software-award",
+      "summary": "FlashAttention, invented by Together AI's Tri Dao and collaborators, won the inaugural Stanford Open Source Software Prize for its industry-wide adoption.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "ThunderKittens: A Simple Embedded DSL for AI kernels",
+      "date": "2024-05-12",
+      "url": "https://www.together.ai/blog/thunderkittens",
+      "summary": "ThunderKittens is Together AI's simple, PyTorch-like embedded DSL for writing fast, tensor-core-friendly GPU kernels for AI workloads.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "FAQ: Building LLMs with RedPajama-v2, a 30 trillion token web dataset",
+      "date": "2024-05-01",
+      "url": "https://www.together.ai/blog/redpajama-v2-faq",
+      "summary": "An FAQ on using the RedPajama-v2 dataset, a 30 trillion token web dataset used to train models like Snowflake Arctic, covering filtering and selection.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Together AI partners with Snowflake to bring Arctic LLM to Enterprise customers",
+      "date": "2024-04-25",
+      "url": "https://www.together.ai/blog/snowflake-artic-llm",
+      "summary": "Together AI is a launch partner for Snowflake's Arctic, a 480 billion parameter Mixture-of-Experts LLM, now available for inference through the Together API.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Announcing v1 of our Python SDK",
+      "date": "2024-04-22",
+      "url": "https://www.together.ai/blog/python-sdk-v1",
+      "summary": "Together AI's Python SDK reaches v1, adding a fully OpenAI-compatible API, async support, and better error handling for chat, fine-tuning, and embeddings.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Together AI partners with Meta to release Meta Llama 3 for inference and fine-tuning",
+      "date": "2024-04-18",
+      "url": "https://www.together.ai/blog/together-ai-partners-with-meta-to-release-meta-llama-3-for-inference-and-fine-tuning",
+      "summary": "Together AI is a launch partner for Meta Llama 3, offering 8B and 70B for inference and fine-tuning, at up to 350 tokens per second on the 8B model.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "推理工程",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Announcing $106M round led by Salesforce Ventures",
+      "date": "2024-03-13",
+      "url": "https://www.together.ai/blog/series-a2",
+      "summary": "Together AI raises $106 million led by Salesforce Ventures, with over 45,000 registered developers using its serverless inference and fine-tuning APIs.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Sequoia: Scalable, Robust, and Hardware-aware Speculative Decoding",
+      "date": "2024-03-12",
+      "url": "https://www.together.ai/blog/sequoia",
+      "summary": "Sequoia is a speculative decoding framework that speeds up LLM inference up to 8x on consumer GPUs with offloading and up to 4x on high-end on-chip GPUs.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "BASED: Simple linear attention language models balance the recall-throughput tradeoff",
+      "date": "2024-03-04",
+      "url": "https://www.together.ai/blog/based",
+      "summary": "BASED is a linear attention architecture that decodes without a KV-cache, delivering a 24x throughput improvement over Transformers with FlashAttention-2.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Evo: Long-context modeling from molecular to genome scale",
+      "date": "2024-02-27",
+      "url": "https://www.together.ai/blog/evo",
+      "summary": "Evo is a long-context biological foundation model built with the Arc Institute on StripedHyena, modeling DNA, RNA, and proteins past 650,000 tokens.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "BitDelta: Your Fine-Tune May Only Be Worth One Bit",
+      "date": "2024-02-20",
+      "url": "https://www.together.ai/blog/bitdelta",
+      "summary": "BitDelta compresses the difference between a fine-tuned model and its base model down to roughly one bit per parameter, cutting storage and serving costs.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Announcing function calling and JSON mode",
+      "date": "2024-01-31",
+      "url": "https://www.together.ai/blog/function-calling-json-mode",
+      "summary": "Together AI adds JSON mode and function calling to its Inference API, initially supported on Mixtral, Mistral, and CodeLlama models.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Building your own RAG application using Together AI and Langchain",
+      "date": "2024-01-11",
+      "url": "https://www.together.ai/blog/rag-tutorial-langchain",
+      "summary": "A tutorial on building a RAG application using the Together Embeddings endpoint together with LangChain.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Building your own RAG application using Together AI and LlamaIndex",
+      "date": "2024-01-11",
+      "url": "https://www.together.ai/blog/rag-tutorial-llamaindex",
+      "summary": "A tutorial on building a RAG application using the Together Embeddings endpoint together with LlamaIndex.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Building your own RAG application using Together AI and MongoDB Atlas",
+      "date": "2024-01-11",
+      "url": "https://www.together.ai/blog/rag-tutorial-mongodb",
+      "summary": "A tutorial on building a RAG application using the Together Embeddings endpoint together with MongoDB Atlas Vector Search.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Introducing the Together Embeddings endpoint — Higher accuracy, longer context, and lower cost",
+      "date": "2024-01-11",
+      "url": "https://www.together.ai/blog/embeddings-endpoint-release",
+      "summary": "Together AI launches an Embeddings endpoint with 8 models, including ones outperforming OpenAI's ada-002 and Cohere's Embed-v3, at up to 4x lower cost.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Long context retrieval models with Monarch Mixer",
+      "date": "2024-01-11",
+      "url": "https://www.together.ai/blog/long-context-retrieval-models-with-monarch-mixer",
+      "summary": "Together AI releases long-context M2-BERT embedding models up to 32K tokens, plus LoCo, a new benchmark for evaluating long-context retrieval.",
+      "source": "Blog",
+      "topics": [
+        "评测",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Mamba-3B-SlimPJ: State-space models rivaling the best Transformer architecture",
+      "date": "2023-12-12",
+      "url": "https://www.together.ai/blog/mamba-3b-slimpj",
+      "summary": "Mamba-3B-SlimPJ, trained by Together AI on 600 billion SlimPajama tokens, matches top 3B Transformer models using 17% fewer FLOPs.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Can you feel the MoE? Mixtral available with over 100 tokens per second through Together Platform!",
+      "date": "2023-12-11",
+      "url": "https://www.together.ai/blog/mixtral",
+      "summary": "Mixtral 8x7B is now available on Together AI at up to 100 tokens per second, outperforming Llama 2 70B and matching GPT-3.5 on most benchmarks.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "评测",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Filter responses of any model with Llama Guard or your own safety model",
+      "date": "2023-12-10",
+      "url": "https://www.together.ai/blog/safety-models",
+      "summary": "We’re excited to announce we’ve partnered with Meta to make Llama Guard available through the Together Platform.",
+      "source": "Blog",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Paving the way to efficient architectures: StripedHyena-7B, open source models offering a glimpse into a world beyond Transformers",
+      "date": "2023-12-08",
+      "url": "https://www.together.ai/blog/stripedhyena-7b",
+      "summary": "StripedHyena-7B is an open-source model built beyond the Transformer architecture, matching Llama-2 and Mistral 7B while running faster on long sequences.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Announcing Together Custom Models. Build a state-of-the-art LLM with Together AI — and own the model.",
+      "date": "2023-11-13",
+      "url": "https://www.together.ai/blog/announcing-together-custom-models",
+      "summary": "Together Custom Models is an end-to-end service for building a proprietary LLM, covering data discovery, training, tuning, and evaluation on GPU Clusters.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "评测",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Announcing Together Inference Engine – the fastest inference available",
+      "date": "2023-11-13",
+      "url": "https://www.together.ai/blog/together-inference-engine-v1",
+      "summary": "The Together Inference Engine is multiple times faster than any other inference service, with 117 tokens per second on Llama-2-70B-Chat and 171 tokens per second on Llama-2-13B-Chat",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "FlashFFTConv: Efficient Convolutions for Long Sequences with Tensor Cores",
+      "date": "2023-11-13",
+      "url": "https://www.together.ai/blog/flashfftconv",
+      "summary": "FlashFFTConv computes FFT convolutions efficiently on GPUs, speeding up convolutions up to 7.93x over PyTorch and long-sequence models up to 4.4x end to end.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Growing to 20 exaflops, Together GPU Clusters help startups and enterprises accelerate generative AI development",
+      "date": "2023-11-13",
+      "url": "https://www.together.ai/blog/20-exaflops-gpu-clusters",
+      "summary": "Together GPU Clusters scales to 20 exaflops of compute, with customer stories from Pika Labs building text-to-video models and NexusFlow's cybersecurity AI.",
+      "source": "Blog",
+      "topics": [
+        "对齐与安全",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "RedPajama-Data-v2: An open dataset with 30 trillion tokens for training large language models",
+      "date": "2023-10-30",
+      "url": "https://www.together.ai/blog/redpajama-data-v2",
+      "summary": "RedPajama-Data-v2 is a 30 trillion token open dataset from 84 CommonCrawl dumps across five languages, with over 40 precomputed quality annotations.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Flash-Decoding for long-context inference",
+      "date": "2023-10-12",
+      "url": "https://www.together.ai/blog/flash-decoding-for-long-context-inference",
+      "summary": "Flash-Decoding is a faster attention method for LLM decoding, benchmarked on CodeLlama 34B, aimed at cutting the cost of long-context inference.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "评测",
+        "上下文与记忆",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Medusa: Simple framework for accelerating LLM generation with multiple decoding heads",
+      "date": "2023-09-11",
+      "url": "https://www.together.ai/blog/medusa",
+      "summary": "Medusa is a simpler alternative to speculative decoding that adds extra decoding heads to LLMs, improving generation speed by about 2x.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Llama-2-7B-32K-Instruct — and fine-tuning for Llama-2 models with Together API",
+      "date": "2023-08-18",
+      "url": "https://www.together.ai/blog/llama-2-7b-32k-instruct",
+      "summary": "Llama-2-7B-32K-Instruct is a long-context instruction model achieving state-of-the-art performance on summarization and multi-document QA. Fine-tune Llama-2 with Together API.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "模型发布",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Faster inference enables up to 5x price reduction on Together API",
+      "date": "2023-08-11",
+      "url": "https://www.together.ai/blog/august-2023-pricing-update",
+      "summary": "Together AI cuts inference pricing by up to 5x across 50+ open-source models, thanks to faster inference performance on the Together API.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Preparing for the era of 32K context: Early learnings and explorations",
+      "date": "2023-07-28",
+      "url": "https://www.together.ai/blog/llama-2-7b-32k",
+      "summary": "Together AI releases LLaMA-2-7B-32K, a 32K context version of Llama 2 built with Position Interpolation, running long-context inference up to 3x faster.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Monarch Mixer: A new model architecture for increased efficiency",
+      "date": "2023-07-25",
+      "url": "https://www.together.ai/blog/monarch-mixer",
+      "summary": "Monarch Mixer is a sub-quadratic model architecture from Together AI and Hazy Research; M2-BERT is 25% more parameter-efficient and trains up to 3x faster.",
+      "source": "Blog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Introducing Together AI Chief Scientist Tri Dao, as he releases FlashAttention-2 to speed up model training and inference",
+      "date": "2023-07-17",
+      "url": "https://www.together.ai/blog/tri-dao-flash-attention",
+      "summary": "Together AI introduces Chief Scientist Tri Dao and his FlashAttention-2 research, which speeds up LLM training and fine-tuning by up to 4x.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "推理工程",
+        "模型发布",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Together AI and Snorkel AI empower enterprises to build proprietary LLMs",
+      "date": "2023-07-17",
+      "url": "https://www.together.ai/blog/snorkel-partnership",
+      "summary": "Together AI partners with Snorkel AI so enterprises can build proprietary LLMs on their own data, combining Snorkel's data platform with Together's cloud.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Together AI launches full stack for developers to build with open-source AI",
+      "date": "2023-07-14",
+      "url": "https://www.together.ai/blog/api-announcement",
+      "summary": "Together AI launches Together API and Together Compute, a full stack to train, fine-tune, and run over 50 open-source models including LLaMA and Falcon.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "RedPajama 7B now available, instruct model outperforms all open 7B models on HELM benchmarks",
+      "date": "2023-06-06",
+      "url": "https://www.together.ai/blog/redpajama-7b",
+      "summary": "RedPajama-INCITE-7B-Instruct outperforms LLaMA-7B, Falcon-7B, and MPT-7B on HELM benchmarks by 2 to 9 points, released under Apache 2.0.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "评测"
+      ]
+    },
+    {
+      "title": "Decentralized training of foundation models in heterogeneous environments",
+      "date": "2023-06-02",
+      "url": "https://www.together.ai/blog/decentralized-training-of-foundation-models-in-heterogeneous-environments",
+      "summary": "Training foundation models typically requires expensive dedicated clusters. This research explores leveraging decentralized, heterogeneous compute with slower interconnects.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Fine-tuning language models over slow networks using activation compression with guarantees",
+      "date": "2023-06-02",
+      "url": "https://www.together.ai/blog/fine-tuning-language-models-over-slow-networks-using-activation-compression-with-guarantees",
+      "summary": "AC-SGD is a novel activation compression algorithm for pipeline-parallel training that enables communication-efficient fine-tuning over slow networks with convergence guarantees.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "FlashAttention: Fast and memory-efficient exact attention with IO-Awareness",
+      "date": "2023-05-17",
+      "url": "https://www.together.ai/blog/flashattentionfandm",
+      "summary": "FlashAttention is an IO-aware exact attention algorithm that speeds up Transformer training, delivering up to 3x speedup on GPT-2 with no quality loss.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "上下文与记忆",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "RedPajama-INCITE-3B, an LLM for everyone",
+      "date": "2023-05-09",
+      "url": "https://www.together.ai/blog/redpajama-3b-updates",
+      "summary": "Updates for RedPajama-INCITE-3B add llama.cpp support to run on CPUs, low-cost LoRA fine-tuning, and few-shot prompting for the instruction-tuned version.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Releasing 3B and 7B RedPajama-INCITE family of models including base, instruction-tuned & chat models",
+      "date": "2023-05-05",
+      "url": "https://www.together.ai/blog/redpajama-models-v1",
+      "summary": "Together releases the RedPajama-INCITE 3B and 7B model family, including base, instruction-tuned, and chat versions, with the 3B model running on an RTX 2070.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "CocktailSGD: Fine-tuning foundation models over 500Mbps networks",
+      "date": "2023-04-24",
+      "url": "https://www.together.ai/blog/cocktailsgd",
+      "summary": "CocktailSGD combines random sparsification, top-K sparsification, and quantization to achieve high compression for distributed foundation model training over slow networks.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "RedPajama training progress at 440 billion tokens",
+      "date": "2023-04-24",
+      "url": "https://www.together.ai/blog/redpajama-training-progress",
+      "summary": "An update on RedPajama's progress training open-source LLaMA-recipe models, having trained on 440 billion tokens of the 1.2 trillion token dataset so far.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "How Together and Crusoe are reducing the carbon impact of generative AI",
+      "date": "2023-04-20",
+      "url": "https://www.together.ai/blog/together-crusoe-reduce-carbon-impact-of-generative-ai",
+      "summary": "Together AI partners with Crusoe Energy to train generative AI models using carbon-reducing compute from flare gas mitigation instead of standard power.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "RedPajama, a project to create leading open-source models, starts by reproducing LLaMA training dataset of over 1.2 trillion tokens",
+      "date": "2023-04-17",
+      "url": "https://www.together.ai/blog/redpajama",
+      "summary": "RedPajama launches to build fully open-source leading language models, starting by reproducing LLaMA's training dataset of over 1.2 trillion tokens.",
+      "source": "Blog",
+      "topics": [
+        "预训练与数据",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "OpenChatKit now runs on consumer GPUs with a new 7B parameter model",
+      "date": "2023-03-30",
+      "url": "https://www.together.ai/blog/openchatkit-016",
+      "summary": "OpenChatKit v0.16 adds a 7B parameter, 8-bit quantized model that runs on consumer GPUs like the Nvidia T4, plus an improved 20B model and multi-GPU support.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "FlexGen: High-throughput generative inference of large language models with a single GPU",
+      "date": "2023-03-13",
+      "url": "https://www.together.ai/blog/flexgen-high-throughput-generative-inference-of-large-language-models-with-a-single-gpu",
+      "summary": "FlexGen is a high-throughput inference engine that runs large language models like OPT-175B on a single GPU by aggregating memory across GPU, CPU, and disk.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "上下文与记忆",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Announcing OpenChatKit",
+      "date": "2023-03-10",
+      "url": "https://www.together.ai/blog/openchatkit",
+      "summary": "Together announces OpenChatKit, an open-source chatbot base built on GPT-NeoX-20B and fine-tuned on over 43 million instructions, under Apache 2.0.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Hyena Hierarchy: Towards larger convolutional language models",
+      "date": "2023-02-02",
+      "url": "https://www.together.ai/blog/hyena-hierarchy-towards-larger-convolutional-language-models",
+      "summary": "Hyena is a subquadratic replacement for attention that matches Transformer quality while cutting training compute by 20% and running up to 100x faster at scale.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "FlashConv: Speeding up state space models",
+      "date": "2023-01-23",
+      "url": "https://www.together.ai/blog/h3",
+      "summary": "FlashConv speeds up state space models, enabling SSM-based language models up to 2.7B parameters that run inference 2.4x faster than Transformers.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Hungry Hungry Hippos: Towards language modeling with state space models",
+      "date": "2022-12-28",
+      "url": "https://www.together.ai/blog/hungry-hungry-hippos-towards-language-modeling-with-state-space-models",
+      "summary": "Research introducing H3, a new state space model layer that closes the gap with attention, plus FlashConv for training SSMs efficiently on modern hardware.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "NeurIPS 2022: Overcoming communication bottlenecks for decentralized training (2/2)",
+      "date": "2022-12-05",
+      "url": "https://www.together.ai/blog/neurips-2022-overcoming-communication-bottlenecks-for-decentralized-training-2",
+      "summary": "Part 2 explores activation compression techniques for decentralized training over slow networks, reducing communication overhead while maintaining model quality.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "NeurIPS 2022: Overcoming communication bottlenecks for decentralized training (1/2)",
+      "date": "2022-11-30",
+      "url": "https://www.together.ai/blog/neurips-2022-overcoming-communication-bottlenecks-for-decentralized-training-12",
+      "summary": "Part 1 introduces scheduling algorithms for foundation model training over heterogeneous networks, achieving near data-center throughput on 100x slower connections.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Releasing GPT-JT powered by open-source AI",
+      "date": "2022-11-29",
+      "url": "https://www.together.ai/blog/releasing-v1-of-gpt-jt-powered-by-open-source-ai",
+      "summary": "Together AI releases GPT-JT, a 6B open-source model trained with a decentralized algorithm over slow internet links, performing well on RAFT classification.",
+      "source": "Blog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "HELM: benchmarking large language models on the Together Research Computer",
+      "date": "2022-11-17",
+      "url": "https://www.together.ai/blog/benchmarking-language-models-using-the-together-research-computer",
+      "summary": "Together's distributed research computer benchmarked the 10 open models in Stanford CRFM's HELM evaluation, processing over 11 billion tokens of inference.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "评测",
+        "AI Infra",
+        "大模型研究"
+      ]
+    }
+  ]
+}

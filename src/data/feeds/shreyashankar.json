@@ -1,0 +1,198 @@
+{
+  "id": "shreyashankar",
+  "fetchedAt": "2026-12-10",
+  "posts": [
+    {
+      "title": "Exploring Agent-Assisted Qualitative Analysis",
+      "date": "2026-05-21",
+      "url": "https://www.sh-reya.com/blog/ai-qual-analysis/",
+      "summary": "In agent-assisted qualitative analysis experiments, AI agents paraphrased instead of analyzing, stopped before coding all the data, and handled feedback poorly.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "On the Consumption of AI-Generated Content at Scale",
+      "date": "2025-12-01",
+      "url": "https://www.sh-reya.com/blog/consumption-ai-scale/",
+      "summary": "AI-generated content at scale causes signal degradation and verification erosion: overused rhetorical devices lose meaning, and checking content gets harder.",
+      "source": "Blog",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "In Defense of AI Evals, for Everyone",
+      "date": "2025-09-05",
+      "url": "https://www.sh-reya.com/blog/in-defense-ai-evals/",
+      "summary": "AI evals are the systematic measurement of application quality. Every successful product does them, and anti-eval sentiment hurts teams new to building with AI.",
+      "source": "Blog",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "Writing in the Age of LLMs",
+      "date": "2025-06-16",
+      "url": "https://www.sh-reya.com/blog/ai-writing/",
+      "summary": "Writing in the age of LLMs: common patterns of bad LLM writing, habits wrongly flagged as LLM-like, and the rules I use when writing with LLMs.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Data Flywheels for LLM Applications",
+      "date": "2024-07-01",
+      "url": "https://www.sh-reya.com/blog/ai-engineering-flywheel/",
+      "summary": "A three-part framework for data flywheels in LLM applications: evaluation, monitoring, and continual improvement, using production data and LLM-as-a-judge.",
+      "source": "Blog",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Short Musings on AI Engineering and \"Failed AI Projects\"",
+      "date": "2024-06-24",
+      "url": "https://www.sh-reya.com/blog/ai-engineering-short/",
+      "summary": "AI projects fail when teams expect high accuracy at launch. Like ML engineering, AI engineering needs workflows that keep improving the app from new data.",
+      "source": "Blog",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "Comparing LLMs on \"Real-World\" Retrieval",
+      "date": "2024-04-08",
+      "url": "https://www.sh-reya.com/blog/needle-in-the-real-world/",
+      "summary": "Comparing LLMs on retrieval over doctor-patient transcripts: models did worse when the answer came later in the transcript, and none aced needle-in-a-haystack.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Mid-PhD Research Talk",
+      "date": "2023-11-16",
+      "url": "https://www.sh-reya.com/blog/phd-halfway-talk/",
+      "summary": "Slides from my mid-PhD research talk on tooling for ML engineers: metric monitoring with feedback delays, ML data validation, and assertions for LLM responses.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Thoughts on ML Engineering After a Year of my PhD",
+      "date": "2022-07-18",
+      "url": "https://www.sh-reya.com/blog/phd-year-one/",
+      "summary": "After a year of my PhD, I see ML engineering as closer to data engineering: Task and Platform MLEs make sure data and model quality SLOs are met.",
+      "source": "Blog",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "The Modern ML Monitoring Mess: Research Challenges (4/4)",
+      "date": "2022-01-31",
+      "url": "https://www.sh-reya.com/blog/rethinking-ml-monitoring-4/",
+      "summary": "A research agenda for ML monitoring: real-time metrics with label lag, diagnosing drops and when to retrain, clearer dashboards, and streaming benchmarks.",
+      "source": "Blog",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "The Modern ML Monitoring Mess: Failure Modes in Extending Prometheus (3/4)",
+      "date": "2022-01-03",
+      "url": "https://www.sh-reya.com/blog/rethinking-ml-monitoring-3/",
+      "summary": "Using Prometheus for ML monitoring fails: cross-component metrics like accuracy need high-cardinality joins and convoluted PromQL, and they scale poorly.",
+      "source": "Blog",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "The Modern ML Monitoring Mess: Categorizing Post-Deployment Issues (2/4)",
+      "date": "2021-12-13",
+      "url": "https://www.sh-reya.com/blog/rethinking-ml-monitoring-2/",
+      "summary": "Post-deployment ML issues sort along two axes, state and component. Basic ML metrics like accuracy are stateful and cross-component, the hardest to monitor.",
+      "source": "Blog",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "The Modern ML Monitoring Mess: Rethinking Streaming Evaluation (1/4)",
+      "date": "2021-11-29",
+      "url": "https://www.sh-reya.com/blog/rethinking-ml-monitoring-1/",
+      "summary": "Streaming ML evaluation is broken: rolling-window metrics shift with class ratios, sample sizes, and delayed feedback, even if predictive power has not changed.",
+      "source": "Blog",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "Introducing mltrace",
+      "date": "2021-05-10",
+      "url": "https://www.sh-reya.com/blog/introducing-mltrace/",
+      "summary": "mltrace is an open-source, coarse-grained lineage and tracing tool for ML pipelines that traces a prediction back to its most upstream raw data file.",
+      "source": "Blog",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "Predictive Modeling: A Retrospective",
+      "date": "2021-01-08",
+      "url": "https://www.sh-reya.com/blog/predictive-modeling-retrospective/",
+      "summary": "A personal essay on my years in predictive modeling: internships at Facebook and Google Brain, Stanford, and work as the first ML engineer at Viaduct.",
+      "source": "Blog",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Modeling Libraries Don’t Matter",
+      "date": "2020-11-09",
+      "url": "https://www.sh-reya.com/blog/modeling-libraries/",
+      "summary": "The choice of ML modeling library does not matter, since modeling is a tiny step in the ML pipeline. What matters is infrastructure to plug and play models.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Get Rid of AI Saviorism",
+      "date": "2020-08-21",
+      "url": "https://www.sh-reya.com/blog/ai-saviorism/",
+      "summary": "AI saviorism is the belief that data and basic AI skills can quickly solve open problems in other fields. Machine learning is a tool, not the entire solution.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Choosing Between a PhD and Industry for New Computer Science Graduates",
+      "date": "2020-07-24",
+      "url": "https://www.sh-reya.com/blog/new-grad-advice/",
+      "summary": "Why I chose an early-stage ML startup over a PhD right after my CS degree, with my pros and cons for each path and notes after a year as an ML engineer.",
+      "source": "Blog",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "Reflecting on a Year of Making Machine Learning Actually Useful",
+      "date": "2020-06-29",
+      "url": "https://www.sh-reya.com/blog/making-ml-work/",
+      "summary": "After a year as the first ML engineer at a startup: data matters more than models, interpretability helps debugging, and production ML needs reproducibility.",
+      "source": "Blog",
+      "topics": [
+        "可解释性"
+      ]
+    }
+  ]
+}

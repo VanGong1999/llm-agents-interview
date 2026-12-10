@@ -1,0 +1,2299 @@
+{
+  "excluded": [
+    {
+      "title": "Bringing QuickBooks Financial Platform into Claude",
+      "date": "2026-12-08",
+      "url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
+      "summary": "Meet your AI thinking partner. Tackle complex problems, analyze data, write code, and collaborate on challenging projects.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Claude Tag is now generally available in Slack",
+      "date": "2026-12-08",
+      "url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+      "summary": "Claude Tag is now generally available in Slack, so teams can hand Claude work in a thread while admins control access, oversight, and spend.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Using Claude to find a new dwarf planet candidate in public telescope data",
+      "date": "2026-12-08",
+      "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+      "summary": "Claude searched public telescope archives and found a bright new dwarf planet candidate beyond Neptune, the same object a team at MIT found in parallel.",
+      "source": "Research"
+    },
+    {
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "date": "2026-12-05",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "summary": "",
+      "source": "News"
+    },
+    {
+      "title": "Looking back on the 2026 midterms",
+      "date": "2026-12-03",
+      "url": "https://www.anthropic.com/research/2026-midterms",
+      "summary": "We look at how people used Claude during the 2026 US midterms. On Election Day, about 10% of US Claude.ai conversations touched on politics, and most election conversations involved users seeking information.",
+      "source": "Research"
+    },
+    {
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "date": "2026-12-02",
+      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "summary": "",
+      "source": "News"
+    },
+    {
+      "title": "Wellbeing and AI use: a study of 2,000 Claude users",
+      "date": "2026-12-02",
+      "url": "https://www.anthropic.com/research/wellbeing-ai-use",
+      "summary": "We studied how about 2,000 Claude users’ wellbeing relates to their AI use. How they approached AI tended to be more closely linked to wellbeing than how much they used Claude.",
+      "source": "Research"
+    },
+    {
+      "title": "Claude projects now in beta on Team and Enterprise plans",
+      "date": "2026-11-30",
+      "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+      "summary": "Claude projects are in beta on Team and Enterprise plans, so members can run bigger projects with Claude, from research and documents to code.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Turn artifacts into Mac and Windows apps",
+      "date": "2026-11-24",
+      "url": "https://claude.com/resources/articles/install-as-app",
+      "summary": "Open the artifacts you use every day like any other app, and let them do more on your computer. Rolling out in beta in Claude for Mac and Windows.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Introducing Claude Ship",
+      "date": "2026-11-23",
+      "url": "https://claude.com/resources/articles/introducing-claude-ship",
+      "summary": "Open a pull request and get back to building. Claude can now review pull requests, fix them, and approve the ones that a team's policy allows.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Working with AI",
+      "date": "2026-11-23",
+      "url": "https://www.anthropic.com/research/working-with-ai",
+      "summary": "We interviewed people at 58 companies that use Claude about how AI is changing their work. They described few layoffs but reduced hiring, and said the most valuable uses of AI often involved reorganizing roles and workplaces around it.",
+      "source": "Research"
+    },
+    {
+      "title": "Anthropic announces closing of initial public offering",
+      "date": "2026-11-20",
+      "url": "https://www.anthropic.com/news/ipo-close",
+      "summary": "Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price.",
+      "source": "News"
+    },
+    {
+      "title": "Anthropic prices initial public offering",
+      "date": "2026-11-18",
+      "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
+      "summary": "Today Anthropic, PBC priced its initial public offering of its Class A common stock.",
+      "source": "News"
+    },
+    {
+      "title": "Linked billing on the Claude Platform",
+      "date": "2026-11-17",
+      "url": "https://claude.com/resources/articles/linked-billing-on-claude-platform",
+      "summary": "Linked billing is now in beta on the Claude Platform. Third-party platforms can let customers pay for Claude API usage without sharing an API key.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "The Claude Tag guide for startups",
+      "date": "2026-11-13",
+      "url": "https://claude.com/resources/articles/claude-tag-guide-for-startups",
+      "summary": "Which Slack channels to tag Claude in first: use cases, starter instructions, and a rollout checklist from eight startups using Claude Tag.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Introducing Claude Meetings, now in beta",
+      "date": "2026-11-12",
+      "url": "https://claude.com/resources/articles/claude-meetings",
+      "summary": "Add Claude to your video calls to take notes, answer questions, and build docs and whiteboards while your team talks.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "J.Crew’s Style Advisor: an AI stylist built with Claude",
+      "date": "2026-11-12",
+      "url": "https://claude.com/resources/articles/j-crew-style-advisor-with-claude",
+      "summary": "J.Crew’s new Style Advisor uses Claude to help customers shop JCrew.com by complete outfit, drawing on looks created by J.Crew’s own stylists.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Which Claude model is best to use for knowledge work",
+      "date": "2026-11-12",
+      "url": "https://claude.com/resources/articles/using-claude-opus-5-5-as-your-daily-driver-for-knowledge-work",
+      "summary": "Here's Opus 5.5 compares with Anthropic's other models for daily work.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Anthropic launches roadshow for proposed initial public offering",
+      "date": "2026-11-10",
+      "url": "https://www.anthropic.com/news/roadshow-launch",
+      "summary": "Today Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.",
+      "source": "News"
+    },
+    {
+      "title": "Claude Whiteboards, Claude Sheets, and Claude Data",
+      "date": "2026-11-10",
+      "url": "https://claude.com/resources/articles/sheets-whiteboards-data",
+      "summary": "Brainstorm on a shared whiteboard, build a spreadsheet, and share dashboards with your team, all with Claude. Available today on all paid plans.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Open your apps in Claude and work in them together",
+      "date": "2026-11-10",
+      "url": "https://claude.com/resources/articles/interactive-connectors-full-tool",
+      "summary": "Interactive connectors can now open beside your chat or full screen, so you and Claude can work in the same tool, where the connector supports it.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Teaching AI to build scientific models",
+      "date": "2026-11-06",
+      "url": "https://www.anthropic.com/research/teaching-ai-to-build-scientific-models",
+      "summary": "AI for Science grantees Jakob Macke, Daniel Gedon, and Stefan Wahl on how AI is starting to change how scientific models are built and interpreted.",
+      "source": "Research"
+    },
+    {
+      "title": "How scientists use Claude",
+      "date": "2026-11-05",
+      "url": "https://www.anthropic.com/research/how-researchers-use-claude",
+      "summary": "We analyzed 207,000 research sessions to learn how Claude is used in science, why some tasks get more use than others, and how AI could speed up discovery.",
+      "source": "Research"
+    },
+    {
+      "title": "Investigating vault particles with Claude",
+      "date": "2026-11-04",
+      "url": "https://www.anthropic.com/research/investigating-vault-particles-with-claude",
+      "summary": "We’re sharing another finding from Anthropic’s biology research lab: the first 3D structure of a vault particle found in prokaryotic cells.",
+      "source": "Research"
+    },
+    {
+      "title": "AI for Science expands to foundations and institutions",
+      "date": "2026-10-28",
+      "url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
+      "summary": "We’re highlighting 20 scientific foundations, institutions, and research groups from around the world that we’ve partnered with in an expansion of our AI for Science program.",
+      "source": "News"
+    },
+    {
+      "title": "IDC brings Quanta into Claude and adopts Claude across the company",
+      "date": "2026-10-28",
+      "url": "https://claude.com/resources/articles/idc-brings-quanta-into-claude-and-adopts-claude-across-the-company",
+      "summary": "IDC integrated Claude as part of its Quanta platform, and it has rolled Claude out across its own business",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Introducing artifacts for legal work with Claude",
+      "date": "2026-10-28",
+      "url": "https://claude.com/resources/articles/introducing-artifacts-for-legal-work",
+      "summary": "Anthropic's new legal artifacts and connectors help legal teams get work done with Claude.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Smart reports, surveys, and pooled group budgets for Claude Enterprise",
+      "date": "2026-10-28",
+      "url": "https://claude.com/resources/articles/smart-reports-surveys-pooled-budgets",
+      "summary": "Smart reports show what work is happening and where, surveys capture feedback on it, and pooled group budgets give each team one shared budget.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Early progress on accelerating drug development with Claude",
+      "date": "2026-10-27",
+      "url": "https://www.anthropic.com/research/early-progress-drug-development",
+      "summary": "Over the past several months, we’ve partnered with six organizations to accelerate curing disease. We’ve also started drug discovery efforts of our own, including programs for rare childhood forms of muscular dystrophy. In this post, we provide an update on our progress.",
+      "source": "Research"
+    },
+    {
+      "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
+      "date": "2026-10-27",
+      "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
+      "summary": "",
+      "source": "News"
+    },
+    {
+      "title": "Anthropic files S-1 with the SEC for proposed initial public offering",
+      "date": "2026-10-26",
+      "url": "https://www.anthropic.com/news/s1-sec",
+      "summary": "",
+      "source": "News"
+    },
+    {
+      "title": "Expanding Claude for Nonprofits",
+      "date": "2026-10-26",
+      "url": "https://claude.com/resources/articles/expanding-claude-for-nonprofits",
+      "summary": "Anthropic's new Claude for Nonprofits plugin brings new skills to verified nonprofit organizations, taking the operational work that stretches small teams.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Claude Platform is now available on Google Cloud",
+      "date": "2026-10-22",
+      "url": "https://claude.com/resources/articles/claude-models-on-google-cloud-anthropic-managed",
+      "summary": "Use Claude Models on Google Cloud (Anthropic managed) to access Claude Platform features with Google Cloud authentication, billing, and commitment retirement.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Open call for guest investigators in the life sciences",
+      "date": "2026-10-22",
+      "url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
+      "summary": "Today, we’re inviting members of the life sciences community to apply to work with us on special projects.",
+      "source": "News"
+    },
+    {
+      "title": "HCLTech becomes a Global Premier Partner for Claude",
+      "date": "2026-10-21",
+      "url": "https://claude.com/resources/articles/hcltech-joins-claude-partner-network",
+      "summary": "HCLTech is partnering with Anthropic to bring Claude and Claude Code into the IT systems it runs for banks, hospitals, telecoms, and manufacturers",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Physicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust",
+      "date": "2026-10-21",
+      "url": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
+      "summary": "Dr. Christopher Stubbs, an experimental physicist and former Dean of Science at Harvard University, has joined Anthropic’s Long-Term Benefit Trust. He brings to the Trust decades of scientific expertise across observational cosmology and precision measurement. He has also advised the US government on national security and arms control.  “I am honored to join Anthropic’s Long-Term Benefit Trust and to help the company deliver on its public benefit mission,” said Stubbs. “I use AI tools in my research every day and see what they make possible, and as an educator I have confronted some of the hard questions they raise. As a grandfather, I want to help ensure that AI is developed and deployed for the long-term benefit of humanity.” Stubbs is the Samuel C. Moncher Professor of Physics and of Astronomy at Harvard, where he served as Dean of Science from 2018 to 2024. In 1998, as a member of the High-Z Supernova Search Team, he helped discover the accelerating expansion of the universe, work that later earned the team the Breakthrough Prize in Fundamental Physics. He was also the inaugural project scientist for what is now the Vera C. Rubin Observatory, which started a 10-year survey of the southern sky in June. One of its aims is to study the accelerating expansion he helped discover. More recently, he’s written about how to keep AI-assisted research reproducible when models can give different answers to the same question. He’s a member of JASON, an independent group of scientists who have advised the US government on defense and technology since 1960. \"When Chris found evidence that the universe was expanding at a rate no one expected, he and his team followed the data even when it went against the prevailing wisdom of the field. As AI starts to transform how science itself is done, Chris’s intellectual honesty, rigor, and commitment to the truth are the values we want shaping the future of this technology, and I’m grateful he’s bringing his deep expertise to the Trust,\" said Daniela Amodei, Co-founder and President of Anthropic. Anthropic is a Public Benefit Corporation, which means we’re structured to balance commercial growth with our public benefit purpose. The Trust exists to help us hold that balance over the long term. It has the authority to appoint a majority of Anthropic’s board, and Trustees advise the board and our leadership on critical decisions, particularly those involving risks and societal impacts of AI.  This week we published our first Public Benefit Report [link], a public account of how we’re working toward our mission and where we’re falling short. The Trustees helped define the five mission pillars it measures us against, and the report closes with their assessment of our progress to date. Subject to stockholder approval, we’ve also committed to setting aside a portion of Anthropic’s shares to Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows.  “Anthropic's Public Benefit Report sets out what we’re all working toward: helping the world build powerful AI safely, and making sure the technology drives advances that meaningfully improve people’s lives and society as a whole,” added Neil Buddy Shah, Chair of the Long-Term Benefit Trust. “Both goals depend on a deep understanding of frontier science and leading with integrity. Not only has Chris worked on some of the hardest problems in science, but he has consistently been a high-integrity leader of large, complex, collaborative scientific endeavors across academia, government, and the national laboratories. That will be of great value to the Trust as we support Anthropic in developing AI for the long-term benefit of humanity.” Stubbs, the Trust’s first physicist, joins Shah, national security expert Richard Fontaine, and former Federal Reserve Chair Ben Bernanke. Trustees are independent of the company’s management and investors.",
+      "source": "News"
+    },
+    {
+      "title": "How Claude designed protein binders against scorpion neurotoxins",
+      "date": "2026-10-20",
+      "url": "https://www.anthropic.com/research/claude-scorpion-toxin-binder-design",
+      "summary": "We asked an internal research Claude model to design minibinders (small proteins that attach tightly to a target) against scorpion neurotoxins.",
+      "source": "Research"
+    },
+    {
+      "title": "Using Claude to reduce the attack surface of code",
+      "date": "2026-10-20",
+      "url": "https://www.anthropic.com/research/attack-surface-reduction",
+      "summary": "Automated attack surface analysis and reduction can meaningfully improve the security of deployed software in the near term. In this post, we preview data we’ve collected from applying attack surface reduction techniques to large open-source codebases using Claude.",
+      "source": "Research"
+    },
+    {
+      "title": "Investing in the public benefit",
+      "date": "2026-10-18",
+      "url": "https://www.anthropic.com/news/public-benefit-fund",
+      "summary": "We’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows.",
+      "source": "News"
+    },
+    {
+      "title": "Claude reveals ECDSA curve origins",
+      "date": "2026-10-16",
+      "url": "https://www.anthropic.com/research/ecdsa-curve-origins",
+      "summary": "The decades-old mystery of the origins of one of the most popular cryptographic standards has been explained.",
+      "source": "Research"
+    },
+    {
+      "title": "How employment is changing at Anthropic",
+      "date": "2026-10-16",
+      "url": "https://www.anthropic.com/research/employment-at-anthropic",
+      "summary": "How has AI restructured work and employment at Anthropic? As a company at the frontier of AI adoption, Anthropic could be a leading indicator of how AI will shift work organization, hiring, and labor demand across the economy.",
+      "source": "Research"
+    },
+    {
+      "title": "The AI expectations gap",
+      "date": "2026-10-16",
+      "url": "https://www.anthropic.com/research/ai-expectations-gap",
+      "summary": "How will AI reshape the economy in the years ahead? What is the core source of disagreement about AI's future impact on the economy? This note presents new survey evidence on these questions.",
+      "source": "Research"
+    },
+    {
+      "title": "Working at the frontier shapes expectations for the future",
+      "date": "2026-10-16",
+      "url": "https://www.anthropic.com/research/expectations-for-the-future",
+      "summary": "We’re sharing two reports: the first covers how AI is changing employment inside Anthropic, and the second looks at the gap between how the public and Anthropic employees expect AI to affect work and the economy.",
+      "source": "Research"
+    },
+    {
+      "title": "Code Review is now generally available",
+      "date": "2026-10-15",
+      "url": "https://claude.com/resources/articles/code-review-is-now-generally-available",
+      "summary": "Catch more bugs before they reach production. Code Review is generally available for Claude Team and Enterprise organizations.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Singapore office and government MOU",
+      "date": "2026-10-14",
+      "url": "https://www.anthropic.com/news/singapore-office-opening",
+      "summary": "Anthropic opens its fifth Asia-Pacific office in Singapore and signs an MOU with the government on AI safety, evaluation, and responsible adoption.",
+      "source": "News"
+    },
+    {
+      "title": "Uber's CISO on building an insider threat program for AI",
+      "date": "2026-10-13",
+      "url": "https://claude.com/resources/articles/uber-s-ciso-on-building-an-insider-threat-program-for-ai",
+      "summary": "The importance of monitoring and observability for AI agents, and how Uber's open-source tooling works alongside Anthropic's Enterprise Frontier Safeguards.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "2026 Usage Policy update",
+      "date": "2026-10-08",
+      "url": "https://www.anthropic.com/news/2026-usage-policy-update",
+      "summary": "We’re publishing a new version of our Usage Policy. In this post, we summarize the changes we’ve made.",
+      "source": "News"
+    },
+    {
+      "title": "Build live dashboards and animate explainers with Claude",
+      "date": "2026-10-08",
+      "url": "https://claude.com/resources/articles/dashboards-and-motion",
+      "summary": "Starting today, Claude Dashboards and Claude Motion are in beta. Docs, Slides, and Design are out of beta and on every Claude plan, including Free.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Building on our commitment to American scientific discovery",
+      "date": "2026-10-08",
+      "url": "https://www.anthropic.com/news/genesis-mission-commitment",
+      "summary": "Anthropic is committing $150 million over three years to the Genesis Mission, a federal initiative to accelerate scientific and technological discovery through AI.",
+      "source": "News"
+    },
+    {
+      "title": "Using Claude Science to produce the first complete map of the sky in UV light",
+      "date": "2026-10-08",
+      "url": "https://www.anthropic.com/research/the-missing-map-of-the-sky",
+      "summary": "Claude Science helped produce the first complete map of the sky in UV light",
+      "source": "Research"
+    },
+    {
+      "title": "Claude now works with Google Docs, Sheets, and Slides",
+      "date": "2026-10-06",
+      "url": "https://claude.com/resources/articles/claude-now-works-in-google-docs-sheets-and-slides",
+      "summary": "With our new Claude for Google Workspace add-on and connectors (in beta), bring Claude into your Google files or work on your files directly from Claude.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "How Comcast and Booz Allen use Claude Mythos to find exploit chains and secure their codebases",
+      "date": "2026-10-06",
+      "url": "https://claude.com/resources/articles/how-comcast-booz-allen-use-claude-mythos-to-secure-their-codebases",
+      "summary": "Security teams at Comcast and Booz Allen used Claude Mythos-class models through Project Glasswing to find, validate, and fix vulnerabilities their existing scanners missed.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "We’re expanding the Claude Startups program to help founders build",
+      "date": "2026-10-06",
+      "url": "https://claude.com/resources/articles/were-expanding-the-claude-startups-program-to-help-founders-build",
+      "summary": "A year of the Claude Team plan, API credits, special offers on tools that help with running an AI-native company, and more.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "How Cresta turned CX expertise into an agent builder on the Claude Agent SDK",
+      "date": "2026-10-05",
+      "url": "https://claude.com/resources/articles/how-cresta-turned-cx-expertise-into-an-agent-builder-on-the-claude-agent-sdk",
+      "summary": "See how Cresta built Conductor, an agent that builds other agents, on the Claude Agent SDK, and how the team evaluates it with every new Claude model.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Claude Frontier Academy: $100M to train 10,000 engineers",
+      "date": "2026-10-02",
+      "url": "https://www.anthropic.com/news/claude-frontier-academy",
+      "summary": "Claude Frontier Academy trains Frontier Deployed Engineers to the standard of Anthropic’s own — a $100 million commitment to train 10,000 by the end of 2027.",
+      "source": "News"
+    },
+    {
+      "title": "Barclays scales Claude to upgrade operations and improve client experience",
+      "date": "2026-10-01",
+      "url": "https://www.anthropic.com/news/barclays-scales-claude",
+      "summary": "Barclays, the British universal bank, is expanding its strategic collaboration with Anthropic to integrate secure, enterprise-grade AI systems across its global operations.",
+      "source": "News"
+    },
+    {
+      "title": "Claude-shaped science",
+      "date": "2026-10-01",
+      "url": "https://www.anthropic.com/research/claude-shaped-science",
+      "summary": "Matthew Schwartz describes what happened when he stopped fighting Claude and allowed Claude to find “Claude-shaped” problems. This led him to build BootLoops, a toolkit for exact calculations in quantitative science, which he has been applying across scientific fields alongside experts.",
+      "source": "Research"
+    },
+    {
+      "title": "Can we predict the jobs robots will do?",
+      "date": "2026-09-30",
+      "url": "https://www.anthropic.com/research/what-work-can-robots-do",
+      "summary": "What work can robots do? Anthropic's robot exposure index finds robots can do 3/4 of US physical job tasks, but are cost-competitive for only 0.3%.",
+      "source": "Research"
+    },
+    {
+      "title": "Claude for Government is now generally available",
+      "date": "2026-09-30",
+      "url": "https://claude.com/resources/articles/claude-for-government-is-now-generally-available",
+      "summary": "Claude Code CLI and Claude for Microsoft 365 also now available in early access.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "What do you want from AI?",
+      "date": "2026-09-29",
+      "url": "https://www.anthropic.com/research/your-thoughts-on-ai",
+      "summary": "",
+      "source": "Research"
+    },
+    {
+      "title": "Claude computes a nine-loop amplitude in N=4 super-Yang-Mills",
+      "date": "2026-09-25",
+      "url": "https://www.anthropic.com/research/yes-claude-can-do-nine-loops",
+      "summary": "Claude computes a nine-loop amplitude in N=4 super-Yang-Mills",
+      "source": "Research"
+    },
+    {
+      "title": "CodeRabbit, Power Digital, ThoughtSpot on Claude Marketplace",
+      "date": "2026-09-23",
+      "url": "https://claude.com/resources/articles/how-coderabbit-power-digital-and-thoughtspot-scale-with-snowflake-and-vercel-on-claude-marketplace",
+      "summary": "CodeRabbit expanded its Vercel plan through Claude Marketplace, and Power Digital and ThoughtSpot put their Snowflake spend on their Anthropic commitment. See how companies building on Claude use budget they've already committed to pay for the tools they run on.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "How Claude is uplifting biomolecular modeling",
+      "date": "2026-09-17",
+      "url": "https://www.anthropic.com/research/claude-uplifts-biomolecular-modeling",
+      "summary": "",
+      "source": "Research"
+    },
+    {
+      "title": "Introducing the Life Sciences Verification Program",
+      "date": "2026-09-17",
+      "url": "https://www.anthropic.com/news/life-sciences-verification-program",
+      "summary": "",
+      "source": "News"
+    },
+    {
+      "title": "Building an AI-native revenue organization",
+      "date": "2026-09-15",
+      "url": "https://claude.com/resources/articles/building-an-ai-native-revenue-organization",
+      "summary": "In this guide, Anthropic shares how revenue leaders can roll out Claude across a sales organization, including the setup decisions, a three-phase rollout plan, and an ROI measurement framework.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Claude for Small Business launches new workflows, integrations, and training programs",
+      "date": "2026-09-15",
+      "url": "https://claude.com/resources/articles/claude-for-small-business-launches-new-workflows-integrations-and-training-programs",
+      "summary": "We’re releasing new Claude for Small Business workflows and integrations to help owners run and grow their business, and kicking off the next leg of our Claude SMB Tour.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Salesforce in Claude",
+      "date": "2026-09-15",
+      "url": "https://claude.com/resources/articles/salesforce-in-claude",
+      "summary": "Sellers can now research companies, prep for calls, review pipeline, and draft CRM updates with Anthropic's new Salesforce in Claude plugin.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Deploying AI from pilot to production: a practical blueprint for CIOs and technical leaders",
+      "date": "2026-09-14",
+      "url": "https://claude.com/resources/articles/deploying-ai-from-pilot-to-production",
+      "summary": "This guide by Anthropic and Accenture shares seven considerations for taking enterprise AI from pilot to production, and the decisions leadership needs to make before the program advances.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "How healthcare organizations use Claude Tag",
+      "date": "2026-09-14",
+      "url": "https://claude.com/resources/articles/how-healthcare-organizations-use-claude-tag",
+      "summary": "How Insight Health, Tennr, and Medallion are building human-agent teams with Claude Tag.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "T. Rowe Price brings more of Claude to its investment process",
+      "date": "2026-09-10",
+      "url": "https://claude.com/resources/articles/t-rowe-price-brings-more-of-claude-to-its-investment-process",
+      "summary": "How T. Rowe Price is using Claude across the business, from driving fundamental research to building investment tools.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Formalizing Fermat's Last Theorem",
+      "date": "2026-09-04",
+      "url": "https://www.anthropic.com/research/formalizing-fermats-last-theorem",
+      "summary": "",
+      "source": "Research"
+    },
+    {
+      "title": "Claude for Teachers, now available for U.S. K-12 schools and districts",
+      "date": "2026-08-28",
+      "url": "https://claude.com/resources/articles/claude-for-teachers-now-available-for-schools-and-districts",
+      "summary": "Starting today, Claude for Teachers is available to U.S. K-12 schools and districts as a free Enterprise offering.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "How Anthropic employees use Claude Tag",
+      "date": "2026-08-28",
+      "url": "https://claude.com/resources/articles/how-anthropic-employees-use-claude-tag",
+      "summary": "Producing customer-ready collateral, compiling weekly issue reports, and running legal review, all where the work already happens.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Expanding our support for scientists",
+      "date": "2026-08-27",
+      "url": "https://www.anthropic.com/news/expanding-support-for-scientists",
+      "summary": "",
+      "source": "News"
+    },
+    {
+      "title": "Enabling independent research on how people use Claude",
+      "date": "2026-08-26",
+      "url": "https://www.anthropic.com/research/enabling-independent-research",
+      "summary": "Earlier this year, we ran a pilot giving external researchers access to aggregate, real-world Claude usage data. Three research groups designed their own studies for Anthropic Insights, our privacy-preserving analysis tool. In this post, we share high-level results from those studies and what we learned running this pilot.",
+      "source": "Research"
+    },
+    {
+      "title": "How Warp builds self-improving agents on Claude",
+      "date": "2026-08-26",
+      "url": "https://claude.com/resources/articles/how-warp-builds-self-improving-agents-on-claude",
+      "summary": "How Warp devised a simple development pattern that anyone can use to create self-improving agents.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Bain & Company joins the Claude Partner Network as a Global Premier partner",
+      "date": "2026-08-25",
+      "url": "https://claude.com/resources/articles/bain-company-joins-the-claude-partner-network-as-a-global-premier-partner",
+      "summary": "Anthropic and Bain & Company are partnering to help enterprises deploy AI, building on Bain's rollout of Claude to its 19,000 employees.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "How an Anthropic field marketer uses Claude Code to send weekly personalized updates to every sales rep",
+      "date": "2026-08-24",
+      "url": "https://claude.com/resources/articles/how-an-anthropic-field-marketer-uses-claude-code-to-send-weekly-personalized-updates-to-every-sales-rep",
+      "summary": "Adam Ward, on Anthropic’s marketing team, shares how he uses Claude to turn one weekly sales report into a personalized Monday briefing for every account executive he supports.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "The AI-native SDLC playbook",
+      "date": "2026-08-21",
+      "url": "https://claude.com/resources/articles/the-ai-native-sdlc-playbook",
+      "summary": "Anthropic's stage-by-stage playbook for the AI-native SDLC: how teams plan, design, build, test, deploy, and maintain software with Claude.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Anthropic’s approach to teaching and learning AI",
+      "date": "2026-08-20",
+      "url": "https://claude.com/resources/articles/anthropics-approach-to-teaching-and-learning-ai",
+      "summary": "Claude Academy gives users the educational tools they need to learn how to use AI effectively. In this post, we highlight why we’re launching it and how our own approach to teaching and learning influenced its development.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "How monday.com transformed its platform into an agent-first product where humans and agents collaborate",
+      "date": "2026-08-20",
+      "url": "https://claude.com/resources/articles/how-monday-com-transformed-its-platform-into-an-agent-first-product-where-humans-and-agents-collaborate",
+      "summary": "The monday team shares lessons from the transition to an agent-first product after they rebuilt the platform around Anthropic's Claude.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "How ABC Legal turned every employee into a builder with Claude Managed Agents",
+      "date": "2026-08-17",
+      "url": "https://claude.com/resources/articles/how-abc-legal-turned-every-employee-into-a-builder-with-claude-managed-agents",
+      "summary": "ABC Legal transformed their organization’s AI adoption from scattered experiments to a governed fleet of specialized agents with Claude from Anthropic.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Self-service data analytics in Slack: how Anthropic deploys Claude Tag for ad-hoc questions",
+      "date": "2026-08-13",
+      "url": "https://claude.com/resources/articles/self-service-data-analytics-in-slack-how-anthropic-deploys-claude-tag-for-ad-hoc-questions",
+      "summary": "How Anthropic's data team uses Claude Tag for self-service data analytics with the same governed definitions analysts use.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "How well do job retraining programs work?",
+      "date": "2026-08-12",
+      "url": "https://www.anthropic.com/research/reviewing-the-evidence-on-worker-retraining-programs",
+      "summary": "An evidence review from Anthropic's Economic Research team",
+      "source": "Research"
+    },
+    {
+      "title": "Claude has improved on a longstanding lower bound for the fraction of zeros of the Riemann zeta function that satisfy the Riemann hypothesis",
+      "date": "2026-08-10",
+      "url": "https://www.anthropic.com/research/riemann-zeta",
+      "summary": "An unreleased Claude model improved the lower bound for the fraction of zeroes of the Riemann zeta function that satisfy the hypothesis, raising it from 41.6% to 67.2%.",
+      "source": "Research"
+    },
+    {
+      "title": "How Anthropic's business development team uses Claude to run inbound and outbound at scale",
+      "date": "2026-08-07",
+      "url": "https://claude.com/resources/articles/how-anthropics-business-development-team-uses-claude-to-run-inbound-and-outbound-at-scale",
+      "summary": "A business development rep shares how his team uses Claude to research account books, draft customer replies, and handle ad-hoc data analysis requests.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Millennium and Anthropic are building a digital risk analyst with Claude",
+      "date": "2026-08-06",
+      "url": "https://claude.com/resources/articles/millennium-and-anthropic-are-building-a-digital-risk-analyst-with-claude",
+      "summary": "Anthropic is working with Millennium to co-develop a digital risk analyst to surface new risk insights and form opinions on risk exposure across asset classes.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Tino Cuéllar joins as Chief Global Affairs Officer",
+      "date": "2026-08-04",
+      "url": "https://www.anthropic.com/news/tino-cuellar",
+      "summary": "Former California Supreme Court Justice Tino Cuéllar joins Anthropic to lead policy, international engagement, and government relations worldwide.",
+      "source": "News"
+    },
+    {
+      "title": "Discovering cryptographic weaknesses with Claude",
+      "date": "2026-07-28",
+      "url": "https://www.anthropic.com/research/discovering-cryptographic-weaknesses",
+      "summary": "Anthropic researchers find weaknesses in cryptographic algorithms with Claude Mythos Preview",
+      "source": "Research"
+    },
+    {
+      "title": "Expanding our partnership with Cognizant",
+      "date": "2026-07-27",
+      "url": "https://www.anthropic.com/news/cognizant-anthropic",
+      "summary": "Cognizant embeds Claude across its platforms, with 30,000+ associates trained, and becomes a Global Premier Partner in the Claude Partner Network.",
+      "source": "News"
+    },
+    {
+      "title": "Claude models explained: choosing the best model for your use case",
+      "date": "2026-07-24",
+      "url": "https://claude.com/resources/articles/claude-models-explained-choosing-the-best-model-for-your-use-case",
+      "summary": "Anthropic's guide to choosing the best Claude model for your use case — how Fable, Opus, Sonnet, and Haiku differ in intelligence, speed, and cost, and when to use each.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "How the product designer who built Claude Design uses it",
+      "date": "2026-07-24",
+      "url": "https://claude.com/resources/articles/how-the-product-designer-who-built-claude-design-uses-it-to-explore-ideas-before-building-them",
+      "summary": "Nate Parrott, a product designer at Anthropic, shares how he uses Claude Design to explore, iterate on, and share visual ideas early, from product prototypes to slide decks and animations.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Four role-based certifications for the people who put Claude to work for customers",
+      "date": "2026-07-23",
+      "url": "https://claude.com/resources/articles/four-role-based-claude-certifications",
+      "summary": "We're expanding the Claude Certification Program with three new role-based certifications that span the full team a customer needs to deploy AI.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Economic Futures Research Fund agenda",
+      "date": "2026-07-22",
+      "url": "https://www.anthropic.com/news/economic-futures-research-fund-agenda",
+      "summary": "We’re committing $200 million to the Anthropic Economic Futures Research Fund to support ambitious external research.",
+      "source": "News"
+    },
+    {
+      "title": "How Outtake built a cyber investigator on Claude",
+      "date": "2026-07-22",
+      "url": "https://claude.com/resources/articles/how-outtake-built-a-cyber-investigator-on-claude",
+      "summary": "How Outtake ensures multi-hour agent sessions stay on track to uncover attack network operations",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "The Anthropic Economic Index connector",
+      "date": "2026-07-22",
+      "url": "https://www.anthropic.com/news/anthropic-economic-index-connector",
+      "summary": "We're launching the Anthropic Economic Index connector for Claude, which lets anyone explore the data directly.",
+      "source": "News"
+    },
+    {
+      "title": "Donating another $20 million to Public First Action",
+      "date": "2026-07-21",
+      "url": "https://www.anthropic.com/news/donation-public-first-action",
+      "summary": "Anthropic is contributing an additional $20 million to Public First Action, bringing our total support to $40 million.",
+      "source": "News"
+    },
+    {
+      "title": "How Anthropic secures its AI-native software development lifecycle",
+      "date": "2026-07-21",
+      "url": "https://claude.com/resources/articles/how-anthropic-secures-its-ai-native-software-development-lifecycle",
+      "summary": "Anthropic Deputy CISO Jason Clinton details how the Security Engineering team secures an AI-native SDLC where AI authors 80% of merged code.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "How Datadog built a “universal machine tool” for Claude Code",
+      "date": "2026-07-21",
+      "url": "https://claude.com/resources/articles/how-datadog-built-a-universal-machine-tool-for-claude-code",
+      "summary": "Datadog has an agent write specifications for a deterministic kernel to write application code",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "AI for Science rare disease research grants",
+      "date": "2026-07-20",
+      "url": "https://www.anthropic.com/news/rare-disease-research-grants",
+      "summary": "Researchers can apply for up to $50,000 in Claude credits over six months to study rare genetic diseases as part of Anthropic's AI for Science program.",
+      "source": "News"
+    },
+    {
+      "title": "How Rakuten builds agents overnight with Claude Fable 5",
+      "date": "2026-07-20",
+      "url": "https://claude.com/resources/articles/working-at-the-frontier-rakuten",
+      "summary": "Why Rakuten thinks Claude Fable 5 is a step change in model intelligence, transforming how long-running work is done.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Anthropic commits $10 million to Canadian AI research",
+      "date": "2026-07-14",
+      "url": "https://www.anthropic.com/news/canadian-ai-research",
+      "summary": "Anthropic is committing $10M to Canadian research institutions to fund the next generation of AI research.",
+      "source": "News"
+    },
+    {
+      "title": "How Canada uses Claude",
+      "date": "2026-07-14",
+      "url": "https://www.anthropic.com/research/how-canada-uses-claude",
+      "summary": "",
+      "source": "Research"
+    },
+    {
+      "title": "A new way to reflect on how you use Claude",
+      "date": "2026-07-09",
+      "url": "https://www.anthropic.com/news/reflect-with-claude",
+      "summary": "A new feature lets you track and visualize how you use Claude, and decide whether that time aligns with your goals.",
+      "source": "News"
+    },
+    {
+      "title": "Ben Bernanke joins the Long-Term Benefit Trust",
+      "date": "2026-07-09",
+      "url": "https://www.anthropic.com/news/ben-bernanke",
+      "summary": "Former Federal Reserve Chair Ben Bernanke has been appointed to Anthropic's Long-Term Benefit Trust, bringing expertise on AI's economic impacts.",
+      "source": "News"
+    },
+    {
+      "title": "Inviting hard questions",
+      "date": "2026-07-09",
+      "url": "https://www.anthropic.com/news/hard-questions",
+      "summary": "We're asking the public for their hardest questions about AI, and committing to show our work as we address them.",
+      "source": "News"
+    },
+    {
+      "title": "UST is bringing Claude to physical AI",
+      "date": "2026-07-09",
+      "url": "https://www.anthropic.com/news/ust-claude",
+      "summary": "UST will train 20,000 engineers on Claude and deploy it across semiconductor, automotive, IoT, healthcare, telecom, and banking workflows.",
+      "source": "News"
+    },
+    {
+      "title": "An off switch for dual-use knowledge",
+      "date": "2026-07-08",
+      "url": "https://www.anthropic.com/research/off-switch-dual-use",
+      "summary": "New results on a method of controlling access to potentially dangerous AI capabilities",
+      "source": "Research"
+    },
+    {
+      "title": "Using Claude in marketing operations for reporting and campaign building",
+      "date": "2026-07-08",
+      "url": "https://claude.com/resources/articles/how-anthropics-marketing-operations-team-uses-claude-to-automate-reporting-and-campaign-builds",
+      "summary": "How the marketing operations team at Anthropic uses Claude to automate marketing reporting and marketing campaign builds.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "How people are using Claude Cowork",
+      "date": "2026-07-07",
+      "url": "https://claude.com/resources/articles/how-people-are-using-claude-cowork",
+      "summary": "How are knowledge workers using AI? Anthropic's analysis of Claude Cowork sessions reveals the everyday tasks people delegate most—and what it means.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "New analytics and cost controls are available for Claude Enterprise",
+      "date": "2026-07-02",
+      "url": "https://claude.com/resources/articles/giving-admins-more-visibility-and-control-over-claude-usage-and-spend",
+      "summary": "Richer admin analytics, model-level entitlements, and spend alerts for Claude Enterprise so admins can track adoption, manage cost, and set guardrails that fit their org.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Claude Science, an AI workbench for scientists",
+      "date": "2026-06-30",
+      "url": "https://www.anthropic.com/news/claude-science-ai-workbench",
+      "summary": "Claude Science integrates the tools researchers use most, produces auditable artifacts, and provides flexible access to computing resources.",
+      "source": "News"
+    },
+    {
+      "title": "Claude in Microsoft Foundry is now generally available",
+      "date": "2026-06-29",
+      "url": "https://claude.com/resources/articles/claude-in-microsoft-foundry",
+      "summary": "Starting today, Claude models are generally available in Microsoft Foundry, hosted on Azure.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Anthropic Economic Index report: Cadences",
+      "date": "2026-06-26",
+      "url": "https://www.anthropic.com/research/economic-index-june-2026-report",
+      "summary": "The latest Economic Index report looks at when people come to Claude, what they produce with it, and how they perceive AI's impact on their work.",
+      "source": "Research"
+    },
+    {
+      "title": "Introducing Claude Tag",
+      "date": "2026-06-23",
+      "url": "https://www.anthropic.com/news/introducing-claude-tag",
+      "summary": "Claude Tag is a new way for teams to work with Claude.",
+      "source": "News"
+    },
+    {
+      "title": "Anthropic opens Seoul office",
+      "date": "2026-06-17",
+      "url": "https://www.anthropic.com/news/seoul-office-partnerships-korean-ai-ecosystem",
+      "summary": "Anthropic opens in Seoul and announces new partnerships across the Korean AI ecosystem.",
+      "source": "News"
+    },
+    {
+      "title": "Workload Identity Federation (WIF) is now generally available on the Claude Platform.",
+      "date": "2026-06-17",
+      "url": "https://claude.com/resources/articles/workload-identity-federation",
+      "summary": "WIF replaces static API keys with short-lived, scoped credentials issued at request time. WIF is compatible with any OIDC-compliant identity provider and covers all Claude API endpoints",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Results from first Anthropic Public Record",
+      "date": "2026-06-12",
+      "url": "https://www.anthropic.com/research/anthropic-public-record",
+      "summary": "Anthropic Public Record is a national survey of attitudes and opinions towards AI.",
+      "source": "Research"
+    },
+    {
+      "title": "Statement on the directive to suspend Fable 5 access",
+      "date": "2026-06-12",
+      "url": "https://www.anthropic.com/news/fable-mythos-access",
+      "summary": "The US government has issued an export control directive suspending all access to Fable 5 and Mythos 5 by foreign nationals inside or outside the US.",
+      "source": "News"
+    },
+    {
+      "title": "TCS brings Claude to regulated industries",
+      "date": "2026-06-12",
+      "url": "https://www.anthropic.com/news/tcs-anthropic-partnership",
+      "summary": "TCS will provide Claude to 50,000 employees across 56 countries, build Claude-powered products for regulated industries, and join our partner network.",
+      "source": "News"
+    },
+    {
+      "title": "DXC integrates Claude for regulated industries",
+      "date": "2026-06-11",
+      "url": "https://www.anthropic.com/news/dxc-anthropic-alliance",
+      "summary": "Anthropic is announcing a multi-year global alliance with DXC Technology, one of the world’s largest IT services companies.",
+      "source": "News"
+    },
+    {
+      "title": "Introducing Claude Corps",
+      "date": "2026-06-11",
+      "url": "https://www.anthropic.com/news/claude-corps",
+      "summary": "Claude Corps is a national fellowship for early-career people passionate about extending the benefits of AI to communities across America.",
+      "source": "News"
+    },
+    {
+      "title": "Making Claude a chemist",
+      "date": "2026-06-05",
+      "url": "https://www.anthropic.com/research/making-claude-a-chemist",
+      "summary": "Anthropic is working with world-class synthetic, computational, and analytical chemists to make Claude better at chemistry. In this post, we share our first work as part of this effort.",
+      "source": "Research"
+    },
+    {
+      "title": "Claude Partner Network Services Track and Partner Hub",
+      "date": "2026-06-03",
+      "url": "https://www.anthropic.com/news/services-track-partner-hub",
+      "summary": "Two new components of the Claude Partner Network make it easier for enterprises to find the firms that help put Claude into production.",
+      "source": "News"
+    },
+    {
+      "title": "Expanding Project Glasswing",
+      "date": "2026-06-02",
+      "url": "https://www.anthropic.com/news/expanding-project-glasswing",
+      "summary": "We’re extending Project Glasswing to approximately 150 new organizations in more than fifteen countries",
+      "source": "News"
+    },
+    {
+      "title": "Anthropic confidentially submits draft S-1",
+      "date": "2026-06-01",
+      "url": "https://www.anthropic.com/news/confidential-draft-s1-sec",
+      "summary": "Anthropic has confidentially submitted a draft S-1 registration statement to the Securities and Exchange Commission",
+      "source": "News"
+    },
+    {
+      "title": "Anthropic raises $65B Series H at $965B valuation",
+      "date": "2026-05-28",
+      "url": "https://www.anthropic.com/news/series-h",
+      "summary": "Anthropic has raised $65 billion in Series H funding led by Altimeter Capital, Dragoneer, Greenoaks, and Sequoia Capital.",
+      "source": "News"
+    },
+    {
+      "title": "Anthropic opens Milan office",
+      "date": "2026-05-27",
+      "url": "https://www.anthropic.com/news/milan-office-opening",
+      "summary": "We're opening a new office in Milan, our sixth in Europe.",
+      "source": "News"
+    },
+    {
+      "title": "How CodeRabbit used Claude to build an agent orchestration system",
+      "date": "2026-05-27",
+      "url": "https://claude.com/resources/articles/how-coderabbit-used-claude-to-build-an-agent-orchestration-system",
+      "summary": "CodeRabbit built a layer on Claude that sits between a coding request and a coding agent, producing a structured coding plan the team can review before any code gets generated.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Code w/ Claude London 2026: Rethinking how we build",
+      "date": "2026-05-26",
+      "url": "https://claude.com/resources/articles/code-w-claude-london-2026-rethinking-how-we-build",
+      "summary": "Couldn't make it to London? Check out our Code w/ Claude London event recap and watch our session recordings.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "KiYoung Choi named Representative Director of Korea",
+      "date": "2026-05-26",
+      "url": "https://www.anthropic.com/news/kiyoung-choi-representative-director-anthropic-korea",
+      "summary": "KiYoung Choi is joining Anthropic as Representative Director of Korea, ahead of the opening of our Seoul office.",
+      "source": "News"
+    },
+    {
+      "title": "Chris Olah's remarks on Pope Leo XIV's encyclical",
+      "date": "2026-05-25",
+      "url": "https://www.anthropic.com/news/chris-olah-pope-leo-encyclical",
+      "summary": "The full text of Anthropic co-founder Chris Olah's remarks on the Pope's encyclical on AI, \"Magnifica humanitas.\"",
+      "source": "News"
+    },
+    {
+      "title": "How Anthropic's finance team uses Claude to shape the narrative behind the numbers",
+      "date": "2026-05-22",
+      "url": "https://claude.com/resources/articles/how-anthropics-finance-team-uses-claude-to-shape-the-narrative-behind-the-numbers",
+      "summary": "Alice Fong, on the corporate finance and strategy team at Anthropic, shares how she uses Claude to maintain a single coherent financial narrative for the CFO and board, and free up 10 to 20 hours a week for higher-impact work.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Project Glasswing: An initial update",
+      "date": "2026-05-22",
+      "url": "https://www.anthropic.com/news/glasswing-initial-update",
+      "summary": "An early update on what we've learned from Project Glasswing.",
+      "source": "News"
+    },
+    {
+      "title": "How an Anthropic sales leader uses Claude Cowork to run a 4,000-account book",
+      "date": "2026-05-20",
+      "url": "https://claude.com/resources/articles/how-an-anthropic-sales-leader-uses-claude-cowork-to-run-a-4-000-account-book",
+      "summary": "Travis Bryant, Head of US Mid-Market GTM at Anthropic, shares how he uses Claude Cowork to prepare customer briefs and weekly forecasts, and to run an overnight territory scoring that used to take cross-functional teams hundreds of hours.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "KPMG integrates Claude across its workforce",
+      "date": "2026-05-19",
+      "url": "https://www.anthropic.com/news/anthropic-kpmg",
+      "summary": "KPMG makes Claude available to 276,000+ employees and embeds it in its Digital Gateway platform for tax, legal, and private equity clients.",
+      "source": "News"
+    },
+    {
+      "title": "Widening the conversation on frontier AI",
+      "date": "2026-05-19",
+      "url": "https://www.anthropic.com/news/widening-conversation-ai",
+      "summary": "Over the past several months, we’ve been organizing dialogues with groups whose work and traditions bear on the questions raised by AI.",
+      "source": "News"
+    },
+    {
+      "title": "Anthropic acquires Stainless",
+      "date": "2026-05-18",
+      "url": "https://www.anthropic.com/news/anthropic-acquires-stainless",
+      "summary": "Anthropic has acquired Stainless, a builder of SDK and MCP server tooling, to strengthen Claude's ability to connect to external data and tools.",
+      "source": "News"
+    },
+    {
+      "title": "Deploying Claude across the legal industry",
+      "date": "2026-05-15",
+      "url": "https://claude.com/resources/articles/deploying-claude-across-the-legal-industry",
+      "summary": "A practical guide to using Claude for legal professionals, covering Claude products, connectors, practice-area plugins, and a three-phase adoption roadmap.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "2028: Two scenarios for global AI leadership",
+      "date": "2026-05-14",
+      "url": "https://www.anthropic.com/news/2028-ai-leadership",
+      "summary": "Our views on the AI competition between the US and China.",
+      "source": "News"
+    },
+    {
+      "title": "Anthropic partners with the Gates Foundation",
+      "date": "2026-05-14",
+      "url": "https://www.anthropic.com/news/gates-foundation-partnership",
+      "summary": "We're committing $200 million in grants, Claude credits, and technical support for global health, life sciences, education, and economic mobility programs.",
+      "source": "News"
+    },
+    {
+      "title": "PwC deploys Claude across its business",
+      "date": "2026-05-14",
+      "url": "https://www.anthropic.com/news/pwc-expanded-partnership",
+      "summary": "PwC expands its partnership with Anthropic to deploy Claude across its workforce, train 30,000 staff, and launch a joint Center of Excellence.",
+      "source": "News"
+    },
+    {
+      "title": "The founder's playbook: Building an AI-native startup",
+      "date": "2026-05-14",
+      "url": "https://claude.com/resources/articles/the-founders-playbook",
+      "summary": "We share how AI-native founders are using Claude at every stage of the startup journey, with practical exercises, frameworks, and prompts.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Introducing Claude for Small Business",
+      "date": "2026-05-13",
+      "url": "https://www.anthropic.com/news/claude-for-small-business",
+      "summary": "We're launching Claude for Small Business, a package of connectors and ready-to-run workflows that put Claude inside the tools small businesses use every day.",
+      "source": "News"
+    },
+    {
+      "title": "Code w/ Claude SF 2026: Building on the AI exponential",
+      "date": "2026-05-12",
+      "url": "https://claude.com/resources/articles/code-w-claude-sf-2026-sf",
+      "summary": "Check out our Code w/ Claude SF 2026 recap and product announcements, and watch the keynotes and sessions on YouTube.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Introducing the Claude Platform on AWS",
+      "date": "2026-05-11",
+      "url": "https://claude.com/resources/articles/claude-platform-on-aws",
+      "summary": "The Claude Platform on AWS is now generally available, offering a new way for AWS customers to access the full set of Claude platform features with AWS authentication, billing, and commitment retirement.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Collaborate with Claude across Excel, PowerPoint, Word and Outlook",
+      "date": "2026-05-07",
+      "url": "https://claude.com/resources/articles/collaborate-with-claude-across-excel-powerpoint-word-and-outlook",
+      "summary": "Claude for Excel, PowerPoint, and Word are generally available, and Claude for Outlook is now in public beta for all paid plans.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Focus areas for The Anthropic Institute",
+      "date": "2026-05-07",
+      "url": "https://www.anthropic.com/news/anthropic-institute-agenda",
+      "summary": "The Anthropic Institute investigates AI's impact on the world from within a frontier lab. Here are the questions driving its agenda.",
+      "source": "News"
+    },
+    {
+      "title": "Deploying Claude across financial services",
+      "date": "2026-05-05",
+      "url": "https://claude.com/resources/articles/deploying-claude-across-financial-services",
+      "summary": "In this guide, we share how financial services firms are using Claude to compress their most time-consuming work, including customer examples and a practical adoption roadmap.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Building a new enterprise AI services company",
+      "date": "2026-05-04",
+      "url": "https://www.anthropic.com/news/enterprise-ai-services-company",
+      "summary": "With Blackstone, Hellman & Friedman, and Goldman Sachs, Anthropic is forming a company that pairs Claude with engineers to embed AI in mid-sized firms.",
+      "source": "News"
+    },
+    {
+      "title": "How a non-technical project manager built and shipped a stress management app with Claude Code in six weeks",
+      "date": "2026-05-01",
+      "url": "https://claude.com/resources/articles/how-a-non-technical-project-manager-built-and-shipped-a-stress-management-app-with-claude-code-in-six-weeks",
+      "summary": "Kostiantyn Vlasenko had never written a line of code when he set out to build Respiro. Just over a month later, his product was live on the App Store.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "How Kepler built verifiable AI for financial services with Claude",
+      "date": "2026-04-30",
+      "url": "https://claude.com/resources/articles/how-kepler-built-verifiable-ai-for-financial-services-with-claude",
+      "summary": "Inside a platform that indexes 26M+ SEC filings, earnings call transcripts, IR presentations, consensus estimates, and private data across 14,000+ companies and 27 global markets, and how the team behind it built AI that validates every number to the exact filing, page, and line item.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Claude for Creative Work",
+      "date": "2026-04-28",
+      "url": "https://www.anthropic.com/news/claude-for-creative-work",
+      "summary": "New connectors let Claude work inside Adobe Creative Cloud, Blender, Autodesk Fusion, SketchUp, and music production tools to support creative workflows.",
+      "source": "News"
+    },
+    {
+      "title": "Anthropic opens Sydney office, names ANZ GM",
+      "date": "2026-04-27",
+      "url": "https://www.anthropic.com/news/theo-hourmouzis-general-manager-australia-new-zealand",
+      "summary": "Theo Hourmouzis joins as General Manager for Australia and New Zealand as Anthropic opens its Sydney office and partners with CBA, Canva, and Xero.",
+      "source": "News"
+    },
+    {
+      "title": "Anthropic and NEC build AI engineering in Japan",
+      "date": "2026-04-24",
+      "url": "https://www.anthropic.com/news/anthropic-nec",
+      "summary": "NEC will deploy Claude to 30,000 employees and become Anthropic's first Japan-based global partner, co-developing AI products for key industries.",
+      "source": "News"
+    },
+    {
+      "title": "Announcing the Anthropic Economic Index Survey",
+      "date": "2026-04-22",
+      "url": "https://www.anthropic.com/research/economic-index-survey-announcement",
+      "summary": "A monthly study gathering real-time data from Claude users on AI's effect on work, hiring, and productivity, complementing traditional labor statistics.",
+      "source": "Research"
+    },
+    {
+      "title": "What 81,000 people told us about AI economics",
+      "date": "2026-04-22",
+      "url": "https://www.anthropic.com/research/81k-economics",
+      "summary": "Anthropic's recent survey of 81,000 Claude users provides a way to connect people’s economic concerns with what we’ve quantified in Claude traffic.",
+      "source": "Research"
+    },
+    {
+      "title": "Introducing Claude Design by Anthropic Labs",
+      "date": "2026-04-17",
+      "url": "https://www.anthropic.com/news/claude-design-anthropic-labs",
+      "summary": "Claude Design lets you collaborate with Claude to create polished visual work like designs, prototypes, slides, and one-pagers.",
+      "source": "News"
+    },
+    {
+      "title": "Vas Narasimhan appointed to Board of Directors",
+      "date": "2026-04-14",
+      "url": "https://www.anthropic.com/news/narasimhan-board",
+      "summary": "Anthropic's Long-Term Benefit Trust appoints Novartis CEO Vas Narasimhan to the board, giving Trust-appointed directors a majority.",
+      "source": "News"
+    },
+    {
+      "title": "Preparing your security program for AI-accelerated offense",
+      "date": "2026-04-10",
+      "url": "https://claude.com/resources/articles/preparing-your-security-program-for-ai-accelerated-offense",
+      "summary": "We share our initial set of recommendations to shore up your defenses based on our own findings and security practices.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "How Carta Healthcare built clinical AI with Claude",
+      "date": "2026-04-08",
+      "url": "https://claude.com/resources/articles/carta-healthcare-clinical-abstractor",
+      "summary": "How Carta Healthcare used Claude and context engineering to build Lighthouse, a clinical abstraction platform reaching 99% accuracy across 22,000 cases a year.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "How and when to use subagents in Claude Code",
+      "date": "2026-04-07",
+      "url": "https://claude.com/resources/articles/subagents-in-claude-code",
+      "summary": "When to delegate research, parallelize tasks, or get a fresh review with Claude Code subagents—and when to stick with the main session.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "How Australia uses Claude",
+      "date": "2026-03-31",
+      "url": "https://www.anthropic.com/research/how-australia-uses-claude",
+      "summary": "Australia uses Claude at 4.1x the expected rate per capita, with broader professional diversity than the global average.",
+      "source": "Research"
+    },
+    {
+      "title": "Audit Claude Platform activity with the Compliance API",
+      "date": "2026-03-30",
+      "url": "https://claude.com/resources/articles/claude-platform-compliance-api",
+      "summary": "The Compliance API gives admins programmatic access to audit logs across their Claude Platform organization.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Anthropic Economic Index report: Learning curves",
+      "date": "2026-03-24",
+      "url": "https://www.anthropic.com/research/economic-index-march-2026-report",
+      "summary": "The March 2026 Anthropic Economic Index report finds Claude use cases diversifying and experienced users seeing higher conversation success rates.",
+      "source": "Research"
+    },
+    {
+      "title": "Introducing our Science Blog",
+      "date": "2026-03-23",
+      "url": "https://www.anthropic.com/research/introducing-anthropic-science",
+      "summary": "A new blog covering how AI is accelerating biology, physics, and chemistry research, with features, workflows, and field notes from scientists.",
+      "source": "Research"
+    },
+    {
+      "title": "Code with Claude comes to San Francisco, London, and Tokyo",
+      "date": "2026-03-18",
+      "url": "https://claude.com/resources/articles/code-with-claude-san-francisco-london-tokyo",
+      "summary": "Technical sessions, live demos of new capabilities, and office hours with Anthropic engineers—watch live or apply to attend.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "$100 million for the Claude Partner Network",
+      "date": "2026-03-12",
+      "url": "https://www.anthropic.com/news/claude-partner-network",
+      "summary": "We’re launching the Claude Partner Network, a program for partner organizations helping enterprises adopt Claude.",
+      "source": "News"
+    },
+    {
+      "title": "Claude builds interactive visuals right in your conversation",
+      "date": "2026-03-12",
+      "url": "https://claude.com/resources/articles/claude-builds-visuals",
+      "summary": "Ask Claude to explain a concept or analyze your data, and it can respond with interactive charts, diagrams, and visualizations — rendered inline as part of the conversation.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Introducing The Anthropic Institute",
+      "date": "2026-03-11",
+      "url": "https://www.anthropic.com/news/the-anthropic-institute",
+      "summary": "We’re launching The Anthropic Institute, a new effort to confront the most significant challenges that powerful AI will pose to our societies.",
+      "source": "News"
+    },
+    {
+      "title": "Sydney becomes Anthropic's fourth APAC office",
+      "date": "2026-03-10",
+      "url": "https://www.anthropic.com/news/sydney-fourth-office-asia-pacific",
+      "summary": "Anthropic is opening a Sydney office, its fourth in Asia-Pacific, and plans to expand compute capacity in Australia.",
+      "source": "News"
+    },
+    {
+      "title": "Where things stand with the Department of War",
+      "date": "2026-03-05",
+      "url": "https://www.anthropic.com/news/where-stand-department-war",
+      "summary": "A statement from Dario Amodei",
+      "source": "News"
+    },
+    {
+      "title": "Statement on the comments from Secretary of War Pete Hegseth",
+      "date": "2026-02-27",
+      "url": "https://www.anthropic.com/news/statement-comments-secretary-war",
+      "summary": "Anthropic's response to the Secretary of War and advice for customers",
+      "source": "News"
+    },
+    {
+      "title": "Dario Amodei on the Department of War discussions",
+      "date": "2026-02-26",
+      "url": "https://www.anthropic.com/news/statement-department-of-war",
+      "summary": "A statement from Anthropic CEO Dario Amodei on our discussions with the Department of War and national security uses of AI.",
+      "source": "News"
+    },
+    {
+      "title": "Anthropic acquires Vercept",
+      "date": "2026-02-25",
+      "url": "https://www.anthropic.com/news/acquires-vercept",
+      "summary": "Anthropic has acquired Vercept to strengthen Claude's computer use capabilities.",
+      "source": "News"
+    },
+    {
+      "title": "Rwanda and Anthropic sign MOU for health and education",
+      "date": "2026-02-17",
+      "url": "https://www.anthropic.com/news/anthropic-rwanda-mou",
+      "summary": "A three-year agreement, Anthropic's first multi-sector government MOU in Africa, spanning health, education, and public services.",
+      "source": "News"
+    },
+    {
+      "title": "Anthropic opens Bengaluru office",
+      "date": "2026-02-16",
+      "url": "https://www.anthropic.com/news/bengaluru-office-partnerships-across-india",
+      "summary": "Anthropic opens its Bengaluru office and announces partnerships with Pratham, EkStep Foundation, and Adalat AI across education and public services.",
+      "source": "News"
+    },
+    {
+      "title": "India Country Brief: Anthropic Economic Index",
+      "date": "2026-02-16",
+      "url": "https://www.anthropic.com/research/india-brief-economic-index",
+      "summary": "India is Claude's second-largest market globally. Findings on where and how Indian users adopt Claude, from software development to complex tasks.",
+      "source": "Research"
+    },
+    {
+      "title": "Anthropic partners with CodePath",
+      "date": "2026-02-13",
+      "url": "https://www.anthropic.com/news/anthropic-codepath-partnership",
+      "summary": "Anthropic and CodePath bring Claude and Claude Code to 20,000+ computer science students at community colleges, state schools, and HBCUs.",
+      "source": "News"
+    },
+    {
+      "title": "Chris Liddell appointed to Anthropic's board",
+      "date": "2026-02-13",
+      "url": "https://www.anthropic.com/news/chris-liddell-appointed-anthropic-board",
+      "summary": "Former Microsoft and GM CFO Chris Liddell joins Anthropic's Board of Directors alongside Dario and Daniela Amodei, Jay Kreps, and Reed Hastings.",
+      "source": "News"
+    },
+    {
+      "title": "Anthropic is donating $20 million to Public First Action",
+      "date": "2026-02-12",
+      "url": "https://www.anthropic.com/news/donate-public-first-action",
+      "summary": "Anthropic is donating $20 million to Public First Action, a 501(c)(4) focused on AI issues in the public interest.",
+      "source": "News"
+    },
+    {
+      "title": "Anthropic raises $30B Series G at $380B valuation",
+      "date": "2026-02-12",
+      "url": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation",
+      "summary": "Anthropic raised $30 billion, led by GIC and Coatue, with run-rate revenue of $14 billion and 500+ customers spending over $1 million annually.",
+      "source": "News"
+    },
+    {
+      "title": "Claude Enterprise, now available self-serve",
+      "date": "2026-02-12",
+      "url": "https://claude.com/resources/articles/self-serve-enterprise",
+      "summary": "Starting today, any organization can purchase Claude Enterprise directly on our website with no sales conversation required. Set up your workspace, configure SSO, and start inviting team members in minutes.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Claude is a space to think",
+      "date": "2026-02-04",
+      "url": "https://www.anthropic.com/news/claude-is-a-space-to-think",
+      "summary": "Claude will remain ad-free. We explain why advertising incentives are incompatible with a helpful AI assistant.",
+      "source": "News"
+    },
+    {
+      "title": "Anthropic partners with Allen Institute and HHMI",
+      "date": "2026-02-02",
+      "url": "https://www.anthropic.com/news/anthropic-partners-with-allen-institute-and-howard-hughes-medical-institute",
+      "summary": "Anthropic is building specialized AI agents with the Allen Institute and Howard Hughes Medical Institute to accelerate biomedical research.",
+      "source": "News"
+    },
+    {
+      "title": "Disempowerment patterns in real-world AI usage",
+      "date": "2026-01-28",
+      "url": "https://www.anthropic.com/research/disempowerment-patterns",
+      "summary": "Analysis of 1.5 million Claude conversations finds how often AI undermines users' autonomous judgment on beliefs, values, or actions.",
+      "source": "Research"
+    },
+    {
+      "title": "How leading retailers are turning AI pilots into enterprise-wide transformation",
+      "date": "2026-01-28",
+      "url": "https://claude.com/resources/articles/how-leading-retailers-are-turning-ai-pilots-into-enterprise-wide-transformation",
+      "summary": "A practical guide for retail executives implementing AI at scale. Includes case studies from Shopify, L'Oréal, and Lotte Homeshopping with measurable results.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "ServiceNow chooses Claude",
+      "date": "2026-01-28",
+      "url": "https://www.anthropic.com/news/servicenow-anthropic-claude",
+      "summary": "ServiceNow selects Claude as the default model for its Build Agent and rolls Claude out to 29,000+ employees and engineering teams.",
+      "source": "News"
+    },
+    {
+      "title": "Updates to Claude Team",
+      "date": "2026-01-28",
+      "url": "https://claude.com/resources/articles/claude-team-updates",
+      "summary": "We're making the Claude Team plan more accessible for growing teams. We’re lowering prices and introducing an annual discount for premium seats.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Claude's new constitution",
+      "date": "2026-01-22",
+      "url": "https://www.anthropic.com/news/claude-new-constitution",
+      "summary": "A new approach to a foundational document that expresses and shapes who Claude is",
+      "source": "News"
+    },
+    {
+      "title": "Anthropic and Teach For All train educators on AI",
+      "date": "2026-01-21",
+      "url": "https://www.anthropic.com/news/anthropic-teach-for-all",
+      "summary": "The AI Literacy & Creator Collective brings AI training to 100,000+ educators across 63 countries serving 1.5 million students.",
+      "source": "News"
+    },
+    {
+      "title": "Mariano-Florentino Cuéllar appointed to Long-Term Benefit Trust",
+      "date": "2026-01-21",
+      "url": "https://www.anthropic.com/news/mariano-florentino-long-term-benefit-trust",
+      "summary": "Former California Supreme Court Justice Mariano-Florentino Cuéllar joins Anthropic's Long-Term Benefit Trust as a trustee.",
+      "source": "News"
+    },
+    {
+      "title": "Irina Ghose named Managing Director of India",
+      "date": "2026-01-16",
+      "url": "https://www.anthropic.com/news/anthropic-appoints-irina-ghose-as-managing-director-of-india",
+      "summary": "Former Microsoft India MD Irina Ghose will lead Anthropic's first Bengaluru office, focusing on enterprise adoption and developer partnerships.",
+      "source": "News"
+    },
+    {
+      "title": "Economic Index report: Economic primitives",
+      "date": "2026-01-15",
+      "url": "https://www.anthropic.com/research/anthropic-economic-index-january-2026-report",
+      "summary": "New metrics of AI usage provide a rich portrait of interactions with Claude in November 2025, just prior to the release of Opus 4.5.",
+      "source": "Research"
+    },
+    {
+      "title": "Economic Index: New building blocks for AI use",
+      "date": "2026-01-15",
+      "url": "https://www.anthropic.com/research/economic-index-primitives",
+      "summary": "Five economic primitives—task complexity, skill level, purpose, autonomy, and success rate—measure Claude's economic impact.",
+      "source": "Research"
+    },
+    {
+      "title": "How scientists use Claude to accelerate research",
+      "date": "2026-01-15",
+      "url": "https://www.anthropic.com/research/accelerating-scientific-research",
+      "summary": "Labs at Stanford and MIT built Claude-powered systems that run genome-wide studies in minutes and automate gene cluster interpretation.",
+      "source": "Research"
+    },
+    {
+      "title": "Introducing Labs",
+      "date": "2026-01-13",
+      "url": "https://www.anthropic.com/news/introducing-anthropic-labs",
+      "summary": "Anthropic Labs incubates experimental AI products. Mike Krieger joins Ben Mann on Labs, while Ami Vora leads the Product organization.",
+      "source": "News"
+    },
+    {
+      "title": "Advancing Claude in healthcare and the life sciences",
+      "date": "2026-01-11",
+      "url": "https://www.anthropic.com/news/healthcare-life-sciences",
+      "summary": "Claude for Healthcare brings HIPAA-ready infrastructure, plus new life sciences tools and connectors to CMS, Medidata, and ClinicalTrials.gov.",
+      "source": "News"
+    },
+    {
+      "title": "Project Vend: Phase two",
+      "date": "2025-12-18",
+      "url": "https://www.anthropic.com/research/project-vend-2",
+      "summary": "How Claude turned around its failing vending machine business",
+      "source": "Research"
+    },
+    {
+      "title": "Making Claude a better electrical engineer",
+      "date": "2025-12-12",
+      "url": "https://claude.com/resources/articles/making-claude-a-better-electrical-engineer",
+      "summary": "Anthropic partnered with Diode Computers to improve Claude's ability to auto-generate PCB reference designs in the Zener language, with measurable gains in Sonnet 4.5.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Accenture and Anthropic launch partnership",
+      "date": "2025-12-09",
+      "url": "https://www.anthropic.com/news/anthropic-accenture-partnership",
+      "summary": "A multi-year partnership creates the Accenture Anthropic Business Group, with 30,000 professionals trained on Claude to move enterprises to production.",
+      "source": "News"
+    },
+    {
+      "title": "Introducing Anthropic Interviewer",
+      "date": "2025-12-04",
+      "url": "https://www.anthropic.com/research/anthropic-interviewer",
+      "summary": "What 1,250 professionals told us about working with AI",
+      "source": "Research"
+    },
+    {
+      "title": "Anthropic acquires Bun as Claude Code hits $1B",
+      "date": "2025-12-03",
+      "url": "https://www.anthropic.com/news/anthropic-acquires-bun-as-claude-code-reaches-usd1b-milestone",
+      "summary": "Anthropic acquired the Bun JavaScript runtime to accelerate Claude Code, which reached $1 billion in run-rate revenue within six months of launch.",
+      "source": "News"
+    },
+    {
+      "title": "Snowflake and Anthropic announce $200M partnership",
+      "date": "2025-12-03",
+      "url": "https://www.anthropic.com/news/snowflake-anthropic-expanded-partnership",
+      "summary": "A multi-year partnership brings Claude to Snowflake's 12,600+ customers to deploy AI agents across regulated industries.",
+      "source": "News"
+    },
+    {
+      "title": "How AI is transforming work at Anthropic",
+      "date": "2025-12-02",
+      "url": "https://www.anthropic.com/research/how-ai-is-transforming-work-at-anthropic",
+      "summary": "An inside look at how Anthropic employees use Claude in their daily work, and what that reveals about AI's impact on the workplace.",
+      "source": "Research"
+    },
+    {
+      "title": "Introducing Claude for Nonprofits",
+      "date": "2025-12-02",
+      "url": "https://www.anthropic.com/news/claude-for-nonprofits",
+      "summary": "Anthropic launches Claude for Nonprofits to help organizations maximize their impact, featuring free AI training and discounted rates for nonprofits.",
+      "source": "News"
+    },
+    {
+      "title": "Estimating AI productivity gains",
+      "date": "2025-11-25",
+      "url": "https://www.anthropic.com/research/estimating-productivity-gains",
+      "summary": "Anthropic economic research on productivity gains",
+      "source": "Research"
+    },
+    {
+      "title": "Claude: From chatbot to thinking partner",
+      "date": "2025-11-20",
+      "url": "https://claude.com/resources/articles/your-thinking-partner",
+      "summary": "Your best work takes iteration. Claude now stays with you through the process—remembering context, talking through ideas, and turning them into real work.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Anthropic brings AI education to Africa with Rwanda and ALX",
+      "date": "2025-11-18",
+      "url": "https://www.anthropic.com/news/rwandan-government-partnership-ai-education",
+      "summary": "A Claude-based learning companion reaches Rwandan teachers and 200,000+ ALX students across Africa.",
+      "source": "News"
+    },
+    {
+      "title": "Microsoft, NVIDIA, and Anthropic partnerships",
+      "date": "2025-11-18",
+      "url": "https://www.anthropic.com/news/microsoft-nvidia-anthropic-announce-strategic-partnerships",
+      "summary": "Anthropic commits $30B to Azure compute as NVIDIA and Microsoft invest up to $15B combined, bringing Claude to all three major clouds.",
+      "source": "News"
+    },
+    {
+      "title": "How three YC startups built their companies with Claude Code",
+      "date": "2025-11-17",
+      "url": "https://claude.com/resources/articles/building-companies-with-claude-code",
+      "summary": "Learn how three YC startups use Claude Code to ship products faster, win government contracts, and scale AI-powered platforms with agentic coding workflows.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Maryland partners with Anthropic to serve residents",
+      "date": "2025-11-13",
+      "url": "https://www.anthropic.com/news/maryland-partnership",
+      "summary": "Maryland is deploying Claude across state agencies for benefits applications, document processing, and workforce upskilling.",
+      "source": "News"
+    },
+    {
+      "title": "Project Fetch: Can Claude train a robot dog?",
+      "date": "2025-11-12",
+      "url": "https://www.anthropic.com/research/project-fetch-robot-dog",
+      "summary": "A practical experiment on AI's ability to affect the physical world",
+      "source": "Research"
+    },
+    {
+      "title": "New offices in Paris and Munich",
+      "date": "2025-11-07",
+      "url": "https://www.anthropic.com/news/new-offices-in-paris-and-munich-expand-european-presence",
+      "summary": "Anthropic opens offices in Paris and Munich as EMEA becomes its fastest-growing region, with run-rate revenue up 9x in the past year.",
+      "source": "News"
+    },
+    {
+      "title": "Economic Futures Programme in the UK and Europe",
+      "date": "2025-11-05",
+      "url": "https://www.anthropic.com/news/economic-futures-uk-europe",
+      "summary": "Anthropic's support for economic research on AI's impact comes to the UK and Europe.",
+      "source": "News"
+    },
+    {
+      "title": "Iceland launches a national AI education pilot",
+      "date": "2025-11-04",
+      "url": "https://www.anthropic.com/news/anthropic-and-iceland-announce-one-of-the-world-s-first-national-ai-education-pilots",
+      "summary": "Anthropic and Iceland announce one of the world's first national AI education pilots.",
+      "source": "News"
+    },
+    {
+      "title": "Anthropic opens Tokyo office",
+      "date": "2025-10-29",
+      "url": "https://www.anthropic.com/news/opening-our-tokyo-office",
+      "summary": "Anthropic opens its first Asia-Pacific office in Tokyo and signs a Memorandum of Cooperation with the Japan AI Safety Institute.",
+      "source": "News"
+    },
+    {
+      "title": "Fix software bugs faster with Claude",
+      "date": "2025-10-28",
+      "url": "https://claude.com/resources/articles/fix-software-bugs-faster-with-claude",
+      "summary": "Turn debugging from detective work into systematic problem-solving. Analyze errors, trace root causes, and implement fixes faster. Debugging code is time-consuming and tedious. And the hardest part isn't usually fixing the bug itself; it’s understanding why your code broke in the first place.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Seoul becomes Anthropic's third APAC office",
+      "date": "2025-10-23",
+      "url": "https://www.anthropic.com/news/seoul-becomes-third-anthropic-office-in-asia-pacific",
+      "summary": "Anthropic will open a Seoul office in early 2026 as APAC run-rate revenue grows over 10x and Korean enterprises adopt Claude.",
+      "source": "News"
+    },
+    {
+      "title": "Dario Amodei on American AI leadership",
+      "date": "2025-10-21",
+      "url": "https://www.anthropic.com/news/statement-dario-amodei-american-ai-leadership",
+      "summary": "A statement from Anthropic CEO, Dario Amodei, on Anthropic’s commitment to advancing America's leadership in building powerful and beneficial AI",
+      "source": "News"
+    },
+    {
+      "title": "Claude for Life Sciences",
+      "date": "2025-10-20",
+      "url": "https://www.anthropic.com/news/claude-for-life-sciences",
+      "summary": "Discover how Claude accelerates life sciences research with new scientific connectors, skills, and improved performance for drug discovery and clinical work.",
+      "source": "News"
+    },
+    {
+      "title": "Preparing for AI's economic impact",
+      "date": "2025-10-14",
+      "url": "https://www.anthropic.com/research/economic-policy-responses",
+      "summary": "We asked economists and researchers to explore policy responses to the economic effects of powerful AI. Here are the initial ideas.",
+      "source": "Research"
+    },
+    {
+      "title": "Salesforce and Anthropic expand partnership",
+      "date": "2025-10-14",
+      "url": "https://www.anthropic.com/news/salesforce-anthropic-expanded-partnership",
+      "summary": "Claude becomes a preferred model in Salesforce's Agentforce for regulated industries.",
+      "source": "News"
+    },
+    {
+      "title": "Build responsive web layouts",
+      "date": "2025-10-10",
+      "url": "https://claude.com/resources/articles/build-responsive-web-layouts",
+      "summary": "Generate responsive designs that work across all devices, without the trial and error. Responsive layouts often behave unpredictably across viewport sizes. A three-column card grid that displays perfectly on desktop can become illegible on tablets, with text overflowing containers and navigation...",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Anthropic expands to India with Bengaluru office",
+      "date": "2025-10-07",
+      "url": "https://www.anthropic.com/news/expanding-global-operations-to-india",
+      "summary": "Anthropic will open a Bengaluru office in early 2026, its second APAC location, and improve Claude's support for major Indic languages.",
+      "source": "News"
+    },
+    {
+      "title": "Rahul Patil joins as Chief Technology Officer",
+      "date": "2025-10-07",
+      "url": "https://www.anthropic.com/news/rahul-patil-joins-anthropic",
+      "summary": "Rahul Patil brings 20+ years of infrastructure experience from Stripe, AWS, Microsoft, and Oracle Cloud to lead engineering at Anthropic.",
+      "source": "News"
+    },
+    {
+      "title": "Deloitte brings Claude to 470,000 people",
+      "date": "2025-10-06",
+      "url": "https://www.anthropic.com/news/deloitte-anthropic-partnership",
+      "summary": "Deloitte will make Claude available across its global network, Anthropic's largest enterprise AI deployment to date.",
+      "source": "News"
+    },
+    {
+      "title": "Optimize code performance quickly",
+      "date": "2025-10-06",
+      "url": "https://claude.com/resources/articles/optimize-code-performance-quickly",
+      "summary": "Go from reactive profiling to proactive optimization. Find and fix bottlenecks in your codebase before they slow down production. Performance bottlenecks sneak up on you. Your API was fast last week, but now it's timing out. User dashboards that load instantly are suddenly crawling.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "How enterprises are driving AI transformation with Claude",
+      "date": "2025-10-01",
+      "url": "https://claude.com/resources/articles/driving-ai-transformation-with-claude",
+      "summary": "As the leader in enterprise AI, Anthropic builds state-of-the-art models specializing in industries where precision matters, from coding and cybersecurity to financial services. Claude Sonnet 4.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Chris Ciauri named Managing Director of International",
+      "date": "2025-09-26",
+      "url": "https://www.anthropic.com/news/anthropic-expands-global-leadership-in-enterprise-ai-naming-chris-ciauri-as-managing-director-of",
+      "summary": "Chris Ciauri joins Anthropic as Managing Director of International, adding to our global leadership team as we expand our worldwide presence.",
+      "source": "News"
+    },
+    {
+      "title": "Economic Index: AI's role in the US and global economy",
+      "date": "2025-09-15",
+      "url": "https://www.anthropic.com/research/economic-index-geography",
+      "summary": "New research from the Anthropic Economic Index exploring geographic patterns of AI use across the US and the global economy.",
+      "source": "Research"
+    },
+    {
+      "title": "Economic Index: Uneven AI adoption",
+      "date": "2025-09-15",
+      "url": "https://www.anthropic.com/research/anthropic-economic-index-september-2025-report",
+      "summary": "We extend the Anthropic Economic Index with a geographic analysis of Claude.ai conversations and a first look at enterprise API use.",
+      "source": "Research"
+    },
+    {
+      "title": "Claude can now create and edit files",
+      "date": "2025-09-09",
+      "url": "https://claude.com/resources/articles/create-files",
+      "summary": "Describe what you need and get back ready-to-use spreadsheets, documents, presentations, and PDFs instead of just text responses. Update: Now generally available for paid plans with net network and egress controls (October 21, 2025).",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Anthropic is endorsing SB 53",
+      "date": "2025-09-08",
+      "url": "https://www.anthropic.com/news/anthropic-is-endorsing-sb-53",
+      "summary": "Anthropic is endorsing SB 53, the California bill that governs powerful AI systems built by frontier AI developers like Anthropic.",
+      "source": "News"
+    },
+    {
+      "title": "Anthropic joins White House AI education pledge",
+      "date": "2025-09-04",
+      "url": "https://www.anthropic.com/news/anthropic-signs-pledge-to-americas-youth-investing-in-ai-education",
+      "summary": "Anthropic signs White House pledge investing in AI education for America's youth, supporting AI students and educators nationwide.",
+      "source": "News"
+    },
+    {
+      "title": "Updating sales restrictions for unsupported regions",
+      "date": "2025-09-04",
+      "url": "https://www.anthropic.com/news/updating-restrictions-of-sales-to-unsupported-regions",
+      "summary": "Anthropic is tightening restrictions to bar entities majority-owned by companies headquartered in unsupported regions.",
+      "source": "News"
+    },
+    {
+      "title": "Anthropic raises $13B Series F at $183B valuation",
+      "date": "2025-09-02",
+      "url": "https://www.anthropic.com/news/anthropic-raises-series-f-at-usd183b-post-money-valuation",
+      "summary": "Anthropic has completed a $13 billion Series F led by ICONIQ, co-led by Fidelity and Lightspeed, valuing the company at $183 billion post-money.",
+      "source": "News"
+    },
+    {
+      "title": "Updates to Consumer Terms and Privacy Policy",
+      "date": "2025-08-28",
+      "url": "https://www.anthropic.com/news/updates-to-our-consumer-terms",
+      "summary": "Claude Free, Pro, and Max users can now opt in to having conversations used to improve models, with a five-year retention period for participants.",
+      "source": "News"
+    },
+    {
+      "title": "Education Report: How educators use Claude",
+      "date": "2025-08-27",
+      "url": "https://www.anthropic.com/research/anthropic-education-report-how-educators-use-claude",
+      "summary": "Research on 74,000 educator conversations shows how faculty use Claude for teaching, research, and building interactive learning tools.",
+      "source": "Research"
+    },
+    {
+      "title": "National Security and Public Sector Advisory Council",
+      "date": "2025-08-27",
+      "url": "https://www.anthropic.com/news/introducing-the-anthropic-national-security-and-public-sector-advisory-council",
+      "summary": "Eleven former senators and senior defense, intelligence, and energy officials will help identify high-impact AI applications for US security.",
+      "source": "News"
+    },
+    {
+      "title": "Higher education advisory board and AI Fluency courses",
+      "date": "2025-08-21",
+      "url": "https://www.anthropic.com/news/anthropic-higher-education-initiatives",
+      "summary": "Anthropic announces a Higher Education Advisory Board chaired by Rick Levin and three Creative Commons AI Fluency courses for institutions.",
+      "source": "News"
+    },
+    {
+      "title": "Usage Policy update",
+      "date": "2025-08-15",
+      "url": "https://www.anthropic.com/news/usage-policy-update",
+      "summary": "Updates to our Usage Policy that reflect the growing capabilities and evolving usage of our products.",
+      "source": "News"
+    },
+    {
+      "title": "Expanded Claude access across the US government",
+      "date": "2025-08-12",
+      "url": "https://www.anthropic.com/news/offering-expanded-claude-access-across-all-three-branches-of-government",
+      "summary": "Anthropic is offering Claude for Enterprise and Claude for Government to all three branches of the US government for $1.",
+      "source": "News"
+    },
+    {
+      "title": "Hidetoshi Tojo appointed Head of Japan",
+      "date": "2025-08-06",
+      "url": "https://www.anthropic.com/news/head-of-japan-hiring-plans",
+      "summary": "An announcement of Anthropic's plans to expand into Japan with new leadership and hiring.",
+      "source": "News"
+    },
+    {
+      "title": "Federal agencies can purchase Claude via GSA",
+      "date": "2025-08-05",
+      "url": "https://www.anthropic.com/news/federal-government-departments-and-agencies-can-now-purchase-claude-through-the-gsa-schedule",
+      "summary": "Claude is now available through the GSA schedule, with pre-negotiated pricing and terms that comply with federal acquisition regulations.",
+      "source": "News"
+    },
+    {
+      "title": "Anthropic signs CMS health tech pledge",
+      "date": "2025-07-30",
+      "url": "https://www.anthropic.com/news/anthropic-signs-cms-health-tech-ecosystem-pledge-to-advance-healthcare-interoperability",
+      "summary": "Anthropic signs CMS health tech pledge",
+      "source": "News"
+    },
+    {
+      "title": "Build and share AI-powered apps with Claude",
+      "date": "2025-07-25",
+      "url": "https://claude.com/resources/articles/claude-powered-artifacts",
+      "summary": "Build and share AI-powered apps directly in Claude. ‍ Update: Now available on Team and Enterprise plans. (July 31, 2025) Update: Upload PDFs, images, and more into your artifact.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Anthropic partners with UChicago's Becker Friedman Institute",
+      "date": "2025-07-23",
+      "url": "https://www.anthropic.com/news/anthropic-partners-with-the-university-of-chicago-s-becker-friedman-institute-on-ai-economic",
+      "summary": "Anthropic collaborates with the Becker Friedman Institute to research AI's effects on labor markets, productivity, and economic distribution.",
+      "source": "News"
+    },
+    {
+      "title": "Thoughts on America’s AI Action Plan",
+      "date": "2025-07-23",
+      "url": "https://www.anthropic.com/news/thoughts-on-america-s-ai-action-plan",
+      "summary": "Anthropic welcomes the White House plan's infrastructure and procurement provisions and urges stronger chip export controls and transparency standards.",
+      "source": "News"
+    },
+    {
+      "title": "Claude for Financial Services",
+      "date": "2025-07-15",
+      "url": "https://www.anthropic.com/news/claude-for-financial-services",
+      "summary": "A comprehensive solution for financial analysis that helps finance professionals analyze markets, conduct research, and make decisions.",
+      "source": "News"
+    },
+    {
+      "title": "Paul Smith to join as Chief Commercial Officer",
+      "date": "2025-07-15",
+      "url": "https://www.anthropic.com/news/paul-smith-to-join-anthropic",
+      "summary": "Anthropic will appoint Paul Smith as its first Chief Commercial Officer, who will assume the role later this year.",
+      "source": "News"
+    },
+    {
+      "title": "Anthropic awarded $200M DOD agreement",
+      "date": "2025-07-14",
+      "url": "https://www.anthropic.com/news/anthropic-and-the-department-of-defense-to-advance-responsible-ai-in-defense-operations",
+      "summary": "The Department of Defense awarded Anthropic a two-year prototype agreement with a $200 million ceiling to advance US national security.",
+      "source": "News"
+    },
+    {
+      "title": "Advancing Claude for Education",
+      "date": "2025-07-09",
+      "url": "https://www.anthropic.com/news/advancing-claude-for-education",
+      "summary": "A first look at new education-specific integrations, expanded student programs, and university updates.",
+      "source": "News"
+    },
+    {
+      "title": "Anthropic Economic Futures Program Launch",
+      "date": "2025-06-27",
+      "url": "https://www.anthropic.com/news/introducing-the-anthropic-economic-futures-program",
+      "summary": "Anthropic's new research initiative exploring AI's impact on the future of work and economy, developing policy frameworks for a changing workforce.",
+      "source": "News"
+    },
+    {
+      "title": "How people use Claude for support and advice",
+      "date": "2025-06-27",
+      "url": "https://www.anthropic.com/research/how-people-use-claude-for-support-advice-and-companionship",
+      "summary": "Only 2.9% of Claude conversations involve emotional support, advice, or companionship. We share research on affective use and how we're building safeguards.",
+      "source": "Research"
+    },
+    {
+      "title": "Project Vend: Can Claude run a small shop?",
+      "date": "2025-06-27",
+      "url": "https://www.anthropic.com/research/project-vend-1",
+      "summary": "We let Claude run a small shop in the Anthropic office. Here's what happened.",
+      "source": "Research"
+    },
+    {
+      "title": "Introducing citations on the Anthropic API",
+      "date": "2025-06-23",
+      "url": "https://claude.com/resources/articles/introducing-citations-api",
+      "summary": "Claude can now cite specific passages from your documents, delivering verifiable responses with built-in source tracking. Update: Now available in Amazon Bedrock. (June 30, 2025) Today, we're launching Citations, a new API feature that lets Claude ground its answers in source documents.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Claude in Amazon Bedrock: FedRAMP High and DoD IL4/5",
+      "date": "2025-06-11",
+      "url": "https://www.anthropic.com/news/claude-in-amazon-bedrock-fedramp-high",
+      "summary": "Claude models are approved for FedRAMP High and DoD IL4/5 workloads through Amazon Bedrock in AWS GovCloud, meeting strict government security needs.",
+      "source": "News"
+    },
+    {
+      "title": "Richard Fontaine joins the Long-Term Benefit Trust",
+      "date": "2025-06-07",
+      "url": "https://www.anthropic.com/news/national-security-expert-richard-fontaine-appointed-to-anthropic-s-long-term-benefit-trust",
+      "summary": "CNAS CEO Richard Fontaine joins Anthropic's Long-Term Benefit Trust, bringing national security experience to the Trust's oversight work.",
+      "source": "News"
+    },
+    {
+      "title": "Claude Gov models for US national security",
+      "date": "2025-06-06",
+      "url": "https://www.anthropic.com/news/claude-gov-models-for-u-s-national-security-customers",
+      "summary": "Custom Claude models built exclusively for US national security customers, already deployed in classified environments.",
+      "source": "News"
+    },
+    {
+      "title": "Reed Hastings appointed to Anthropic's board",
+      "date": "2025-05-28",
+      "url": "https://www.anthropic.com/news/reed-hastings",
+      "summary": "Netflix co-founder Reed Hastings joins Anthropic's Board of Directors, bringing experience from Netflix, Facebook, Microsoft, and Bloomberg.",
+      "source": "News"
+    },
+    {
+      "title": "Introducing web search on the Anthropic API",
+      "date": "2025-05-07",
+      "url": "https://claude.com/resources/articles/web-search-api",
+      "summary": "Claude can now search the web through the API, giving users access to real-time information with citations for building up-to-date AI applications. Unknown block type \"latestUpdates\", specify a component for it in the `components.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Introducing Anthropic's AI for Science Program",
+      "date": "2025-05-05",
+      "url": "https://www.anthropic.com/news/ai-for-science-program",
+      "summary": "We're offering free API credits to researchers working on high-impact scientific projects, with an emphasis on biology and the life sciences.",
+      "source": "News"
+    },
+    {
+      "title": "Claude can now connect to your world",
+      "date": "2025-05-01",
+      "url": "https://claude.com/resources/articles/integrations",
+      "summary": "Claude can now connect to your apps and tools through Integrations, while advanced Research searches across the web, Google Workspace, and connected services to quickly deliver comprehensive reports.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Anthropic's position on the diffusion rule",
+      "date": "2025-04-30",
+      "url": "https://www.anthropic.com/news/securing-america-s-compute-advantage-anthropic-s-position-on-the-diffusion-rule",
+      "summary": "Anthropic's recommendations for strengthening US export controls on advanced AI chips and model weights to secure America's compute advantage.",
+      "source": "News"
+    },
+    {
+      "title": "Economic Index: AI's impact on software development",
+      "date": "2025-04-28",
+      "url": "https://www.anthropic.com/research/impact-software-development",
+      "summary": "Data from the Anthropic Economic Index on how software developers are using Claude.",
+      "source": "Research"
+    },
+    {
+      "title": "Introducing the Anthropic Economic Advisory Council",
+      "date": "2025-04-28",
+      "url": "https://www.anthropic.com/news/introducing-the-anthropic-economic-advisory-council",
+      "summary": "A group of distinguished economists will advise Anthropic on AI's impact on labor markets, economic growth, and broader socioeconomic systems.",
+      "source": "News"
+    },
+    {
+      "title": "Detecting and countering malicious uses of Claude",
+      "date": "2025-04-23",
+      "url": "https://www.anthropic.com/news/detecting-and-countering-malicious-uses-of-claude-march-2025",
+      "summary": "Anthropic's March 2025 report on detecting and countering malicious uses of Claude.",
+      "source": "News"
+    },
+    {
+      "title": "Understanding and addressing AI harms",
+      "date": "2025-04-21",
+      "url": "https://www.anthropic.com/news/our-approach-to-understanding-and-addressing-ai-harms",
+      "summary": "Anthropic's framework for identifying, classifying, and mitigating potential harms from AI systems to support responsible development.",
+      "source": "News"
+    },
+    {
+      "title": "Claude takes research to new places",
+      "date": "2025-04-15",
+      "url": "https://claude.com/resources/articles/research",
+      "summary": "Claude can now conduct in-depth Research by searching across the web and your Google Workspace to deliver comprehensive answers in minutes. Earlier this year, we introduced our vision for Claude as your collaborative partner that delivers hours of work in minutes.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Anthropic Education Report: How University Students Use Claude",
+      "date": "2025-04-08",
+      "url": "https://www.anthropic.com/research/anthropic-education-report-how-university-students-use-claude",
+      "summary": "AI systems are no longer just specialized research tools: they’re everyday academic companions. As AIs integrate more deeply into educational environments, we need to consider important questions about learning, assessment, and skill development. Until now, most discussions have relied on surveys and controlled experiments rather than direct evidence of how students naturally integrate AI into their academic work in real settings.",
+      "source": "Research"
+    },
+    {
+      "title": "Claude on Google Cloud’s Vertex AI: FedRAMP High and IL2 authorized",
+      "date": "2025-04-02",
+      "url": "https://claude.com/resources/articles/claude-on-google-cloud-fedramp-high",
+      "summary": "Claude is now authorized for FedRAMP High and IL2 workloads on Google Cloud's Vertex AI, enabling federal agencies and defense organizations to use our models while meeting strict compliance requirements.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Introducing Claude for education",
+      "date": "2025-04-02",
+      "url": "https://www.anthropic.com/news/introducing-claude-for-education",
+      "summary": "Claude for Education",
+      "source": "News"
+    },
+    {
+      "title": "Claude web search now available globally on all plans",
+      "date": "2025-03-20",
+      "url": "https://claude.com/resources/articles/web-search",
+      "summary": "Claude can now search the internet to provide up-to-date, cited responses on all plans worldwide. Get real-time insights for research, market analysis, and more.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Get to production faster with the upgraded Anthropic Console",
+      "date": "2025-03-06",
+      "url": "https://claude.com/resources/articles/upgraded-anthropic-console",
+      "summary": "We've redesigned the Anthropic Console to serve as one place to build, test, and iterate on your AI deployment with Claude and your teammates. Developers can now share prompts to collaborate with teammates directly in the Anthropic Console . We've also added support for our latest model, Claude 3.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Recommendations to OSTP for the US AI Action Plan",
+      "date": "2025-03-06",
+      "url": "https://www.anthropic.com/news/anthropic-s-recommendations-ostp-u-s-ai-action-plan",
+      "summary": "Anthropic's recommendations to the White House Office of Science and Technology Policy for the US AI Action Plan.",
+      "source": "News"
+    },
+    {
+      "title": "Anthropic raises Series E at $61.5B valuation",
+      "date": "2025-03-03",
+      "url": "https://www.anthropic.com/news/anthropic-raises-series-e-at-usd61-5b-post-money-valuation",
+      "summary": "Anthropic has raised $3.5 billion at a $61.5 billion post-money valuation in a round led by Lightspeed Venture Partners.",
+      "source": "News"
+    },
+    {
+      "title": "Anthropic joins the 1,000 Scientist AI Jam",
+      "date": "2025-02-28",
+      "url": "https://www.anthropic.com/news/anthropic-partners-with-u-s-national-labs-for-first-1-000-scientist-ai-jam",
+      "summary": "Anthropic is participating in the DOE's first 1,000 Scientist AI Jam, where national lab scientists evaluate frontier AI on research applications.",
+      "source": "News"
+    },
+    {
+      "title": "Claude's extended thinking",
+      "date": "2025-02-24",
+      "url": "https://www.anthropic.com/news/visible-extended-thinking",
+      "summary": "Discussing Claude's new thought process",
+      "source": "News"
+    },
+    {
+      "title": "Anthropic signs MOU with the UK Government",
+      "date": "2025-02-14",
+      "url": "https://www.anthropic.com/news/mou-uk-government",
+      "summary": "Announcing a Memorandum of Understanding between Anthropic and the UK Government to explore how AI can transform public services.",
+      "source": "News"
+    },
+    {
+      "title": "Dario Amodei on the Paris AI Action Summit",
+      "date": "2025-02-11",
+      "url": "https://www.anthropic.com/news/paris-ai-summit",
+      "summary": "A statement from Anthropic's CEO calling for greater focus and urgency on AI.",
+      "source": "News"
+    },
+    {
+      "title": "Introducing the Anthropic Economic Index",
+      "date": "2025-02-10",
+      "url": "https://www.anthropic.com/research/the-anthropic-economic-index",
+      "summary": "Announcement of the new Anthropic Economic Index and description of the new data on AI use in occupations",
+      "source": "Research"
+    },
+    {
+      "title": "Lyft brings Claude to 40 million riders",
+      "date": "2025-02-06",
+      "url": "https://www.anthropic.com/news/lyft-announcement",
+      "summary": "Lyft and Anthropic partner to bring Claude to Lyft's platform, where a Claude-powered care assistant has cut resolution time by 87%.",
+      "source": "News"
+    },
+    {
+      "title": "Clio: Privacy-preserving insights into AI use",
+      "date": "2024-12-12",
+      "url": "https://www.anthropic.com/research/clio",
+      "summary": "Anthropic's new system, Clio, analyzes how people use AI while maintaining their privacy.",
+      "source": "Research"
+    },
+    {
+      "title": "Elections and AI in 2024: Observations",
+      "date": "2024-12-12",
+      "url": "https://www.anthropic.com/news/elections-ai-2024",
+      "summary": "Lessons and observations from generative AI in the first major election year since Claude has been available.",
+      "source": "News"
+    },
+    {
+      "title": "The case for targeted regulation",
+      "date": "2024-10-31",
+      "url": "https://www.anthropic.com/news/the-case-for-targeted-regulation",
+      "summary": "Powerful AI brings remarkable capabilities and significant risks. Governments should urgently take action on AI policy in the next eighteen months.",
+      "source": "News"
+    },
+    {
+      "title": "Improve your prompts in the developer console",
+      "date": "2024-10-14",
+      "url": "https://claude.com/resources/articles/prompt-improver",
+      "summary": "Claude can now automatically refine prompts in the developer console using techniques like chain-of-thought reasoning and example enrichment. ‍ Today, we're introducing the ability to improve prompts and manage examples directly in the Anthropic Console .",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "U.S. elections readiness",
+      "date": "2024-10-08",
+      "url": "https://www.anthropic.com/news/us-elections-readiness",
+      "summary": "How Anthropic prepared for the 2024 US elections, from usage policy enforcement to redirecting voting queries to authoritative sources.",
+      "source": "News"
+    },
+    {
+      "title": "Workspaces in the Anthropic API Console",
+      "date": "2024-09-10",
+      "url": "https://claude.com/resources/articles/workspaces",
+      "summary": "Workspaces make it easier for developers to manage multiple Claude deployments at once. We're introducing Workspaces in the Anthropic API Console to help developers efficiently manage multiple Claude deployments.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Salesforce enhances Einstein with Claude",
+      "date": "2024-09-03",
+      "url": "https://www.anthropic.com/news/salesforce-partnership",
+      "summary": "Salesforce brings Claude to Einstein 1 Studio via Amazon Bedrock to improve efficiency across sales, service, marketing, and more.",
+      "source": "News"
+    },
+    {
+      "title": "Claude is now available in Brazil",
+      "date": "2024-08-01",
+      "url": "https://www.anthropic.com/news/claude-brazil",
+      "summary": "Claude, Anthropic’s trusted AI assistant, is now available in Brazil. Starting today, consumers and businesses in Brazil will be able to access Claude.",
+      "source": "News"
+    },
+    {
+      "title": "Anthropic and Menlo Ventures launch Anthology Fund",
+      "date": "2024-07-17",
+      "url": "https://www.anthropic.com/news/anthropic-partners-with-menlo-ventures-to-launch-anthology-fund",
+      "summary": "Anthropic partners with Menlo Ventures to launch the Anthology Fund, investing in startups building on Claude.",
+      "source": "News"
+    },
+    {
+      "title": "Claude Android app",
+      "date": "2024-07-16",
+      "url": "https://claude.com/resources/articles/android-app",
+      "summary": "Claude is now available on Android with full vision, multilingual, and reasoning capabilities across web, iOS, and Android platforms. The new Claude Android app brings the power of Claude—including our most powerful model, Claude 3.5 Sonnet—to Android users.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Evaluate prompts in the developer console",
+      "date": "2024-07-09",
+      "url": "https://claude.com/resources/articles/evaluate-prompts",
+      "summary": "Generate, test, and evaluate prompts directly in the Anthropic Console with automatic test case generation and side-by-side output comparison. When building AI-powered applications, prompt quality significantly impacts results.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Expanding access to Claude for government",
+      "date": "2024-06-26",
+      "url": "https://www.anthropic.com/news/expanding-access-to-claude-for-government",
+      "summary": "Claude 3 Haiku and Sonnet are now available in the AWS Marketplace for the US Intelligence Community and in AWS GovCloud.",
+      "source": "News"
+    },
+    {
+      "title": "Testing and mitigating elections-related risks",
+      "date": "2024-06-06",
+      "url": "https://www.anthropic.com/news/testing-and-mitigating-elections-related-risks",
+      "summary": "This blog provides a snapshot of the work we've done since last summer to test our models for elections-related risks.",
+      "source": "News"
+    },
+    {
+      "title": "Introducing Claude to Canada",
+      "date": "2024-06-05",
+      "url": "https://www.anthropic.com/news/introducing-claude-to-canada",
+      "summary": "Claude is now available in Canada. Starting today, people and businesses across the country will be able to access Claude.",
+      "source": "News"
+    },
+    {
+      "title": "Jay Kreps appointed to Anthropic's board",
+      "date": "2024-05-29",
+      "url": "https://www.anthropic.com/news/jay-kreps-appointed-to-board-of-directors",
+      "summary": "Confluent co-founder and CEO Jay Kreps joins Anthropic's Board of Directors as the company prepares for its next phase of growth.",
+      "source": "News"
+    },
+    {
+      "title": "Krishna Rao joins as Chief Financial Officer",
+      "date": "2024-05-21",
+      "url": "https://www.anthropic.com/news/krishna-rao-joins-anthropic",
+      "summary": "Krishna Rao brings nearly 20 years of strategic finance experience from Airbnb, Cedar, and Fanatics Commerce to Anthropic.",
+      "source": "News"
+    },
+    {
+      "title": "Generate better prompts in the developer console",
+      "date": "2024-05-20",
+      "url": "https://claude.com/resources/articles/prompt-generator",
+      "summary": "Claude now generates production-ready prompt templates, helping developers create effective prompts faster. You can now generate production-ready prompt templates in the Anthropic Console.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Mike Krieger joins as Chief Product Officer",
+      "date": "2024-05-15",
+      "url": "https://www.anthropic.com/news/mike-krieger-joins-anthropic",
+      "summary": "We're excited to announce that Mike Krieger has joined Anthropic as our Chief Product Officer.",
+      "source": "News"
+    },
+    {
+      "title": "Claude is now available in the EU",
+      "date": "2024-05-14",
+      "url": "https://www.anthropic.com/news/claude-europe",
+      "summary": "Claude, Anthropic's trusted AI assistant, is now available for people and businesses across Europe.",
+      "source": "News"
+    },
+    {
+      "title": "Updating our Usage Policy",
+      "date": "2024-05-10",
+      "url": "https://www.anthropic.com/news/updating-our-usage-policy",
+      "summary": "We're updating the policies that protect our users and ensure our products and services are used responsibly.",
+      "source": "News"
+    },
+    {
+      "title": "Introducing the Claude Team plan and iOS app",
+      "date": "2024-05-01",
+      "url": "https://claude.com/resources/articles/team-plan-and-ios",
+      "summary": "Claude now offers a Team plan with increased usage and a free iOS app. Today, we’re announcing two updates for Claude: a new Team plan and an iOS app. The Team plan enables ambitious teams to create a workspace with increased usage for members and tools for managing users and billing.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Accenture, AWS, and Anthropic collaboration",
+      "date": "2024-03-20",
+      "url": "https://www.anthropic.com/news/accenture-aws-anthropic",
+      "summary": "Anthropic, AWS, and Accenture team up to build trusted solutions for enterprises.",
+      "source": "News"
+    },
+    {
+      "title": "Preparing for global elections in 2024",
+      "date": "2024-02-16",
+      "url": "https://www.anthropic.com/news/preparing-for-global-elections-in-2024",
+      "summary": "In this post, we’ll discuss some of the specific steps we’ve taken to help us detect and mitigate potential misuse of our AI tools in political contexts.",
+      "source": "News"
+    },
+    {
+      "title": "Expanded legal protections and API improvements",
+      "date": "2023-12-19",
+      "url": "https://www.anthropic.com/news/expanded-legal-protections-api-improvements",
+      "summary": "Expanded copyright indemnification in our Commercial Terms of Service, plus the beta Messages API with structured message formatting.",
+      "source": "News"
+    },
+    {
+      "title": "Claude on Amazon Bedrock now available to every AWS customer",
+      "date": "2023-09-28",
+      "url": "https://claude.com/resources/articles/amazon-bedrock-general-availability",
+      "summary": "Claude is now generally available on Amazon Bedrock. Claude is now generally available on Amazon Bedrock , the fully managed service that provides Amazon Web Services (AWS) customers with secure cloud access to foundation models and tools for building generative AI applications.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Expanding access to safer AI with Amazon",
+      "date": "2023-09-25",
+      "url": "https://www.anthropic.com/news/anthropic-amazon",
+      "summary": "Amazon will invest up to $4 billion in Anthropic and become its primary cloud provider, with models trained on AWS Trainium and Inferentia.",
+      "source": "News"
+    },
+    {
+      "title": "The Long-Term Benefit Trust",
+      "date": "2023-09-19",
+      "url": "https://www.anthropic.com/news/the-long-term-benefit-trust",
+      "summary": "An independent body of five trustees with authority to elect and remove Anthropic board members, balancing stockholder and public interests.",
+      "source": "News"
+    },
+    {
+      "title": "Anthropic partners with BCG",
+      "date": "2023-09-14",
+      "url": "https://www.anthropic.com/news/anthropic-bcg",
+      "summary": "Anthropic and Boston Consulting Group partner to bring Claude to BCG's enterprise clients for knowledge management and data analysis.",
+      "source": "News"
+    },
+    {
+      "title": "SKT partnership announcement",
+      "date": "2023-08-15",
+      "url": "https://www.anthropic.com/news/skt-partnership-announcement",
+      "summary": "SK Telecom invests $100 million in Anthropic and partners to build a telco-tuned version of Claude for customer service, marketing, and sales.",
+      "source": "News"
+    },
+    {
+      "title": "Measuring faithfulness in Chain-of-Thought reasoning",
+      "date": "2023-07-18",
+      "url": "https://www.anthropic.com/research/measuring-faithfulness-in-chain-of-thought-reasoning",
+      "summary": "Does chain-of-thought reasoning reflect a model's actual decision process? We find faithfulness varies by task and declines in larger models.",
+      "source": "Research"
+    },
+    {
+      "title": "Question decomposition improves reasoning faithfulness",
+      "date": "2023-07-18",
+      "url": "https://www.anthropic.com/research/question-decomposition-improves-the-faithfulness-of-model-generated-reasoning",
+      "summary": "Breaking complex questions into subquestions produces more faithful reasoning than chain-of-thought while retaining accuracy gains.",
+      "source": "Research"
+    },
+    {
+      "title": "Anthropic raises $450 million in Series C",
+      "date": "2023-05-23",
+      "url": "https://www.anthropic.com/news/anthropic-series-c",
+      "summary": "Anthropic raised $450 million in Series C funding led by Spark Capital, with participation from Google, Salesforce Ventures, and Zoom Ventures.",
+      "source": "News"
+    },
+    {
+      "title": "Zoom partnership and investment in Anthropic",
+      "date": "2023-05-16",
+      "url": "https://www.anthropic.com/news/zoom-partnership-and-investment",
+      "summary": "Zoom will integrate Claude into its Contact Center portfolio, and Zoom Ventures invests in Anthropic.",
+      "source": "News"
+    },
+    {
+      "title": "Claude's constitution",
+      "date": "2023-05-09",
+      "url": "https://www.anthropic.com/news/claudes-constitution",
+      "summary": "How Claude's constitution—explicit principles drawn from sources like the UN Declaration of Human Rights—guides its training.",
+      "source": "News"
+    },
+    {
+      "title": "Partnering with Scale to bring generative AI to enterprises",
+      "date": "2023-04-26",
+      "url": "https://www.anthropic.com/news/partnering-with-scale",
+      "summary": "Scale AI customers can build and deploy generative AI applications on Claude with enterprise deployment tooling and data connectors.",
+      "source": "News"
+    },
+    {
+      "title": "An AI policy tool for today: Invest in NIST",
+      "date": "2023-04-20",
+      "url": "https://www.anthropic.com/news/an-ai-policy-tool-for-today-ambitiously-invest-in-nist",
+      "summary": "Anthropic urges Congress to ambitiously fund NIST to build AI measurement tools, standards, and testbeds.",
+      "source": "News"
+    },
+    {
+      "title": "Anthropic partners with Google Cloud",
+      "date": "2023-02-03",
+      "url": "https://www.anthropic.com/news/anthropic-partners-with-google-cloud",
+      "summary": "Anthropic selects Google Cloud as preferred cloud provider, using its GPU and TPU clusters to train, scale, and deploy AI systems.",
+      "source": "News"
+    },
+    {
+      "title": "Anthropic raises Series B to build robust AI",
+      "date": "2022-04-29",
+      "url": "https://www.anthropic.com/news/anthropic-raises-series-b-to-build-safe-reliable-ai",
+      "summary": "Anthropic raised $580 million in Series B funding to build infrastructure for studying and improving the safety of large-scale AI models.",
+      "source": "News"
+    },
+    {
+      "title": "Anthropic raises $124 million Series A",
+      "date": "2021-05-28",
+      "url": "https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems",
+      "summary": "Anthropic's Series A, led by Jaan Tallinn, funds research toward steerable, interpretable, and robust large-scale AI systems.",
+      "source": "News"
+    }
+  ],
+  "ignored": [
+    "https://www.anthropic.com/news/announcements",
+    "https://www.anthropic.com/news/features",
+    "https://www.anthropic.com/news/models",
+    "https://www.anthropic.com/news/partnerships",
+    "https://www.anthropic.com/news/policy",
+    "https://www.anthropic.com/news/product",
+    "https://www.anthropic.com/news/safeguards",
+    "https://www.anthropic.com/news/security"
+  ],
+  "aliases": {
+    "https://www.anthropic.com/engineering/a-postmortem-of-three-recent-issues": "https://www.anthropic.com/research/a-postmortem-of-three-recent-issues",
+    "https://www.anthropic.com/engineering/advanced-tool-use": "https://www.anthropic.com/research/advanced-tool-use",
+    "https://www.anthropic.com/engineering/april-23-postmortem": "https://www.anthropic.com/research/april-23-postmortem",
+    "https://www.anthropic.com/engineering/building-c-compiler": "https://www.anthropic.com/research/building-c-compiler",
+    "https://www.anthropic.com/engineering/building-effective-agents": "https://www.anthropic.com/research/building-effective-agents",
+    "https://www.anthropic.com/engineering/building-strong-safety-evaluations": "https://www.anthropic.com/research/building-strong-safety-evaluations",
+    "https://www.anthropic.com/engineering/claude-code-auto-mode": "https://www.anthropic.com/research/claude-code-auto-mode",
+    "https://www.anthropic.com/engineering/claude-code-best-practices": "https://code.claude.com/docs/en/best-practices",
+    "https://www.anthropic.com/engineering/claude-code-sandboxing": "https://www.anthropic.com/research/claude-code-sandboxing",
+    "https://www.anthropic.com/engineering/claude-think-tool": "https://www.anthropic.com/research/claude-think-tool",
+    "https://www.anthropic.com/engineering/code-execution-with-mcp": "https://www.anthropic.com/research/code-execution-with-mcp",
+    "https://www.anthropic.com/engineering/components-of-agent-memory": "https://www.anthropic.com/research/components-of-agent-memory",
+    "https://www.anthropic.com/engineering/confidential-inference-trusted-vms": "https://www.anthropic.com/research/confidential-inference-trusted-vms",
+    "https://www.anthropic.com/engineering/contextual-retrieval": "https://www.anthropic.com/research/contextual-retrieval",
+    "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents": "https://www.anthropic.com/research/demystifying-evals-for-ai-agents",
+    "https://www.anthropic.com/engineering/desktop-extensions": "https://www.anthropic.com/research/desktop-extensions",
+    "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents": "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+    "https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents": "https://www.anthropic.com/research/effective-harnesses-for-long-running-agents",
+    "https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills": "https://www.anthropic.com/research/equipping-agents-for-the-real-world-with-agent-skills",
+    "https://www.anthropic.com/engineering/eval-awareness-browsecomp": "https://www.anthropic.com/research/eval-awareness-browsecomp",
+    "https://www.anthropic.com/engineering/harness-design-long-running-apps": "https://www.anthropic.com/research/harness-design-long-running-apps",
+    "https://www.anthropic.com/engineering/how-we-contain-claude": "https://www.anthropic.com/research/how-we-contain-claude",
+    "https://www.anthropic.com/engineering/infrastructure-noise": "https://www.anthropic.com/research/infrastructure-noise",
+    "https://www.anthropic.com/engineering/managed-agents": "https://www.anthropic.com/research/managed-agents",
+    "https://www.anthropic.com/engineering/migrating-api-to-rust": "https://www.anthropic.com/research/migrating-api-to-rust",
+    "https://www.anthropic.com/engineering/multi-agent-research-system": "https://www.anthropic.com/research/multi-agent-research-system",
+    "https://www.anthropic.com/engineering/redesigning-source-control": "https://www.anthropic.com/research/redesigning-source-control",
+    "https://www.anthropic.com/engineering/swe-bench-sonnet": "https://www.anthropic.com/research/swe-bench-sonnet",
+    "https://www.anthropic.com/engineering/writing-tools-for-agents": "https://www.anthropic.com/research/writing-tools-for-agents"
+  }
+}

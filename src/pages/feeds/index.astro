@@ -1,0 +1,89 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import PostTimeline from '../../components/PostTimeline.astro';
+import { archivePosts, feedCompanies, feedGroups, STATUS_LABELS } from '../../lib/feeds';
+import { url } from '../../lib/urls';
+
+const active = feedCompanies.filter(c => c.count);
+const researcherCount = active.filter(c => c.group === 'researcher').length;
+const lastChecked = feedCompanies.map(c => c.checkedAt).filter(Boolean).sort().at(-1);
+---
+<Layout title="官方博客与研究员" active="feeds" description="检索 AI 公司、实验室、开源项目及研究作者发布的工程文章。覆盖智能体、推理工程、AI Infra、后训练、Agentic RL 与 RSI。">
+  <div class="page-intro feed-intro">
+    <div>
+      <h1>官方博客与研究员<span class="brand-dot">.</span></h1>
+      <p>查找 AI Infra、Agent、推理工程、后训练与 RSI 的一手技术文章。</p>
+    </div>
+    <a class="feed-directory-link" href="#feed-sources">查看来源目录 ↓</a>
+  </div>
+  <div class="feeds-kpis" aria-label="文章档案概况">
+    <div><b>{archivePosts.length.toLocaleString('zh-CN')}</b><span>篇文章</span></div>
+    <div><b>{active.length - researcherCount}</b><span>机构与项目</span></div>
+    <div><b>{researcherCount}</b><span>研究员与工程作者</span></div>
+    <div><b>{lastChecked || '待运行'}</b><span>最近采集检查</span></div>
+  </div>
+
+  <section aria-label="跨来源文章库">
+    <PostTimeline posts={archivePosts} featured={true} />
+  </section>
+
+  <section class="feeds-directory" id="feed-sources" aria-labelledby="feed-sources-heading">
+    <div class="feed-section-heading">
+      <div>
+        <h2 id="feed-sources-heading">来源目录</h2>
+        <p>每日扫描订阅和档案。来源状态与年份范围反映当前收录情况。</p>
+      </div>
+      <label class="inline-search">
+        <span aria-hidden="true">⌕</span>
+        <input type="search" data-directory-query aria-label="查找来源" placeholder="查找机构、项目或作者" />
+      </label>
+    </div>
+    <p class="post-empty" data-directory-empty hidden aria-live="polite">没有匹配的来源。</p>
+    {Object.entries(feedGroups).map(([groupId, groupName]) => {
+      const companies = feedCompanies.filter(c => c.group === groupId).sort((a, b) => a.name.localeCompare(b.name));
+      return (
+        <section class="feeds-group" data-directory-group>
+          <h3>{groupName} <small>{companies.length}</small></h3>
+          <div class="feeds-grid">
+            {companies.map(c => (
+              <article class:list={['feed-card', `is-${c.status}`]} data-directory-source={`${c.name} ${c.country} ${groupName} ${c.note}`}>
+                <header>
+                  <h4><a href={c.count ? url(`feeds/${c.id}/`) : c.homepage} target={c.count ? undefined : '_blank'} rel={c.count ? undefined : 'noreferrer'}>{c.name}</a></h4>
+                  <span class="feed-status">{STATUS_LABELS[c.status]}</span>
+                </header>
+                <div class="feed-meta">
+                  <span>{c.country}</span>
+                  {c.count > 0 && <span><b>{c.count.toLocaleString('zh-CN')}</b> 篇</span>}
+                  {c.count > 0 && <span>{c.from.slice(0, 4)} 至 {c.to.slice(0, 4)}</span>}
+                  <span>{c.archive ? '含历史档案入口' : 'RSS 订阅'}</span>
+                </div>
+                {c.note && <p class="feed-note">{c.note}</p>}
+                {(c.failedSources > 0 || c.failedPages > 0) && <p class="feed-note">{[c.failedSources ? `${c.failedSources} 个入口失败` : '', c.failedPages ? `${c.failedPages} 篇页面待复查` : ''].filter(Boolean).join(' · ')}</p>}
+              </article>
+            ))}
+          </div>
+        </section>
+      );
+    })}
+  </section>
+</Layout>
+<script>
+  const directory = document.querySelector('#feed-sources')!;
+  const query = directory.querySelector<HTMLInputElement>('[data-directory-query]')!;
+  const empty = directory.querySelector<HTMLElement>('[data-directory-empty]')!;
+  const groups = [...directory.querySelectorAll<HTMLElement>('[data-directory-group]')];
+  query.addEventListener('input', () => {
+    const terms = query.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    let total = 0;
+    for (const group of groups) {
+      let visible = 0;
+      for (const source of group.querySelectorAll<HTMLElement>('[data-directory-source]')) {
+        source.hidden = !terms.every(term => source.dataset.directorySource!.toLowerCase().includes(term));
+        if (!source.hidden) visible++;
+      }
+      group.hidden = visible === 0;
+      total += visible;
+    }
+    empty.hidden = total > 0;
+  });
+</script>

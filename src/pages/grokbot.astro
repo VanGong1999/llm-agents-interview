@@ -1,0 +1,91 @@
+---
+import Layout from '../layouts/Layout.astro';
+import GrokbotCard from '../components/GrokbotCard.astro';
+import archive from '../data/grokbot.json';
+import { GROKBOT_CATEGORIES } from '../lib/grokbot.mjs';
+import { grokbotDigest } from '../lib/grokbot-cards';
+import '../styles/grokbot.css';
+
+const categories = Object.entries({ ...GROKBOT_CATEGORIES, practice: '工程实践' });
+const days = archive.map(grokbotDigest);
+const tags = [...new Set(days.flatMap(day => day.cards.flatMap(card => card.tags)))].sort((a, b) => a.localeCompare(b, 'zh-CN'));
+---
+<Layout title="grokbot 操作台" active="grokbot" description="每天浏览经筛选的 X 工程帖、AI 动态和一手工程文章，按日期查看历史收录。">
+  <div class="grokbot" data-grokbot>
+    <div class="page-intro grok-intro">
+      <h1>grokbot 操作台<span class="brand-dot">.</span></h1>
+      <p>筛选 X 工程帖、重要 AI 动态和一手技术文章，按收录日期查看。</p>
+    </div>
+    {!days.length ? <p class="grok-empty">等待 Grok Bot 的第一批链接。</p> : (
+      <>
+        <div class="grok-toolbar" data-grok-toolbar hidden>
+          <label>
+            <span>主题</span>
+            <select data-grok-topic aria-label="主题筛选">
+              <option value="">全部主题</option>
+              {tags.map(tag => <option value={tag}>{tag}</option>)}
+            </select>
+          </label>
+          <label>
+            <span>栏目</span>
+            <select data-grok-category aria-label="栏目筛选">
+              <option value="">全部栏目</option>
+              {categories.map(([id, label]) => <option value={id}>{label}</option>)}
+            </select>
+          </label>
+          <label class="grok-saved-only">
+            <input type="checkbox" data-grok-saved-only /> 只看精读
+          </label>
+          <button type="button" class="grok-button grok-copy-saved" data-grok-copy-saved disabled>复制精读链接 <span data-grok-saved-count>0</span></button>
+        </div>
+        <p class="grok-status" data-grok-status role="status"></p>
+        <div class="grok-days">
+          {days.map((day, index) => (
+            <details class="grok-day" data-grok-day={day.date} open={index === 0}>
+              <summary>
+                <time datetime={day.date}>{day.date}</time>
+                <span>{day.cards.length} 条链接</span>
+              </summary>
+              <div class="grok-day-body">
+                <header class="grok-day-head">
+                  {day.featured.length > 0 && <h2 data-grok-featured-heading>本期必读</h2>}
+                  <button type="button" class="grok-button" data-grok-copy-day hidden>复制当天全部链接</button>
+                </header>
+                {day.featured.length > 0 && (
+                  <ul class="grok-card-grid" data-grok-featured>
+                    {day.featured.map(card => <GrokbotCard card={card} featured />)}
+                  </ul>
+                )}
+                {Object.values(day.groups).some(group => group.length) && (
+                  <details class="grok-more" data-grok-more open={!day.featured.length}>
+                    <summary>{day.featured.length ? '更多链接' : '已收录链接'}</summary>
+                    {categories.map(([id, name]) => day.groups[id].length > 0 && (
+                      <section class="grok-group" data-grok-group>
+                        <h2>{name}</h2>
+                        <ul class="grok-card-grid">
+                          {day.groups[id].map(card => <GrokbotCard card={card} />)}
+                        </ul>
+                      </section>
+                    ))}
+                  </details>
+                )}
+              </div>
+            </details>
+          ))}
+        </div>
+        <p class="grok-empty" data-grok-empty hidden>没有符合条件的链接。</p>
+        <dialog class="grok-copy-dialog" data-grok-dialog aria-labelledby="grok-copy-title">
+          <form method="dialog">
+            <h2 id="grok-copy-title">复制链接</h2>
+            <textarea aria-label="链接清单" rows="8" readonly></textarea>
+            <button class="grok-button">关闭</button>
+          </form>
+        </dialog>
+      </>
+    )}
+  </div>
+</Layout>
+
+<script>
+  import '../scripts/grokbot.js';
+</script>

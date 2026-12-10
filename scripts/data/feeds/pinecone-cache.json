@@ -1,0 +1,656 @@
+{
+  "excluded": [
+    {
+      "title": "Our data plane doesn't run on Postgres anymore",
+      "date": "2026-11-30",
+      "url": "https://www.pinecone.io/blog/postgres-to-foundationdb/",
+      "summary": "Pinecone's serverless data plane went from 77 managed Postgres databases to zero. How we migrated metadata live to FoundationDB and object storage.",
+      "source": "Blog"
+    },
+    {
+      "title": "Pinecone now exports cost and usage data in FOCUS format",
+      "date": "2026-11-19",
+      "url": "https://www.pinecone.io/blog/cost-usage-export/",
+      "summary": "The Cost and Usage Export API provides Pinecone cost and usage data in FOCUS, so finance teams can see spend by project and index in their FinOps reports.",
+      "source": "Blog"
+    },
+    {
+      "title": "pg_pinecone now deploys on Railway in one click",
+      "date": "2026-11-18",
+      "url": "https://www.pinecone.io/blog/pg-pinecone-railway/",
+      "summary": "The Railway template for pg_pinecone deploys Postgres with Pinecone's vector search built in. Its index uses less memory than pgvector, so it costs less to run.",
+      "source": "Blog"
+    },
+    {
+      "title": "Vector-to-document index conversion is now available",
+      "date": "2026-11-17",
+      "url": "https://www.pinecone.io/blog/index-conversion/",
+      "summary": "With vector-to-document index conversion, Pinecone converts a legacy vector index to a new document index in one job while the legacy vector index keeps serving traffic.",
+      "source": "Blog"
+    },
+    {
+      "title": "Introducing pg_pinecone: Open-Source Search for Your Postgres Data",
+      "date": "2026-10-27",
+      "url": "https://www.pinecone.io/blog/introducing-pg-pinecone/",
+      "summary": "pg_pinecone is an open source (Apache 2.0) Postgres extension for search on the data you already store, built on the search engine Pinecone runs at scale.",
+      "source": "Blog"
+    },
+    {
+      "title": "How to Migrate from Chroma Cloud to Pinecone",
+      "date": "2026-10-26",
+      "url": "https://www.pinecone.io/blog/migrate-chroma-cloud-to-pinecone/",
+      "summary": "Chroma Cloud stops accepting writes on December 7, 2026 and stops serving reads on December 22, 2026. This guide migrates a Chroma Cloud collection to Pinecone Database during a planned write pause.",
+      "source": "Blog"
+    },
+    {
+      "title": "On-demand mode for Pinecone BYOC",
+      "date": "2026-10-15",
+      "url": "https://www.pinecone.io/blog/byoc-on-demand/",
+      "summary": "Pinecone BYOC now supports on-demand capacity mode, so you can create indexes in your own cloud account without sizing shards upfront.",
+      "source": "Blog"
+    },
+    {
+      "title": "Pinecone BYOC: Trusted AI Knowledge in the Customer Cloud",
+      "date": "2026-09-23",
+      "url": "https://www.pinecone.io/blog/byoc-generally-available/",
+      "summary": "Pinecone Bring Your Own Cloud is generally available. The data plane runs in your cloud account, and Pinecone manages it without inbound access.",
+      "source": "Blog"
+    },
+    {
+      "title": "VQ-bench: a Composable Vector Quantization Framework",
+      "date": "2026-09-17",
+      "url": "https://www.pinecone.io/blog/vq-bench/",
+      "summary": "Most published quantizers are built from the same small set of primitives. VQ-bench is an open-source library of those primitives, plus a reproducible benchmark of 14 quantizers across VIBE datasets.",
+      "source": "Blog"
+    },
+    {
+      "title": "Full-Text Search is Now Generally Available In Pinecone Database",
+      "date": "2026-09-09",
+      "url": "https://www.pinecone.io/blog/full-text-search-generally-available/",
+      "summary": "Pinecone Full-Text Search is generally available: BM25 keyword ranking and Lucene query syntax in the same index and schema as your dense vectors.",
+      "source": "Blog"
+    },
+    {
+      "title": "With Pinecone Nexus, our support agent now solves most tickets without a human",
+      "date": "2026-09-01",
+      "url": "https://www.pinecone.io/blog/support-agent-nexus/",
+      "summary": "Pinecone's support agent went from resolving 24.6% of tickets to 55.1% after compiling account knowledge into Nexus artifacts. Metrics and method inside.",
+      "source": "Blog"
+    },
+    {
+      "title": "One Year In, and Just Getting Started",
+      "date": "2026-08-26",
+      "url": "https://www.pinecone.io/blog/one-year-in-just-getting-started/",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "Self-Hosted Vector Search: What You Run Before You Ship",
+      "date": "2026-08-20",
+      "url": "https://www.pinecone.io/blog/self-hosted-vector-search/",
+      "summary": "Running your own vector database means provisioning it, tuning its indexes, debugging recall and scaling past one node before the first feature ships.",
+      "source": "Blog"
+    },
+    {
+      "title": "Designing Agent-Friendly APIs",
+      "date": "2026-08-12",
+      "url": "https://www.pinecone.io/blog/designing-agent-friendly-apis/",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "Nexus GA: It's the Knowledge, Not the Models",
+      "date": "2026-08-06",
+      "url": "https://www.pinecone.io/blog/pinecone-nexus-generally-available/",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "The Ceiling Was Never the Model",
+      "date": "2026-08-06",
+      "url": "https://www.pinecone.io/blog/the-ceiling-was-never-the-model/",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "Behind the Benchmarking Pipeline",
+      "date": "2026-07-16",
+      "url": "https://www.pinecone.io/blog/behind-the-benchmarking-pipeline/",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "Text match filters for agents",
+      "date": "2026-07-13",
+      "url": "https://www.pinecone.io/blog/text-match-filters/",
+      "summary": "Semantic search returns results close in meaning, not results that answer what you meant. See how Pinecone's text match filters fix unstated query context, no pre-labeling required.",
+      "source": "Blog"
+    },
+    {
+      "title": "Sparse V3: how Pinecone's sparse index learned to skip",
+      "date": "2026-07-09",
+      "url": "https://www.pinecone.io/blog/sparse-v3/",
+      "summary": "Pinecone's sparse index V3 groups posting data by term instead of document range, cutting disk I/O up to 1,428x and latency up to 119x, with no loss in recall.",
+      "source": "Blog"
+    },
+    {
+      "title": "Real-Time Recommendations: How ZoomInfo Reached 50x Peak Throughput",
+      "date": "2026-06-24",
+      "url": "https://www.pinecone.io/blog/zoominfo-real-time-recommendations/",
+      "summary": "How ZoomInfo scaled real-time contact recommendations on Pinecone: scope each search, call the SDK async, then move reads to Dedicated Read Nodes.",
+      "source": "Blog"
+    },
+    {
+      "title": "Full Observability for Pinecone: Introducing an Open-Source Monitoring Stack for SaaS and BYOC",
+      "date": "2026-06-09",
+      "url": "https://www.pinecone.io/blog/open-source-monitoring-stack/",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "Nexus in the Wild: Real Results from Our Early Access Customers",
+      "date": "2026-06-05",
+      "url": "https://www.pinecone.io/blog/nexus-ea-benchmarks/",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "Inside AskData: How We Slashed Token Consumption by Over 90%",
+      "date": "2026-06-02",
+      "url": "https://www.pinecone.io/blog/inside-askdata/",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "The Import Tax Is Gone",
+      "date": "2026-06-01",
+      "url": "https://www.pinecone.io/blog/bulk-import-promo/",
+      "summary": "Bulk import from object storage is billed at $0.25/GB, down from $1/GB. How bulk import works, and a runnable example that loads a semantic search corpus end to end.",
+      "source": "Blog"
+    },
+    {
+      "title": "Full Text Search: Architecture and Design",
+      "date": "2026-05-07",
+      "url": "https://www.pinecone.io/blog/full-text-search-architecture/",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "Builder Plan: for the stage between prototype and scale",
+      "date": "2026-05-06",
+      "url": "https://www.pinecone.io/blog/builder-plan/",
+      "summary": "Builder Plan is Pinecone’s $20/month flat-rate pricing tier built for builders who’ve outgrown Starter but aren’t ready for usage-based pricing. It adds capacity for dev/staging/production workflows, multi-tenant apps, and growing user demand—without surprise bills.",
+      "source": "Blog"
+    },
+    {
+      "title": "Better Models Won’t Save Your Agent",
+      "date": "2026-05-04",
+      "url": "https://www.pinecone.io/blog/introducing-nexus-knowledge-engine/",
+      "summary": "Most agent failures are data failures, not model failures. Pinecone Nexus is a Knowledge Engine that compiles enterprise data into structured artifacts agents can query in one step.",
+      "source": "Blog"
+    },
+    {
+      "title": "Four New GA Features for Dedicated Read Nodes That Give Teams More Control and Observability",
+      "date": "2026-04-15",
+      "url": "https://www.pinecone.io/blog/dedicated-read-nodes-ga-features/",
+      "summary": "Pinecone Dedicated Read Nodes are now GA with four new capabilities: per-query performance vs. recall tuning, shard-level CPU metrics for your observability stack, a web console for day-2 operations, and multi-namespace support for multi-tenant workloads.",
+      "source": "Blog"
+    },
+    {
+      "title": "Pinecone Dedicated Read Nodes: Now Generally Available",
+      "date": "2026-04-15",
+      "url": "https://www.pinecone.io/blog/dedicated-read-nodes-ga/",
+      "summary": "Pinecone Dedicated Read Nodes are now GA — dedicated read capacity with always-hot data, no rate limits, and fixed pricing. Production workloads cut costs by up to 97%.",
+      "source": "Blog"
+    },
+    {
+      "title": "Garbage Day: How Pinecone Safely Deletes Billions of Objects at Scale",
+      "date": "2026-03-05",
+      "url": "https://www.pinecone.io/blog/janitor/",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "Pinecone BYOC: Pinecone in your AWS, GCP, or Azure account, no vendor access",
+      "date": "2026-02-19",
+      "url": "https://www.pinecone.io/blog/byoc/",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "Millions at Stake: How Melange's High-Recall Retrieval Prevents Litigation Collapse",
+      "date": "2026-02-09",
+      "url": "https://www.pinecone.io/blog/millions-at-stake-melange/",
+      "summary": "Melange, a patent analytics company, chose Pinecone's serverless vector database to overcome scalability and reliability issues with their previous self-hosted Milvus cluster. Melange's core business relies on \"high-recall retrieval\" to accurately find 6-10 critical \"prior art\" documents out of hundreds of millions of…",
+      "source": "Blog"
+    },
+    {
+      "title": "Pinecone Dedicated Read Nodes are now in Public Preview",
+      "date": "2025-12-01",
+      "url": "https://www.pinecone.io/blog/dedicated-read-nodes/",
+      "summary": "Pinecone Dedicated Read Nodes, now in Public Preview, delivers predictable cost and low-latency for billion-vector semantic search and high-QPS recommendation workloads.",
+      "source": "Blog"
+    },
+    {
+      "title": "New Bulk Data Operations: Update, Delete, and Fetch by Metadata",
+      "date": "2025-10-30",
+      "url": "https://www.pinecone.io/blog/update-delete-and-fetch-by-metadata/",
+      "summary": "Pinecone introduces three new bulk data operations—Update, Delete, and Fetch by Metadata—enabling developers to manage vector database records at scale using metadata filters instead of collecting IDs manually. These operations simplify common tasks like bulk updates, GDPR compliance, and data cleanup.",
+      "source": "Blog"
+    },
+    {
+      "title": "Pinecone joins Microsoft Marketplace as a Launch Partner",
+      "date": "2025-09-25",
+      "url": "https://www.pinecone.io/blog/pinecone-joins-microsoft-marketplace-as-a-launch-partner/",
+      "summary": "We are excited to join the new Microsoft Marketplace and be a featured partner in the AI Apps and Agents category. If you’re already on Azure or leveraging Azure’s OpenAI Service, you can now quickly add Pinecone to your AI stack with just a few clicks.",
+      "source": "Blog"
+    },
+    {
+      "title": "Moving Pinecone forward with Ash Ashutosh as CEO and Edo spearheading our growing AI ambitions as Chief Scientist",
+      "date": "2025-09-08",
+      "url": "https://www.pinecone.io/blog/growing-ai-ambitions/",
+      "summary": "Pinecone welcomes Ash Ashutosh as CEO and Edo Liberty as Chief Scientist, accelerating the company’s mission to advance knowledgeable AI and next-generation search. Discover how Pinecone’s leadership and innovative technology are shaping the future of AI infrastructure and intelligent discovery.",
+      "source": "Blog"
+    },
+    {
+      "title": "#NYTECHWEEK 2025",
+      "date": "2025-06-17",
+      "url": "https://www.pinecone.io/blog/a16z-nytechweek-2025/",
+      "summary": "Pinecone sponsored and attended events across Tech Week by A16Z",
+      "source": "Blog"
+    },
+    {
+      "title": "Cascading retrieval with multi-vector representations: balancing efficiency and effectiveness",
+      "date": "2025-05-28",
+      "url": "https://www.pinecone.io/blog/cascading-retrieval-with-multi-vector-representations/",
+      "summary": "This blog post explores how multi-vector retrieval improves search accuracy by capturing rich query-document interactions, while addressing its scalability challenges. It introduces a practical, staged retrieval pipeline that balances speed and effectiveness, starting with fast retrieval, refining with multi-vector…",
+      "source": "Blog"
+    },
+    {
+      "title": "Tool up: Pinecone’s first MCP servers are here",
+      "date": "2025-04-22",
+      "url": "https://www.pinecone.io/blog/first-MCPs/",
+      "summary": "We are releasing our first three MCP servers: Pinecone Assistant MCP (remote), Pinecone Assistant MCP (local), and Pinecone Developer MCP (local). Together, the three support the following use cases: Providing structured context for agents (remote and local Pinecone Assistant MCP servers as well as local Pinecone…",
+      "source": "Blog"
+    },
+    {
+      "title": "Launch Week: Pinecone for agents, search, recommendations, and more",
+      "date": "2025-03-17",
+      "url": "https://www.pinecone.io/blog/launch-week-march-2025/",
+      "summary": "We're rolling out new features each day this week (March 17-21). Stay tuned for updates!",
+      "source": "Blog"
+    },
+    {
+      "title": "Bringing the leading vector database to your cloud",
+      "date": "2025-02-20",
+      "url": "https://www.pinecone.io/blog/byoc-early-access/",
+      "summary": "Pinecone’s BYOC offering for AWS is now in early access. Contact us for more information.",
+      "source": "Blog"
+    },
+    {
+      "title": "Introducing cascading retrieval: Unifying dense and sparse with reranking",
+      "date": "2024-12-02",
+      "url": "https://www.pinecone.io/blog/cascading-retrieval/",
+      "summary": "New cascading retrieval capabilities make it seamless to combine dense retrieval and sparse retrieval and reranking into a unified search pipeline, delivering unparalleled precision, performance, and ease of use.",
+      "source": "Blog"
+    },
+    {
+      "title": "Strengthening security and increasing control with CMEK and API key roles",
+      "date": "2024-12-02",
+      "url": "https://www.pinecone.io/blog/strengthening-security-and-control/",
+      "summary": "A deep dive into how Pinecone supports two new security features, 1) Customer-managed encryption keys (CMEK) and 2) Role-Based Access Control (RBAC) with API key roles",
+      "source": "Blog"
+    },
+    {
+      "title": "Unlock enhanced performance and usage monitoring with Datadog and new Prometheus endpoints",
+      "date": "2024-11-06",
+      "url": "https://www.pinecone.io/blog/datadog-prometheus-for-serverless/",
+      "summary": "We've updated our Datadog integration and Prometheus endpoints for expanded performance and usage monitoring.",
+      "source": "Blog"
+    },
+    {
+      "title": "Introducing Pinecone API Versioning",
+      "date": "2024-07-18",
+      "url": "https://www.pinecone.io/blog/introducing-pinecone-api-versioning/",
+      "summary": "Pinecone will release a new stable and a release candidate of the API on a quarterly basis, starting in July.",
+      "source": "Blog"
+    },
+    {
+      "title": "June 2024 Product Update",
+      "date": "2024-07-01",
+      "url": "https://www.pinecone.io/blog/june-2024-product-update/",
+      "summary": "This month, we launched Pinecone Assistant in beta and many other new features. Watch our latest Quarterly Pinecone Summary (QPS) for product highlights in Q2 and also get a glimpse into our Q3 roadmap.",
+      "source": "Blog"
+    },
+    {
+      "title": "Introducing Pinecone Assistant in Beta",
+      "date": "2024-06-25",
+      "url": "https://www.pinecone.io/blog/pinecone-assistant/",
+      "summary": "Pinecone Assistant, an API service for answering complex questions about your proprietary data, accurately and securely, within your applications, is now in public preview.",
+      "source": "Blog"
+    },
+    {
+      "title": "Glasp achieves 5X cost savings in knowledge access for millions of users with Pinecone",
+      "date": "2024-06-05",
+      "url": "https://www.pinecone.io/blog/glasp/",
+      "summary": "In a recent conversation with Glasp, we explored the pivotal role Pinecone plays in plays in supporting Glasp’s mission to democratize access to learning and experiences with semantic search and retrieval of information.",
+      "source": "Blog"
+    },
+    {
+      "title": "May Monthly Product Update",
+      "date": "2024-06-03",
+      "url": "https://www.pinecone.io/blog/may2024-monthly-product-update/",
+      "summary": "This month, we welcomed the general availability of Pinecone serverless on AWS, the public preview of Private Endpoints for AWS PrivateLink, and a fast-growing list of new integrations.",
+      "source": "Blog"
+    },
+    {
+      "title": "Welcome Lauren Nemeth and Bob Muglia",
+      "date": "2024-06-03",
+      "url": "https://www.pinecone.io/blog/welcome-lauren-nemeth-and-bob-muglia/",
+      "summary": "Lauren Nemeth and Bob Muglia have joined Pinecone as chief operating officer (COO) and board member, respectively.",
+      "source": "Blog"
+    },
+    {
+      "title": "Introducing Private Endpoints for Pinecone serverless",
+      "date": "2024-05-21",
+      "url": "https://www.pinecone.io/blog/private-endpoints/",
+      "summary": "Private Endpoints for AWS PrivateLink is now in public preview for Pinecone serverless. Connect securely from your VPC to Pinecone without exposing traffic to the public Internet.",
+      "source": "Blog"
+    },
+    {
+      "title": "Pinecone serverless on AWS is generally available",
+      "date": "2024-05-21",
+      "url": "https://www.pinecone.io/blog/serverless-generally-available/",
+      "summary": "Since the public preview announcement, more than 20,000 companies have started building with Pinecone serverless. Today, we’re announcing the general availability of Pinecone serverless on AWS.",
+      "source": "Blog"
+    },
+    {
+      "title": "April Monthly Product Update",
+      "date": "2024-05-01",
+      "url": "https://www.pinecone.io/blog/april-2024-product-update/",
+      "summary": "This month, we continued expanding our serverless service and improving your experience building with Pinecone.",
+      "source": "Blog"
+    },
+    {
+      "title": "Going Global: Building the Global Control Plane API",
+      "date": "2024-04-22",
+      "url": "https://www.pinecone.io/blog/global-api/",
+      "summary": "The Global Control Plane API makes it even easier to build and scale with Pinecone. Learn more about the engineering motivations and efforts behind the new API.",
+      "source": "Blog"
+    },
+    {
+      "title": "Pinecone vs. Postgres pgvector: For vector search, easy isn’t so easy",
+      "date": "2024-04-17",
+      "url": "https://www.pinecone.io/blog/pinecone-vs-pgvector/",
+      "summary": "When it comes to vector search, easy is far from simple. Learn why in our deep dive on Pinecone vs. Postgres pgvector.",
+      "source": "Blog"
+    },
+    {
+      "title": "Introducing the Pinecone Partner Program: Integrate and Grow with Pinecone",
+      "date": "2024-04-08",
+      "url": "https://www.pinecone.io/blog/introducing-the-pinecone-partner-program/",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "Sixfold's Transformation of Insurance Underwriting with Pinecone",
+      "date": "2024-04-05",
+      "url": "https://www.pinecone.io/blog/sixfold/",
+      "summary": "In a recent conversation with Sixfold, we explored the pivotal role Pinecone plays in enhancing insurance underwriting processes, leveraging hybrid search that combines semantic and keyword search for more relevant results to underwriters queries.",
+      "source": "Blog"
+    },
+    {
+      "title": "March Monthly Product Update",
+      "date": "2024-04-01",
+      "url": "https://www.pinecone.io/blog/Marchproductupdate/",
+      "summary": "We had a productive March, including updated SDKs, new features, and improvements to our console. Check out some of the highlights below.",
+      "source": "Blog"
+    },
+    {
+      "title": "Your Guide to Vectorizing Structured Text",
+      "date": "2024-03-26",
+      "url": "https://www.pinecone.io/learn/structured-data/",
+      "summary": "Strategies, tips, and tricks to imposing structure in vector space.",
+      "source": "Blog"
+    },
+    {
+      "title": "Azure OpenAI, meet Canopy",
+      "date": "2024-02-15",
+      "url": "https://www.pinecone.io/blog/canopy-azureopenai/",
+      "summary": "Overview of Canopy's new integration with Azure OpenAI Studio.",
+      "source": "Blog"
+    },
+    {
+      "title": "5 reasons to build with Pinecone serverless",
+      "date": "2024-01-29",
+      "url": "https://www.pinecone.io/blog/why-serverless/",
+      "summary": "We recently announced Pinecone serverless in public preview. This blog shares five reasons to start building with Pinecone serverless today.",
+      "source": "Blog"
+    },
+    {
+      "title": "How Pinecone and its partners are transforming GenAI with serverless",
+      "date": "2024-01-16",
+      "url": "https://www.pinecone.io/blog/serverless-launch-partners/",
+      "summary": "Pinecone has integrated with other best-in-class GenAI solutions to provide a serverless experience for developers that is the easiest to use.",
+      "source": "Blog"
+    },
+    {
+      "title": "Pinecone algorithms set new records for BigANN",
+      "date": "2024-01-11",
+      "url": "https://www.pinecone.io/blog/pinecone-algorithms-set-new-records-for-bigann/",
+      "summary": "As organizers, we could not participate ourselves. Nevertheless, we invested in creating new algorithms and optimizing known techniques to measure ourselves against the other participants. We are delighted to report that our methods dominate in all four tracks, with performance that is up to 2x better than the next…",
+      "source": "Blog"
+    },
+    {
+      "title": "Practical Tips for Working with Pinecone at Scale",
+      "date": "2023-12-20",
+      "url": "https://www.pinecone.io/blog/working-at-scale/",
+      "summary": "Pinecone best practices for writing code in production environments.",
+      "source": "Blog"
+    },
+    {
+      "title": "Launch production-grade architectures using Pinecone's vector database in minutes with the AWS Reference Architecture",
+      "date": "2023-11-27",
+      "url": "https://www.pinecone.io/blog/aws-reference-architecture/",
+      "summary": "The Pinecone AWS Reference Architecture is the fastest way to go to production with high-scale use-cases that leverage Pinecone's vector database.",
+      "source": "Blog"
+    },
+    {
+      "title": "Pinecone is now HIPAA compliant",
+      "date": "2023-10-11",
+      "url": "https://www.pinecone.io/blog/hipaa/",
+      "summary": "Pinecone is now HIPAA compliant across Amazon Web Services (AWS), Azure, and Google Cloud Provider (GCP).",
+      "source": "Blog"
+    },
+    {
+      "title": "Pinecone as a Knowledge Base for Amazon Bedrock",
+      "date": "2023-09-13",
+      "url": "https://www.pinecone.io/blog/amazon-bedrock-integration/",
+      "summary": "Pinecone as a Knowledge Base for Amazon Bedrock is currently available in private preview.",
+      "source": "Blog"
+    },
+    {
+      "title": "LangChain's Pinecone upsert speed increased by 5X",
+      "date": "2023-09-12",
+      "url": "https://www.pinecone.io/blog/langchain-pinecone-upsert-faster/",
+      "summary": "In release v0.0.281 of the LangChain Python client, we’ve increased the speed of upserts to Pinecone indexes by up to 5 times, using asynchronous calls to reduce the time required to process large batches of vectors. We made a few other quality-of-life improvements, too.",
+      "source": "Blog"
+    },
+    {
+      "title": "The Pain and the Poetry of Python",
+      "date": "2023-08-31",
+      "url": "https://www.pinecone.io/blog/pain-poetry-python/",
+      "summary": "The ecosystem of tools for packaging, testing, distributing, and testing Python projects is overwhelming, especially if you’re coming to Python from other languages. In this post, we’ll survey the evolution of Python tooling from its inception in 1991 through the present day, touching on significant milestones. We’ll…",
+      "source": "Blog"
+    },
+    {
+      "title": "A Look Back at Pinecone's First Hackathon",
+      "date": "2023-08-03",
+      "url": "https://www.pinecone.io/blog/the-first-pinecone-hackathon/",
+      "summary": "In this post, we take a look back at Pinecone's inaugural virtual hackathon. Learn more about the innovative solutions developed by participants and explore the potential real-world impact of these AI applications.",
+      "source": "Blog"
+    },
+    {
+      "title": "Run Pinecone on Azure",
+      "date": "2023-07-13",
+      "url": "https://www.pinecone.io/blog/azure/",
+      "summary": "Pinecone on Azure is now available. Learn more and start building today.",
+      "source": "Blog"
+    },
+    {
+      "title": "Start now, then take your time: Removing the Pinecone waitlist and inactivity policy",
+      "date": "2023-07-12",
+      "url": "https://www.pinecone.io/blog/gcp-starter/",
+      "summary": "Over the coming weeks, we will be opening up instant sign ups for all users, and allowing new users to keep their free indexes indefinitely. Learn more about the changes we are making to the Starter (free) plan.",
+      "source": "Blog"
+    },
+    {
+      "title": "Announcing Our $100M Series B Funding to Build Long-Term Memory for AI",
+      "date": "2023-04-26",
+      "url": "https://www.pinecone.io/blog/series-b/",
+      "summary": "Dear Pinecone Community, I am thrilled to share some exciting news with you all. We raised $100 million in Series B funding, led by Andreessen Horowitz, with participation from ICONIQ Growth, and our existing investors Menlo Ventures and Wing Venture Capital. This funding brings our valuation to $750 million, hitting…",
+      "source": "Blog"
+    },
+    {
+      "title": "Opening up our free plan",
+      "date": "2023-04-26",
+      "url": "https://www.pinecone.io/blog/updated-free-plan/",
+      "summary": "Since launching the Starter (free) plan two years ago, we’ve learned a lot about how people use it. Whether building a personal project or testing a prototype before upgrading, it turns out 99.1% of users utilize less than 20% of the capacity on their free account. In other words, while one p1 pod can store 500k…",
+      "source": "Blog"
+    },
+    {
+      "title": "Supporting our growing number of free users",
+      "date": "2023-04-14",
+      "url": "https://www.pinecone.io/blog/free-plan-update/",
+      "summary": "Over the past few weeks, the level of excitement around Pinecone has been astounding. There are now over 10,000 daily signups for our free plan, and growing fast. As a managed infrastructure provider, keeping a service running smoothly at enormous scales is exactly the kind of challenge we love to work on.",
+      "source": "Blog"
+    },
+    {
+      "title": "Introducing Single Sign-On (SSO) for Pinecone",
+      "date": "2023-03-21",
+      "url": "https://www.pinecone.io/blog/single-sign-on/",
+      "summary": "Some of the world’s largest enterprises trust Pinecone to store their data and power their critical applications, and as we continue to innovate and improve our product, security remains at the center. We are excited to add support for Single Sign-On (SSO) for all Enterprise users to enable more secure access to…",
+      "source": "Blog"
+    },
+    {
+      "title": "March 1st Partial Database Outage",
+      "date": "2023-03-09",
+      "url": "https://www.pinecone.io/blog/march-1-2023-incident/",
+      "summary": "Post-mortem: What happened and what we're doing after the March 1st partial database outage.",
+      "source": "Blog"
+    },
+    {
+      "title": "Welcome Vector Databases, Welcome Bob",
+      "date": "2023-02-28",
+      "url": "https://www.pinecone.io/blog/2022-growth-welcome-bob/",
+      "summary": "Pinecone's amazing year of growth, and new President & COO to help us grow even more.",
+      "source": "Blog"
+    },
+    {
+      "title": "New usage insights to plan, test, and grow with confidence",
+      "date": "2023-02-14",
+      "url": "https://www.pinecone.io/blog/usage-dashboards/",
+      "summary": "New usage dashboards to enable you to plan, test, and grow with confidence.",
+      "source": "Blog"
+    },
+    {
+      "title": "Pinecone is now available on the AWS Marketplace",
+      "date": "2023-02-06",
+      "url": "https://www.pinecone.io/blog/pinecone-aws-marketplace/",
+      "summary": "Start building faster with Pinecone through the AWS Marketplace",
+      "source": "Blog"
+    },
+    {
+      "title": "High-throughput vector indexes now generally available and free",
+      "date": "2022-12-08",
+      "url": "https://www.pinecone.io/blog/pods-for-performance/",
+      "summary": "P2 pods are now generally available to all users, dot product compatible, and 50% lower in cost.",
+      "source": "Blog"
+    },
+    {
+      "title": "Organizations: New access controls to makes vector search a company-wide capability",
+      "date": "2022-12-07",
+      "url": "https://www.pinecone.io/blog/organizations/",
+      "summary": "With organizations, users and teams can now collaborate across projects in a way that works best for them.",
+      "source": "Blog"
+    },
+    {
+      "title": "Explore the power of Pinecone with public collections",
+      "date": "2022-09-16",
+      "url": "https://www.pinecone.io/blog/public-collections/",
+      "summary": "Start your vector-database journey with a click.",
+      "source": "Blog"
+    },
+    {
+      "title": "Rewriting a high performance vector database in Rust",
+      "date": "2022-09-14",
+      "url": "https://www.pinecone.io/blog/rust-rewrite/",
+      "summary": "Rewriting a high performance vector database in Rust",
+      "source": "Blog"
+    },
+    {
+      "title": "Inside the Pinecone",
+      "date": "2022-08-22",
+      "url": "https://www.pinecone.io/blog/inside-the-pinecone/",
+      "summary": "Edo Liberty, Pinecone CEO, provides a glimpse into the journey behind building a database company, including some insights into the latest innovations around the product and vector search.",
+      "source": "Blog"
+    },
+    {
+      "title": "Vector search just got up to 10x faster, easier to set up, and vertically scalable",
+      "date": "2022-08-16",
+      "url": "https://www.pinecone.io/blog/faster-easier-scalable/",
+      "summary": "Announcing new features and performance improvements to make it easier and more cost-effective than ever for engineers to start and scale a vector database in production.",
+      "source": "Blog"
+    },
+    {
+      "title": "Introducing the Enterprise Plan for Mission-Critical Applications",
+      "date": "2022-04-06",
+      "url": "https://www.pinecone.io/blog/enterprise-plan/",
+      "summary": "Introducing the Enterprise plan for mission-critical applications.",
+      "source": "Blog"
+    },
+    {
+      "title": "February Release: Performance at Scale, Predictability, and Control",
+      "date": "2022-02-16",
+      "url": "https://www.pinecone.io/blog/predict-perform-control/",
+      "summary": "Latest version of the Pinecone gives you greater performance, predictability, and control of your vector search applications.",
+      "source": "Blog"
+    },
+    {
+      "title": "Former Snowflake CEO Bob Muglia and Couchbase CEO Bob Wiederhold Bet on Pinecone",
+      "date": "2021-12-20",
+      "url": "https://www.pinecone.io/blog/advisors/",
+      "summary": "We are ushering in a new era of search.",
+      "source": "Blog"
+    },
+    {
+      "title": "Meet Pinecone’s New VP of Engineering, Dr. Ram Sriharsha",
+      "date": "2021-11-22",
+      "url": "https://www.pinecone.io/blog/welcome-ram/",
+      "summary": "Our new VP of Engineering, Dr. Ram Sriharsha, brings a wealth of knowledge to our team and is uniquely positioned to help execute on our lofty vision.",
+      "source": "Blog"
+    },
+    {
+      "title": "Pinecone 2.0 is Available and Free",
+      "date": "2021-10-04",
+      "url": "https://www.pinecone.io/blog/v2-pricing/",
+      "summary": "Every use case comes with its own requirements for performance, number of vectors, and throughput. Our new pricing gives you the choice to optimize Pinecone to meet your needs and pay (less) as you go.",
+      "source": "Blog"
+    },
+    {
+      "title": "Pinecone 2.0: Take Vector Search from the Lab to Production",
+      "date": "2021-09-14",
+      "url": "https://www.pinecone.io/blog/pinecone-v2/",
+      "summary": "Pinecone 2.0 helps companies move vector similarity search from R&D labs to production applications.",
+      "source": "Blog"
+    }
+  ],
+  "ignored": [],
+  "aliases": {
+    "https://www.pinecone.io/blog/an-opinionated-checklist-to-choose-a-vector-database/": "https://www.pinecone.io/learn/an-opinionated-checklist-to-choose-a-vector-database/",
+    "https://www.pinecone.io/blog/structured-data/": "https://www.pinecone.io/learn/structured-data/"
+  },
+  "archives": [
+    "https://www.pinecone.io/sitemap.xml"
+  ]
+}

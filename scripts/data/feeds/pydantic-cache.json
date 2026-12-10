@@ -1,0 +1,562 @@
+{
+  "excluded": [
+    {
+      "title": "Testing OpAMP clients against the spec",
+      "date": "2026-11-11",
+      "url": "https://pydantic.dev/articles/fleet-opamp-core",
+      "summary": "How Pydantic Logfire tests its OpAMP clients against the spec: one Rust core shared by six languages, and the upstream OpenTelemetry bugs that testing found.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Change OpenTelemetry sampling without a redeploy",
+      "date": "2026-11-10",
+      "url": "https://pydantic.dev/articles/fleet-hands-on",
+      "summary": "Connect a Python app and a host Collector to Fleet Management in Pydantic Logfire, then change OpenTelemetry log level, redaction and sampling live.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Manage OpenTelemetry Collectors and SDKs",
+      "date": "2026-11-09",
+      "url": "https://pydantic.dev/articles/fleet-management-launch",
+      "summary": "Change sampling, log levels, redaction and exports for your OpenTelemetry Collectors and SDKs from Pydantic Logfire, over OpAMP, without a redeploy.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Pydantic Validation V3 Next Steps: V1 and V2 Support",
+      "date": "2026-10-30",
+      "url": "https://pydantic.dev/articles/pydantic-validation-next-steps",
+      "summary": "Pydantic Validation V3 brings correctness fixes without a V1-style migration. Learn what changes, the final V1 release, and V2 support.",
+      "source": "Engineering"
+    },
+    {
+      "title": "AAIF award for MCP Python SDK maintenance",
+      "date": "2026-10-27",
+      "url": "https://pydantic.dev/articles/aaif-outstanding-technical-contribution-award",
+      "summary": "Marcelo Trylesinski received the AAIF Outstanding Technical Contribution Award at AGNTCon + MCPCon North America for work on the MCP Python SDK.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Logs vs traces: why logs are not enough",
+      "date": "2026-10-26",
+      "url": "https://pydantic.dev/articles/why-traces-when-you-have-logs",
+      "summary": "A runnable Python example of what logs cannot tell you about a slow request, and how adding request IDs to logs ends with you rebuilding tracing.",
+      "source": "Engineering"
+    },
+    {
+      "title": "The code is the graph",
+      "date": "2026-10-13",
+      "url": "https://pydantic.dev/articles/the-code-is-the-graph",
+      "summary": "Why graph and state machine libraries are the wrong way to build agents, what pydantic-graph learned from trying, and how agents write graphs as code in Monty.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Pydantic v2.14: Python 3.15 Support, Lazy Imports, TypeForm & More",
+      "date": "2026-10-08",
+      "url": "https://pydantic.dev/articles/pydantic-v2-14-release",
+      "summary": "Pydantic v2.14 supports Python 3.15 lazy imports and TypeForm, stabilizes the MISSING sentinel, adds frozendict support, and speeds up schema generation.",
+      "source": "Engineering"
+    },
+    {
+      "title": "How we redesigned Pydantic Logfire dashboards",
+      "date": "2026-09-22",
+      "url": "https://pydantic.dev/articles/logfire-dashboard-beautification",
+      "summary": "A new look for Pydantic Logfire dashboards: chart colors from 1980s computer graphics, readable for colorblind users, and rows of big numbers that line up.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Best OpenTelemetry Backends in 2026",
+      "date": "2026-08-26",
+      "url": "https://pydantic.dev/articles/best-opentelemetry-backends",
+      "summary": "Compare the best OpenTelemetry backends in 2026: Logfire, Grafana, SigNoz, Jaeger, Honeycomb, Dash0, OpenObserve, and the enterprise APMs.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Best Prompt Management Tools 2026",
+      "date": "2026-08-26",
+      "url": "https://pydantic.dev/articles/best-prompt-management-tools",
+      "summary": "Compare 2026 prompt management tools: Pydantic Logfire, Langfuse, LangSmith, Braintrust, PromptLayer, Agenta, and Helicone, on versioning, rollout, and cost.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Best Sentry Alternatives in 2026",
+      "date": "2026-08-21",
+      "url": "https://pydantic.dev/articles/best-sentry-alternatives",
+      "summary": "Compare the best Sentry alternatives for error tracking in 2026: Logfire, GlitchTip, Bugsink, Honeybadger, PostHog, Better Stack, SigNoz, and Rollbar.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Hack Monty Round 3: a $20,000 Python sandbox bounty",
+      "date": "2026-08-12",
+      "url": "https://pydantic.dev/articles/hack-monty-3",
+      "summary": "No one escaped the Monty sandbox in Round 2. Round 3 is live with a $20,000 bounty on the new Monty WebSocket service. Here's what changed and how to play.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Score freely: Logfire vs Braintrust evaluation pricing",
+      "date": "2026-08-03",
+      "url": "https://pydantic.dev/articles/braintrust-week",
+      "summary": "Braintrust charges per score. Logfire does not. Compare production evaluation coverage and cost at 50 million scores a month.",
+      "source": "Engineering"
+    },
+    {
+      "title": "MCP Python SDK v2 beta: what is new and how to try it",
+      "date": "2026-07-27",
+      "url": "https://pydantic.dev/articles/mcp-python-sdk-v2-beta",
+      "summary": "The MCP Python SDK v2 beta implements the 2026-07-28 spec. New MCPServer API, multi-round-trip requests, no session handshake, and OpenTelemetry on by default.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Prompt optimization and managed prompts in Pydantic Logfire",
+      "date": "2026-07-17",
+      "url": "https://pydantic.dev/articles/logfire-prompt-optimization",
+      "summary": "Pydantic Logfire's optimizer reads production traces and proposes one evidence-cited prompt edit. Managed variables and prompts ship it with immutable versions, movable labels, and weighted rollout, no deploy required.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Logfire sandboxes: a unified interface for Python sandboxes",
+      "date": "2026-07-15",
+      "url": "https://pydantic.dev/articles/logfire-sandboxes",
+      "summary": "A unified interface to sandbox providers for running Python code: full REPL support, host callbacks via the Monty wire protocol, billed through Logfire.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Provision Pydantic Logfire from the CLI with Stripe Projects",
+      "date": "2026-07-15",
+      "url": "https://pydantic.dev/articles/logfire-stripe-projects",
+      "summary": "Pydantic Logfire is now a provider in Stripe Projects. Provision a Logfire project and get working credentials in your environment in two commands, from the terminal or from a coding agent.",
+      "source": "Engineering"
+    },
+    {
+      "title": "When agents build agents: the loop",
+      "date": "2026-07-14",
+      "url": "https://pydantic.dev/articles/when-agents-build-agents",
+      "summary": "A harness arms one run; a loop is what you build when one run is not enough. How a loop of agents decomposes work, authors its own tools, and survives between runs.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Some Customers Can't Use Your Cloud. Now What?",
+      "date": "2026-06-29",
+      "url": "https://pydantic.dev/articles/some-customers-cant-use-your-cloud",
+      "summary": "What we learned building the self-hosted Logfire Helm chart: why the support surface is harder than the build, and what we did about it — sizing presets, env var drift, and instance admin APIs.",
+      "source": "Engineering"
+    },
+    {
+      "title": "What makes a good agent harness",
+      "date": "2026-06-26",
+      "url": "https://pydantic.dev/articles/what-makes-a-good-harness",
+      "summary": "What makes an agent harness good is timing: surfacing the right context and corrections to the model at the right moment, with capabilities, code mode, and just-in-time tools. Plus why the loop comes next.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Metrics explorer in Pydantic Logfire",
+      "date": "2026-06-19",
+      "url": "https://pydantic.dev/articles/logfire-metrics-explorer",
+      "summary": "A new Metrics explorer in Pydantic Logfire: a three-step wizard from namespace to metric to dimension, with View SQL on every card. Browse, find, then dive in. No PromQL required.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Host metrics view in Pydantic Logfire",
+      "date": "2026-06-18",
+      "url": "https://pydantic.dev/articles/logfire-hosts-view",
+      "summary": "A new Hosts view in Pydantic Logfire, powered by the standard OpenTelemetry hostmetrics receiver. CPU, memory, load, disk and network per host, alongside your traces.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Kubernetes observability view in Pydantic Logfire",
+      "date": "2026-06-17",
+      "url": "https://pydantic.dev/articles/logfire-kubernetes-view",
+      "summary": "A new Kubernetes view in Pydantic Logfire: cluster, namespace, workload, pod, node and image inventories powered by kubeletstats and k8scluster OpenTelemetry receivers.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Service inventory and topology graph in Pydantic Logfire",
+      "date": "2026-06-16",
+      "url": "https://pydantic.dev/articles/logfire-services-view",
+      "summary": "A new Services view in Pydantic Logfire: RED metrics per service, a topology graph from your OpenTelemetry traces, deployment markers, and one click into the live view, even at thousands of services.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Simpler metric queries in Logfire",
+      "date": "2026-06-12",
+      "url": "https://pydantic.dev/articles/simpler-metric-queries",
+      "summary": "New metric_* SQL functions make OpenTelemetry metric queries simple in Logfire: one-line histogram percentiles that work for every metric type.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Building SQL-powered MCP tools with DataFusion",
+      "date": "2026-06-03",
+      "url": "https://pydantic.dev/articles/select-star-from-clickbait",
+      "summary": "How to build a powerful MCP interface using SQL and DataFusion. Turn your data into queryable tables with user-defined functions, filter pushdown, and full mutation support.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Welcoming Bill Easton as Head of Product",
+      "date": "2026-06-01",
+      "url": "https://pydantic.dev/articles/bill-easton-head-of-product",
+      "summary": "Bill Easton joins Pydantic as Head of Product, bringing experience from Elastic, Amazon, and FastMCP to help shape the Pydantic Stack.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Hack Monty 2: Win $10,000 breaking Pydantic's Python Sandbox",
+      "date": "2026-05-30",
+      "url": "https://pydantic.dev/articles/hack-monty-2",
+      "summary": "Hack Monty 2 is live. Pydantic, Prefect, and Hugging Face are offering $10,000 to anyone who can break out of the Monty sandbox. Here's how to play.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Building Emscripten wheels for Pyodide and PyPI (PEP 783)",
+      "date": "2026-05-29",
+      "url": "https://pydantic.dev/articles/emscripten-wheels-pydantic",
+      "summary": "How to build, test, and publish Emscripten wheels for Pyodide under PEP 783. A practical guide using maturin and the new PyEmscripten platform tag.",
+      "source": "Engineering"
+    },
+    {
+      "title": "SLO monitoring in Logfire",
+      "date": "2026-05-27",
+      "url": "https://pydantic.dev/articles/slo-monitoring-logfire",
+      "summary": "Set up SLO monitoring in Pydantic Logfire with multi-window, multi-burn-rate alerts. Built-in service levels, plus SQL examples for dashboards and alerts.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Welcoming Gregor Stewart as a Pydantic Advisor",
+      "date": "2026-05-20",
+      "url": "https://pydantic.dev/articles/gregor_stewart_advisor",
+      "summary": "Gregor Stewart, Chief AI Officer at SentinelOne and advisor to Insight Partners, joins Pydantic as an advisor to help shape Pydantic Logfire and the broader Pydantic stack.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Struct field pushdown: up to 19.5x faster Parquet struct queries",
+      "date": "2026-05-14",
+      "url": "https://pydantic.dev/articles/struct-field-pushdown",
+      "summary": "How we made Apache DataFusion to push filters, projections, and row-group pruning into Parquet struct leaves — making nested field access as fast as top-level columns, with benchmarks showing up to 19.5x speedups on wide structs. Foundational work for Variant type support in Logfire.",
+      "source": "Engineering"
+    },
+    {
+      "title": "FastA2A is moving to Datalayer",
+      "date": "2026-05-08",
+      "url": "https://pydantic.dev/articles/pydantic-donates-fasta2a-to-datalayer",
+      "summary": "Pydantic is donating the FastA2A repository to Datalayer, who will take over maintenance and drive new development of the A2A protocol implementation.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Hack Monty - Postmortem",
+      "date": "2026-05-07",
+      "url": "https://pydantic.dev/articles/hack-monty-postmortem",
+      "summary": "A postmortem of the Hack Monty security disclosure, which revealed a vulnerability in the Pydantic Monty Python sandbox. We discuss the details of the vulnerability, how it was discovered, and the steps taken to address it.",
+      "source": "Engineering"
+    },
+    {
+      "title": "PostgreSQL Triggers vs Async Audit Logs: A Pydantic Logfire Migration",
+      "date": "2026-05-05",
+      "url": "https://pydantic.dev/articles/audit-logs-replace-database-triggers",
+      "summary": "Pydantic Logfire moved audit logging from PostgreSQL triggers to an async Redis queue after a migration incident. Here's the architecture, the trade-offs, and why application-layer audit logs win over database triggers at scale",
+      "source": "Engineering"
+    },
+    {
+      "title": "Hack Monty: Win $5000 breaking Pydantic's Python Sandbox",
+      "date": "2026-04-20",
+      "url": "https://pydantic.dev/articles/hack-monty",
+      "summary": "Can you break out of Pydantic's Monty sandbox? We're offering $5,000 to anyone who can. Here's how to play.",
+      "source": "Engineering"
+    },
+    {
+      "title": "How to Optimize MCP Tool Schemas to Reduce Token Usage",
+      "date": "2026-04-16",
+      "url": "https://pydantic.dev/articles/engineering-mcp-tools-for-token-efficiency",
+      "summary": "Cut MCP server token usage by 44% by optimizing your tool schemas and descriptions. Practical guide with code examples and snapshot testing.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Bloom filter folding in Parquet: faster point lookups for observability",
+      "date": "2026-04-15",
+      "url": "https://pydantic.dev/articles/bloom-filter-folding-parquet-logfire",
+      "summary": "We contributed bloom filter folding to Apache Arrow, automatically right-sizing Parquet bloom filters at write time. Skip up to 99% of data for faster point lookups and smaller files in Logfire.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Pydantic v2.13: Polymorphic Serialization, exclude_if for Computed Fields & More",
+      "date": "2026-04-13",
+      "url": "https://pydantic.dev/articles/pydantic-v2-13-release",
+      "summary": "Pydantic v2.13 introduces polymorphic serialization for model subclasses, exclude_if for computed fields, ascii_only string validation, and validated data for private attribute factories. Upgrade guide and code examples included",
+      "source": "Engineering"
+    },
+    {
+      "title": "Full-Stack Kubernetes Observability with Pydantic Logfire",
+      "date": "2026-04-10",
+      "url": "https://pydantic.dev/articles/kubernetes-cluster-observability-logfire",
+      "summary": "Set up Kubernetes observability with Logfire and OpenTelemetry. Collect cluster metrics, enrich traces with pod metadata, and build unified dashboards.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Hilbert curve sorting for query performance in Logfire",
+      "date": "2026-04-07",
+      "url": "https://pydantic.dev/articles/how-curvy-is-your-data",
+      "summary": "We tried Hilbert curve sorting to speed up Logfire queries. It regressed performance. Here's what we learned about Parquet data layout and row group pruning.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Redesigning Logfire's Sidebar Navigation: Design Process on a Small Team (Part 2)",
+      "date": "2026-04-02",
+      "url": "https://pydantic.dev/articles/lies-damn-lies-and-the-box-model-part-2",
+      "summary": "How we redesigned Logfire's sidebar navigation — collapsible icon rail, hover-to-expand, and the design decisions behind building developer tool UI on a small team",
+      "source": "Engineering"
+    },
+    {
+      "title": "Building IaC providers for Logfire: design decisions that mattered",
+      "date": "2026-03-30",
+      "url": "https://pydantic.dev/articles/infrastructure-as-code-provider-for-logfire",
+      "summary": "Design choices behind building Logfire's IaC providers. Manage Logfire alerts, dashboards, and projects with Terraform, OpenTofu, or Pulumi. Works for both SaaS and self-hosted deployments.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Reducing Pydantic's Memory Footprint by 55% Using Bitsets",
+      "date": "2026-03-24",
+      "url": "https://pydantic.dev/articles/pydantic-bitset-performance",
+      "summary": "Learn how Pydantic replaced Python sets with Rust-powered bitsets to cut model instance memory usage by 55% and speed up validation. A deep dive into PEP 412, memory profiling with Memray, and the bitset implementation.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Is Your Python Web Framework Really the Performance Bottleneck?",
+      "date": "2026-02-17",
+      "url": "https://pydantic.dev/articles/web-framework-performance",
+      "summary": "Discover where time is actually spent during Python web requests. We use Pydantic Logfire to profile FastAPI performance, comparing framework overhead vs data validation and database queries.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Zero Code Instrumentation with eBPF and Logfire",
+      "date": "2026-02-10",
+      "url": "https://pydantic.dev/articles/zero-code-instrumentation-ebpf-logfire",
+      "summary": "A guide to instrumenting applications without code changes using eBPF. Learn how to configure OpenTelemetry eBPF instrumentation to automatically capture HTTP traces and metrics and send them to Logfire.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Better Python tests with inline-snapshot",
+      "date": "2026-02-06",
+      "url": "https://pydantic.dev/articles/inline-snapshot",
+      "summary": "How Pydantic uses inline-snapshot and dirty-equals for better testing",
+      "source": "Engineering"
+    },
+    {
+      "title": "The logs I never read",
+      "date": "2026-02-05",
+      "url": "https://pydantic.dev/articles/the-logs-i-never-read",
+      "summary": "Using Logfire MCP with a coding agent to debug a customer issue without ever reading the logs directly.",
+      "source": "Engineering"
+    },
+    {
+      "title": "How shredding JSON is giving Logfire 1000x query speedups",
+      "date": "2026-01-29",
+      "url": "https://pydantic.dev/articles/dynamic-shredding-2026-01-26",
+      "summary": "How dynamic shredding makes the vast majority of queries in Logfire a thousand times faster, with early adopter customers reporting more than 1000x improvement on query performance.",
+      "source": "Engineering"
+    },
+    {
+      "title": "E2E Test Debugging with Distributed Tracing",
+      "date": "2026-01-22",
+      "url": "https://pydantic.dev/articles/tests-observability",
+      "summary": "Stop grepping logs when CI fails. Connect pytest to your FastAPI backend with Pydantic Logfire for instant visibility into test failures across services.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Observability with Logfire and OpenTelemetry Collector",
+      "date": "2026-01-21",
+      "url": "https://pydantic.dev/articles/logfire-opentelemetry-collector",
+      "summary": "Master OpenTelemetry Collector integration with Pydantic Logfire. Learn setup, configuration, and best practices for centralized observability.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Migrating from Ingress to Gateway API - GKE + Logfire examples",
+      "date": "2026-01-20",
+      "url": "https://pydantic.dev/articles/ingress-to-gateway",
+      "summary": "A comprehensive guide to migrating from Kubernetes Ingress to Gateway API with zero downtime. Featuring real-world GKE examples, feature mapping tables, and observability best practices with Pydantic Logfire.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Full-Stack Tracing: JavaScript Observability",
+      "date": "2026-01-14",
+      "url": "https://pydantic.dev/articles/javascript-observability",
+      "summary": "Bridge the gap between your Python backend and JavaScript frontend with Logfire's JavaScript SDK for complete distributed tracing.",
+      "source": "Engineering"
+    },
+    {
+      "title": "New timeline controls in Logfire",
+      "date": "2025-12-19",
+      "url": "https://pydantic.dev/articles/logfire-timeline-controls",
+      "summary": "Pydantic Logfire's timeline now supports precision zooming, flexible time frame adjustment, and intuitive navigation.",
+      "source": "Engineering"
+    },
+    {
+      "title": "How Tiger Data Built a Production AI Slack Bot with Pydantic AI and Logfire",
+      "date": "2025-12-17",
+      "url": "https://pydantic.dev/articles/tiger-data-ai-slack-bot-pydantic-logfire",
+      "summary": "Learn how Tiger Data built a production-ready AI Slack bot using Pydantic AI and Logfire with MCP server, distributed tracing, and LLM observability.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Pydantic Logfire Pricing is Changing",
+      "date": "2025-12-08",
+      "url": "https://pydantic.dev/articles/logfire-pricing-change",
+      "summary": "Logfire observability pricing changes effective Jan 2026. Free tier: 10M spans/month. New Team ($49) and Growth ($249) plans for scaling teams.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Announcement: Pydantic v2.12 Release",
+      "date": "2025-10-07",
+      "url": "https://pydantic.dev/articles/pydantic-v2-12-release",
+      "summary": "What’s new in Pydantic 2.12: Python 3.14 support, experimental MISSING sentinel, TypedDict PEP 728 extras, improved URL path handling & more",
+      "source": "Engineering"
+    },
+    {
+      "title": "Pydantic Open Source Fund",
+      "date": "2025-10-07",
+      "url": "https://pydantic.dev/articles/pydantic-oss-fund-2025",
+      "summary": "The Pydantic OSS Fund is our commitment to supporting an open source ecosystem: We back open source projects & maintainers that support what we build.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Debug Rust code with OpenAI Codex & Pydantic Logfire",
+      "date": "2025-08-14",
+      "url": "https://pydantic.dev/articles/openai-codex-mcp-talk",
+      "summary": "Pydantic's David Hewitt dives into Pydantic Logfire, explains how to use the Logfire Rust SDK to instrument OpenAI Codex & introduces Logfire MCP Server",
+      "source": "Engineering"
+    },
+    {
+      "title": "Announcement: Pydantic v2.11 Release",
+      "date": "2025-03-27",
+      "url": "https://pydantic.dev/articles/pydantic-v2-11-release",
+      "summary": "What’s new in Pydantic 2.11: Faster parsing, reduced memory usage for Pydantic model schemas, extended typing features, and other enhancements",
+      "source": "Engineering"
+    },
+    {
+      "title": "Pydantic Logfire Now Available in the EU Region",
+      "date": "2025-03-26",
+      "url": "https://pydantic.dev/articles/eu-region-launch",
+      "summary": "Pydantic Logfire adds EU data residency options. Storing data within the European Union enables businesses to meet regional compliance requirements",
+      "source": "Engineering"
+    },
+    {
+      "title": "Announcement: Pydantic Logfire JavaScript SDK",
+      "date": "2025-03-24",
+      "url": "https://pydantic.dev/articles/js-sdk-launch",
+      "summary": "We are excited to officially announce the launch of the JavaScript SDK for our observability platform Pydantic Logfire",
+      "source": "Engineering"
+    },
+    {
+      "title": "Announcement: Logfire Cloud & Self-Hosted Versions",
+      "date": "2025-03-21",
+      "url": "https://pydantic.dev/articles/logfire-self-hosting-announcement",
+      "summary": "We are excited to officially announce Enterprise Cloud and Enterprise Self-Hosted versions of our observability platform Pydantic Logfire",
+      "source": "Engineering"
+    },
+    {
+      "title": "Announcement: Pydantic Logfire Rust SDK",
+      "date": "2025-03-19",
+      "url": "https://pydantic.dev/articles/rust-sdk-launch",
+      "summary": "We are excited to officially announce the launch of the Rust SDK for our observability platform Pydantic Logfire",
+      "source": "Engineering"
+    },
+    {
+      "title": "Announcement: Pydantic v2.10 Release",
+      "date": "2024-11-13",
+      "url": "https://pydantic.dev/articles/pydantic-v2-10-release",
+      "summary": "What’s new in Pydantic 2.10: Support for partial validation, default factories taking validated data as an argument and other enhancements",
+      "source": "Engineering"
+    },
+    {
+      "title": "How Hyperlint Cut Review Time by 80% with Logfire",
+      "date": "2024-10-10",
+      "url": "https://pydantic.dev/articles/why-hyperlint-chose-logfire-for-observability",
+      "summary": "Hyperlint chose Pydantic Logfire to monitor AI workflows, trace spans and to integrate OpenAI & Anthropic. Learn why it turned out to be a true game-changer",
+      "source": "Engineering"
+    },
+    {
+      "title": "The Pydantic Open Source Fund",
+      "date": "2024-10-07",
+      "url": "https://pydantic.dev/articles/pydantic-oss-fund-2024",
+      "summary": "The Pydantic OSS Fund is our commitment to supporting an open source ecosystem: We back open source projects & maintainers. Eligibility, awards & timelines",
+      "source": "Engineering"
+    },
+    {
+      "title": "Announcement: Pydantic Logfire launch & Series A Funding",
+      "date": "2024-10-01",
+      "url": "https://pydantic.dev/articles/logfire-announcement",
+      "summary": "Q4 2024 highlights: Pydantic Logfire is leaving beta, and we secured $12.5 million in Series A funding led by Sequoia, with participation from Partech and Irregular Expression.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Why is Pydantic building an Observability Platform?",
+      "date": "2024-10-01",
+      "url": "https://pydantic.dev/articles/why-logfire",
+      "summary": "Reasons why the team behind the Pydantic Validation library is building an observability platform",
+      "source": "Engineering"
+    },
+    {
+      "title": "Announcement: Pydantic v2.9 Release",
+      "date": "2024-09-05",
+      "url": "https://pydantic.dev/articles/pydantic-v2-9-release",
+      "summary": "What’s new in Pydantic 2.9: Complex number support, explicit ZoneInfo support, val_json_bytes setting, and other enhancements",
+      "source": "Engineering"
+    },
+    {
+      "title": "Announcement: Pydantic v2.8 Release",
+      "date": "2024-07-01",
+      "url": "https://pydantic.dev/articles/pydantic-v2-8-release",
+      "summary": "What’s new in Pydantic 2.8: Fail-fast validation, extended model/field deprecation in JSON schema, programmatic titles & serialization context for TypeAdapter",
+      "source": "Engineering"
+    },
+    {
+      "title": "Announcement: Pydantic v2.7 Release",
+      "date": "2024-04-11",
+      "url": "https://pydantic.dev/articles/pydantic-v2-7-release",
+      "summary": "What’s new in Pydantic 2.7: Partial JSON parsing, generic Secret types, duck-typing serialization as an opt-in feature, plus performance Improvements",
+      "source": "Engineering"
+    },
+    {
+      "title": "AWS Lambda: Validate event & context data via Pydantic",
+      "date": "2024-04-04",
+      "url": "https://pydantic.dev/articles/lambda-intro",
+      "summary": "Practical guide with step-by-step instructions for validating event and context data in AWS Lambda functions using Pydantic",
+      "source": "Engineering"
+    },
+    {
+      "title": "Announcement: Pydantic V2 Release",
+      "date": "2023-06-30",
+      "url": "https://pydantic.dev/articles/pydantic-v2-final",
+      "summary": "Official release note for Pydantic V2 - with migration guide",
+      "source": "Engineering"
+    },
+    {
+      "title": "Help Us Build Our Roadmap",
+      "date": "2023-06-13",
+      "url": "https://pydantic.dev/articles/roadmap",
+      "summary": "Pydantic shares its product roadmap and invites community feedback on the developer tools and services being built around the Pydantic ecosystem.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Announcement: Pydantic v2 Pre Release",
+      "date": "2023-04-03",
+      "url": "https://pydantic.dev/articles/pydantic-v2-alpha",
+      "summary": "What’s new in Pydantic v2: 5-50x faster than Pydantic v1 and with substantial architecture improvements for enhanced safety & maintainability",
+      "source": "Engineering"
+    },
+    {
+      "title": "Company Announcement",
+      "date": "2023-02-16",
+      "url": "https://pydantic.dev/articles/company-announcement",
+      "summary": "Pydantic announces its incorporation and seed funding led by Sequoia Capital to build developer tools and cloud services around the Pydantic ecosystem.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Introducing Pydantic v2 - Key Features",
+      "date": "2022-07-10",
+      "url": "https://pydantic.dev/articles/pydantic-v2",
+      "summary": "Pydantic v2 reshapes validation with better performance, strict mode, consistency around data conversions & more. New features & migration steps explained",
+      "source": "Engineering"
+    }
+  ],
+  "ignored": [],
+  "aliases": {},
+  "archives": [
+    "https://pydantic.dev/sitemap.xml"
+  ]
+}

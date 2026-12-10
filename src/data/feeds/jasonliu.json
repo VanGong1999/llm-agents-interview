@@ -1,0 +1,801 @@
+{
+  "id": "jasonliu",
+  "fetchedAt": "2026-12-10",
+  "posts": [
+    {
+      "title": "If You Want Taste, You're Gonna Have to Eat",
+      "date": "2026-07-05",
+      "url": "https://jxnl.co/writing/2026/07/05/taste/",
+      "summary": "A reflection on taste, style, attention, and why AI makes the ability to notice matter more than ever.",
+      "source": "Writing",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Six levels of complexity in a Codex morning brief",
+      "date": "2026-05-18",
+      "url": "https://jxnl.co/writing/2026/05/18/six-levels-of-complexity-of-an-ai-powered-morning-brief-with-codex/",
+      "summary": "A simple way to teach Codex through an AI-powered morning brief that grows into automations, project threads, drafted work, and memory vaults.",
+      "source": "Writing",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Data Organization and Query Routing for RAG Systems",
+      "date": "2025-09-11",
+      "url": "https://jxnl.co/writing/2025/09/11/data-organization-and-query-routing-for-rag-systems/",
+      "summary": "Guest lecture with Anton Troynikov from ChromaDB on organizing data for retrieval systems, query routing strategies, and optimizing vector search performance",
+      "source": "Writing",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Do Your Engineers Know How to Leverage AI?",
+      "date": "2025-09-11",
+      "url": "https://jxnl.co/writing/2025/09/11/do-your-engineers-know-how-to-leverage-ai/",
+      "summary": "A letter to the readers of the AI Coding Accelerator.",
+      "source": "Writing",
+      "topics": [
+        "Agent",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Domain Experts: The Lever for Vertical AI — Chris Lovejoy (Anterior)",
+      "date": "2025-09-11",
+      "url": "https://jxnl.co/writing/2025/09/11/domain-experts-the-lever-for-vertical-ai/",
+      "summary": "How to successfully apply LLMs in specialized industries by building domain‑expert review loops, augmenting prompts with expert knowledge, and earning customer trust.",
+      "source": "Writing",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Encoder Stacking and Multi-Modal Retrieval (Daniel, Superlinked)",
+      "date": "2025-09-11",
+      "url": "https://jxnl.co/writing/2025/09/11/encoder-stacking-and-multi-modal-retrieval-daniel-superlinked/",
+      "summary": "Guest lecture with Daniel from Superlinked on improving retrieval systems using specialized encoders for different data types, moving beyond text-only embeddings",
+      "source": "Writing",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "How Zapier 4x'd Their AI Feedback Collection (Vitor)",
+      "date": "2025-09-11",
+      "url": "https://jxnl.co/writing/2025/09/11/how-zapier-4xd-their-ai-feedback-collection-vitor/",
+      "summary": "Vitor from Zapier shares how they dramatically improved their feedback collection systems for AI products through strategic UX changes and systematic analysis",
+      "source": "Writing",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Lexical Search in RAG Applications",
+      "date": "2025-09-11",
+      "url": "https://jxnl.co/writing/2025/09/11/lexical-search-in-rag-applications/",
+      "summary": "Guest lecture with John Berryman on traditional search techniques, their application in RAG systems, and how lexical search complements semantic search",
+      "source": "Writing",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "RAG Master Series: Complete Guide to Retrieval-Augmented Generation",
+      "date": "2025-09-11",
+      "url": "https://jxnl.co/writing/2025/09/11/rag-series-index/",
+      "summary": "Comprehensive guide to building, improving, and scaling RAG systems. From fundamentals to advanced enterprise implementations with real-world examples and proven strategies.",
+      "source": "Writing",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Rethinking RAG Architecture for the Age of Agents - Beyang Liu (Sourcegraph)",
+      "date": "2025-09-11",
+      "url": "https://jxnl.co/writing/2025/09/11/rethinking-rag-architecture-for-the-age-of-agents/",
+      "summary": "CTO of Sourcegraph explores how the evolution of AI models has fundamentally changed agent architecture, requiring a complete rethinking of context management, tool design, and model selection",
+      "source": "Writing",
+      "topics": [
+        "Agent",
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Stop Trusting MTEB Rankings (Kelly Hong, Chroma)",
+      "date": "2025-09-11",
+      "url": "https://jxnl.co/writing/2025/09/11/stop-trusting-mteb-rankings-kelly-hong-chroma/",
+      "summary": "A deep dive into generative benchmarking - creating custom evaluation sets from your own data to better assess embedding model performance.",
+      "source": "Writing",
+      "topics": [
+        "评测",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Text Chunking Strategies for RAG Applications",
+      "date": "2025-09-11",
+      "url": "https://jxnl.co/writing/2025/09/11/text-chunking-strategies-for-rag-applications/",
+      "summary": "Technical session with Anton from ChromaDB on text chunking fundamentals, evaluation methods, and practical tips for improving retrieval performance",
+      "source": "Writing",
+      "topics": [
+        "评测",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "The 12% RAG Performance Boost You're Missing (Ayush, LanceDB)",
+      "date": "2025-09-11",
+      "url": "https://jxnl.co/writing/2025/09/11/the-12-rag-performance-boost-youre-missing-ayush-lancedb/",
+      "summary": "Practical approaches to enhancing retrieval quality through fine-tuning, re-ranking, and understanding trade-offs in RAG systems",
+      "source": "Writing",
+      "topics": [
+        "后训练与 RL",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "The RAG Mistakes That Are Killing Your AI (Skylar Payne)",
+      "date": "2025-09-11",
+      "url": "https://jxnl.co/writing/2025/09/11/the-rag-mistakes-that-are-killing-your-ai-skylar-payne/",
+      "summary": "Common RAG anti-patterns across different industries and practical advice for improving AI systems through better data handling, retrieval, and evaluation practices.",
+      "source": "Writing",
+      "topics": [
+        "评测",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Why Glean Builds Custom Embedding Models for Every Customer",
+      "date": "2025-09-11",
+      "url": "https://jxnl.co/writing/2025/09/11/why-glean-builds-custom-embedding-models-for-every-customer/",
+      "summary": "How Glean achieves 20% search performance improvements through customer-specific embedding models, unified data architecture, and smart feedback loops that most enterprise AI companies are missing.",
+      "source": "Writing",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Why Google Search Sucks for AI (Will Bryk, Exa)",
+      "date": "2025-09-11",
+      "url": "https://jxnl.co/writing/2025/09/11/why-google-search-sucks-for-ai-will-bryk-exa/",
+      "summary": "How AI is changing search requirements and the technical challenges of building a semantic search engine designed for AI applications rather than human users.",
+      "source": "Writing",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Why Grep Beat Embeddings in Our SWE-Bench Agent (Lessons from Augment)",
+      "date": "2025-09-11",
+      "url": "https://jxnl.co/writing/2025/09/11/why-grep-beat-embeddings-in-our-swe-bench-agent-lessons-from-augment/",
+      "summary": "Insights from Colin Flaherty on building autonomous coding agents and how agentic approaches reshape retrieval-augmented generation systems.",
+      "source": "Writing",
+      "topics": [
+        "Agent",
+        "评测",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Why I Stopped Using RAG for Coding Agents (And You Should Too)",
+      "date": "2025-09-11",
+      "url": "https://jxnl.co/writing/2025/09/11/why-i-stopped-using-rag-for-coding-agents-and-you-should-too/",
+      "summary": "Why leading coding agent companies are abandoning embedding-based RAG in favor of direct, agentic approaches to code exploration that mirror how senior engineers actually work.",
+      "source": "Writing",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Why Most Document Parsing Sucks (Adit, Reducto)",
+      "date": "2025-09-11",
+      "url": "https://jxnl.co/writing/2025/09/11/why-most-document-parsing-sucks-adit-reducto/",
+      "summary": "A conversation with Adit, CEO of Reducto, covering challenges of document ingestion, parsing tables and forms, hybrid CV + VLM pipelines, and optimizing representations for reliable AI systems.",
+      "source": "Writing",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Why Your AI Is Failing in Production (Ben & Sidhant)",
+      "date": "2025-09-11",
+      "url": "https://jxnl.co/writing/2025/09/11/why-your-ai-is-failing-in-production-ben--sidhant/",
+      "summary": "AI monitoring, production testing, and data analysis frameworks for identifying issues in AI systems and implementing structured monitoring.",
+      "source": "Writing",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Context Engineering: Agent Frameworks and Form Factors",
+      "date": "2025-09-04",
+      "url": "https://jxnl.co/writing/2025/09/04/context-engineering-agent-frameworks-and-form-factors/",
+      "summary": "How to choose between chatbots, workflows, and research artifacts - and navigate the autonomy spectrum from deterministic systems to tool-calling loops",
+      "source": "Writing",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Context Engineering: Rapid Agent Prototyping",
+      "date": "2025-09-04",
+      "url": "https://jxnl.co/writing/2025/09/04/context-engineering-rapid-agent-prototyping/",
+      "summary": "How to test agent ideas in hours using Claude Code SDK without building orchestration infrastructure - proven methodology from consulting engagements",
+      "source": "Writing",
+      "topics": [
+        "Agent",
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Two Experiments We Need to Run on AI Agent Compaction",
+      "date": "2025-08-30",
+      "url": "https://jxnl.co/writing/2025/08/30/context-engineering-compaction/",
+      "summary": "If in-context learning is gradient descent, then compaction is momentum. Here are two research directions that could transform how we understand and optimize agentic systems.",
+      "source": "Writing",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Slash Commands vs Subagents: How to Keep AI Tools Focused",
+      "date": "2025-08-29",
+      "url": "https://jxnl.co/writing/2025/08/29/context-engineering-slash-commands-subagents/",
+      "summary": "When AI tools get flooded with messy information, they lose focus. Should you use slash commands that add everything to the main chat, or subagents that work separately? A study using Claude Code.",
+      "source": "Writing",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Context Engineering Series: Building Better Agentic RAG Systems",
+      "date": "2025-08-28",
+      "url": "https://jxnl.co/writing/2025/08/28/context-engineering-index/",
+      "summary": "A comprehensive guide to moving beyond chunks toward structured tool responses that teach agents how to navigate data landscapes. Learn from real implementations across coding agents and enterprise systems.",
+      "source": "Writing",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Beyond Chunks: Why Context Engineering is the Future of RAG",
+      "date": "2025-08-27",
+      "url": "https://jxnl.co/writing/2025/08/27/facets-context-engineering/",
+      "summary": "Learn how to move beyond traditional chunk-based RAG to context engineering that gives agents peripheral vision of data landscapes. Explore four levels from basic chunks to faceted search with business outcomes and practical implementation strategies.",
+      "source": "Writing",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "RAG Office Hours — Preview and Next Cohort",
+      "date": "2025-08-10",
+      "url": "https://jxnl.co/writing/2025/08/10/rag-office-hours--preview-and-next-cohort/",
+      "summary": "Archive of questions we tackled in office hours across cohorts.",
+      "source": "Writing",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "RAG for Coding Agents Lightning Series",
+      "date": "2025-06-19",
+      "url": "https://jxnl.co/writing/2025/06/19/rag-for-coding-agents-lightning-series/",
+      "summary": "The world of autonomous coding agents is rapidly evolving, with fundamental disagreements emerging about the best approaches to building reliable, high-performance systems. This Lightning Series brings together the minds behind some of the most successful coding agents—from SWE-Bench champions to billion-dollar…",
+      "source": "Writing",
+      "topics": [
+        "Agent",
+        "评测",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "RAG Anti-Patterns with Skylar Payne",
+      "date": "2025-06-11",
+      "url": "https://jxnl.co/writing/2025/06/11/rag-anti-patterns-with-skylar-payne/",
+      "summary": "",
+      "source": "Writing",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "How to invest in AI w/ MCPS and Data Analytics",
+      "date": "2025-06-09",
+      "url": "https://jxnl.co/writing/2025/06/09/how-to-invest-in-ai-w-mcps-and-data-analytics/",
+      "summary": "",
+      "source": "Writing",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Systematically Improving RAG with Raindrop and Oleve",
+      "date": "2025-05-29",
+      "url": "https://jxnl.co/writing/2025/05/29/systematically-improving-rag-with-raindrop-and-oleve/",
+      "summary": "",
+      "source": "Writing",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Pricing AI Agents, Headcount, and the Economic Reality",
+      "date": "2025-05-20",
+      "url": "https://jxnl.co/writing/2025/05/20/pricing-ai-agents-headcount-and-the-economic-reality/",
+      "summary": "",
+      "source": "Writing",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "There Are Only 6 RAG Evals",
+      "date": "2025-05-19",
+      "url": "https://jxnl.co/writing/2025/05/19/there-are-only-6-rag-evals/",
+      "summary": "There are only 6 fundamental ways to evaluate a RAG system. Here's how to do it.",
+      "source": "Writing",
+      "topics": [
+        "评测",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Free Lightning Lessons to Advance Your RAG Implementations",
+      "date": "2025-05-09",
+      "url": "https://jxnl.co/writing/2025/05/09/free-lightning-lessons-to-advance-your-rag-implementations/",
+      "summary": "I'll be hosting industry experts to share practical techniques for enhancing your Retrieval Augmented Generation (RAG) systems.",
+      "source": "Writing",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Creating Content That Converts: My Guide for AI Consultants",
+      "date": "2025-04-04",
+      "url": "https://jxnl.co/writing/2025/04/04/creating-content-that-converts-my-guide-for-ai-consultants/",
+      "summary": "A comprehensive guide for AI consultants on creating content that converts prospects into clients, building a personal brand, and escaping the time-for-money trap.",
+      "source": "Writing",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Authority in RAG Systems: The Missing Piece in Your Retrieval Strategy",
+      "date": "2025-03-06",
+      "url": "https://jxnl.co/writing/2025/03/06/authority-in-rag-systems-the-missing-piece-in-your-retrieval-strategy/",
+      "summary": "Learn how to integrate authority into retrieval-augmented generation (RAG) systems, including case studies, open-source tools, and best practices for software engineers focused on information retrieval.",
+      "source": "Writing",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Fine-Tuning Embedding Models for Enterprise RAG: Lessons from Glean",
+      "date": "2025-03-06",
+      "url": "https://jxnl.co/writing/2025/03/06/fine-tuning-embedding-models-for-enterprise-rag-lessons-from-glean/",
+      "summary": "A deep dive into the challenges and best practices for fine-tuning embedding models in enterprise RAG systems, based on insights from Manav Rathod of Glean.",
+      "source": "Writing",
+      "topics": [
+        "后训练与 RL",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Hard Truths From the AI Trenches",
+      "date": "2025-03-05",
+      "url": "https://jxnl.co/writing/2025/03/05/ai-from-the-trenches/",
+      "summary": "A collection of hard truths from the AI trenches.",
+      "source": "Writing",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Two-Stage Triage System",
+      "date": "2025-01-29",
+      "url": "https://jxnl.co/writing/2025/01/29/two-stage-triage-system/",
+      "summary": "A comprehensive framework for implementing two-stage triage systems in AI applications with explicit error surfaces and cost optimization.",
+      "source": "Writing",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Systematically Improving RAG Applications",
+      "date": "2025-01-24",
+      "url": "https://jxnl.co/writing/2025/01/24/systematically-improving-rag-applications/",
+      "summary": "A Detailed, No-Nonsense Guide to Building Better Retrieval-Augmented Generation",
+      "source": "Writing",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "10 Foot Guns in Fine-Tuning and Few-Shots",
+      "date": "2025-01-22",
+      "url": "https://jxnl.co/writing/2025/01/22/10-foot-guns-in-fine-tuning-and-few-shots/",
+      "summary": "Common pitfalls in few-shot learning and how to avoid them.",
+      "source": "Writing",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "I Used AI Agents to Add 50+ Cross-Links to My Blog (And You Can Too)",
+      "date": "2025-01-06",
+      "url": "https://jxnl.co/writing/2025/01/06/ai-agents-cross-linking/",
+      "summary": "How I used AI agents to analyze 100+ blog posts and add 50+ strategic cross-links in just 30 minutes",
+      "source": "Writing",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Systematically Improving RAG Applications Speaker Series",
+      "date": "2024-12-01",
+      "url": "https://jxnl.co/writing/2024/12/01/systematically-improving-rag-applications-speaker-series/",
+      "summary": "Collection of talks, lightning lessons, and presentations from the Systematically Improving RAG Applications series",
+      "source": "Writing",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Decomposing RAG Systems to Identify Bottlenecks",
+      "date": "2024-11-18",
+      "url": "https://jxnl.co/writing/2024/11/18/decomposing-rag-systems-to-identify-bottlenecks/",
+      "summary": "Explore the significance of topics and capabilities in enhancing RAG data applications and search functionalities across industries.",
+      "source": "Writing",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "What is Retrieval Augmented Generation?",
+      "date": "2024-11-07",
+      "url": "https://jxnl.co/writing/2024/11/07/what-is-retrieval-augmented-generation/",
+      "summary": "Retrieval Augmented Generation (RAG) is a technique that enhances the capabilities of large language models (LLMs) by integrating them with external knowledge sources.",
+      "source": "Writing",
+      "topics": [
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How to Improve RAG Applications; 6 Proven Strategies",
+      "date": "2024-11-04",
+      "url": "https://jxnl.co/writing/2024/11/04/how-to-improve-rag-applications-6-proven-strategies/",
+      "summary": "Discover six proven strategies to significantly improve your RAG system's performance.",
+      "source": "Writing",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "How to Get Started in AI Consulting:",
+      "date": "2024-10-31",
+      "url": "https://jxnl.co/writing/2024/10/31/consulting-start/",
+      "summary": "How to get started in AI consulting",
+      "source": "Writing",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Who am I?",
+      "date": "2024-10-31",
+      "url": "https://jxnl.co/writing/2024/10/31/whoami/",
+      "summary": "A personal journey exploring machine learning, art, and life experiences while learning to cope with RSI and redefining self-worth.",
+      "source": "Writing",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "How to Lead AI Engineering Teams",
+      "date": "2024-10-29",
+      "url": "https://jxnl.co/writing/2024/10/29/how-to-lead-ai-engineering-teams/",
+      "summary": "Learn how to lead AI engineering teams by focusing on the right things and empowering your team to make decisions.",
+      "source": "Writing",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "FAQ on Improving RAG Applications",
+      "date": "2024-10-26",
+      "url": "https://jxnl.co/writing/2024/10/26/faq-on-improving-rag-applications/",
+      "summary": "Answers to frequently asked questions about the",
+      "source": "Writing",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Running Effective AI Standups",
+      "date": "2024-10-25",
+      "url": "https://jxnl.co/writing/2024/10/25/running-effective-ai-standups/",
+      "summary": "Learn how to enhance AI engineering processes through rigorous and insightful updates, focusing on hypotheses, interventions, results, and trade-offs.",
+      "source": "Writing",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Effective Communication in AI Engineering: Moving Beyond Vague Updates",
+      "date": "2024-10-15",
+      "url": "https://jxnl.co/writing/2024/10/15/effective-communication-in-ai-engineering-moving-beyond-vague-updates/",
+      "summary": "Learn how to enhance AI engineering processes through rigorous and insightful updates, focusing on hypotheses, interventions, results, and trade-offs.",
+      "source": "Writing",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Dear Future AI Consultant",
+      "date": "2024-10-04",
+      "url": "https://jxnl.co/writing/2024/10/04/dear-future-ai-consultant/",
+      "summary": "Discover how to leverage your AI skills into a profitable consulting career. Join the Indie AI Consultant newsletter for actionable insights.",
+      "source": "Writing",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Why Freelancers Will Win the AI Gold Rush",
+      "date": "2024-09-27",
+      "url": "https://jxnl.co/writing/2024/09/27/why-freelancers-will-win-the-ai-gold-rush/",
+      "summary": "Explore why AI freelancing presents unparalleled opportunities for experts in 2024, surpassing previous tech revolutions.",
+      "source": "Writing",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Implementing Naturalistic Dialogue in AI Companions",
+      "date": "2024-08-30",
+      "url": "https://jxnl.co/writing/2024/08/30/naturalistic-dialogue-ai/",
+      "summary": "Explore how to implement naturalistic dialogue in AI companions for more engaging and human-like interactions.",
+      "source": "Writing",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Everything I Learned from AI Consulting",
+      "date": "2024-08-26",
+      "url": "https://jxnl.co/writing/2024/08/26/everything-i-know-about-consulting/",
+      "summary": "Discover essential insights on AI consulting, from selling outcomes to structuring proposals and maximizing your value.",
+      "source": "Writing",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Optimizing Tool Retrieval in RAG Systems: A Balanced Approach",
+      "date": "2024-08-21",
+      "url": "https://jxnl.co/writing/2024/08/21/trade-off-tool-selection/",
+      "summary": "Learn to optimize tool retrieval in RAG systems by balancing recall and precision for improved performance and efficiency.",
+      "source": "Writing",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "The RAG Playbook",
+      "date": "2024-08-19",
+      "url": "https://jxnl.co/writing/2024/08/19/rag-flywheel/",
+      "summary": "Discover a systematic approach to enhance Retrieval-Augmented Generation (RAG) systems for improved performance and user satisfaction.",
+      "source": "Writing",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Art of Looking at RAG Data",
+      "date": "2024-06-29",
+      "url": "https://jxnl.co/writing/2024/06/29/art-of-looking-at-rag-data/",
+      "summary": "Explore the significance of topics and capabilities in enhancing RAG data applications and search functionalities across industries.",
+      "source": "Writing",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Predictions for the Future of RAG",
+      "date": "2024-06-05",
+      "url": "https://jxnl.co/writing/2024/06/05/predictions-for-the-future-of-rag/",
+      "summary": "Explore the future of RAG in report generation, enhancing decision-making and resource allocation for businesses.",
+      "source": "Writing",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "10 Ways to Be Data Illiterate (and How to Avoid Them)",
+      "date": "2024-06-02",
+      "url": "https://jxnl.co/writing/2024/06/02/10-ways-to-be-data-illiterate-and-how-to-avoid-them/",
+      "summary": "Explore 10 data literacy pitfalls AI engineers face and learn strategies to enhance data skills for impactful decision-making.",
+      "source": "Writing",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Thoughts on Marketing, Positioning, and Scaling my Consulting",
+      "date": "2024-05-29",
+      "url": "https://jxnl.co/writing/2024/05/29/marketing-consulting/",
+      "summary": "Explore marketing, positioning, and scaling strategies for AI consulting. Learn to generate leads and close deals effectively.",
+      "source": "Writing",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Systematically Improving Your RAG",
+      "date": "2024-05-22",
+      "url": "https://jxnl.co/writing/2024/05/22/systematically-improving-your-rag/",
+      "summary": "Discover systematic strategies to enhance your Retrieval-Augmented Generation (RAG) systems for better performance and user experience.",
+      "source": "Writing",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Low-Hanging Fruit for RAG Search",
+      "date": "2024-05-11",
+      "url": "https://jxnl.co/writing/2024/05/11/low-hanging-fruit-for-rag-search/",
+      "summary": "Explore low-hanging fruit strategies to enhance your RAG search systems and improve user experience with practical techniques.",
+      "source": "Writing",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Losing My Hands",
+      "date": "2024-04-29",
+      "url": "https://jxnl.co/writing/2024/04/29/losing-my-hands/",
+      "summary": "A personal journey exploring the struggle of a machine learning engineer as he faces the consequences of overwork and injury during the pandemic.",
+      "source": "Writing",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Data Flywheel Go Brrr: Using Your Users to Build Better Products",
+      "date": "2024-03-28",
+      "url": "https://jxnl.co/writing/2024/03/28/data-flywheel/",
+      "summary": "Explore how data flywheels leverage user feedback to enhance product development and achieve business success with AI.",
+      "source": "Writing",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Unraveling the History of Technological Skepticism",
+      "date": "2024-03-20",
+      "url": "https://jxnl.co/writing/2024/03/20/technology-skepticism/",
+      "summary": "Explore the role of skepticism in technology's evolution, highlighting AI as a collaborative partner in education and creativity.",
+      "source": "Writing",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Levels of Complexity: RAG Applications",
+      "date": "2024-02-28",
+      "url": "https://jxnl.co/writing/2024/02/28/levels-of-complexity-rag-applications/",
+      "summary": "Explore levels of complexity in RAG applications, from basics to advanced methods for building effective systems.",
+      "source": "Writing",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Format your own prompts",
+      "date": "2024-02-20",
+      "url": "https://jxnl.co/writing/2024/02/20/formatting-strings/",
+      "summary": "Learn how to format prompts correctly for LLM libraries, avoiding common pitfalls in string formatting and library limitations.",
+      "source": "Writing",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "A feat of strength MVP for AI Apps",
+      "date": "2024-02-18",
+      "url": "https://jxnl.co/writing/2024/02/18/how-to-ship-an-mvp-for-ai-applications/",
+      "summary": "Explore how to define a successful MVP for AI applications by focusing on key segments, limitations, and user education.",
+      "source": "Writing",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Free course on Weights and Biases",
+      "date": "2024-02-14",
+      "url": "https://jxnl.co/writing/2024/02/14/weights-and-biases-course/",
+      "summary": "Explore our free, one-hour course on Weights and Biases and enhance your machine learning skills.",
+      "source": "Writing",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Stop using LGTM@Few as a metric (Better RAG)",
+      "date": "2024-02-05",
+      "url": "https://jxnl.co/writing/2024/02/05/when-to-lgtm-at-k/",
+      "summary": "Explore why LGTM@Few is an ineffective metric for retrieval augmented generation and discover better alternatives for startups.",
+      "source": "Writing",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "How to build a terrible RAG system",
+      "date": "2024-01-07",
+      "url": "https://jxnl.co/writing/2024/01/07/inverted-thinking-rag/",
+      "summary": "Explore inverted thinking to build a terrible RAG system and learn pitfalls to avoid for better recommendations.",
+      "source": "Writing",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "AI Engineer Keynote: Pydantic is all you need",
+      "date": "2023-11-02",
+      "url": "https://jxnl.co/writing/2023/11/02/ai-engineer-keynote-pydantic-is-all-you-need/",
+      "summary": "Explore the AI Engineer Summit keynote on using Pydantic for prompt engineering. Watch the insightful talk now!",
+      "source": "Writing",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "RAG is more than just embedding search",
+      "date": "2023-09-17",
+      "url": "https://jxnl.co/writing/2023/09/17/rag-is-more-than-embeddings/",
+      "summary": "Explore the nuances of Retrieval Augmented Generation (RAG) and how query understanding enhances search efficiency.",
+      "source": "Writing",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Kojima's Philosophy in LLMs: From Sticks to Ropes",
+      "date": "2023-06-01",
+      "url": "https://jxnl.co/writing/2023/06/01/kojima-sticks/",
+      "summary": "Explore Kojima's philosophy on empowerment in LLMs, advocating creativity and engagement over mere tool usage.",
+      "source": "Writing",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Good LLM Observability is just plain observability",
+      "date": "2023-04-04",
+      "url": "https://jxnl.co/writing/2023/04/04/good-llm-observability/",
+      "summary": "Explore how to enhance AI agents with LLM observability and Open Telemetry for better performance and optimization.",
+      "source": "Writing",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    }
+  ]
+}

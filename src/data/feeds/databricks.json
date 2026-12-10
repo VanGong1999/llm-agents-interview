@@ -1,0 +1,378 @@
+{
+  "id": "databricks",
+  "fetchedAt": "2026-12-10",
+  "posts": [
+    {
+      "title": "Integrating NVIDIA TensorRT-LLM with the Databricks Inference Stack",
+      "date": "2023-12-21",
+      "url": "https://www.databricks.com/blog/Integrating-NVIDIA-TensorRT-LLM",
+      "summary": "Over the past six months, we've been working with NVIDIA to get the most out of their new TensorRT-LLM library. TensorRT-LLM provides an easy-to-use Python interface to integrate with a web server for fast, efficient inference performance with LLMs.",
+      "source": "AI 工程档案",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introducing Mixtral 8x7B with Databricks Model Serving",
+      "date": "2023-12-21",
+      "url": "https://www.databricks.com/blog/introducing-mixtral-8x7b-databricks-model-serving",
+      "summary": "Today, Databricks is excited to announce support for Mixtral 8x7B in Model Serving. Mixtral 8x7B is a sparse Mixture of Experts (MoE) open language model that outperforms or matches many state-of-the-art models.",
+      "source": "AI 工程档案",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Offline LLM Evaluation: Step-by-Step GenAI Application Assessment on Databricks",
+      "date": "2023-12-14",
+      "url": "https://www.databricks.com/blog/offline-llm-evaluation-step-by-step-genai-application-assessment",
+      "summary": "A comprehensive guide to offline evaluation of large language models (LLMs) for generative AI applications on Databricks.",
+      "source": "AI 工程档案",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Your data, your model: How custom LLMs can turbocharge operations while protecting valuable IP",
+      "date": "2023-11-28",
+      "url": "https://www.databricks.com/blog/your-data-your-model-how-custom-llms-can-turbocharge-operations-while-protecting-valuable-ip",
+      "summary": "Learn how custom LLMs and RAG help enterprises turn proprietary data into competitive advantage while maintaining strong data governance and security.",
+      "source": "AI 工程档案",
+      "topics": [
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Creating a bespoke LLM for AI-generated documentation",
+      "date": "2023-11-21",
+      "url": "https://www.databricks.com/blog/creating-bespoke-llm-ai-generated-documentation",
+      "summary": "Learn how Databricks built a bespoke LLM for AI-generated documentation in Databricks Unity Catalog. This feature was built by two engineers in just one month.",
+      "source": "AI 工程档案",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Patronus AI: Using LLMs to Detect Business-Sensitive Information",
+      "date": "2023-11-01",
+      "url": "https://www.databricks.com/blog/patronus-ai-using-llms-to-detect-business-sensitive-information",
+      "summary": "EnterprisePII is a first-of-its-kind large language model (LLM) data set aimed at detecting business-sensitive information.",
+      "source": "AI 工程档案",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Announcing MLflow 2.8 LLM-as-a-judge metrics and Best Practices for LLM Evaluation of RAG Applications, Part 2",
+      "date": "2023-10-31",
+      "url": "https://www.databricks.com/blog/announcing-mlflow-28-llm-judge-metrics-and-best-practices-llm-evaluation-rag-applications-part",
+      "summary": "MLflow 2.8 introduces automated evaluation with LLM judges, saving time and costs. Data cleaning enhances RAG application performance. Try it now!",
+      "source": "AI 工程档案",
+      "topics": [
+        "评测",
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Training LLMs at Scale with AMD MI250 GPUs",
+      "date": "2023-10-30",
+      "url": "https://www.databricks.com/blog/training-llms-scale-amd-mi250-gpus",
+      "summary": "We benchmarked LLM training on a multi-node AMD MI250 cluster and found near-linear scaling on up to 128 GPUs, demonstrating a compelling option for multi-node LLM training.",
+      "source": "AI 工程档案",
+      "topics": [
+        "评测",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "LLM Training on Unity Catalog data with MosaicML Streaming Dataset",
+      "date": "2023-10-17",
+      "url": "https://www.databricks.com/blog/llm-training-unity-catalog-data-mosaicml-streaming-dataset",
+      "summary": "Train large language models (LLMs) using Unity Catalog and MosaicML data on Databricks for advanced AI capabilities.",
+      "source": "AI 工程档案",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "LLM Inference Performance Engineering: Best Practices",
+      "date": "2023-10-12",
+      "url": "https://www.databricks.com/blog/llm-inference-performance-engineering-best-practices",
+      "summary": "Best practices for LLM inference performance: key metrics like TTFT and MBU, batching strategies, quantization, and benchmark results for MPT-7B and Llama2-70B.",
+      "source": "AI 工程档案",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "评测",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Announcing Inference Tables: Simplified Monitoring and Diagnostics for AI models",
+      "date": "2023-10-05",
+      "url": "https://www.databricks.com/blog/announcing-inference-tables-simplified-monitoring-and-diagnostics-ai-models",
+      "summary": "Inference Tables enable you to continuously capture input and predictions from Model Serving endpoints and log them into a Unity Catalog Delta Table.",
+      "source": "AI 工程档案",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Deploy Private LLMs using Databricks Model Serving",
+      "date": "2023-09-28",
+      "url": "https://www.databricks.com/blog/announcing-gpu-and-llm-optimization-support-model-serving",
+      "summary": "Deploy private LLMs with optimized GPU support using Databricks Model Serving for efficient and scalable AI solutions.",
+      "source": "AI 工程档案",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Solution Accelerator: LLMs for Manufacturing",
+      "date": "2023-09-21",
+      "url": "https://www.databricks.com/blog/solution-accelerator-llms-manufacturing",
+      "summary": "Accelerate your manufacturing processes with Databricks' solution accelerator for large language models (LLMs).",
+      "source": "AI 工程档案",
+      "topics": [
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introducing MLflow 2.7 with new LLMOps capabilities",
+      "date": "2023-09-14",
+      "url": "https://www.databricks.com/blog/mlflow-2-7-llmops-prompt-eng-ai-gateway-updates",
+      "summary": "MLflow 2.7 introduces new LLMOps capabilities, enhancing prompt engineering and AI gateway functionalities.",
+      "source": "AI 工程档案",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Best Practices for LLM Evaluation of RAG Applications",
+      "date": "2023-09-12",
+      "url": "https://www.databricks.com/blog/LLM-auto-eval-best-practices-RAG",
+      "summary": "This blog post discusses best practices for evaluating retrieval-augmented generation (RAG) applications using large language models (LLMs).",
+      "source": "AI 工程档案",
+      "topics": [
+        "评测",
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Efficient Fine-Tuning with LoRA: A Guide to Optimal Parameter Selection for Large Language Models",
+      "date": "2023-08-30",
+      "url": "https://www.databricks.com/blog/efficient-fine-tuning-lora-guide-llms",
+      "summary": "Explore efficient fine-tuning of large language models using Low Rank Adaptation (LoRA) for cost-effective and high-quality AI solutions.",
+      "source": "AI 工程档案",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Automated Analysis of Product Reviews Using Large Language Models (LLMs)",
+      "date": "2023-08-29",
+      "url": "https://www.databricks.com/blog/automated-analysis-product-reviews-using-large-language-models-llms",
+      "summary": "Explore how Large Language Models (LLMs) revolutionize product review analysis, offering scalable, consistent insights for retail.",
+      "source": "AI 工程档案",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introducing Llama2-70B-Chat with MosaicML Inference",
+      "date": "2023-08-24",
+      "url": "https://www.databricks.com/blog/llama2-inference",
+      "summary": "Llama2-70B-Chat is a leading AI model for text completion, comparable with ChatGPT in terms of quality. Today, organizations can leverage this state-of-the-art model through a simple API with enterprise-grade reliability, security, and performance by using MosaicML Inference and MLflow AI Gateway.",
+      "source": "AI 工程档案",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Databricks + MosaicML",
+      "date": "2023-07-19",
+      "url": "https://www.databricks.com/blog/databricks-mosaicml",
+      "summary": "Today, we’re excited to share that we’ve completed our acquisition of MosaicML, a leading platform for creating and customizing generative AI models for your enterprise. Since the founding of Databricks, our mission has been to democratize data and AI for every enterprise.",
+      "source": "AI 工程档案",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Building your Generative AI apps with Meta's Llama 2 and Databricks",
+      "date": "2023-07-18",
+      "url": "https://www.databricks.com/blog/building-your-generative-ai-apps-metas-llama-2-and-databricks",
+      "summary": "Learn how to build generative AI applications using Meta's Llama 2 models on the Databricks platform for enhanced AI capabilities.",
+      "source": "AI 工程档案",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "LLMs in the lakehouse: a quantum leap forward for the public sector",
+      "date": "2023-07-17",
+      "url": "https://www.databricks.com/blog/llms-lakehouse-quantum-leap-forward-public-sector",
+      "summary": "A detailed look at opportunities and challenges around deploying LLMs within Public Sector organizations.",
+      "source": "AI 工程档案",
+      "topics": [
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Guest Post: Using Lamini to train your own LLM on your Databricks data",
+      "date": "2023-06-15",
+      "url": "https://www.databricks.com/blog/guest-post-using-lamini-train-your-own-llm-your-databricks-data",
+      "summary": "Learn how to use Lamini to train your own large language model (LLM) on Databricks data for customized AI solutions.",
+      "source": "AI 工程档案",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "What is LLMOps?",
+      "date": "2023-06-12",
+      "url": "https://www.databricks.com/blog/what-is-llmops",
+      "summary": "LLMOps extends MLOps practices to large language models so organizations can build, deploy and manage LLM powered applications in a reliable, governed way.",
+      "source": "AI 工程档案",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Announcing MLflow 2.4: LLMOps Tools for Robust Model Evaluation",
+      "date": "2023-06-07",
+      "url": "https://www.databricks.com/blog/announcing-mlflow-24-llmops-tools-robust-model-evaluation",
+      "summary": "LLMs present a massive opportunity for organizations of all scales to quickly build powerful applications and deliver business value.",
+      "source": "AI 工程档案",
+      "topics": [
+        "Agent",
+        "模型发布",
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Now Available: New Generative AI Learning Offerings",
+      "date": "2023-06-06",
+      "url": "https://www.databricks.com/blog/now-available-new-generative-ai-learning-offerings",
+      "summary": "Announcing new Generative AI learning offerings on Databricks Academy. Enroll in the Large Language Models course today for production-ready skills!",
+      "source": "AI 工程档案",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Better LLMs with Better Data using Cleanlab Studio",
+      "date": "2023-06-01",
+      "url": "https://www.databricks.com/blog/better-llms-better-data-using-cleanlab-studio",
+      "summary": "Learn how to systematically improve LLM training data to boost performance without spending any time or resources.",
+      "source": "AI 工程档案",
+      "topics": [
+        "预训练与数据",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Cloudflare R2 and MosaicML: Train LLMs on Any Compute with Zero Switching Costs",
+      "date": "2023-05-23",
+      "url": "https://www.databricks.com/blog/cloudflare-r2-mosaicml",
+      "summary": "Together, Cloudflare and MosaicML give users the freedom to train LLMs on any compute, anywhere in the world, for faster, cheaper training runs without vendor lock-in.",
+      "source": "AI 工程档案",
+      "topics": [
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Enroll in our New Expert-Led Large Language Models (LLMs) Courses on edX",
+      "date": "2023-05-01",
+      "url": "https://www.databricks.com/blog/enroll-our-new-expert-led-large-language-models-llms-courses-edx",
+      "summary": "As Large Language Model (LLM) applications disrupt countless industries, generative AI is becoming an important foundational technology. The demand for LLM-based applications is skyrocketing, and so is the demand for engineers who can build them.",
+      "source": "AI 工程档案",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Fine-Tuning Large Language Models with Hugging Face and DeepSpeed",
+      "date": "2023-03-20",
+      "url": "https://www.databricks.com/blog/fine-tuning-large-language-models-hugging-face-and-deepspeed",
+      "summary": "Learn how to fine-tune T5 language models using Hugging Face and DeepSpeed on Databricks for specialized tasks.",
+      "source": "AI 工程档案",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Announcing General Availability of Databricks Model Serving",
+      "date": "2023-03-07",
+      "url": "https://www.databricks.com/blog/announcing-general-availability-databricks-model-serving",
+      "summary": "Databricks Model Serving is now generally available, offering scalable and reliable model deployment for machine learning.",
+      "source": "AI 工程档案",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "MosaicML StreamingDataset: Fast, Accurate Streaming of Training Data from Cloud Storage",
+      "date": "2023-02-09",
+      "url": "https://www.databricks.com/blog/mosaicml-streamingdataset",
+      "summary": "Loading your training data becomes an escalating challenge as datasets grow bigger in size and the number of nodes scales. We built StreamingDataset to make training on large datasets from cloud storage as fast, cheap, and scalable as possible. Specially designed for multi-node, distributed training, StreamingDataset…",
+      "source": "AI 工程档案",
+      "topics": [
+        "预训练与数据",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Blazingly Fast LLM Evaluation for In-Context Learning",
+      "date": "2023-02-02",
+      "url": "https://www.databricks.com/blog/llm-evaluation-for-icl",
+      "summary": "With MosaicML you can now evaluate LLMs on in-context learning tasks (LAMBADA, HellaSwag, PIQA, and more) hundreds of times faster than other evaluation harnesses. For 70B parameter models, LAMBADA takes only 100 seconds to evaluate on 64 A100 GPUs, and evaluation of a 1.2 trillion parameter model takes less than 12…",
+      "source": "AI 工程档案",
+      "topics": [
+        "Agent",
+        "评测",
+        "上下文与记忆",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Announcing Availability of MLflow 2.0",
+      "date": "2022-11-15",
+      "url": "https://www.databricks.com/blog/announcing-availability-mlflow-20",
+      "summary": "Discover MLflow 2.0 on Databricks, the standard platform for end-to-end MLOps, featuring new tools for tracking, sharing, and deploying machine learning models.",
+      "source": "AI 工程档案",
+      "topics": [
+        "模型发布"
+      ]
+    }
+  ]
+}

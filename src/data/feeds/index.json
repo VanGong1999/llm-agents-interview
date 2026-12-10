@@ -1,0 +1,3361 @@
+{
+  "groups": {
+    "model": "模型公司与实验室",
+    "agent": "Agent 与编程",
+    "infra": "AI Infra",
+    "researcher": "研究员与工程作者"
+  },
+  "companies": [
+    {
+      "id": "anthropic",
+      "name": "Anthropic",
+      "country": "美国",
+      "group": "model",
+      "homepage": "https://www.anthropic.com",
+      "note": "",
+      "status": "ok",
+      "failedSources": 0,
+      "failedPages": 0,
+      "checkedAt": "",
+      "archive": true,
+      "fetchedAt": "2026-12-10",
+      "count": 473,
+      "from": "2021-12-01",
+      "to": "2026-12-08",
+      "sources": {
+        "Claude 博客": 203,
+        "Research": 135,
+        "News": 105,
+        "Engineering": 30
+      },
+      "topics": {
+        "Agent": 242,
+        "对齐与安全": 122,
+        "模型发布": 76,
+        "大模型研究": 72,
+        "上下文与记忆": 47,
+        "AI Infra": 45,
+        "评测": 41,
+        "可解释性": 35,
+        "后训练与 RL": 15,
+        "推理工程": 8,
+        "预训练与数据": 6
+      },
+      "latest": [
+        {
+          "title": "Workload Authorization Grant: an open standard for secure agent access",
+          "url": "https://claude.com/resources/articles/workload-authorization-grant",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "Can coding agents accelerate social science?",
+          "url": "https://www.anthropic.com/research/social-science-rct",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "How Anthropic's engineers turn ideas into AI agents",
+          "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "country": "美国",
+      "group": "model",
+      "homepage": "https://openai.com/news/",
+      "note": "",
+      "status": "ok",
+      "failedSources": 0,
+      "failedPages": 0,
+      "checkedAt": "2026-12-10",
+      "archive": false,
+      "fetchedAt": "2026-12-10",
+      "count": 861,
+      "from": "2016-02-25",
+      "to": "2026-12-09",
+      "sources": {
+        "Research": 212,
+        "Product": 118,
+        "Safety & Alignment": 84,
+        "News": 81,
+        "Company": 67,
+        "Global Affairs": 58,
+        "Publication": 35,
+        "Security": 33,
+        "Startup": 29,
+        "Story": 29,
+        "Safety": 27,
+        "Engineering": 25,
+        "OpenAI Academy": 11,
+        "Demos": 9,
+        "AI Adoption": 8,
+        "Webinars": 6,
+        "Guides": 6,
+        "Release": 6,
+        "API": 5,
+        "Applied AI": 4,
+        "ChatGPT": 4,
+        "Science": 3,
+        "OpenAI on OpenAI": 1
+      },
+      "topics": {
+        "Agent": 282,
+        "对齐与安全": 243,
+        "模型发布": 229,
+        "大模型研究": 201,
+        "AI Infra": 82,
+        "评测": 72,
+        "后训练与 RL": 56,
+        "上下文与记忆": 43,
+        "可解释性": 14,
+        "预训练与数据": 8,
+        "Agentic RL": 7,
+        "推理工程": 5,
+        "RSI 与自改进": 2
+      },
+      "latest": [
+        {
+          "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+          "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+          "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "Scaling a coordinated response to critical vulnerabilities",
+          "url": "https://openai.com/index/vulnerability-response-with-ai",
+          "date": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "deepmind",
+      "name": "Google DeepMind",
+      "country": "美国 / 英国",
+      "group": "model",
+      "homepage": "https://deepmind.google/discover/blog/",
+      "note": "",
+      "status": "ok",
+      "failedSources": 0,
+      "failedPages": 0,
+      "checkedAt": "",
+      "archive": true,
+      "fetchedAt": "2026-12-10",
+      "count": 865,
+      "from": "2011-03-10",
+      "to": "2026-12-03",
+      "sources": {
+        "Google Research": 385,
+        "论文": 272,
+        "DeepMind Blog": 208
+      },
+      "topics": {
+        "大模型研究": 568,
+        "Agent": 116,
+        "后训练与 RL": 112,
+        "上下文与记忆": 66,
+        "AI Infra": 61,
+        "对齐与安全": 58,
+        "评测": 56,
+        "预训练与数据": 47,
+        "Agentic RL": 29,
+        "模型发布": 28,
+        "推理工程": 26,
+        "可解释性": 16
+      },
+      "latest": [
+        {
+          "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+          "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "Google Antigravity: Agentic Scientific Literature Workflows",
+          "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Video models are in-context learners",
+          "url": "https://deepmind.google/research/publications/285811/",
+          "date": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "meta",
+      "name": "Meta AI",
+      "country": "美国",
+      "group": "model",
+      "homepage": "https://ai.meta.com/blog/",
+      "note": "",
+      "status": "ok",
+      "failedSources": 0,
+      "failedPages": 0,
+      "checkedAt": "",
+      "archive": true,
+      "fetchedAt": "2026-12-10",
+      "count": 517,
+      "from": "2014-11-10",
+      "to": "2026-12-07",
+      "sources": {
+        "Meta AI Blog": 388,
+        "Engineering at Meta": 129
+      },
+      "topics": {
+        "大模型研究": 335,
+        "AI Infra": 87,
+        "Agent": 48,
+        "模型发布": 43,
+        "上下文与记忆": 37,
+        "对齐与安全": 33,
+        "评测": 25,
+        "推理工程": 23,
+        "后训练与 RL": 22,
+        "预训练与数据": 18,
+        "Agentic RL": 3,
+        "可解释性": 3
+      },
+      "latest": [
+        {
+          "title": "From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta",
+          "url": "https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
+          "url": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "How Meta Uses AI Agents to Scale ML Innovations Across Ads Ranking Models",
+          "url": "https://engineering.fb.com/2026/11/18/ml-applications/ai-agents-to-scale-ml-innovations-across-ads-ranking-models/",
+          "date": "2026-11-18"
+        }
+      ]
+    },
+    {
+      "id": "microsoft",
+      "name": "Microsoft Research",
+      "country": "美国",
+      "group": "model",
+      "homepage": "https://www.microsoft.com/en-us/research/blog/",
+      "note": "",
+      "status": "unavailable",
+      "failedSources": 1,
+      "failedPages": 0,
+      "checkedAt": "2026-12-10",
+      "archive": true,
+      "fetchedAt": "2026-12-09",
+      "count": 0,
+      "from": "",
+      "to": "",
+      "sources": {},
+      "topics": {},
+      "latest": []
+    },
+    {
+      "id": "xai",
+      "name": "xAI",
+      "country": "美国",
+      "group": "model",
+      "homepage": "https://spacexsi.com/news",
+      "note": "x.ai/news 已整体迁移至 spacexsi.com/news",
+      "status": "ok",
+      "failedSources": 0,
+      "failedPages": 0,
+      "checkedAt": "",
+      "archive": true,
+      "fetchedAt": "2026-12-10",
+      "count": 25,
+      "from": "2023-11-06",
+      "to": "2026-09-21",
+      "sources": {
+        "News": 25
+      },
+      "topics": {
+        "模型发布": 20,
+        "Agent": 12,
+        "大模型研究": 4,
+        "AI Infra": 2,
+        "上下文与记忆": 2,
+        "预训练与数据": 1,
+        "可解释性": 1
+      },
+      "latest": [
+        {
+          "title": "Introducing Grok 4.7",
+          "url": "https://spacexsi.com/news/grok-4-7",
+          "date": "2026-09-21"
+        },
+        {
+          "title": "Biosecurity at the frontier",
+          "url": "https://spacexsi.com/news/biosafety-at-the-frontier",
+          "date": "2026-09-01"
+        },
+        {
+          "title": "Grok 4.6 on Microsoft Foundry",
+          "url": "https://spacexsi.com/news/grok-4-6-microsoft-foundry",
+          "date": "2026-08-26"
+        }
+      ]
+    },
+    {
+      "id": "mistral",
+      "name": "Mistral AI",
+      "country": "法国",
+      "group": "model",
+      "homepage": "https://mistral.ai/news/",
+      "note": "",
+      "status": "ok",
+      "failedSources": 0,
+      "failedPages": 0,
+      "checkedAt": "",
+      "archive": true,
+      "fetchedAt": "2026-12-10",
+      "count": 51,
+      "from": "2023-09-27",
+      "to": "2026-12-02",
+      "sources": {
+        "News": 51
+      },
+      "topics": {
+        "模型发布": 21,
+        "Agent": 19,
+        "大模型研究": 11,
+        "AI Infra": 9,
+        "上下文与记忆": 6,
+        "推理工程": 3,
+        "对齐与安全": 2,
+        "后训练与 RL": 2,
+        "评测": 1
+      },
+      "latest": [
+        {
+          "title": "Content authenticity and detection tools for generative AI transparency",
+          "url": "https://mistral.ai/news/content-authenticity/",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "GLM 5.4 is now available on Mistral Cloud",
+          "url": "https://mistral.ai/news/glm-5-4/",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
+          "url": "https://mistral.ai/news/keyrings-textorca-watermark/",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "ai2",
+      "name": "Ai2（Allen Institute for AI）",
+      "country": "美国",
+      "group": "model",
+      "homepage": "https://allenai.org/blog",
+      "note": "",
+      "status": "ok",
+      "failedSources": 0,
+      "failedPages": 0,
+      "checkedAt": "",
+      "archive": true,
+      "fetchedAt": "2026-12-10",
+      "count": 114,
+      "from": "2023-08-18",
+      "to": "2026-12-02",
+      "sources": {
+        "Blog": 114
+      },
+      "topics": {
+        "大模型研究": 66,
+        "评测": 29,
+        "模型发布": 28,
+        "预训练与数据": 19,
+        "Agent": 18,
+        "AI Infra": 15,
+        "后训练与 RL": 9,
+        "上下文与记忆": 8,
+        "对齐与安全": 6,
+        "Agentic RL": 1,
+        "可解释性": 1,
+        "推理工程": 1
+      },
+      "latest": [
+        {
+          "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+          "url": "https://allenai.org/blog/molmoweb2",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+          "url": "https://allenai.org/blog/dr-tulu2",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+          "url": "https://allenai.org/blog/olmicro",
+          "date": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "thinkingmachines",
+      "name": "Thinking Machines Lab",
+      "country": "美国",
+      "group": "model",
+      "homepage": "https://thinkingmachines.ai/blog/",
+      "note": "",
+      "status": "ok",
+      "failedSources": 0,
+      "failedPages": 0,
+      "checkedAt": "",
+      "archive": true,
+      "fetchedAt": "2026-12-10",
+      "count": 22,
+      "from": "2025-09-10",
+      "to": "2026-11-24",
+      "sources": {
+        "News": 14,
+        "Connectionism": 8
+      },
+      "topics": {
+        "大模型研究": 15,
+        "后训练与 RL": 8,
+        "AI Infra": 7,
+        "模型发布": 5,
+        "对齐与安全": 2,
+        "推理工程": 2,
+        "Agent": 1,
+        "上下文与记忆": 1
+      },
+      "latest": [
+        {
+          "title": "Training a Scalable Forecasting Agent (Guest Post with Mantic)",
+          "url": "https://thinkingmachines.ai/news/training-a-scalable-forecasting-agent/",
+          "date": "2026-11-24"
+        },
+        {
+          "title": "Introducing Inkling 2 Mini",
+          "url": "https://thinkingmachines.ai/news/inkling-2-mini/",
+          "date": "2026-11-20"
+        },
+        {
+          "title": "End‑to‑End 4‑Bit Training",
+          "url": "https://thinkingmachines.ai/blog/end-to-end-4-bit-training/",
+          "date": "2026-11-13"
+        }
+      ]
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor",
+      "country": "美国",
+      "group": "agent",
+      "homepage": "https://cursor.com/blog",
+      "note": "",
+      "status": "ok",
+      "failedSources": 0,
+      "failedPages": 0,
+      "checkedAt": "",
+      "archive": true,
+      "fetchedAt": "2026-12-10",
+      "count": 101,
+      "from": "2023-06-11",
+      "to": "2026-10-29",
+      "sources": {
+        "Blog": 101
+      },
+      "topics": {
+        "Agent": 84,
+        "模型发布": 12,
+        "AI Infra": 12,
+        "后训练与 RL": 7,
+        "评测": 6,
+        "上下文与记忆": 6,
+        "大模型研究": 3,
+        "推理工程": 3,
+        "对齐与安全": 2,
+        "预训练与数据": 1,
+        "Agentic RL": 1
+      },
+      "latest": [
+        {
+          "title": "Security notice — malicious version of Anthropic.claude-code (2.1.312 and 2.1.313) identified in the Cursor VS Code Extension Marketplace",
+          "url": "https://cursor.com/blog/claude-code-extension-security-notice",
+          "date": "2026-10-29"
+        },
+        {
+          "title": "Cloud agents start 3x faster with builds",
+          "url": "https://cursor.com/blog/builds",
+          "date": "2026-08-13"
+        },
+        {
+          "title": "Cursor earns AIUC-1 certification for agent security and reliability",
+          "url": "https://cursor.com/blog/aiuc-1",
+          "date": "2026-08-13"
+        }
+      ]
+    },
+    {
+      "id": "cognition",
+      "name": "Cognition（Devin / Windsurf）",
+      "country": "美国",
+      "group": "agent",
+      "homepage": "https://cognition.com/blog",
+      "note": "",
+      "status": "ok",
+      "failedSources": 0,
+      "failedPages": 0,
+      "checkedAt": "",
+      "archive": true,
+      "fetchedAt": "2026-12-10",
+      "count": 89,
+      "from": "2024-03-12",
+      "to": "2026-12-03",
+      "sources": {
+        "Blog": 89
+      },
+      "topics": {
+        "Agent": 79,
+        "模型发布": 18,
+        "评测": 8,
+        "AI Infra": 7,
+        "后训练与 RL": 4,
+        "对齐与安全": 4,
+        "上下文与记忆": 4,
+        "Agentic RL": 1,
+        "大模型研究": 1
+      },
+      "latest": [
+        {
+          "title": "Cognition at $78B: Building and Securing the World’s Software",
+          "url": "https://cognition.com/blog/cognition-at-78b",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "Introducing SWE-2.1",
+          "url": "https://cognition.com/blog/swe-2-1",
+          "date": "2026-11-24"
+        },
+        {
+          "title": "Introducing SWE-2 Flash",
+          "url": "https://cognition.com/blog/swe-2-flash",
+          "date": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "github",
+      "name": "GitHub Copilot",
+      "country": "美国",
+      "group": "agent",
+      "homepage": "https://github.blog/ai-and-ml/",
+      "note": "",
+      "status": "ok",
+      "failedSources": 0,
+      "failedPages": 0,
+      "checkedAt": "",
+      "archive": true,
+      "fetchedAt": "2026-12-10",
+      "count": 200,
+      "from": "2018-09-18",
+      "to": "2026-12-07",
+      "sources": {
+        "AI & ML": 197,
+        "Engineering": 3
+      },
+      "topics": {
+        "Agent": 181,
+        "大模型研究": 26,
+        "上下文与记忆": 23,
+        "评测": 6,
+        "AI Infra": 5,
+        "对齐与安全": 5,
+        "后训练与 RL": 3,
+        "推理工程": 2,
+        "模型发布": 2
+      },
+      "latest": [
+        {
+          "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+          "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+          "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "The latest on GitHub Copilot",
+          "url": "https://blog.github.com/ai-and-ml/github-copilot/",
+          "date": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "langchain",
+      "name": "LangChain",
+      "country": "美国",
+      "group": "agent",
+      "homepage": "https://www.langchain.com/blog",
+      "note": "",
+      "status": "ok",
+      "failedSources": 0,
+      "failedPages": 0,
+      "checkedAt": "",
+      "archive": true,
+      "fetchedAt": "2026-12-10",
+      "count": 513,
+      "from": "2023-01-16",
+      "to": "2026-12-08",
+      "sources": {
+        "Blog": 513
+      },
+      "topics": {
+        "Agent": 385,
+        "上下文与记忆": 124,
+        "大模型研究": 122,
+        "评测": 71,
+        "AI Infra": 36,
+        "模型发布": 21,
+        "后训练与 RL": 18,
+        "对齐与安全": 17,
+        "预训练与数据": 7,
+        "推理工程": 3,
+        "RSI 与自改进": 1
+      },
+      "latest": [
+        {
+          "title": "Building Persistent Agents",
+          "url": "https://www.langchain.com/blog/building-persistent-agents",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith",
+          "url": "https://www.langchain.com/blog/how-cogent-security-is-building-the-first-ai-native-cyber-defense-factory-with-langsmith",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "The unreasonable effectiveness of ticketing systems for agents",
+          "url": "https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "factory",
+      "name": "Factory",
+      "country": "美国",
+      "group": "agent",
+      "homepage": "https://factory.com/news",
+      "note": "",
+      "status": "ok",
+      "failedSources": 0,
+      "failedPages": 0,
+      "checkedAt": "",
+      "archive": true,
+      "fetchedAt": "2026-12-10",
+      "count": 186,
+      "from": "2023-11-02",
+      "to": "2026-12-08",
+      "sources": {
+        "Articles": 121,
+        "News": 65
+      },
+      "topics": {
+        "Agent": 164,
+        "上下文与记忆": 16,
+        "评测": 14,
+        "对齐与安全": 13,
+        "AI Infra": 11,
+        "大模型研究": 9,
+        "推理工程": 5,
+        "模型发布": 4,
+        "RSI 与自改进": 2,
+        "后训练与 RL": 1
+      },
+      "latest": [
+        {
+          "title": "Building the Factory Enterprise Intelligence Index",
+          "url": "https://factory.com/news/factory-enterprise-intelligence-index",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "How to audit and migrate your systems to post-quantum cryptography with Factory",
+          "url": "https://factory.com/news/migrate-post-quantum",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "自律型ソフトウェアエンジニアリングのFactory、日本での事業を本格始動",
+          "url": "https://factory.com/news/factory-japan-ja",
+          "date": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "replit",
+      "name": "Replit",
+      "country": "美国",
+      "group": "agent",
+      "homepage": "https://replit.com/blog",
+      "note": "",
+      "status": "ok",
+      "failedSources": 0,
+      "failedPages": 0,
+      "checkedAt": "",
+      "archive": true,
+      "fetchedAt": "2026-12-10",
+      "count": 37,
+      "from": "2020-07-29",
+      "to": "2026-10-26",
+      "sources": {
+        "Blog": 37
+      },
+      "topics": {
+        "Agent": 21,
+        "大模型研究": 11,
+        "上下文与记忆": 5,
+        "模型发布": 4,
+        "评测": 1,
+        "对齐与安全": 1
+      },
+      "latest": [
+        {
+          "title": "The Rise of the Self-Driving Company",
+          "url": "https://replit.com/blog/rise-of-self-driving-company",
+          "date": "2026-10-26"
+        },
+        {
+          "title": "Intelligent Model Routing on Replit",
+          "url": "https://replit.com/blog/intelligent-model-routing",
+          "date": "2026-08-26"
+        },
+        {
+          "title": "Defense in Depth: How Replit Secures Every Layer of the Vibe Coding Stack",
+          "url": "https://replit.com/blog/defense-in-depth-how-replit-secures-every-layer-of-the-vibe-coding-stack",
+          "date": "2026-04-21"
+        }
+      ]
+    },
+    {
+      "id": "sierra",
+      "name": "Sierra",
+      "country": "美国",
+      "group": "agent",
+      "homepage": "https://sierra.ai/blog",
+      "note": "",
+      "status": "ok",
+      "failedSources": 0,
+      "failedPages": 0,
+      "checkedAt": "",
+      "archive": true,
+      "fetchedAt": "2026-12-10",
+      "count": 140,
+      "from": "2024-02-13",
+      "to": "2026-12-09",
+      "sources": {
+        "Blog": 136,
+        "Research": 4
+      },
+      "topics": {
+        "Agent": 132,
+        "评测": 18,
+        "对齐与安全": 13,
+        "上下文与记忆": 10,
+        "AI Infra": 8,
+        "大模型研究": 8,
+        "模型发布": 2,
+        "推理工程": 2,
+        "后训练与 RL": 1
+      },
+      "latest": [
+        {
+          "title": "Full-stack AI: Why the whole system matters",
+          "url": "https://sierra.ai/blog/full-stack-ai",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "When agents call agents: what we've learned since fleming-1",
+          "url": "https://sierra.ai/blog/ai-agent-call-detection",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "Natural multilingual conversations",
+          "url": "https://sierra.ai/blog/natural-multilingual-conversations",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "perplexity",
+      "name": "Perplexity",
+      "country": "美国",
+      "group": "agent",
+      "homepage": "https://www.perplexity.ai/hub",
+      "note": "",
+      "status": "unavailable",
+      "failedSources": 1,
+      "failedPages": 0,
+      "checkedAt": "2026-12-10",
+      "archive": true,
+      "fetchedAt": "2026-12-10",
+      "count": 0,
+      "from": "",
+      "to": "",
+      "sources": {},
+      "topics": {},
+      "latest": []
+    },
+    {
+      "id": "nvidia",
+      "name": "NVIDIA Technical Blog",
+      "country": "美国",
+      "group": "infra",
+      "homepage": "https://developer.nvidia.com/blog/",
+      "note": "",
+      "status": "ok",
+      "failedSources": 0,
+      "failedPages": 0,
+      "checkedAt": "",
+      "archive": true,
+      "fetchedAt": "2026-12-10",
+      "count": 3083,
+      "from": "2012-03-12",
+      "to": "2026-12-08",
+      "sources": {
+        "Technical Blog": 3083
+      },
+      "topics": {
+        "AI Infra": 1988,
+        "大模型研究": 1401,
+        "推理工程": 406,
+        "Agent": 356,
+        "上下文与记忆": 280,
+        "对齐与安全": 147,
+        "预训练与数据": 135,
+        "后训练与 RL": 103,
+        "评测": 98,
+        "模型发布": 88,
+        "可解释性": 20,
+        "Agentic RL": 10,
+        "RSI 与自改进": 4
+      },
+      "latest": [
+        {
+          "title": "Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation",
+          "url": "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
+          "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
+          "url": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/",
+          "date": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "huggingface",
+      "name": "Hugging Face",
+      "country": "美国",
+      "group": "infra",
+      "homepage": "https://huggingface.co/blog",
+      "note": "",
+      "status": "partial",
+      "failedSources": 1,
+      "failedPages": 0,
+      "checkedAt": "2026-12-10",
+      "archive": true,
+      "fetchedAt": "2026-12-10",
+      "count": 591,
+      "from": "2020-02-14",
+      "to": "2026-12-09",
+      "sources": {
+        "Blog": 591
+      },
+      "topics": {
+        "大模型研究": 365,
+        "AI Infra": 199,
+        "后训练与 RL": 107,
+        "Agent": 101,
+        "推理工程": 101,
+        "评测": 89,
+        "上下文与记忆": 74,
+        "模型发布": 74,
+        "预训练与数据": 41,
+        "对齐与安全": 22,
+        "Agentic RL": 7,
+        "可解释性": 7
+      },
+      "latest": [
+        {
+          "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+          "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+          "url": "https://huggingface.co/blog/recall-eval",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+          "url": "https://huggingface.co/blog/allenai/specter3",
+          "date": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "together",
+      "name": "Together AI",
+      "country": "美国",
+      "group": "infra",
+      "homepage": "https://www.together.ai/blog",
+      "note": "",
+      "status": "ok",
+      "failedSources": 0,
+      "failedPages": 0,
+      "checkedAt": "",
+      "archive": true,
+      "fetchedAt": "2026-12-10",
+      "count": 241,
+      "from": "2022-11-17",
+      "to": "2026-12-05",
+      "sources": {
+        "Blog": 241
+      },
+      "topics": {
+        "AI Infra": 149,
+        "大模型研究": 89,
+        "推理工程": 72,
+        "模型发布": 55,
+        "后训练与 RL": 44,
+        "Agent": 44,
+        "上下文与记忆": 31,
+        "评测": 25,
+        "对齐与安全": 7,
+        "预训练与数据": 5,
+        "Agentic RL": 3
+      },
+      "latest": [
+        {
+          "title": "StepFun Step 5 API: pricing, context window and code",
+          "url": "https://www.together.ai/blog/step-5-api",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Distilling Kimi-K3.1-Pro into Qwen3.8-27B: Teaching a model a new language",
+          "url": "https://www.together.ai/blog/distilling-kimi-into-qwen",
+          "date": "2026-11-26"
+        },
+        {
+          "title": "Introducing Hurdle: Run agent evals on your API, skills, and docs",
+          "url": "https://www.together.ai/blog/introducing-hurdle-run-agent-evals-on-your-api-skills-and-docs",
+          "date": "2026-11-25"
+        }
+      ]
+    },
+    {
+      "id": "fireworks",
+      "name": "Fireworks AI",
+      "country": "美国",
+      "group": "infra",
+      "homepage": "https://fireworks.ai/blog",
+      "note": "",
+      "status": "ok",
+      "failedSources": 0,
+      "failedPages": 0,
+      "checkedAt": "",
+      "archive": true,
+      "fetchedAt": "2026-12-10",
+      "count": 167,
+      "from": "2023-07-12",
+      "to": "2026-12-07",
+      "sources": {
+        "Blog": 145,
+        "Research": 22
+      },
+      "topics": {
+        "AI Infra": 70,
+        "大模型研究": 58,
+        "Agent": 53,
+        "评测": 51,
+        "模型发布": 50,
+        "后训练与 RL": 42,
+        "推理工程": 32,
+        "上下文与记忆": 29,
+        "对齐与安全": 7,
+        "Agentic RL": 6,
+        "预训练与数据": 3,
+        "可解释性": 1,
+        "RSI 与自改进": 1
+      },
+      "latest": [
+        {
+          "title": "Train Inkling 2 Small and GLM-5.3-Flash for free: Personalize your LLM at scale",
+          "url": "https://fireworks.ai/blog/train-inkling-2-small-and-glm-5.3-flash-for-free",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "Practitioners show where open models are closing the performance gap on real work",
+          "url": "https://fireworks.ai/blog/practitioners-show-where-open-models-are-closing-the-performance-gap-on-real-work",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "DeepSeek V4.1 Flash 1017 Ultra-fast is now generally available on Fireworks",
+          "url": "https://fireworks.ai/blog/ultra-fast-now-generally-available",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "modal",
+      "name": "Modal",
+      "country": "美国",
+      "group": "infra",
+      "homepage": "https://modal.com/blog",
+      "note": "",
+      "status": "ok",
+      "failedSources": 0,
+      "failedPages": 0,
+      "checkedAt": "",
+      "archive": true,
+      "fetchedAt": "2026-12-10",
+      "count": 145,
+      "from": "2023-06-15",
+      "to": "2026-12-08",
+      "sources": {
+        "Blog": 145
+      },
+      "topics": {
+        "AI Infra": 95,
+        "Agent": 43,
+        "大模型研究": 19,
+        "推理工程": 18,
+        "后训练与 RL": 12,
+        "上下文与记忆": 9,
+        "模型发布": 8,
+        "评测": 5,
+        "Agentic RL": 2,
+        "预训练与数据": 1,
+        "对齐与安全": 1
+      },
+      "latest": [
+        {
+          "title": "Powering 800B tokens of synthetic data generation in just 14 days with Modal",
+          "url": "https://modal.com/blog/datology-synthetic-data-generation",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "Reprogramming kernels for Rubin",
+          "url": "https://modal.com/blog/reprogramming-rubin",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "Introducing the Modal Cyber Defense Program",
+          "url": "https://modal.com/blog/introducing-cyber-defense-program",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "baseten",
+      "name": "Baseten",
+      "country": "美国",
+      "group": "infra",
+      "homepage": "https://www.baseten.co/blog/",
+      "note": "",
+      "status": "ok",
+      "failedSources": 0,
+      "failedPages": 0,
+      "checkedAt": "",
+      "archive": true,
+      "fetchedAt": "2026-12-10",
+      "count": 269,
+      "from": "2021-05-20",
+      "to": "2026-12-07",
+      "sources": {
+        "Blog": 269
+      },
+      "topics": {
+        "AI Infra": 195,
+        "推理工程": 99,
+        "大模型研究": 66,
+        "模型发布": 53,
+        "Agent": 44,
+        "后训练与 RL": 30,
+        "上下文与记忆": 23,
+        "评测": 12,
+        "对齐与安全": 6,
+        "预训练与数据": 2,
+        "Agentic RL": 1,
+        "可解释性": 1
+      },
+      "latest": [
+        {
+          "title": "Run Kimi K3.1 Pro with inline safety monitoring",
+          "url": "https://www.baseten.co/blog/run-kimi-k31-pro-with-inline-safety-monitoring/",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "Least-privilege access for inference workloads",
+          "url": "https://www.baseten.co/blog/least-privilege-access-for-inference-workloads/",
+          "date": "2026-11-25"
+        },
+        {
+          "title": "Deploy private Hugging Face models without sharing your access token",
+          "url": "https://www.baseten.co/blog/deploy-private-hugging-face-models-without-sharing-your-access-token/",
+          "date": "2026-11-24"
+        }
+      ]
+    },
+    {
+      "id": "groq",
+      "name": "Groq",
+      "country": "美国",
+      "group": "infra",
+      "homepage": "https://groq.com/blog",
+      "note": "",
+      "status": "ok",
+      "failedSources": 0,
+      "failedPages": 0,
+      "checkedAt": "",
+      "archive": true,
+      "fetchedAt": "2026-12-10",
+      "count": 28,
+      "from": "2019-10-22",
+      "to": "2025-12-24",
+      "sources": {
+        "Newsroom": 16,
+        "Blog": 12
+      },
+      "topics": {
+        "AI Infra": 26,
+        "推理工程": 20,
+        "大模型研究": 6,
+        "评测": 3,
+        "上下文与记忆": 1,
+        "模型发布": 1
+      },
+      "latest": [
+        {
+          "title": "Groq and Nvidia enter non-exclusive inference technology licensing agreement to accelerate AI inference at global scale",
+          "url": "https://groq.com/newsroom/groq-and-nvidia-enter-non-exclusive-inference-technology-licensing-agreement-to-accelerate-ai-inference-at-global-scale",
+          "date": "2025-12-24"
+        },
+        {
+          "title": "Groq partners with U.S. Department of Energy to advance AI inference and next-generation computing infrastructure",
+          "url": "https://groq.com/newsroom/groq-partners-with-us-department-of-energy-to-advance-ai-inference-and-next-generation-computing-infrastructure",
+          "date": "2025-12-18"
+        },
+        {
+          "title": "Groq expands to Asia-Pacific with Sydney data center to power the next generation of AI inference",
+          "url": "https://groq.com/newsroom/groq-expands-to-asia-pacific-with-sydney-data-center-to-power-the-next-generation-of-ai-inference",
+          "date": "2025-11-17"
+        }
+      ]
+    },
+    {
+      "id": "cerebras",
+      "name": "Cerebras",
+      "country": "美国",
+      "group": "infra",
+      "homepage": "https://www.cerebras.ai/blog",
+      "note": "",
+      "status": "ok",
+      "failedSources": 0,
+      "failedPages": 0,
+      "checkedAt": "",
+      "archive": true,
+      "fetchedAt": "2026-12-10",
+      "count": 187,
+      "from": "2020-11-17",
+      "to": "2026-11-17",
+      "sources": {
+        "Blog": 187
+      },
+      "topics": {
+        "AI Infra": 131,
+        "大模型研究": 59,
+        "推理工程": 52,
+        "Agent": 34,
+        "模型发布": 28,
+        "上下文与记忆": 14,
+        "后训练与 RL": 11,
+        "评测": 7,
+        "预训练与数据": 7,
+        "对齐与安全": 5,
+        "Agentic RL": 1
+      },
+      "latest": [
+        {
+          "title": "Cerebras Launches Disaggregated Inference",
+          "url": "https://www.cerebras.ai/blog/cerebras-launches-disaggregated-inference",
+          "date": "2026-11-17"
+        },
+        {
+          "title": "High-level code, wafer-scale performance",
+          "url": "https://www.cerebras.ai/blog/high-level-code-wafer-scale-performance",
+          "date": "2026-11-16"
+        },
+        {
+          "title": "Wafer-Scale Chip Yield: How Cerebras Makes It Work",
+          "url": "https://www.cerebras.ai/blog/how-to-yield-at-wafer-scale",
+          "date": "2026-11-10"
+        }
+      ]
+    },
+    {
+      "id": "vllm",
+      "name": "vLLM",
+      "country": "美国（开源）",
+      "group": "infra",
+      "homepage": "https://vllm.ai/blog",
+      "note": "",
+      "status": "ok",
+      "failedSources": 0,
+      "failedPages": 0,
+      "checkedAt": "",
+      "archive": true,
+      "fetchedAt": "2026-12-10",
+      "count": 186,
+      "from": "2023-06-20",
+      "to": "2026-12-07",
+      "sources": {
+        "Blog": 186
+      },
+      "topics": {
+        "AI Infra": 185,
+        "推理工程": 178,
+        "大模型研究": 42,
+        "Agent": 32,
+        "模型发布": 31,
+        "上下文与记忆": 30,
+        "后训练与 RL": 17,
+        "评测": 13,
+        "对齐与安全": 5,
+        "Agentic RL": 2,
+        "预训练与数据": 1
+      },
+      "latest": [
+        {
+          "title": "MixFusion in vLLM-Omni: Mixed-Resolution Batching for Diffusion Serving",
+          "url": "https://vllm.ai/blog/2026-12-07-mixfusion",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB",
+          "url": "https://vllm.ai/blog/2026-12-07-sleep-whole-gpu",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "Qwen4-35B-A3B on vLLM: Day-0 Support",
+          "url": "https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b",
+          "date": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "lmsys",
+      "name": "LMSYS / SGLang",
+      "country": "美国（开源）",
+      "group": "infra",
+      "homepage": "https://www.lmsys.org/blog",
+      "note": "",
+      "status": "ok",
+      "failedSources": 0,
+      "failedPages": 0,
+      "checkedAt": "",
+      "archive": true,
+      "fetchedAt": "2026-12-10",
+      "count": 156,
+      "from": "2023-03-30",
+      "to": "2026-12-04",
+      "sources": {
+        "Blog": 156
+      },
+      "topics": {
+        "AI Infra": 131,
+        "推理工程": 117,
+        "大模型研究": 50,
+        "Agent": 26,
+        "后训练与 RL": 25,
+        "评测": 23,
+        "模型发布": 21,
+        "上下文与记忆": 14,
+        "Agentic RL": 3,
+        "对齐与安全": 2,
+        "可解释性": 2,
+        "预训练与数据": 1
+      },
+      "latest": [
+        {
+          "title": "Announcing SGLang v1.0",
+          "url": "https://www.lmsys.org/blog/2026-12-04-sglang-v1",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "Paged Experts: Serving MoE Models Larger Than Your GPU in SGLang",
+          "url": "https://www.lmsys.org/blog/2026-12-02-paged-experts",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "SGLang and Miles Add Day-0 Support for Amazon Ergo",
+          "url": "https://www.lmsys.org/blog/2026-12-01-amazon-ergo",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "lilianweng",
+      "name": "翁荔 Lilian Weng",
+      "country": "美国",
+      "group": "researcher",
+      "homepage": "https://lilianweng.github.io/",
+      "note": "Thinking Machines Lab 联合创始人，前 OpenAI 安全系统负责人",
+      "status": "ok",
+      "failedSources": 0,
+      "failedPages": 0,
+      "checkedAt": "",
+      "archive": false,
+      "fetchedAt": "2026-12-10",
+      "count": 52,
+      "from": "2017-06-21",
+      "to": "2026-07-04",
+      "sources": {
+        "Lil'Log": 52
+      },
+      "topics": {
+        "大模型研究": 38,
+        "后训练与 RL": 10,
+        "AI Infra": 7,
+        "Agent": 6,
+        "上下文与记忆": 5,
+        "对齐与安全": 4,
+        "预训练与数据": 3,
+        "Agentic RL": 3,
+        "RSI 与自改进": 1,
+        "推理工程": 1,
+        "模型发布": 1,
+        "可解释性": 1
+      },
+      "latest": [
+        {
+          "title": "Harness Engineering for Self-Improvement",
+          "url": "https://lilianweng.github.io/posts/2026-07-04-harness/",
+          "date": "2026-07-04"
+        },
+        {
+          "title": "Scaling Laws, Carefully",
+          "url": "https://lilianweng.github.io/posts/2026-06-24-scaling-laws/",
+          "date": "2026-06-24"
+        },
+        {
+          "title": "Why We Think",
+          "url": "https://lilianweng.github.io/posts/2025-05-01-thinking/",
+          "date": "2025-05-01"
+        }
+      ]
+    },
+    {
+      "id": "karpathy",
+      "name": "Andrej Karpathy",
+      "country": "美国",
+      "group": "researcher",
+      "homepage": "https://karpathy.bearblog.dev/",
+      "note": "Eureka Labs 创始人，OpenAI 创始成员，前 Tesla AI 负责人",
+      "status": "ok",
+      "failedSources": 0,
+      "failedPages": 0,
+      "checkedAt": "",
+      "archive": true,
+      "fetchedAt": "2026-12-10",
+      "count": 23,
+      "from": "2011-04-27",
+      "to": "2026-04-30",
+      "sources": {
+        "karpathy.github.io": 15,
+        "Bear Blog": 8
+      },
+      "topics": {
+        "大模型研究": 17,
+        "AI Infra": 4,
+        "对齐与安全": 3,
+        "模型发布": 2,
+        "推理工程": 1,
+        "Agent": 1,
+        "后训练与 RL": 1,
+        "可解释性": 1,
+        "上下文与记忆": 1
+      },
+      "latest": [
+        {
+          "title": "Sequoia Ascent 2026 summary",
+          "url": "https://karpathy.bearblog.dev/sequoia-ascent-2026/",
+          "date": "2026-04-30"
+        },
+        {
+          "title": "microgpt",
+          "url": "https://karpathy.github.io/2026/02/12/microgpt/",
+          "date": "2026-02-12"
+        },
+        {
+          "title": "2025 LLM Year in Review",
+          "url": "https://karpathy.bearblog.dev/year-in-review-2025/",
+          "date": "2025-12-19"
+        }
+      ]
+    },
+    {
+      "id": "chiphuyen",
+      "name": "Chip Huyen",
+      "country": "美国",
+      "group": "researcher",
+      "homepage": "https://huyenchip.com/blog/",
+      "note": "《AI Engineering》《Designing ML Systems》作者，前 NVIDIA、Snorkel AI",
+      "status": "ok",
+      "failedSources": 0,
+      "failedPages": 0,
+      "checkedAt": "",
+      "archive": true,
+      "fetchedAt": "2026-12-09",
+      "count": 25,
+      "from": "2017-07-28",
+      "to": "2025-01-16",
+      "sources": {
+        "Blog": 25
+      },
+      "topics": {
+        "大模型研究": 19,
+        "Agent": 4,
+        "后训练与 RL": 2,
+        "AI Infra": 1,
+        "上下文与记忆": 1,
+        "对齐与安全": 1
+      },
+      "latest": [
+        {
+          "title": "Common pitfalls when building generative AI applications",
+          "url": "https://huyenchip.com/2025/01/16/ai-engineering-pitfalls.html",
+          "date": "2025-01-16"
+        },
+        {
+          "title": "Agents",
+          "url": "https://huyenchip.com/2025/01/07/agents.html",
+          "date": "2025-01-07"
+        },
+        {
+          "title": "Building A Generative AI Platform",
+          "url": "https://huyenchip.com/2024/07/25/genai-platform.html",
+          "date": "2024-07-25"
+        }
+      ]
+    },
+    {
+      "id": "simonw",
+      "name": "Simon Willison",
+      "country": "英国",
+      "group": "researcher",
+      "homepage": "https://simonwillison.net/",
+      "note": "Django 联合作者，Datasette / LLM CLI 作者；只收长文 entries",
+      "status": "ok",
+      "failedSources": 0,
+      "failedPages": 0,
+      "checkedAt": "2026-12-10",
+      "archive": true,
+      "fetchedAt": "2026-12-10",
+      "count": 261,
+      "from": "2022-05-30",
+      "to": "2026-12-07",
+      "sources": {
+        "Weblog": 261
+      },
+      "topics": {
+        "大模型研究": 170,
+        "模型发布": 96,
+        "Agent": 67,
+        "评测": 15,
+        "对齐与安全": 15,
+        "上下文与记忆": 14,
+        "AI Infra": 8,
+        "预训练与数据": 6,
+        "推理工程": 2,
+        "后训练与 RL": 1
+      },
+      "latest": [
+        {
+          "title": "A web app for running live transcription through Cohere Transcribe 2",
+          "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+          "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+          "date": "2026-11-28"
+        },
+        {
+          "title": "Three LLM inflection points in twelve months",
+          "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
+          "date": "2026-11-24"
+        }
+      ]
+    },
+    {
+      "id": "raschka",
+      "name": "Sebastian Raschka",
+      "country": "美国",
+      "group": "researcher",
+      "homepage": "https://magazine.sebastianraschka.com/",
+      "note": "《Build a Large Language Model (From Scratch)》作者，前 Lightning AI",
+      "status": "ok",
+      "failedSources": 0,
+      "failedPages": 0,
+      "checkedAt": "",
+      "archive": true,
+      "fetchedAt": "2026-12-10",
+      "count": 80,
+      "from": "2022-11-04",
+      "to": "2026-11-15",
+      "sources": {
+        "Ahead of AI": 80
+      },
+      "topics": {
+        "大模型研究": 76,
+        "后训练与 RL": 27,
+        "模型发布": 11,
+        "AI Infra": 10,
+        "上下文与记忆": 9,
+        "Agent": 7,
+        "推理工程": 7,
+        "预训练与数据": 6,
+        "评测": 4,
+        "对齐与安全": 3
+      },
+      "latest": [
+        {
+          "title": "Understanding Positional Embeddings in Modern LLMs",
+          "url": "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
+          "date": "2026-11-15"
+        },
+        {
+          "title": "Building Reasoning Models from the Ground Up: A Full Video Course",
+          "url": "https://magazine.sebastianraschka.com/p/building-reasoning-models",
+          "date": "2026-10-24"
+        },
+        {
+          "title": "Language Models for Text Classification: From Bag-of-Words to Jev",
+          "url": "https://magazine.sebastianraschka.com/p/classifier-history-and-jev",
+          "date": "2026-09-29"
+        }
+      ]
+    },
+    {
+      "id": "lambert",
+      "name": "Nathan Lambert",
+      "country": "美国",
+      "group": "researcher",
+      "homepage": "https://www.interconnects.ai/",
+      "note": "Ai2 后训练负责人（Tülu / OLMo），《RLHF Book》作者",
+      "status": "ok",
+      "failedSources": 0,
+      "failedPages": 0,
+      "checkedAt": "",
+      "archive": true,
+      "fetchedAt": "2026-12-10",
+      "count": 389,
+      "from": "2020-06-12",
+      "to": "2026-12-07",
+      "sources": {
+        "Interconnects": 389
+      },
+      "topics": {
+        "后训练与 RL": 225,
+        "大模型研究": 141,
+        "模型发布": 71,
+        "Agent": 27,
+        "对齐与安全": 26,
+        "评测": 21,
+        "预训练与数据": 20,
+        "AI Infra": 16,
+        "推理工程": 6,
+        "上下文与记忆": 4,
+        "Agentic RL": 3
+      },
+      "latest": [
+        {
+          "title": "RSI's human factors",
+          "url": "https://www.interconnects.ai/p/rsis-human-factors",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
+          "url": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "My recent talks on the state of post-training & open models",
+          "url": "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
+          "date": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "eugeneyan",
+      "name": "Eugene Yan",
+      "country": "美国",
+      "group": "researcher",
+      "homepage": "https://eugeneyan.com/",
+      "note": "Anthropic 技术团队成员，前 Amazon 应用科学家，长期写 RecSys 与 LLM 工程",
+      "status": "ok",
+      "failedSources": 0,
+      "failedPages": 0,
+      "checkedAt": "",
+      "archive": false,
+      "fetchedAt": "2026-12-10",
+      "count": 61,
+      "from": "2015-09-17",
+      "to": "2026-11-22",
+      "sources": {
+        "Blog": 61
+      },
+      "topics": {
+        "大模型研究": 27,
+        "评测": 15,
+        "Agent": 13,
+        "上下文与记忆": 13,
+        "AI Infra": 8,
+        "后训练与 RL": 6,
+        "对齐与安全": 5,
+        "推理工程": 1,
+        "预训练与数据": 1,
+        "可解释性": 1
+      },
+      "latest": [
+        {
+          "title": "Lessons from 12 Evals: Where They Break and What to Measure Instead",
+          "url": "https://eugeneyan.com/writing/public-evals",
+          "date": "2026-11-22"
+        },
+        {
+          "title": "AI Engineer 2026 - Using LLMs to Secure Source Code",
+          "url": "https://eugeneyan.com/speaking/aie-2026",
+          "date": "2026-06-30"
+        },
+        {
+          "title": "Patterns for Building Cybersecurity Evals",
+          "url": "https://eugeneyan.com/writing/cybersecurity-evals",
+          "date": "2026-06-21"
+        }
+      ]
+    },
+    {
+      "id": "jasonwei",
+      "name": "Jason Wei",
+      "country": "美国",
+      "group": "researcher",
+      "homepage": "https://www.jasonwei.net/blog",
+      "note": "Chain-of-Thought 论文一作，前 OpenAI、Google Brain",
+      "status": "ok",
+      "failedSources": 0,
+      "failedPages": 0,
+      "checkedAt": "",
+      "archive": false,
+      "fetchedAt": "2026-12-10",
+      "count": 12,
+      "from": "2022-11-14",
+      "to": "2026-10-19",
+      "sources": {
+        "Blog": 12
+      },
+      "topics": {
+        "大模型研究": 8,
+        "后训练与 RL": 2,
+        "评测": 2,
+        "AI Infra": 1,
+        "预训练与数据": 1
+      },
+      "latest": [
+        {
+          "title": "AI will not automate radiologists like you think",
+          "url": "https://www.jasonwei.net/blog/ai-will-not-automate-radiologists-like-you-think",
+          "date": "2026-10-19"
+        },
+        {
+          "title": "What's left for humans?",
+          "url": "https://www.jasonwei.net/blog/whats-left-for-humans",
+          "date": "2026-08-16"
+        },
+        {
+          "title": "Asymmetry of verification and verifier’s rule",
+          "url": "https://www.jasonwei.net/blog/asymmetry-of-verification-and-verifiers-law",
+          "date": "2025-07-16"
+        }
+      ]
+    },
+    {
+      "id": "hamel",
+      "name": "Hamel Husain",
+      "country": "美国",
+      "group": "researcher",
+      "homepage": "https://hamel.dev/",
+      "note": "LLM 评测与 AI 工程顾问，前 GitHub ML 工程师",
+      "status": "ok",
+      "failedSources": 0,
+      "failedPages": 0,
+      "checkedAt": "",
+      "archive": true,
+      "fetchedAt": "2026-12-09",
+      "count": 13,
+      "from": "2023-01-16",
+      "to": "2026-09-30",
+      "sources": {
+        "Blog": 13
+      },
+      "topics": {
+        "评测": 11,
+        "大模型研究": 4,
+        "Agent": 3
+      },
+      "latest": [
+        {
+          "title": "Claude’s new auto eval tool",
+          "url": "https://hamel.dev/blog/posts/claude-auto-evals/index.html",
+          "date": "2026-09-30"
+        },
+        {
+          "title": "“It’s Hard to Eval” Is a Product Smell",
+          "url": "https://hamel.dev/blog/posts/eval-smell/index.html",
+          "date": "2026-06-29"
+        },
+        {
+          "title": "The Revenge of the Data Scientist",
+          "url": "https://hamel.dev/blog/posts/revenge/index.html",
+          "date": "2026-03-26"
+        }
+      ]
+    },
+    {
+      "id": "yaoshunyu",
+      "name": "姚顺雨 Shunyu Yao",
+      "country": "美国",
+      "group": "researcher",
+      "homepage": "https://ysymyth.github.io/blog/",
+      "note": "ReAct / Tree of Thoughts / SWE-agent 作者，前 OpenAI 研究员",
+      "status": "ok",
+      "failedSources": 0,
+      "failedPages": 0,
+      "checkedAt": "",
+      "archive": false,
+      "fetchedAt": "2026-12-09",
+      "count": 2,
+      "from": "2021-04-24",
+      "to": "2025-04-10",
+      "sources": {
+        "Blog": 2
+      },
+      "topics": {
+        "Agent": 1,
+        "大模型研究": 1
+      },
+      "latest": [
+        {
+          "title": "The Second Half",
+          "url": "http://ysymyth.github.io/The-Second-Half/",
+          "date": "2025-04-10"
+        },
+        {
+          "title": "Ungrounded Meaning",
+          "url": "http://ysymyth.github.io/Ungrounded-Meaning/",
+          "date": "2021-04-24"
+        }
+      ]
+    },
+    {
+      "id": "sujianlin",
+      "name": "苏剑林（科学空间）",
+      "country": "中国",
+      "group": "researcher",
+      "homepage": "https://kexue.fm/",
+      "note": "RoPE 旋转位置编码作者，月之暗面研究员；RSS 只提供最近文章，历史页面拒绝自动请求",
+      "status": "ok",
+      "failedSources": 0,
+      "failedPages": 0,
+      "checkedAt": "",
+      "archive": false,
+      "fetchedAt": "2026-12-10",
+      "count": 10,
+      "from": "2026-10-19",
+      "to": "2026-12-07",
+      "sources": {
+        "科学空间": 10
+      },
+      "topics": {
+        "大模型研究": 10,
+        "预训练与数据": 1
+      },
+      "latest": [
+        {
+          "title": "最优截断阈值的Scaling Law",
+          "url": "https://kexue.fm/archives/12042",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "从子串到词：无监督分词的边界校准",
+          "url": "https://kexue.fm/archives/12036",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "如何让GDN2更稳定一些？（二）",
+          "url": "https://kexue.fm/archives/12029",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "colah",
+      "name": "Chris Olah",
+      "country": "美国",
+      "group": "researcher",
+      "homepage": "https://colah.github.io/",
+      "note": "Anthropic 联合创始人，机械可解释性研究开创者，Distill 创办人",
+      "status": "ok",
+      "failedSources": 0,
+      "failedPages": 0,
+      "checkedAt": "",
+      "archive": true,
+      "fetchedAt": "2026-12-10",
+      "count": 15,
+      "from": "2014-04-06",
+      "to": "2021-10-02",
+      "sources": {
+        "Blog": 15
+      },
+      "topics": {
+        "大模型研究": 10,
+        "可解释性": 6,
+        "上下文与记忆": 2,
+        "预训练与数据": 1
+      },
+      "latest": [
+        {
+          "title": "Analogies between Biology and Deep Learning [rough note]",
+          "url": "https://colah.github.io/notes/bio-analogies/",
+          "date": "2021-10-02"
+        },
+        {
+          "title": "Interpretability vs Neuroscience [rough note]",
+          "url": "https://colah.github.io/notes/interp-v-neuro/",
+          "date": "2021-03-12"
+        },
+        {
+          "title": "Research Taste Exercises [rough note]",
+          "url": "https://colah.github.io/notes/taste/",
+          "date": "2021-01-09"
+        }
+      ]
+    },
+    {
+      "id": "alammar",
+      "name": "Jay Alammar",
+      "country": "美国",
+      "group": "researcher",
+      "homepage": "https://jalammar.github.io/",
+      "note": "《The Illustrated Transformer》作者，Cohere 工程总监",
+      "status": "ok",
+      "failedSources": 0,
+      "failedPages": 0,
+      "checkedAt": "",
+      "archive": true,
+      "fetchedAt": "2026-12-09",
+      "count": 37,
+      "from": "2016-01-06",
+      "to": "2026-11-16",
+      "sources": {
+        "Blog": 25,
+        "Language Models & Co.": 12
+      },
+      "topics": {
+        "大模型研究": 36,
+        "模型发布": 4,
+        "Agent": 3,
+        "上下文与记忆": 3,
+        "评测": 1,
+        "后训练与 RL": 1,
+        "可解释性": 1
+      },
+      "latest": [
+        {
+          "title": "Our new book on AI agents is out, and it hit #1",
+          "url": "https://newsletter.languagemodels.co/p/our-new-book-on-ai-agents-is-out",
+          "date": "2026-11-16"
+        },
+        {
+          "title": "Inside NeurIPS 2025: The Year’s AI Research, Mapped",
+          "url": "https://newsletter.languagemodels.co/p/the-illustrated-neurips-2025-a-visual",
+          "date": "2025-11-03"
+        },
+        {
+          "title": "The Illustrated GPT-OSS",
+          "url": "https://newsletter.languagemodels.co/p/the-illustrated-gpt-oss",
+          "date": "2025-08-19"
+        }
+      ]
+    },
+    {
+      "id": "philschmid",
+      "name": "Philipp Schmid",
+      "country": "德国",
+      "group": "researcher",
+      "homepage": "https://www.philschmid.de/",
+      "note": "Google DeepMind 开发者关系，前 Hugging Face 技术负责人",
+      "status": "ok",
+      "failedSources": 0,
+      "failedPages": 0,
+      "checkedAt": "",
+      "archive": false,
+      "fetchedAt": "2026-12-10",
+      "count": 217,
+      "from": "2020-02-26",
+      "to": "2026-12-01",
+      "sources": {
+        "Blog": 217
+      },
+      "topics": {
+        "大模型研究": 120,
+        "AI Infra": 66,
+        "Agent": 57,
+        "模型发布": 48,
+        "后训练与 RL": 46,
+        "推理工程": 38,
+        "上下文与记忆": 24,
+        "评测": 11,
+        "对齐与安全": 3,
+        "预训练与数据": 2,
+        "可解释性": 2,
+        "RSI 与自改进": 1,
+        "Agentic RL": 1
+      },
+      "latest": [
+        {
+          "title": "What Are Agent Swarms?",
+          "url": "https://www.philschmid.de/what-are-agent-swarms",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Why I'm Bullish on MCP for 2027",
+          "url": "https://www.philschmid.de/mcp-2027",
+          "date": "2026-11-26"
+        },
+        {
+          "title": "How my context engineering changed for Gemini 4 Neon",
+          "url": "https://www.philschmid.de/gemini-4-neon-context-engineering",
+          "date": "2026-11-25"
+        }
+      ]
+    },
+    {
+      "id": "deepseek",
+      "name": "DeepSeek 深度求索",
+      "country": "中国",
+      "group": "model",
+      "homepage": "https://www.deepseek.com/",
+      "note": "",
+      "status": "ok",
+      "failedSources": 0,
+      "failedPages": 0,
+      "checkedAt": "2026-12-10",
+      "archive": true,
+      "fetchedAt": "2026-12-10",
+      "count": 20,
+      "from": "2024-07-25",
+      "to": "2026-11-13",
+      "sources": {
+        "官方技术公告": 20
+      },
+      "topics": {
+        "大模型研究": 12,
+        "Agent": 4,
+        "上下文与记忆": 2,
+        "对齐与安全": 1,
+        "模型发布": 1,
+        "评测": 1
+      },
+      "latest": [
+        {
+          "title": "The full DeepSeek App experience, now via API",
+          "url": "https://api-docs.deepseek.com/news/news261113/",
+          "date": "2026-11-13"
+        },
+        {
+          "title": "DeepSeek-V4.1-Flash-1017: Wish-Driven Programming Made Real",
+          "url": "https://api-docs.deepseek.com/news/news261017/",
+          "date": "2026-10-31"
+        },
+        {
+          "title": "DeepSeek-V4.1-Flash: Smarter, Faster, More Efficient",
+          "url": "https://api-docs.deepseek.com/news/news260910/",
+          "date": "2026-09-14"
+        }
+      ]
+    },
+    {
+      "id": "qwen",
+      "name": "Qwen 通义千问",
+      "country": "中国",
+      "group": "model",
+      "homepage": "https://qwenlm.github.io/blog/",
+      "note": "",
+      "status": "ok",
+      "failedSources": 0,
+      "failedPages": 0,
+      "checkedAt": "2026-12-10",
+      "archive": true,
+      "fetchedAt": "2026-12-10",
+      "count": 44,
+      "from": "2022-11-14",
+      "to": "2025-09-23",
+      "sources": {
+        "Blog": 44
+      },
+      "topics": {
+        "大模型研究": 31,
+        "模型发布": 29,
+        "后训练与 RL": 6,
+        "AI Infra": 6,
+        "上下文与记忆": 6,
+        "预训练与数据": 6,
+        "Agent": 5,
+        "评测": 3,
+        "推理工程": 2,
+        "对齐与安全": 1
+      },
+      "latest": [
+        {
+          "title": "Qwen3Guard: Real-time Safety for Your Token Stream",
+          "url": "https://qwenlm.github.io/blog/qwen3guard/",
+          "date": "2025-09-23"
+        },
+        {
+          "title": "Qwen-Image-Edit: Image Editing with Higher Quality and Efficiency",
+          "url": "https://qwenlm.github.io/blog/qwen-image-edit/",
+          "date": "2025-08-19"
+        },
+        {
+          "title": "Qwen-Image: Crafting with Native Text Rendering",
+          "url": "https://qwenlm.github.io/blog/qwen-image/",
+          "date": "2025-08-04"
+        }
+      ]
+    },
+    {
+      "id": "moonshot",
+      "name": "Kimi（月之暗面）",
+      "country": "中国",
+      "group": "model",
+      "homepage": "https://www.kimi.com/en/blog/",
+      "note": "",
+      "status": "ok",
+      "failedSources": 0,
+      "failedPages": 0,
+      "checkedAt": "2026-12-10",
+      "archive": true,
+      "fetchedAt": "2026-12-10",
+      "count": 2,
+      "from": "2026-07-27",
+      "to": "2026-11-04",
+      "sources": {
+        "技术博客": 2
+      },
+      "topics": {
+        "Agent": 2,
+        "上下文与记忆": 2,
+        "大模型研究": 2
+      },
+      "latest": [
+        {
+          "title": "Kimi K3.1 Pro Tech Blog: Advancing Open Intelligence",
+          "url": "https://www.kimi.com/en/blog/kimi-k3-1-pro",
+          "date": "2026-11-04"
+        },
+        {
+          "title": "Kimi K3 Tech Blog: Open Frontier Intelligence",
+          "url": "https://www.kimi.com/en/blog/kimi-k3",
+          "date": "2026-07-27"
+        }
+      ]
+    },
+    {
+      "id": "minimax",
+      "name": "MiniMax",
+      "country": "中国",
+      "group": "model",
+      "homepage": "https://www.minimax.io/blog",
+      "note": "",
+      "status": "ok",
+      "failedSources": 0,
+      "failedPages": 0,
+      "checkedAt": "2026-12-10",
+      "archive": true,
+      "fetchedAt": "2026-12-10",
+      "count": 21,
+      "from": "2025-10-27",
+      "to": "2026-12-07",
+      "sources": {
+        "技术博客": 21
+      },
+      "topics": {
+        "大模型研究": 11,
+        "Agent": 10,
+        "AI Infra": 6,
+        "后训练与 RL": 3,
+        "推理工程": 2,
+        "Agentic RL": 2,
+        "上下文与记忆": 2,
+        "对齐与安全": 1,
+        "评测": 1,
+        "模型发布": 1
+      },
+      "latest": [
+        {
+          "title": "MiniMax Open-Sources MFlashKV: Chinese-Made SSDs Cut KV Cache Costs by About 99%",
+          "url": "https://www.minimax.io/blog/mflashkv-open",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "MiniMax Research: Finance Last Exam — Can Frontier AI Survive an MD’s Final Sign-Off?",
+          "url": "https://www.minimax.io/blog/finance-last-exam",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4",
+          "url": "https://www.minimax.io/blog/forge-v2",
+          "date": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "cohere",
+      "name": "Cohere",
+      "country": "加拿大",
+      "group": "model",
+      "homepage": "https://cohere.com/blog",
+      "note": "",
+      "status": "ok",
+      "failedSources": 0,
+      "failedPages": 0,
+      "checkedAt": "2026-12-10",
+      "archive": true,
+      "fetchedAt": "2026-12-10",
+      "count": 318,
+      "from": "2021-11-15",
+      "to": "2026-12-07",
+      "sources": {
+        "Blog": 318
+      },
+      "topics": {
+        "大模型研究": 227,
+        "Agent": 44,
+        "上下文与记忆": 42,
+        "AI Infra": 28,
+        "对齐与安全": 17,
+        "后训练与 RL": 15,
+        "模型发布": 12,
+        "推理工程": 10,
+        "评测": 8,
+        "预训练与数据": 6
+      },
+      "latest": [
+        {
+          "title": "How Cohere’s open models help Lemy support frontline workers",
+          "url": "https://cohere.com/blog/how-coheres-ai-helps-lemy-support-frontline-workers",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "Cohere's Open Science Approach to Human-Centered AI",
+          "url": "https://cohere.com/blog/the-cohere-effect",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "Agent Harness",
+          "url": "https://cohere.com/blog/what-is-an-agent-harness",
+          "date": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "bair",
+      "name": "Berkeley AI Research",
+      "country": "美国",
+      "group": "model",
+      "homepage": "https://bair.berkeley.edu/blog/",
+      "note": "",
+      "status": "partial",
+      "failedSources": 0,
+      "failedPages": 3,
+      "checkedAt": "2026-12-10",
+      "archive": true,
+      "fetchedAt": "2026-12-10",
+      "count": 61,
+      "from": "2017-06-20",
+      "to": "2026-12-05",
+      "sources": {
+        "BAIR Blog": 61
+      },
+      "topics": {
+        "后训练与 RL": 30,
+        "大模型研究": 28,
+        "Agent": 9,
+        "评测": 5,
+        "对齐与安全": 4,
+        "AI Infra": 3,
+        "Agentic RL": 3,
+        "模型发布": 2,
+        "推理工程": 1,
+        "上下文与记忆": 1,
+        "可解释性": 1
+      },
+      "latest": [
+        {
+          "title": "Fantastic ML Discoveries and Where to Find Them",
+          "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "BAIR at NeurIPS 2026",
+          "url": "https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+          "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "stanfordcrfm",
+      "name": "Stanford CRFM",
+      "country": "美国",
+      "group": "model",
+      "homepage": "https://crfm.stanford.edu/blog.html",
+      "note": "",
+      "status": "ok",
+      "failedSources": 0,
+      "failedPages": 0,
+      "checkedAt": "2026-12-10",
+      "archive": true,
+      "fetchedAt": "2026-12-10",
+      "count": 57,
+      "from": "2013-09-10",
+      "to": "2026-05-26",
+      "sources": {
+        "CRFM Blog": 57
+      },
+      "topics": {
+        "大模型研究": 43,
+        "评测": 14,
+        "AI Infra": 6,
+        "对齐与安全": 6,
+        "上下文与记忆": 5,
+        "模型发布": 5,
+        "Agent": 4,
+        "后训练与 RL": 3,
+        "预训练与数据": 2
+      },
+      "latest": [
+        {
+          "title": "HELM Arabic Enterprise",
+          "url": "https://crfm.stanford.edu//2026/05/26/helm-arabic-enterprise.html",
+          "date": "2026-05-26"
+        },
+        {
+          "title": "Stanford CRFM",
+          "url": "https://crfm.stanford.edu/2026/05/26/helm-arabic-enterprise.html",
+          "date": "2026-05-26"
+        },
+        {
+          "title": "HELM Arabic",
+          "url": "https://crfm.stanford.edu//2025/12/18/helm-arabic.html",
+          "date": "2025-12-18"
+        }
+      ]
+    },
+    {
+      "id": "cmuml",
+      "name": "CMU Machine Learning",
+      "country": "美国",
+      "group": "model",
+      "homepage": "https://blog.ml.cmu.edu/",
+      "note": "",
+      "status": "ok",
+      "failedSources": 0,
+      "failedPages": 0,
+      "checkedAt": "2026-12-10",
+      "archive": true,
+      "fetchedAt": "2026-12-10",
+      "count": 85,
+      "from": "2018-12-12",
+      "to": "2026-12-09",
+      "sources": {
+        "ML Blog": 85
+      },
+      "topics": {
+        "大模型研究": 60,
+        "后训练与 RL": 16,
+        "Agent": 11,
+        "AI Infra": 9,
+        "对齐与安全": 8,
+        "评测": 7,
+        "预训练与数据": 6,
+        "上下文与记忆": 4,
+        "Agentic RL": 3,
+        "可解释性": 3,
+        "推理工程": 3,
+        "模型发布": 1
+      },
+      "latest": [
+        {
+          "title": "Safety Nudges: Supporting User Judgment in the Age of AI Chatbots",
+          "url": "https://blog.ml.cmu.edu/2026/12/09/safety-nudges-supporting-user-judgment-in-the-age-of-ai-chatbots/",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "Carnegie Mellon at NeurIPS 2026",
+          "url": "https://blog.ml.cmu.edu/2026/12/06/carnegie-mellon-at-neurips-2026/",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "Predicting Alignment Generalization with Value Representations",
+          "url": "https://blog.ml.cmu.edu/2026/11/30/predicting-alignment-generalization-with-value-representations/",
+          "date": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "pytorch",
+      "name": "PyTorch",
+      "country": "开源项目",
+      "group": "infra",
+      "homepage": "https://pytorch.org/blog/",
+      "note": "",
+      "status": "ok",
+      "failedSources": 0,
+      "failedPages": 0,
+      "checkedAt": "2026-12-10",
+      "archive": true,
+      "fetchedAt": "2026-12-10",
+      "count": 464,
+      "from": "2017-05-11",
+      "to": "2026-12-04",
+      "sources": {
+        "PyTorch Blog": 464
+      },
+      "topics": {
+        "AI Infra": 398,
+        "大模型研究": 115,
+        "推理工程": 84,
+        "上下文与记忆": 33,
+        "模型发布": 32,
+        "Agent": 21,
+        "后训练与 RL": 19,
+        "预训练与数据": 12,
+        "对齐与安全": 7,
+        "可解释性": 1,
+        "Agentic RL": 1,
+        "评测": 1
+      },
+      "latest": [
+        {
+          "title": "Building the Open Intelligence Layer: Quarterly Progress Across PyTorch Foundation Projects",
+          "url": "https://pytorch.org/blog/building-the-open-intelligence-layer-quarterly-progress-across-pytorch-foundation-projects/",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "PyTorch Foundation Projects Featured in the Cloud Native AI Stack at KubeCon + CloudNativeCon North America 2026",
+          "url": "https://pytorch.org/blog/pytorch-foundation-projects-featured-in-the-cloud-native-ai-stack-at-kubecon-cloudnativecon-north-america-2026/",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "TorchCodec 1.0: The Media Layer of PyTorch",
+          "url": "https://pytorch.org/blog/torchcodec-1-0-the-media-layer-of-pytorch/",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "onnxruntime",
+      "name": "ONNX Runtime",
+      "country": "开源项目",
+      "group": "infra",
+      "homepage": "https://onnxruntime.ai/blogs",
+      "note": "",
+      "status": "ok",
+      "failedSources": 0,
+      "failedPages": 0,
+      "checkedAt": "2026-12-10",
+      "archive": true,
+      "fetchedAt": "2026-12-10",
+      "count": 2,
+      "from": "2023-10-12",
+      "to": "2023-11-14",
+      "sources": {
+        "Engineering": 2
+      },
+      "topics": {
+        "推理工程": 2,
+        "模型发布": 1,
+        "AI Infra": 1
+      },
+      "latest": [
+        {
+          "title": "Accelerating LLaMA-2 Inference with ONNX Runtime",
+          "url": "https://onnxruntime.ai/blogs/accelerating-llama-2",
+          "date": "2023-11-14"
+        },
+        {
+          "title": "Run PyTorch models on the edge",
+          "url": "https://onnxruntime.ai/blogs/pytorch-on-the-edge",
+          "date": "2023-10-12"
+        }
+      ]
+    },
+    {
+      "id": "ollama",
+      "name": "Ollama",
+      "country": "开源项目",
+      "group": "infra",
+      "homepage": "https://ollama.com/blog",
+      "note": "",
+      "status": "ok",
+      "failedSources": 0,
+      "failedPages": 0,
+      "checkedAt": "2026-12-10",
+      "archive": true,
+      "fetchedAt": "2026-12-10",
+      "count": 64,
+      "from": "2023-08-01",
+      "to": "2026-11-16",
+      "sources": {
+        "Blog": 64
+      },
+      "topics": {
+        "推理工程": 21,
+        "Agent": 20,
+        "模型发布": 16,
+        "大模型研究": 14,
+        "AI Infra": 10,
+        "上下文与记忆": 5,
+        "对齐与安全": 4,
+        "评测": 2
+      },
+      "latest": [
+        {
+          "title": "Making open models work for long-horizon agentic workloads",
+          "url": "https://ollama.com/blog/open-models-long-horizon-agents",
+          "date": "2026-11-16"
+        },
+        {
+          "title": "Speech models in Ollama",
+          "url": "https://ollama.com/blog/speech-models",
+          "date": "2026-10-24"
+        },
+        {
+          "title": "Clef is available on Ollama's cloud",
+          "url": "https://ollama.com/blog/clef",
+          "date": "2026-10-19"
+        }
+      ]
+    },
+    {
+      "id": "awsml",
+      "name": "AWS Machine Learning",
+      "country": "美国",
+      "group": "infra",
+      "homepage": "https://aws.amazon.com/blogs/machine-learning/",
+      "note": "",
+      "status": "ok",
+      "failedSources": 0,
+      "failedPages": 0,
+      "checkedAt": "2026-12-10",
+      "archive": false,
+      "fetchedAt": "2026-12-10",
+      "count": 13,
+      "from": "2026-12-07",
+      "to": "2026-12-09",
+      "sources": {
+        "ML Blog": 13
+      },
+      "topics": {
+        "Agent": 9,
+        "AI Infra": 4,
+        "推理工程": 3,
+        "大模型研究": 3,
+        "上下文与记忆": 3,
+        "评测": 1,
+        "模型发布": 1,
+        "后训练与 RL": 1,
+        "Agentic RL": 1
+      },
+      "latest": [
+        {
+          "title": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay",
+          "url": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "Enable safe agentic payments through your agent with AgentCore payments",
+          "url": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime",
+          "url": "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/",
+          "date": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "langfuse",
+      "name": "Langfuse",
+      "country": "开源项目",
+      "group": "agent",
+      "homepage": "https://langfuse.com/blog",
+      "note": "",
+      "status": "ok",
+      "failedSources": 0,
+      "failedPages": 0,
+      "checkedAt": "2026-12-10",
+      "archive": true,
+      "fetchedAt": "2026-12-10",
+      "count": 80,
+      "from": "2023-07-15",
+      "to": "2026-12-08",
+      "sources": {
+        "Blog": 80
+      },
+      "topics": {
+        "评测": 42,
+        "Agent": 34,
+        "大模型研究": 22,
+        "AI Infra": 3,
+        "上下文与记忆": 3
+      },
+      "latest": [
+        {
+          "title": "How to evaluate agent traces",
+          "url": "https://langfuse.com/blog/2026-12-08-how-to-evaluate-agent-traces",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "When agents write the code, component APIs matter more",
+          "url": "https://langfuse.com/blog/2026-11-20-design-system",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "Our setup for observing, testing, and shipping the Langfuse skill",
+          "url": "https://langfuse.com/blog/2026-12-03-engineering-the-langfuse-skill",
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "llamaindex",
+      "name": "LlamaIndex",
+      "country": "美国",
+      "group": "agent",
+      "homepage": "https://www.llamaindex.ai/blog",
+      "note": "",
+      "status": "ok",
+      "failedSources": 0,
+      "failedPages": 0,
+      "checkedAt": "2026-12-10",
+      "archive": true,
+      "fetchedAt": "2026-12-10",
+      "count": 299,
+      "from": "2023-05-07",
+      "to": "2026-12-09",
+      "sources": {
+        "Blog": 299
+      },
+      "topics": {
+        "上下文与记忆": 175,
+        "Agent": 107,
+        "大模型研究": 70,
+        "评测": 28,
+        "模型发布": 20,
+        "AI Infra": 10,
+        "后训练与 RL": 6,
+        "推理工程": 3,
+        "对齐与安全": 3,
+        "预训练与数据": 3
+      },
+      "latest": [
+        {
+          "title": "Evaluate in LlamaParse: Run Your Own Document AI Evals",
+          "url": "https://www.llamaindex.ai/blog/introducing-evaluate-run-your-own-document-ai-evals",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "Evaluating Document Parsing: Edit Distance to ParseBench-2",
+          "url": "https://www.llamaindex.ai/blog/evaluation-how-good-is-a-parse",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "General VLMs vs. Specialized Parsers for Document Parsing",
+          "url": "https://www.llamaindex.ai/blog/the-frontier-of-document-parsing",
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "pinecone",
+      "name": "Pinecone",
+      "country": "美国",
+      "group": "infra",
+      "homepage": "https://www.pinecone.io/blog/",
+      "note": "",
+      "status": "ok",
+      "failedSources": 0,
+      "failedPages": 0,
+      "checkedAt": "2026-12-10",
+      "archive": true,
+      "fetchedAt": "2026-12-10",
+      "count": 75,
+      "from": "2021-01-27",
+      "to": "2026-11-12",
+      "sources": {
+        "Blog": 75
+      },
+      "topics": {
+        "上下文与记忆": 63,
+        "AI Infra": 13,
+        "Agent": 12,
+        "大模型研究": 12,
+        "推理工程": 6,
+        "模型发布": 4,
+        "评测": 4,
+        "对齐与安全": 1
+      },
+      "latest": [
+        {
+          "title": "Pinecone integrated embedding now supports Google's Gemini Embedding 2",
+          "url": "https://www.pinecone.io/blog/integrated-embedding-google/",
+          "date": "2026-11-12"
+        },
+        {
+          "title": "Pinecone integrated embedding now supports OpenAI's text-embedding-3 models",
+          "url": "https://www.pinecone.io/blog/integrated-embedding-openai/",
+          "date": "2026-11-10"
+        },
+        {
+          "title": "Webinar Recap: From Data to Vectors to Context",
+          "url": "https://www.pinecone.io/blog/webinar-recap-data-to-vectors-to-context/",
+          "date": "2026-11-06"
+        }
+      ]
+    },
+    {
+      "id": "qdrant",
+      "name": "Qdrant",
+      "country": "德国",
+      "group": "infra",
+      "homepage": "https://qdrant.tech/articles/",
+      "note": "",
+      "status": "ok",
+      "failedSources": 0,
+      "failedPages": 0,
+      "checkedAt": "2026-12-10",
+      "archive": true,
+      "fetchedAt": "2026-12-10",
+      "count": 19,
+      "from": "2024-02-06",
+      "to": "2026-11-04",
+      "sources": {
+        "技术文章": 19
+      },
+      "topics": {
+        "上下文与记忆": 19,
+        "大模型研究": 5,
+        "Agent": 3,
+        "AI Infra": 2,
+        "评测": 1,
+        "预训练与数据": 1
+      },
+      "latest": [
+        {
+          "title": "Embedding at the Speed of Light",
+          "url": "https://qdrant.tech/articles/embedding-at-the-speed-of-light/",
+          "date": "2026-11-04"
+        },
+        {
+          "title": "Embeddings & Machine Learning",
+          "url": "https://qdrant.tech/articles/embedding-research/",
+          "date": "2026-11-04"
+        },
+        {
+          "title": "miniCOIL EN-ES: Sparse Neural Retrieval Across the Language Barrier",
+          "url": "https://qdrant.tech/articles/minicoil-en-es/",
+          "date": "2026-10-08"
+        }
+      ]
+    },
+    {
+      "id": "timdettmers",
+      "name": "Tim Dettmers",
+      "country": "美国",
+      "group": "researcher",
+      "homepage": "https://timdettmers.com/",
+      "note": "",
+      "status": "ok",
+      "failedSources": 0,
+      "failedPages": 0,
+      "checkedAt": "2026-12-10",
+      "archive": true,
+      "fetchedAt": "2026-12-10",
+      "count": 16,
+      "from": "2014-09-21",
+      "to": "2026-09-21",
+      "sources": {
+        "Blog": 16
+      },
+      "topics": {
+        "大模型研究": 12,
+        "AI Infra": 10,
+        "Agent": 1,
+        "后训练与 RL": 1,
+        "Agentic RL": 1,
+        "推理工程": 1
+      },
+      "latest": [
+        {
+          "title": "dlab Open Source Week: Frontier AI on Your Own Hardware",
+          "url": "https://timdettmers.com/2026/09/21/dlab-open-source-week/",
+          "date": "2026-09-21"
+        },
+        {
+          "title": "My Journey Towards Coding Agents: Building SERA",
+          "url": "https://timdettmers.com/2026/01/27/building-open-coding-agent-sera/",
+          "date": "2026-01-27"
+        },
+        {
+          "title": "Why AGI Will Not Happen",
+          "url": "https://timdettmers.com/2025/12/10/why-agi-will-not-happen/",
+          "date": "2025-12-10"
+        }
+      ]
+    },
+    {
+      "id": "jeremyjordan",
+      "name": "Jeremy Jordan",
+      "country": "美国",
+      "group": "researcher",
+      "homepage": "https://www.jeremyjordan.me/",
+      "note": "",
+      "status": "ok",
+      "failedSources": 0,
+      "failedPages": 0,
+      "checkedAt": "2026-12-10",
+      "archive": true,
+      "fetchedAt": "2026-12-10",
+      "count": 34,
+      "from": "2017-05-14",
+      "to": "2025-02-27",
+      "sources": {
+        "Blog": 34
+      },
+      "topics": {
+        "AI Infra": 14,
+        "大模型研究": 14,
+        "后训练与 RL": 4,
+        "可解释性": 3,
+        "上下文与记忆": 2,
+        "评测": 2,
+        "推理工程": 1,
+        "Agent": 1,
+        "预训练与数据": 1
+      },
+      "latest": [
+        {
+          "title": "Training extremely large neural networks across thousands of GPUs.",
+          "url": "https://www.jeremyjordan.me/distributed-training/",
+          "date": "2025-02-27"
+        },
+        {
+          "title": "Understanding the Transformer architecture for neural networks",
+          "url": "https://www.jeremyjordan.me/transformer-architecture/",
+          "date": "2023-05-06"
+        },
+        {
+          "title": "Managing your machine learning infrastructure as code with Terraform",
+          "url": "https://www.jeremyjordan.me/terraform/",
+          "date": "2022-07-27"
+        }
+      ]
+    },
+    {
+      "id": "jasonliu",
+      "name": "Jason Liu",
+      "country": "美国",
+      "group": "researcher",
+      "homepage": "https://jxnl.co/writing/",
+      "note": "",
+      "status": "ok",
+      "failedSources": 0,
+      "failedPages": 0,
+      "checkedAt": "2026-12-10",
+      "archive": true,
+      "fetchedAt": "2026-12-10",
+      "count": 77,
+      "from": "2023-04-04",
+      "to": "2026-07-05",
+      "sources": {
+        "Writing": 77
+      },
+      "topics": {
+        "上下文与记忆": 44,
+        "大模型研究": 25,
+        "Agent": 19,
+        "评测": 6,
+        "后训练与 RL": 3,
+        "对齐与安全": 3,
+        "AI Infra": 2
+      },
+      "latest": [
+        {
+          "title": "If You Want Taste, You're Gonna Have to Eat",
+          "url": "https://jxnl.co/writing/2026/07/05/taste/",
+          "date": "2026-07-05"
+        },
+        {
+          "title": "Six levels of complexity in a Codex morning brief",
+          "url": "https://jxnl.co/writing/2026/05/18/six-levels-of-complexity-of-an-ai-powered-morning-brief-with-codex/",
+          "date": "2026-05-18"
+        },
+        {
+          "title": "Data Organization and Query Routing for RAG Systems",
+          "url": "https://jxnl.co/writing/2025/09/11/data-organization-and-query-routing-for-rag-systems/",
+          "date": "2025-09-11"
+        }
+      ]
+    },
+    {
+      "id": "shreyashankar",
+      "name": "Shreya Shankar",
+      "country": "美国",
+      "group": "researcher",
+      "homepage": "https://www.sh-reya.com/blog/",
+      "note": "",
+      "status": "ok",
+      "failedSources": 0,
+      "failedPages": 0,
+      "checkedAt": "2026-12-10",
+      "archive": true,
+      "fetchedAt": "2026-12-10",
+      "count": 19,
+      "from": "2020-06-29",
+      "to": "2026-05-21",
+      "sources": {
+        "Blog": 19
+      },
+      "topics": {
+        "评测": 11,
+        "大模型研究": 4,
+        "Agent": 2,
+        "上下文与记忆": 1,
+        "对齐与安全": 1,
+        "AI Infra": 1,
+        "可解释性": 1
+      },
+      "latest": [
+        {
+          "title": "Exploring Agent-Assisted Qualitative Analysis",
+          "url": "https://www.sh-reya.com/blog/ai-qual-analysis/",
+          "date": "2026-05-21"
+        },
+        {
+          "title": "On the Consumption of AI-Generated Content at Scale",
+          "url": "https://www.sh-reya.com/blog/consumption-ai-scale/",
+          "date": "2025-12-01"
+        },
+        {
+          "title": "In Defense of AI Evals, for Everyone",
+          "url": "https://www.sh-reya.com/blog/in-defense-ai-evals/",
+          "date": "2025-09-05"
+        }
+      ]
+    },
+    {
+      "id": "matthewmcateer",
+      "name": "Matthew McAteer",
+      "country": "美国",
+      "group": "researcher",
+      "homepage": "https://matthewmcateer.me/blog/",
+      "note": "",
+      "status": "ok",
+      "failedSources": 0,
+      "failedPages": 0,
+      "checkedAt": "2026-12-10",
+      "archive": true,
+      "fetchedAt": "2026-12-10",
+      "count": 48,
+      "from": "2017-09-29",
+      "to": "2022-12-25",
+      "sources": {
+        "Blog": 48
+      },
+      "topics": {
+        "大模型研究": 32,
+        "模型发布": 5,
+        "AI Infra": 3,
+        "后训练与 RL": 3,
+        "上下文与记忆": 2,
+        "预训练与数据": 2,
+        "可解释性": 2,
+        "推理工程": 2,
+        "Agent": 1
+      },
+      "latest": [
+        {
+          "title": "Handy ChatGPT Prompts - matthewmcateer.me",
+          "url": "https://matthewmcateer.me/blog/handy-chatgpt-prompts/",
+          "date": "2022-12-25"
+        },
+        {
+          "title": "Mimicking DeepMind's Chinchilla with GPT-3 - matthewmcateer.me",
+          "url": "https://matthewmcateer.me/blog/chinchilla-gpt3/",
+          "date": "2022-05-11"
+        },
+        {
+          "title": "Handy GPT-3 Prompts - matthewmcateer.me",
+          "url": "https://matthewmcateer.me/blog/handy-gpt-3-prompts/",
+          "date": "2022-01-15"
+        }
+      ]
+    },
+    {
+      "id": "answerai",
+      "name": "Answer.AI",
+      "country": "美国",
+      "group": "model",
+      "homepage": "https://www.answer.ai/",
+      "note": "",
+      "status": "ok",
+      "failedSources": 0,
+      "failedPages": 0,
+      "checkedAt": "2026-12-10",
+      "archive": false,
+      "fetchedAt": "2026-12-10",
+      "count": 19,
+      "from": "2024-12-05",
+      "to": "2026-08-19",
+      "sources": {
+        "Research Blog": 19
+      },
+      "topics": {
+        "大模型研究": 13,
+        "Agent": 4,
+        "评测": 1,
+        "AI Infra": 1,
+        "上下文与记忆": 1
+      },
+      "latest": [
+        {
+          "title": "Why LLMs can’t make your code simpler",
+          "url": "https://www.answer.ai/posts/2026-08-19-llms-code-simpler.html",
+          "date": "2026-08-19"
+        },
+        {
+          "title": "So where are all the AI apps?",
+          "url": "https://www.answer.ai/posts/2026-03-12-so-where-are-all-the-ai-apps.html",
+          "date": "2026-03-12"
+        },
+        {
+          "title": "Can a Contract Freeze the Law on Autonomous Weapons?",
+          "url": "https://www.answer.ai/posts/2026-03-02-oai-dow-contract.html",
+          "date": "2026-03-02"
+        }
+      ]
+    },
+    {
+      "id": "fastai",
+      "name": "fast.ai",
+      "country": "美国",
+      "group": "model",
+      "homepage": "https://www.fast.ai/",
+      "note": "",
+      "status": "ok",
+      "failedSources": 0,
+      "failedPages": 0,
+      "checkedAt": "2026-12-10",
+      "archive": true,
+      "fetchedAt": "2026-12-10",
+      "count": 79,
+      "from": "2016-10-07",
+      "to": "2025-10-30",
+      "sources": {
+        "Blog": 79
+      },
+      "topics": {
+        "大模型研究": 72,
+        "模型发布": 2,
+        "对齐与安全": 1,
+        "评测": 1,
+        "Agent": 1,
+        "预训练与数据": 1,
+        "上下文与记忆": 1,
+        "后训练与 RL": 1,
+        "AI Infra": 1
+      },
+      "latest": [
+        {
+          "title": "Build to Last",
+          "url": "https://www.fast.ai/posts/2025-10-30-build-to-last.html",
+          "date": "2025-10-30"
+        },
+        {
+          "title": "Let’s Build the GPT Tokenizer: A Complete Guide to Tokenization in LLMs",
+          "url": "https://www.fast.ai/posts/2025-10-16-karpathy-tokenizers.html",
+          "date": "2025-10-16"
+        },
+        {
+          "title": "How to Solve it With Code course now available",
+          "url": "https://www.fast.ai/posts/2025-10-15-solveit2.html",
+          "date": "2025-10-15"
+        }
+      ]
+    },
+    {
+      "id": "distill",
+      "name": "Distill",
+      "country": "研究出版物",
+      "group": "model",
+      "homepage": "https://distill.pub/",
+      "note": "",
+      "status": "ok",
+      "failedSources": 0,
+      "failedPages": 0,
+      "checkedAt": "2026-12-10",
+      "archive": false,
+      "fetchedAt": "2026-12-10",
+      "count": 52,
+      "from": "2016-09-08",
+      "to": "2021-09-02",
+      "sources": {
+        "Distill": 52
+      },
+      "topics": {
+        "可解释性": 36,
+        "大模型研究": 17,
+        "后训练与 RL": 1,
+        "上下文与记忆": 1,
+        "对齐与安全": 1
+      },
+      "latest": [
+        {
+          "title": "A Gentle Introduction to Graph Neural Networks",
+          "url": "https://distill.pub/2021/gnn-intro",
+          "date": "2021-09-02"
+        },
+        {
+          "title": "Understanding Convolutions on Graphs",
+          "url": "https://distill.pub/2021/understanding-gnns",
+          "date": "2021-09-02"
+        },
+        {
+          "title": "Distill Hiatus",
+          "url": "https://distill.pub/2021/distill-hiatus",
+          "date": "2021-07-02"
+        }
+      ]
+    },
+    {
+      "id": "pydantic",
+      "name": "Pydantic AI",
+      "country": "开源项目",
+      "group": "agent",
+      "homepage": "https://pydantic.dev/articles",
+      "note": "",
+      "status": "ok",
+      "failedSources": 0,
+      "failedPages": 0,
+      "checkedAt": "2026-12-10",
+      "archive": true,
+      "fetchedAt": "2026-12-10",
+      "count": 103,
+      "from": "2024-01-04",
+      "to": "2026-12-08",
+      "sources": {
+        "Engineering": 103
+      },
+      "topics": {
+        "Agent": 86,
+        "评测": 18,
+        "大模型研究": 16,
+        "AI Infra": 11,
+        "上下文与记忆": 6,
+        "推理工程": 3,
+        "对齐与安全": 2,
+        "后训练与 RL": 2,
+        "模型发布": 1
+      },
+      "latest": [
+        {
+          "title": "Durable Pydantic AI agents with Hatchet",
+          "url": "https://pydantic.dev/articles/hatchet-pydantic-ai",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "Pax: the Pydantic AI coding agent for your terminal",
+          "url": "https://pydantic.dev/articles/pax-harness-beta",
+          "date": "2026-11-25"
+        },
+        {
+          "title": "Pydantic is now a CVE Numbering Authority (CNA)",
+          "url": "https://pydantic.dev/articles/pydantic-cve-numbering-authority",
+          "date": "2026-11-19"
+        }
+      ]
+    },
+    {
+      "id": "yangsong",
+      "name": "宋飏 Yang Song",
+      "country": "美国",
+      "group": "researcher",
+      "homepage": "https://yang-song.net/",
+      "note": "",
+      "status": "ok",
+      "failedSources": 0,
+      "failedPages": 0,
+      "checkedAt": "2026-12-10",
+      "archive": true,
+      "fetchedAt": "2026-12-10",
+      "count": 3,
+      "from": "2018-09-04",
+      "to": "2021-05-05",
+      "sources": {
+        "Blog": 3
+      },
+      "topics": {
+        "大模型研究": 3
+      },
+      "latest": [
+        {
+          "title": "Generative Modeling by Estimating Gradients of the Data Distribution",
+          "url": "https://yang-song.net/blog/2021/score/",
+          "date": "2021-05-05"
+        },
+        {
+          "title": "Sliced Score Matching: A Scalable Approach to Density and Score Estimation",
+          "url": "https://yang-song.net/blog/2019/ssm/",
+          "date": "2019-07-20"
+        },
+        {
+          "title": "Accelerating Natural Gradient with Higher-Order Invariance",
+          "url": "https://yang-song.net/blog/2018/geo/",
+          "date": "2018-09-04"
+        }
+      ]
+    },
+    {
+      "id": "databricks",
+      "name": "Databricks",
+      "country": "美国",
+      "group": "infra",
+      "homepage": "https://www.databricks.com/blog/category/engineering",
+      "note": "",
+      "status": "ok",
+      "failedSources": 0,
+      "failedPages": 0,
+      "checkedAt": "2026-12-10",
+      "archive": true,
+      "fetchedAt": "2026-12-10",
+      "count": 33,
+      "from": "2022-11-15",
+      "to": "2023-12-21",
+      "sources": {
+        "AI 工程档案": 33
+      },
+      "topics": {
+        "大模型研究": 28,
+        "AI Infra": 13,
+        "模型发布": 8,
+        "推理工程": 7,
+        "评测": 7,
+        "上下文与记忆": 5,
+        "Agent": 3,
+        "后训练与 RL": 2,
+        "预训练与数据": 2
+      },
+      "latest": [
+        {
+          "title": "Integrating NVIDIA TensorRT-LLM with the Databricks Inference Stack",
+          "url": "https://www.databricks.com/blog/Integrating-NVIDIA-TensorRT-LLM",
+          "date": "2023-12-21"
+        },
+        {
+          "title": "Introducing Mixtral 8x7B with Databricks Model Serving",
+          "url": "https://www.databricks.com/blog/introducing-mixtral-8x7b-databricks-model-serving",
+          "date": "2023-12-21"
+        },
+        {
+          "title": "Offline LLM Evaluation: Step-by-Step GenAI Application Assessment on Databricks",
+          "url": "https://www.databricks.com/blog/offline-llm-evaluation-step-by-step-genai-application-assessment",
+          "date": "2023-12-14"
+        }
+      ]
+    },
+    {
+      "id": "sakana",
+      "name": "Sakana AI",
+      "country": "日本",
+      "group": "model",
+      "homepage": "https://sakana.ai/blog/?label=research",
+      "note": "",
+      "status": "ok",
+      "failedSources": 0,
+      "failedPages": 0,
+      "checkedAt": "2026-12-10",
+      "archive": true,
+      "fetchedAt": "2026-12-10",
+      "count": 86,
+      "from": "2024-06-13",
+      "to": "2026-12-02",
+      "sources": {
+        "Research Blog": 86
+      },
+      "topics": {
+        "大模型研究": 73,
+        "Agent": 6,
+        "RSI 与自改进": 4,
+        "后训练与 RL": 3,
+        "上下文与记忆": 3,
+        "AI Infra": 2,
+        "预训练与数据": 1,
+        "推理工程": 1
+      },
+      "latest": [
+        {
+          "title": "Sakana AIアプリをリリースしました",
+          "url": "https://sakana.ai/sakana-ai-app/",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "マイケル・ロジャース米退役海軍大将、トム・モラン元CIA支局長がSakana AIのシニアアドバイザーに就任",
+          "url": "https://sakana.ai/michael-tom/",
+          "date": "2026-11-11"
+        },
+        {
+          "title": "【開催レポート】Sakana AIシンポジウム：Jürgen Schmidhuberが語るAIのこれまでとこれから、日本から挑む言語モデル・世界モデル・Physical AI",
+          "url": "https://sakana.ai/symposium-2026/",
+          "date": "2026-11-02"
+        }
+      ]
+    },
+    {
+      "id": "metr",
+      "name": "METR",
+      "country": "美国",
+      "group": "model",
+      "homepage": "https://metr.org/research/",
+      "note": "",
+      "status": "ok",
+      "failedSources": 0,
+      "failedPages": 0,
+      "checkedAt": "2026-12-10",
+      "archive": true,
+      "fetchedAt": "2026-12-10",
+      "count": 64,
+      "from": "2023-03-17",
+      "to": "2026-11-24",
+      "sources": {
+        "Research & Evaluations": 64
+      },
+      "topics": {
+        "评测": 41,
+        "模型发布": 20,
+        "Agent": 19,
+        "对齐与安全": 14,
+        "大模型研究": 13,
+        "后训练与 RL": 5,
+        "AI Infra": 3,
+        "预训练与数据": 2,
+        "RSI 与自改进": 2
+      },
+      "latest": [
+        {
+          "title": "Interpreting a recent acceleration in pretraining loss",
+          "url": "https://metr.org/blog/2026-11-24-interpreting-a-recent-acceleration-in-pretraining-loss/",
+          "date": "2026-11-24"
+        },
+        {
+          "title": "AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure",
+          "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+          "date": "2026-11-20"
+        },
+        {
+          "title": "Summary of METR's predeployment evaluation of Claude Mythos 5.2",
+          "url": "https://metr.org/blog/2026-11-09-claude-mythos-5-2/",
+          "date": "2026-11-09"
+        }
+      ]
+    },
+    {
+      "id": "bytedanceseed",
+      "name": "ByteDance Seed（字节跳动）",
+      "country": "中国",
+      "group": "model",
+      "homepage": "https://seed.bytedance.com/en/blog_list/foundation",
+      "note": "",
+      "status": "ok",
+      "failedSources": 0,
+      "failedPages": 0,
+      "checkedAt": "2026-12-10",
+      "archive": true,
+      "fetchedAt": "2026-12-10",
+      "count": 21,
+      "from": "2025-02-25",
+      "to": "2026-07-07",
+      "sources": {
+        "Foundation Models": 12,
+        "Frontier Research": 9
+      },
+      "topics": {
+        "大模型研究": 11,
+        "评测": 5,
+        "Agent": 4,
+        "后训练与 RL": 2,
+        "预训练与数据": 1,
+        "推理工程": 1,
+        "AI Infra": 1,
+        "上下文与记忆": 1
+      },
+      "latest": [
+        {
+          "title": "Seed News",
+          "url": "https://seed.bytedance.com/en/blog/edgebench-measuring-real-world-environment-learning-and-discovering-a-new-scaling-law",
+          "date": "2026-07-07"
+        },
+        {
+          "title": "Seed News",
+          "url": "https://seed.bytedance.com/en/blog/seed2-1-officially-released-advancing-ai-productivity",
+          "date": "2026-06-23"
+        },
+        {
+          "title": "Seed News",
+          "url": "https://seed.bytedance.com/en/blog/seed-2-1-preview-model-release-on-arena",
+          "date": "2026-06-19"
+        }
+      ]
+    }
+  ]
+}

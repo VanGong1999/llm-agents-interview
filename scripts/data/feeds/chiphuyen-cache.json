@@ -1,0 +1,97 @@
+{
+  "excluded": [
+    {
+      "title": "Measuring personal growth",
+      "date": "2024-04-17",
+      "url": "https://huyenchip.com/2024/04/17/personal-growth.html",
+      "summary": "My founder friends constantly think about growth. They think about how to measure their business growth and how to get to the next order of magnitude scale. ...",
+      "source": "Blog"
+    },
+    {
+      "title": "Books that made me think (as an engineer)",
+      "date": "2022-12-27",
+      "url": "https://huyenchip.com/2022/12/27/books-for-every-engineer.html",
+      "summary": "Looking back on 2022, I’m grateful for so many amazing books that introduced me to new perspectives and questions that I never thought of before. I wouldn’t ...",
+      "source": "Blog"
+    },
+    {
+      "title": "Why data scientists shouldn’t need to know Kubernetes",
+      "date": "2021-09-13",
+      "url": "https://huyenchip.com/2021/09/13/data-science-infrastructure.html",
+      "summary": "Recently, there have been many heated discussions on what the job of a data scientist should entail [ 1 , 2 , 3 ]. Many companies expect data scientists to be full-stack, which includes knowing lower-level infrastructure tools such as Kubernetes (K8s) and resource management.",
+      "source": "Blog"
+    },
+    {
+      "title": "7 reasons not to join a startup and 1 reason to",
+      "date": "2021-02-27",
+      "url": "https://huyenchip.com/2021/02/27/why-not-join-a-startup.html",
+      "summary": "In 2018, I wrote Career advice for recent Computer Science graduates about joining a big company instead of a startup after college.",
+      "source": "Blog"
+    },
+    {
+      "title": "Analysis of compensation, level, and experience details of 19k tech workers",
+      "date": "2020-01-18",
+      "url": "https://huyenchip.com/2020/01/18/tech-workers-19k-compensation-details.html",
+      "summary": "There are several metrics important to our career progress: How much should I be paid? How long should it take me to get to the next level? Does my field really favor the young and if so, does my career have a deadline?",
+      "source": "Blog"
+    },
+    {
+      "title": "The books that shaped my decade",
+      "date": "2019-12-28",
+      "url": "https://huyenchip.com/2019/12/28/books-that-shaped-my-decade.html",
+      "summary": "Like most people overconfident in their taste in books, I love giving book recommendations. As soon as I hear somebody say: “I’m looking for books to read,” ...",
+      "source": "Blog"
+    },
+    {
+      "title": "Four lessons I learned after my first full-time job after college",
+      "date": "2019-12-23",
+      "url": "https://huyenchip.com/2019/12/23/leaving-nvidia-lessons.html",
+      "summary": "Last year, I wrote Career advice for recent Computer Science graduates about the decision-making process I went over when choosing my first full-time job after college. Now that I’ve just left that first job, I want to share some lessons that I wish I knew when I started.",
+      "source": "Blog"
+    },
+    {
+      "title": "Key trends from NeurIPS 2019",
+      "date": "2019-12-18",
+      "url": "https://huyenchip.com/2019/12/18/key-trends-neurips-2019.html",
+      "summary": "With 51 workshops, 1428 accepted papers, and 13k attendees, saying that NeurIPS is overwhelming is an understatement. I did my best to summarize the key trends I got from the conference. This post is generously edited by the wonderful Andrey Kurenkov .",
+      "source": "Blog"
+    },
+    {
+      "title": "What Glassdoor interview reviews reveal about tech hiring cultures",
+      "date": "2019-08-21",
+      "url": "https://huyenchip.com/2019/08/21/glassdoor-interview-reviews-tech-hiring-cultures.html",
+      "summary": "During the process of working on my book on machine learning interviews , one question that I’ve been asked many times by candidates is the onsite-to-offer ratio, e.g. what percentage of people who interview at a company eventually get an offer. Another number that recruiters and hiring managers are keen to know is the…",
+      "source": "Blog"
+    },
+    {
+      "title": "A simple reason why there aren’t more women in tech - we’re okay with misogyny",
+      "date": "2019-03-11",
+      "url": "https://huyenchip.com/2019/03/11/silicon-valley-misogyny.html",
+      "summary": "I wrote this article a while ago but didn’t publish it because I didn’t want to give the book free publicity. However, I’ve just found out that the author, Antonio García Martínez, is now a writer at WIRED. I’m terrified to think what will happen when someone like him is a gatekeeper to how Silicon Valley is…",
+      "source": "Blog"
+    },
+    {
+      "title": "How to build meaningful relationships after college",
+      "date": "2018-11-16",
+      "url": "https://huyenchip.com/2018/11/16/building-meaningful-relationships.html",
+      "summary": "Since graduation, whenever I hang out with friends, our conversations eventually turn to: “how do you meet new people?” When I ask someone how they are doing...",
+      "source": "Blog"
+    },
+    {
+      "title": "Career advice for recent Computer Science graduates",
+      "date": "2018-10-08",
+      "url": "https://huyenchip.com/2018/10/08/career-advice-recent-cs-graduates.html",
+      "summary": "Ever since graduation, people have been asking me: “What’s now?” My answer has been an unequivocal: “I don’t know.” I used to think that by the time I finished my master’s degree, I would know what to do. I thought I’d be a “master”.",
+      "source": "Blog"
+    },
+    {
+      "title": "A survivor’s guide to Artificial Intelligence courses at Stanford (Updated Feb 2020)",
+      "date": "2018-03-30",
+      "url": "https://huyenchip.com/2018/03/30/guide-to-Artificial-Intelligence-Stanford.html",
+      "summary": "Twitter thread",
+      "source": "Blog"
+    }
+  ],
+  "ignored": [],
+  "aliases": {}
+}

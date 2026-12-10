@@ -1,0 +1,2378 @@
+{
+  "id": "philschmid",
+  "fetchedAt": "2026-12-10",
+  "posts": [
+    {
+      "title": "What Are Agent Swarms?",
+      "date": "2026-12-01",
+      "url": "https://www.philschmid.de/what-are-agent-swarms",
+      "summary": "Agent swarms run isolated peer agents in parallel around a shared message board with an independent verifier—using extra compute for parallel execution, clean context windows, and flexible model routing.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Why I'm Bullish on MCP for 2027",
+      "date": "2026-11-26",
+      "url": "https://www.philschmid.de/mcp-2027",
+      "summary": "Early MCP deserved its backlash. Code Mode, typed outputSchema, native multimodality, Agent Skills inside MCP, always-on MCP Events, and MCP Apps are turning it into the integration layer for agent harnesses in 2027.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How my context engineering changed for Gemini 4 Neon",
+      "date": "2026-11-25",
+      "url": "https://www.philschmid.de/gemini-4-neon-context-engineering",
+      "summary": "After weeks of running evals and building daily with Gemini 4 Neon, I realized that many of the guardrails, skills, and rules I wrote for older models were slowing it down. Here are 5 things I changed.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布",
+        "评测",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Gemini 4 Carbon, Hydrogen, Decisions API, self-hosted agent sandboxes and more",
+      "date": "2026-11-16",
+      "url": "https://www.philschmid.de/google-deepmind-roundup-nov-2026",
+      "summary": "Last week we shipped 7 launches across models, agent infrastructure, benchmarks, and science: two Gemini 4 models, our first Decision Model & API, self-hosted agent sandboxes, a new visual knowledge benchmark, and new robotics and genomics models.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布",
+        "评测",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Why Agents Are Soon Only Going to Have 1 Tool",
+      "date": "2026-11-01",
+      "url": "https://www.philschmid.de/code-mode",
+      "summary": "Instead of triggering tools one at a time across turns, agents are collapsing their tool catalog into a single exec(code) tool—chaining, filtering, and awaiting actions inside an isolated sandbox.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Credentials API for Gemini Managed Agents",
+      "date": "2026-09-28",
+      "url": "https://www.philschmid.de/managed-agents-credentials",
+      "summary": "Store secrets once with the Credentials API, reference them by ID, and let the egress proxy inject them on the wire so they never enter the agent sandbox.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Create your own voice for Gemini 3.8 TTS",
+      "date": "2026-09-24",
+      "url": "https://www.philschmid.de/gemini-3-8-tts",
+      "summary": "Gemini 3.8 Flash TTS lets you replicate your own voice or design one from a sentence, then direct delivery line by line.",
+      "source": "Blog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "How Foundational Models Became Superhuman in Bash",
+      "date": "2026-09-01",
+      "url": "https://www.philschmid.de/superhuman-bash",
+      "summary": "Frontier coding agents can compose shell workflows that replace entire catalogs of file tools. Here is what changes when Bash becomes the primary execution interface.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Setup OpenClaw 2.0 with Gemini in Under 60 Seconds",
+      "date": "2026-08-31",
+      "url": "https://www.philschmid.de/openclaw-v2-gemini",
+      "summary": "Five commands, zero fluff: install OpenClaw 2.0, connect Gemini 3.8 Flash, and start chatting with live Google Search grounding from your terminal and web dashboard in under a minute.",
+      "source": "Blog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Recursive Self-Improvement",
+      "date": "2026-08-21",
+      "url": "https://www.philschmid.de/recursive-self-improvement",
+      "summary": "Agents can already edit their tools, skills, and harness. Recursive self-improvement still needs a system that can raise the verifier without capturing it.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "RSI 与自改进"
+      ]
+    },
+    {
+      "title": "Controlling Android with Gemini 3.7 Flash and 150 lines of Python",
+      "date": "2026-08-17",
+      "url": "https://www.philschmid.de/gemini-android-computer-use",
+      "summary": "Use Gemini 3.7 Flash Computer Use with about 150 lines of Python to control an Android emulator. The model plays Wordle from screenshots: opens Chrome, clears popups, reads tile colors, and solves in two guesses.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Google Maps and Google Search now work together in the Gemini API",
+      "date": "2026-08-12",
+      "url": "https://www.philschmid.de/gemini-search-maps",
+      "summary": "Use Google Maps and Google Search in the same Gemini API call with Gemini 3.6 Flash, then add custom functions or MCP servers for actions like booking a table.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Evaluating Agents Beyond the First Prompt",
+      "date": "2026-07-27",
+      "url": "https://www.philschmid.de/evocode-bench",
+      "summary": "EvoCode-Bench tests coding agents across 227 sequential rounds in a persistent workspace. Single-turn scores overstate reliability — regressions, not missing features, are the real bottleneck.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "评测"
+      ]
+    },
+    {
+      "title": "Building Managed Agents That Use GitHub Without Exposing Your Token",
+      "date": "2026-07-17",
+      "url": "https://www.philschmid.de/managed-agents-gh",
+      "summary": "Build Gemini Managed Agents that use the GitHub CLI without exposing your PAT. The egress proxy injects your real token into outbound requests while the sandbox only sees a dummy token.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Control an Android Phone with Gemini 3.5 Flash Computer Use",
+      "date": "2026-06-25",
+      "url": "https://www.philschmid.de/gemini-android-use",
+      "summary": "Control an Android emulator using Gemini 3.5 Flash Computer Use. Connect the Google GenAI SDK interactions loop with ADB to control a virtual device from your terminal.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Getting started with the Gemini Interactions API",
+      "date": "2026-06-23",
+      "url": "https://www.philschmid.de/interactions-api-developer-guide",
+      "summary": "A developer guide to the Gemini Interactions API, text generation, streaming, multi-turn chat, multimodal inputs, structured output, tool use, managed agents, and background execution from a single endpoint.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How Gemini Managed Agents Works under the Hood",
+      "date": "2026-06-10",
+      "url": "https://www.philschmid.de/how-managed-agents-work",
+      "summary": "A single API call boots a sandbox, loads skills, and lets the model loop until the task is done. Here is what happens at each step.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Gemini Managed Agents: Developer Guide",
+      "date": "2026-05-26",
+      "url": "https://www.philschmid.de/gemini-managed-agents-developer-guide",
+      "summary": "Build, customize, and deploy production agents that reason, execute code, and manage files inside secure Linux sandboxes as a single API call.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How Agents Manage Other Agents: Four Subagents Patterns in 2026",
+      "date": "2026-05-05",
+      "url": "https://www.philschmid.de/subagent-patterns-2026",
+      "summary": "Subagents solve context pollution, but how the main agent manages them matters more than whether they run in sync or async. Four orchestration patterns, from a simple tool call to an autonomous agent team, each with different requirements for model capability and result collection.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "How to use Deep Research with the Gemini API",
+      "date": "2026-04-29",
+      "url": "https://www.philschmid.de/deep-research-update",
+      "summary": "The Gemini Deep Research Agent autonomously plans, searches, and synthesizes long-horizon research tasks into detailed, cited reports.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How to correctly use MCP servers with your AI Agents",
+      "date": "2026-04-27",
+      "url": "https://www.philschmid.de/use-mcp-servers",
+      "summary": "MCP servers are not dead. Blindly enabling them bloats your context, which leads to higher cost and worse performance. Here are two proven patterns on how to correctly use MCP servers and avoid the bloat.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "8 Tips for Writing Agent Skills",
+      "date": "2026-04-13",
+      "url": "https://www.philschmid.de/agent-skills-tips",
+      "summary": "8 Tips for Writing Agent Skills. Know What a Skill Is, Nail the Description, Write Instructions, Keep It Lean, Set the Right Level of Freedom, Don't Skip Negative Cases, Test It Before You Ship It, Know When to Retire a Skill.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How to use Gemma 4 with the Gemini API and Google AI Studio",
+      "date": "2026-04-07",
+      "url": "https://www.philschmid.de/gemma-4-gemini-api",
+      "summary": "Learn how to use Gemma 4 with the Gemini API and Google AI Studio.",
+      "source": "Blog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "How Kimi, Cursor, and Chroma Train Agentic Models with RL",
+      "date": "2026-03-28",
+      "url": "https://www.philschmid.de/kimi-composer-context",
+      "summary": "Learn the unique ways how Kimi, Cursor, and Chroma train agentic models with RL.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "上下文与记忆",
+        "Agentic RL"
+      ]
+    },
+    {
+      "title": "Combine Built-in Tools and Function Calling in the Gemini Interactions API",
+      "date": "2026-03-24",
+      "url": "https://www.philschmid.de/tool-combo",
+      "summary": "Learn how to combine built-in tools and function calling in the Gemini Interactions API.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Developer Guide: Nano Banana 2 with the Gemini Interactions API",
+      "date": "2026-03-16",
+      "url": "https://www.philschmid.de/nano-banana-2-interactions-api",
+      "summary": "Learn how to use the Gemini Interactions API to build a personalized Japan travel brochure with Nano Banana 2.",
+      "source": "Blog",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "How Autoresearch will change Small Language Models adoption",
+      "date": "2026-03-10",
+      "url": "https://www.philschmid.de/autoresearch",
+      "summary": "Autoresearch lets an AI agent run hundreds of model training experiments overnight. Learn how it works, early results from Karpathy and Shopify, and how to apply it.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Practical Guide to Evaluating and Testing Agent Skills",
+      "date": "2026-03-04",
+      "url": "https://www.philschmid.de/testing-skills",
+      "summary": "Learn how to systematically test and improve agent skills using deterministic checks and a real-world Gemini API example.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "评测"
+      ]
+    },
+    {
+      "title": "Writing a Good AGENTS.md",
+      "date": "2026-02-24",
+      "url": "https://www.philschmid.de/writing-good-agents",
+      "summary": "Learn what to include, what to skip, and how to structure your AGENTS.md for best results.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Agents: Inner Loop vs Outer Loop",
+      "date": "2026-02-20",
+      "url": "https://www.philschmid.de/inner-loop-vs-outer-loop",
+      "summary": "Most agent frameworks share the same hardcoded tool loop; what differs is how the model uses it. This post explains the inner loop—an agent verifying its own work within a task—and the outer loop—an agent carrying lessons across tasks via persistent memory, skills, and rules files—and why both are needed for agents…",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Can We Close the Loop in 2026?",
+      "date": "2026-02-17",
+      "url": "https://www.philschmid.de/closing-the-loop",
+      "summary": "What makes some AI agents feel like collaborators while others need constant babysitting? Two capabilities matter: self-awareness — does the agent understand what it is and how to use its tools — and closing the loop — can it verify its own work before responding. This post breaks down where agents stand today, how…",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Multimodal Function Calling with Gemini 3 and Interactions API",
+      "date": "2026-02-13",
+      "url": "https://www.philschmid.de/interactions-multimodal-fc",
+      "summary": "Multimodal function calling allows tools to return images the model can process natively, similar to how you pass images in prompts. Instead of describing what's in a file, your tool returns the actual image and Gemini 3 processes it natively.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Getting Started with Gemini Deep Research API",
+      "date": "2026-02-02",
+      "url": "https://www.philschmid.de/gemini-deep-research-getting-started",
+      "summary": "Learn how to use the new Gemini Deep Research agent via the Interactions API to perform complex research tasks, generate images based on the findings, and translate the results.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "The Agent Client Protocol Overview",
+      "date": "2026-02-01",
+      "url": "https://www.philschmid.de/acp-overview",
+      "summary": "The Agent Client Protocol (ACP) is an open standard abstracts the events and outputs of AI agents and provides a common interface for editors to interact with them. Similar to MCP but for agent to client (UI) communication.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Gemini Interactions API Quick Start",
+      "date": "2026-01-22",
+      "url": "https://www.philschmid.de/interactions-api-quickstart",
+      "summary": "The Interactions API is a unified interface for building with Gemini models and agents. It simplifies the development of agentic applications by handling server-side state management, tool orchestration, and long-running tasks.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "MCP is Not the Problem, It's your Server: Best Practices for Building MCP Servers",
+      "date": "2026-01-21",
+      "url": "https://www.philschmid.de/mcp-best-practices",
+      "summary": "The Model Context Protocol (MCP) has exploded roughly 1 year ago, everyone rushed to build MCP servers. The hype was real. Yet, most MCP servers disappoint. Most developers blame the protocol. The protocol feels like it's dying on social media.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Transparent PNG Stickers with Nano Banana Pro and Gemini interactions API",
+      "date": "2026-01-19",
+      "url": "https://www.philschmid.de/generate-stickers",
+      "summary": "Learn how to generate transparent PNG stickers using Nano Banana Pro and the Gemini Interactions API, featuring chromakey green background removal with HSV detection.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Building Agents with the Gemini Interactions API",
+      "date": "2026-01-14",
+      "url": "https://www.philschmid.de/building-agents-interactions-api",
+      "summary": "Learn how to build AI agents using the new Gemini Interactions API, featuring server-side state management and simplified tool orchestration.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Introducing MCP CLI: A way to call MCP Servers Efficiently",
+      "date": "2026-01-09",
+      "url": "https://www.philschmid.de/mcp-cli",
+      "summary": "Mcp-cli is a lightweight CLI that allows dynamic discovery of MCP, reducing token consumption while making tool interactions more efficient for AI coding agents.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "The importance of Agent Harness in 2026",
+      "date": "2026-01-05",
+      "url": "https://www.philschmid.de/agent-harness-2026",
+      "summary": "In 2026, Agent Harnesses will become essential for building reliable AI systems that can handle complex, multi-day tasks.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "8 Predictions for 2026. What comes next in AI?",
+      "date": "2025-12-31",
+      "url": "https://www.philschmid.de/2026-predictions",
+      "summary": "8 Predictions for 2026, exploring the future of AI, personal agents, smart homes, and more.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Context Engineering for AI Agents: Part 2",
+      "date": "2025-12-04",
+      "url": "https://www.philschmid.de/context-engineering-part-2",
+      "summary": "Building on the foundations of Context Engineering, this post explores advanced strategies to manage context rot, multi-agent coordination, and action space optimization for AI agents.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Why (Senior) Engineers Struggle to Build AI Agents",
+      "date": "2025-11-26",
+      "url": "https://www.philschmid.de/why-engineers-struggle-building-agents",
+      "summary": "Traditional software engineering is deterministic, while AI agents operate probabilistically. This fundamental difference creates challenges for engineers accustomed to strict interfaces and predictable outcomes.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Practical Guide on how to build an Agent from scratch with Gemini 3",
+      "date": "2025-11-21",
+      "url": "https://www.philschmid.de/building-agents",
+      "summary": "A step-by-step practical guide on building AI agents using Gemini 3 Pro, covering tool integration, context management, and best practices for creating effective and reliable agents.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Gemini 3 Prompting: Best Practices for General Usage",
+      "date": "2025-11-19",
+      "url": "https://www.philschmid.de/gemini-3-prompt-practices",
+      "summary": "A comprehensive guide on best practices for prompting Gemini 3, focusing on clarity, structure, reasoning, and agentic tool use to maximize model performance across various domains.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Gemini API File Search: A Web Developer Tutorial",
+      "date": "2025-11-07",
+      "url": "https://www.philschmid.de/gemini-file-search-javascript",
+      "summary": "Learn how to use the Gemini API File Search tool with JavaScript/TypeScript to build a Retrieval-Augmented Generation (RAG) system.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Build your first AI Agent with Gemini, n8n and Google Cloud Run",
+      "date": "2025-10-30",
+      "url": "https://www.philschmid.de/n8n-cloud-run-gemini",
+      "summary": "Learn how to deploy n8n on Google Cloud Run with PostgreSQL and create an AI Agent using Google Gemini 2.5.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "AI Agent Benchmark Compendium",
+      "date": "2025-10-15",
+      "url": "https://www.philschmid.de/benchmark-compedium",
+      "summary": "An extensive compendium of over 50 benchmarks for evaluating AI agents, categorized into Function Calling & Tool Use, General Assistant & Reasoning, Coding & Software Engineering, and Computer Interaction.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "评测"
+      ]
+    },
+    {
+      "title": "Agents 2.0: From Shallow Loops to Deep Agents",
+      "date": "2025-10-12",
+      "url": "https://www.philschmid.de/agents-2.0-deep-agents",
+      "summary": "An overview of the architectural shift from Shallow Agents (Agent 1.0) to Deep Agents (Agent 2.0) and how to build complex AI agents that can handle multi-step tasks over extended periods.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "The Rise of Subagents",
+      "date": "2025-09-15",
+      "url": "https://www.philschmid.de/the-rise-of-subagents",
+      "summary": "The rise of subagents is a trend in the AI community. We are seeing more and more use of subagents to reliably handle specific user goals.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "The 10 Steps for product AI generation with Gemini 2.5 Flash",
+      "date": "2025-08-27",
+      "url": "https://www.philschmid.de/gemini-image-generation-product",
+      "summary": "Learn how to use Gemini 2.5 Flash for product image generation.",
+      "source": "Blog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Memory in Agents, Make LLMs remember.",
+      "date": "2025-08-04",
+      "url": "https://www.philschmid.de/memory-in-agents",
+      "summary": "Learn how to engineer long-term memory into stateless AI agents to overcome their biggest limitation and unlock true personalization.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "对齐与安全",
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Google Gemini CLI Cheatsheet",
+      "date": "2025-07-24",
+      "url": "https://www.philschmid.de/gemini-cli-cheatsheet",
+      "summary": "A comprehensive cheatsheet on using Google's Gemini CLI, covering installation, authentication, configuration, and core commands.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Code Sandbox MCP: A Simple Code Interpreter for Your AI Agents",
+      "date": "2025-07-22",
+      "url": "https://www.philschmid.de/code-sandbox-mcp",
+      "summary": "Code Sandbox MCP is a simple, self-hosted code interpreter for your AI agents. It allows you to execute code snippets in containerized environments.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Integrating Long-Term Memory with Gemini 2.5",
+      "date": "2025-07-03",
+      "url": "https://www.philschmid.de/gemini-with-memory",
+      "summary": "This guide shows you how to add long-term memory to your Gemini 2.5 chatbot using the Gemini API and Mem0.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "The New Skill in AI is Not Prompting, It's Context Engineering",
+      "date": "2025-06-30",
+      "url": "https://www.philschmid.de/context-engineering",
+      "summary": "Context Engineering is the new skill in AI. It is about providing the right information and tools, in the right format, at the right time.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Single vs Multi-Agent System?",
+      "date": "2025-06-20",
+      "url": "https://www.philschmid.de/single-vs-multi-agents",
+      "summary": "Single vs. multi-agent? The real secret to building AI agents is 'read vs. write'. Learn which to use for your task and build reliable systems.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Zero to One: Learning Agentic Patterns",
+      "date": "2025-05-05",
+      "url": "https://www.philschmid.de/agentic-pattern",
+      "summary": "Learn common agentic design patterns and workflows for building robust, scalable AI applications, understanding when to use each.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Google Gemini LangChain Cheatsheet",
+      "date": "2025-04-28",
+      "url": "https://www.philschmid.de/gemini-langchain-cheatsheet",
+      "summary": "A comprehensive cheatsheet on using Google's Gemini within the LangChain, covering chat functionalities with multimodal inputs, tool usage, structured data generation, and text embedding techniques.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "OpenAI Codex CLI, how does it work?",
+      "date": "2025-04-17",
+      "url": "https://www.philschmid.de/openai-codex-cli",
+      "summary": "I used Gemini 2.5 Pro to better understand the OpenAI Codex CLI, a tool that allows you to interact with an AI model directly in your terminal to perform coding tasks.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Model Context Protocol (MCP) an overview",
+      "date": "2025-04-03",
+      "url": "https://www.philschmid.de/mcp-introduction",
+      "summary": "Overview of the Model Context Protocol (MCP) how it works, what are MCP servers and clients, and how to use it.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "ReAct agent from scratch with Gemini 2.5 and LangGraph",
+      "date": "2025-03-31",
+      "url": "https://www.philschmid.de/langgraph-gemini-2-5-react-agent",
+      "summary": "Build a ReAct agent from scratch with Gemini 2.5 and LangGraph.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Pass@k vs Pass^k: Understanding Agent Reliability",
+      "date": "2025-03-24",
+      "url": "https://www.philschmid.de/agents-pass-at-k-pass-power-k",
+      "summary": "Production agents need to be reliable. Why pass^k is a better metrics than pass@k.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Google Gemma 3 Function Calling Example",
+      "date": "2025-03-14",
+      "url": "https://www.philschmid.de/gemma-function-calling",
+      "summary": "Learn how to use function calling with Google DeepMind Gemma 3 27B It",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Function Calling Guide: Google DeepMind Gemini 2.0 Flash",
+      "date": "2025-03-05",
+      "url": "https://www.philschmid.de/gemini-function-calling",
+      "summary": "Learn how to use function calling with Google DeepMind Gemini 2.0 Flash.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "From PDFs to Insights: Structured Outputs from PDFs with Gemini 2.0",
+      "date": "2025-02-07",
+      "url": "https://www.philschmid.de/gemini-pdf-to-data",
+      "summary": "Learn how to extract structured data from PDFs with Gemini 2.0 and Pydantic.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Mini-R1: Reproduce Deepseek R1 „aha moment“ a RL tutorial",
+      "date": "2025-01-30",
+      "url": "https://www.philschmid.de/mini-deepseek-r1",
+      "summary": "Reproduce Deepseek R1 „aha moment“ and train an open model using reinforcement learning trying to teach it self-verification and search abilities all on its own to solve the Countdown Game.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "How to align open LLMs in 2025 with DPO & and synthetic data",
+      "date": "2025-01-23",
+      "url": "https://www.philschmid.de/rl-with-llms-in-2025-dpo",
+      "summary": "Learn how to align LLMs using Hugging Face TRL and RLHF through Direct Preference Optimization (DPO) and on-policy synthetic data.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "预训练与数据",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Bite: How Deepseek R1 was trained",
+      "date": "2025-01-17",
+      "url": "https://www.philschmid.de/deepseek-r1",
+      "summary": "5 Minute Read on how Deepseek R1 was trained using Group Relative Policy Optimization (GRPO) and RL-focused multi-stage training approach.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "How to use Anthropic MCP Server with open LLMs, OpenAI or Google Gemini",
+      "date": "2025-01-17",
+      "url": "https://www.philschmid.de/mcp-example-llama",
+      "summary": "How to use Anthropic MCP Server with open LLMs, OpenAI or Google Gemini",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Fine-tune classifier with ModernBERT in 2025",
+      "date": "2024-12-25",
+      "url": "https://www.philschmid.de/fine-tune-modern-bert-in-2025",
+      "summary": "Modern updated guide on how to fine-tune BERT models for classification tasks in 2025.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "How to fine-tune open LLMs in 2025 with Hugging Face",
+      "date": "2024-12-20",
+      "url": "https://www.philschmid.de/fine-tune-llms-in-2025",
+      "summary": "The only guide you need to fine-tune open LLMs in 2025, including QLoRA, Spectrum, Flash Attention, Liger Kernels and more.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Deploy QwQ-32B-Preview the best open Reasoning Model on AWS with Hugging Face",
+      "date": "2024-12-03",
+      "url": "https://www.philschmid.de/sagemaker-deploy-qwq",
+      "summary": "Qwen's QwQ-32B-Preview is the best open reasoning model for mathematical and programming reasoning capabilities among open models directly competing with OpenAI o1.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Deploy Llama 3.2 Vision on Amazon SageMaker",
+      "date": "2024-10-17",
+      "url": "https://www.philschmid.de/sagemaker-llama32-vision",
+      "summary": "Learn how to deploy Llama 3.2 Vision on Amazon SageMaker and run inference with it.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "How to Fine-Tune Multimodal Models or VLMs with Hugging Face TRL",
+      "date": "2024-09-30",
+      "url": "https://www.philschmid.de/fine-tune-multimodal-llms-with-trl",
+      "summary": "Learn how to fine-tune multimodal models like Llama 3.2 Vision or Qwen 2 VL to create custom image-to-text generation models.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Evaluate open LLMs with Vertex AI and Gemini",
+      "date": "2024-09-24",
+      "url": "https://www.philschmid.de/evaluate-llm-with-gemini",
+      "summary": "Evaluate Llama 3.1 8B on Vertex AI with Gemini 1.5 Pro as LLM as a Judge using the Gen AI Evaluation Service.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Evaluate LLMs using Evaluation Harness and Hugging Face TGI/vLLM",
+      "date": "2024-09-19",
+      "url": "https://www.philschmid.de/evaluate-llms-with-lm-eval-and-tgi-vllm",
+      "summary": "Evaluate Llama 3.1 8B Instruct on IFEval and GSM8K benchmarks with Chain of Thought reasoning using Evaluation Harness and Hugging Face TGI/vLLM.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "模型发布",
+        "评测",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Deploy open LLMs with Terraform and Amazon SageMaker",
+      "date": "2024-08-05",
+      "url": "https://www.philschmid.de/terraform-llm-sagemaker",
+      "summary": "Learn how to deploy open large language models (LLMs) like Llama 3.1 8B Instruct to Amazon SageMaker using Terraform Infrastructure as Code (IaC).",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "LLM Evaluation doesn't need to be complicated",
+      "date": "2024-07-11",
+      "url": "https://www.philschmid.de/llm-evaluation",
+      "summary": "LLM Evaluation doesn't need to be complicated. You don't need complex pipelines, databases or infrastructure components to get started building an effective evaluation pipeline.",
+      "source": "Blog",
+      "topics": [
+        "评测",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Evaluating Open LLMs with MixEval: The Closest Benchmark to LMSYS Chatbot Arena",
+      "date": "2024-06-28",
+      "url": "https://www.philschmid.de/evaluate-llm-mixeval",
+      "summary": "Evaluate open LLMs with MixEval, the closest benchmark to LMSYS Chatbot Arena for a fraction of the cost and time.",
+      "source": "Blog",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Train and Deploy open Embedding Models on Amazon SageMaker",
+      "date": "2024-06-25",
+      "url": "https://www.philschmid.de/sagemaker-train-deploy-embedding-models",
+      "summary": "Learn how to fine-tune and deploy a custom embedding model on Amazon SageMaker using the new Hugging Face Embedding Container.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Deploy Mixtral 8x7B on AWS Inferentia2 with Hugging Face Optimum",
+      "date": "2024-06-18",
+      "url": "https://www.philschmid.de/inferentia2-mixtral-8x7b",
+      "summary": "Deploy Mixtral 8x7B to AWS Inferentia2 with Hugging Face Optimum on Amazon SageMaker and benchmark it with llmperf.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "评测"
+      ]
+    },
+    {
+      "title": "Fine-tune Llama 3 with PyTorch FSDP and Q-Lora on Amazon SageMaker",
+      "date": "2024-06-11",
+      "url": "https://www.philschmid.de/sagemaker-train-deploy-llama3",
+      "summary": "Train and deploy Llama 3 on Amazon SageMaker using PyTorch FSDP and Q-Lora",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Fine-tune Embedding models for Retrieval Augmented Generation (RAG)",
+      "date": "2024-06-04",
+      "url": "https://www.philschmid.de/fine-tune-embedding-model-for-rag",
+      "summary": "Customizing embedding models for domain-specific data can significantly boost the retrieval performance of your RAG Application.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Understanding the Cost of Generative AI Models in Production",
+      "date": "2024-05-27",
+      "url": "https://www.philschmid.de/cost-generative-ai",
+      "summary": "The cost of deploying Generative AI models is very shallow, many people are fixated on raw compute pricing. But in reality, the cost is much more complex.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Deploy Llama 3 70B on AWS Inferentia2 with Hugging Face Optimum",
+      "date": "2024-05-23",
+      "url": "https://www.philschmid.de/inferentia2-llama3-70b",
+      "summary": "Learn how to deploy Llama 3 70B on AWS Inferentia2 with Hugging Face Optimum on Amazon SageMaker.",
+      "source": "Blog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Deploy open LLMs with vLLM on Hugging Face Inference Endpoints",
+      "date": "2024-05-02",
+      "url": "https://www.philschmid.de/vllm-inference-endpoints",
+      "summary": "In this blog post, we will show you how to deploy open LLMS with vLLM on Hugging Face Inference Endpoints.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Efficiently fine-tune Llama 3 with PyTorch FSDP and Q-Lora",
+      "date": "2024-04-22",
+      "url": "https://www.philschmid.de/fsdp-qlora-llama3",
+      "summary": "Learn how to fine-tune Llama 3 70b with PyTorch FSDP and Q-Lora using Hugging Face TRL, Transformers, PEFT and Datasets.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Deploy Llama 3 on Amazon SageMaker",
+      "date": "2024-04-18",
+      "url": "https://www.philschmid.de/sagemaker-llama3",
+      "summary": "In this blog post you will learn how to deploy Llama 3 70B to Amazon SageMaker.",
+      "source": "Blog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Accelerate Mixtral 8x7B with Speculative Decoding and Quantization on Amazon SageMaker",
+      "date": "2024-04-02",
+      "url": "https://www.philschmid.de/sagemaker-awq-medusa",
+      "summary": "In this blog post you will learn how to accelerate Mixtral using Speculative Decoding (Medusa) and Quantization (AWQ).",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Deploy Llama 2 70B on AWS Inferentia2 with Hugging Face Optimum",
+      "date": "2024-03-26",
+      "url": "https://www.philschmid.de/inferentia2-llama-70b-inference",
+      "summary": "In this blog post you will learn how to deploy Meta Llama 2 70B on AWS Inferentia2 with Hugging Face Optimum on Amazon SageMaker.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Fine-Tune & Evaluate LLMs in 2024 with Amazon SageMaker",
+      "date": "2024-03-12",
+      "url": "https://www.philschmid.de/sagemaker-train-evalaute-llms-2024",
+      "summary": "In this blog post you will learn how to fine-tune open LLMs from Hugging Face using Amazon SageMaker.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Evaluate LLMs with Hugging Face Lighteval on Amazon SageMaker",
+      "date": "2024-03-05",
+      "url": "https://www.philschmid.de/sagemaker-evaluate-llm-lighteval",
+      "summary": "In this blog post you will learn how to evaluate LLMs using Hugging Face lighteval on Amazon SageMaker.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How to fine-tune Google Gemma with ChatML and Hugging Face TRL",
+      "date": "2024-03-01",
+      "url": "https://www.philschmid.de/fine-tune-google-gemma",
+      "summary": "In this blog post you will learn how to fine tune Google Gemma using Hugging Face Transformers, Datasets and TRL.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How to Fine-Tune LLMs in 2024 with Hugging Face",
+      "date": "2024-01-23",
+      "url": "https://www.philschmid.de/fine-tune-llms-in-2024-with-trl",
+      "summary": "In this blog post you will learn how to fine-tune LLMs using Hugging Face TRL, Transformers and Datasets in 2024. We will fine-tune a LLM on a text to SQL dataset.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "RLHF in 2024 with DPO & Hugging Face",
+      "date": "2024-01-23",
+      "url": "https://www.philschmid.de/dpo-align-llms-in-2024-with-trl",
+      "summary": "In this blog post you will learn how to align LLMs using Hugging Face TRL and RLHF through Direct Preference Optimization (DPO).",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Scale LLM Inference on Amazon SageMaker with Multi-Replica Endpoints",
+      "date": "2024-01-11",
+      "url": "https://www.philschmid.de/sagemaker-multi-replica",
+      "summary": "In this blog post you will learn how to increase the throughput of Llama 13B on Amazon SageMaker using single instance multi-replica endpoints.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Fine-tune Llama 7B on AWS Trainium",
+      "date": "2023-12-21",
+      "url": "https://www.philschmid.de/fine-tune-llama-7b-trainium",
+      "summary": "In this blog post you will learn how to fine-tune Llama 7B on AWS Trainium using the Hugging Face Optimum Neuron library.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "模型发布",
+        "可解释性",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Programmatically manage 🤗 Inference Endpoints",
+      "date": "2023-12-20",
+      "url": "https://www.philschmid.de/inference-endpoints-iac",
+      "summary": "In this blog post you will learn how to use the huggingface_hub library to create, send requests to, pause, and delete Hugging Face Inference Endpoints.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Deploy Mixtral 8x7B on Amazon SageMaker",
+      "date": "2023-12-12",
+      "url": "https://www.philschmid.de/sagemaker-deploy-mixtral",
+      "summary": "In this blog post you will learn how to deploy Mixtral 8x7B to Amazon SageMaker.",
+      "source": "Blog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Deploy Embedding Models on AWS inferentia2 with Amazon SageMaker",
+      "date": "2023-11-21",
+      "url": "https://www.philschmid.de/inferentia2-embeddings",
+      "summary": "In this blog post, you will learn how to compile and deploy Embedding Models on AWS Inferentia2.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Deploy Llama 2 7B on AWS inferentia2 with Amazon SageMaker",
+      "date": "2023-11-14",
+      "url": "https://www.philschmid.de/inferentia2-llama-7b",
+      "summary": "In this blog post, you will learn how to compile and deploy Llama 2 7B on AWS Inferentia2 with Amazon SageMaker.",
+      "source": "Blog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Deploy Stable Diffusion XL on AWS inferentia2 with Amazon SageMaker",
+      "date": "2023-11-07",
+      "url": "https://www.philschmid.de/inferentia2-stable-diffusion-xl",
+      "summary": "In this blog post, you will learn how to compile and deploy Stable Diffusion XL on AWS Inferentia2 with Amazon SageMaker.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Amazon Bedrock: How good (bad) is Titan Embeddings?",
+      "date": "2023-11-03",
+      "url": "https://www.philschmid.de/amazon-titan-embeddings",
+      "summary": "In this blog post I took a closer look at Amazon Bedrock Titan embeddings model and how good (bad) the perform.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Evaluate LLMs and RAG a practical example using Langchain and Hugging Face",
+      "date": "2023-10-30",
+      "url": "https://www.philschmid.de/evaluate-llm",
+      "summary": "Learn how to evaluate LLMs and RAG pipelines using Langchain and Hugging Face",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Deploy Idefics 9B & 80B on Amazon SageMaker",
+      "date": "2023-10-12",
+      "url": "https://www.philschmid.de/sagemaker-idefics",
+      "summary": "Learn how to deploy Hugging Face Idefics 9B & 80B to Amazon SageMaker and send requests with images and text to the model.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Train and Deploy Mistral 7B with Hugging Face on Amazon SageMaker",
+      "date": "2023-10-05",
+      "url": "https://www.philschmid.de/sagemaker-mistral",
+      "summary": "Learn how to fine-tuned and deploy Mistral 7B with Hugging Face on Amazon SageMaker and leverage technique like Qlora, Flash Attention and response streaming",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Llama 2 on Amazon SageMaker a Benchmark",
+      "date": "2023-09-26",
+      "url": "https://www.philschmid.de/sagemaker-llama-benchmark",
+      "summary": "Benchmark evaluating varying sizes of Llama 2 on a range of Amazon EC2 instance types with different load levels on latency (ms per token), and throughput (tokens per second).",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "评测",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Fine-tune Falcon 180B with DeepSpeed ZeRO, LoRA & Flash Attention",
+      "date": "2023-09-20",
+      "url": "https://www.philschmid.de/deepspeed-lora-flash-attention",
+      "summary": "In this example we will show how to fine-tune Falcon 180B using DeepSpeed, Hugging Face Transformers, LoRA with Flash Attention on a multi-GPU machine.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Fine-tune Falcon 180B with QLoRA and Flash Attention on Amazon SageMaker",
+      "date": "2023-09-12",
+      "url": "https://www.philschmid.de/sagemaker-falcon-180b-qlora",
+      "summary": "Learn how to fine-tune Falcon 180B with QLoRA and Flash Attention on Amazon SageMaker.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Deploy Falcon 180B on Amazon SageMaker",
+      "date": "2023-09-07",
+      "url": "https://www.philschmid.de/sagemaker-falcon-180b",
+      "summary": "Learn how to deploy Falcon 180B to Amazon SageMaker and how to create a chatbot with streaming inference.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Optimize open LLMs using GPTQ and Hugging Face Optimum",
+      "date": "2023-08-31",
+      "url": "https://www.philschmid.de/gptq-llama",
+      "summary": "Learn how to quantize Llama 2 7B with GPTQ to use 4x less memory.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "上下文与记忆",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "LLMOps: Deploy Open LLMs using Infrastructure as Code with AWS CDK",
+      "date": "2023-08-15",
+      "url": "https://www.philschmid.de/cdk-llama2",
+      "summary": "Learn how to use Infrastructure as Code with (AWS CDK)] to deploy and manage Llama 2",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Deploy Llama 2 7B/13B/70B on Amazon SageMaker",
+      "date": "2023-08-07",
+      "url": "https://www.philschmid.de/sagemaker-llama-llm",
+      "summary": "Learn how to deploy Llama 2 models (7B - 70B) to Amazon SageMaker using the Hugging Face LLM Inference DLC.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introducing EasyLLM - streamline open LLMs",
+      "date": "2023-08-03",
+      "url": "https://www.philschmid.de/introducing-easyllm",
+      "summary": "EasyLLM is an open-source project that provides helpful tools and methods for working with large language models (LLMs).",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Extended Guide: Instruction-tune Llama 2",
+      "date": "2023-07-26",
+      "url": "https://www.philschmid.de/instruction-tune-llama-2",
+      "summary": "This blog post is an extended guide on instruction-tuning Llama 2 from Meta AI",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "LLaMA 2 - Every Resource you need",
+      "date": "2023-07-21",
+      "url": "https://www.philschmid.de/llama-2",
+      "summary": "All Resources for LLaMA 2, How to test, train, and deploy it.",
+      "source": "Blog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Fine-tune LLaMA 2 (7-70B) on Amazon SageMaker",
+      "date": "2023-07-18",
+      "url": "https://www.philschmid.de/sagemaker-llama2-qlora",
+      "summary": "Learn how to train LLaMa 2 using QLoRA Hugging Face Transformers on Amazon SageMaker",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Train LLMs using QLoRA on Amazon SageMaker",
+      "date": "2023-07-13",
+      "url": "https://www.philschmid.de/sagemaker-falcon-qlora",
+      "summary": "Learn how to train LLMs using QLoRA on Amazon SageMaker",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Deploy LLMs with Hugging Face Inference Endpoints",
+      "date": "2023-07-04",
+      "url": "https://www.philschmid.de/endpoints-llm",
+      "summary": "Learn how to deploy LLMs using Hugging Face Inference Endpoints",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Optimize & Deploy BERT on AWS inferentia2",
+      "date": "2023-06-28",
+      "url": "https://www.philschmid.de/optimize-deploy-bert-inf2",
+      "summary": "Learn how to optimize and deploy BERT on AWS Inferentia2",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Securely deploy LLMs inside VPCs with Hugging Face and Amazon SageMaker",
+      "date": "2023-06-20",
+      "url": "https://www.philschmid.de/sagemaker-llm-vpc",
+      "summary": "Learn how to deploy LLMs into VPCs from S3 with Amazon SageMaker using the new Hugging Face LLM Inference DLC.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Deploy Falcon 7B & 40B on Amazon SageMaker",
+      "date": "2023-06-07",
+      "url": "https://www.philschmid.de/sagemaker-falcon-llm",
+      "summary": "Learn how to deploy Falcon 40B to Amazon SageMaker using the new Hugging Face LLM Inference DLC.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Fine-tune BERT for Text Classification on AWS Trainium",
+      "date": "2023-06-06",
+      "url": "https://www.philschmid.de/getting-started-trainium",
+      "summary": "Learn how to fine-tune Hugging Face Transformers using AWS Trainium.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introducing the Hugging Face LLM Inference Container for Amazon SageMaker",
+      "date": "2023-05-31",
+      "url": "https://www.philschmid.de/sagemaker-huggingface-llm",
+      "summary": "Learn how to deploy the open-source LLMs, like BLOOM to Amazon SageMaker for inference using the new Hugging Face LLM Inference Container.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Generative AI for Document Understanding with Hugging Face and Amazon SageMaker",
+      "date": "2023-05-23",
+      "url": "https://www.philschmid.de/sagemaker-donut",
+      "summary": "Learn how to fine-tune Donut-base a Generative AI model for document-understand/document-parsing using Hugging Face Transformers and Amazon SageMaker.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How to scale LLM workloads to 20B+ with Amazon SageMaker using Hugging Face and PyTorch FSDP",
+      "date": "2023-05-02",
+      "url": "https://www.philschmid.de/sagemaker-fsdp-gpt",
+      "summary": "Learn how to fine-tune LLMs on multi-node setups using Amazon SageMaker and Hugging Face Transformers with PyTorch FSDP",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Setting up AWS Trainium for Hugging Face Transformers",
+      "date": "2023-04-25",
+      "url": "https://www.philschmid.de/setup-aws-trainium",
+      "summary": "Learn how to quickly set up an AWS Trainium using the Hugging Face Neuron Deep Learning AMI and fine-tune BERT",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "可解释性",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Train and Deploy BLOOM with Amazon SageMaker and PEFT",
+      "date": "2023-04-13",
+      "url": "https://www.philschmid.de/bloom-sagemaker-peft",
+      "summary": "Learn how to fine-tune BLOOMZ 7B with Amazon SageMaker on a Single GPU using LoRA Hugging Face Transformers.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introducing IGEL an instruction-tuned German large Language Model",
+      "date": "2023-04-04",
+      "url": "https://www.philschmid.de/introducing-igel",
+      "summary": "IGEL (Instruction-based German Language Model) is an LLM designed for German language understanding tasks, including sentiment analysis, language translation, and question answering.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Efficient Large Language Model training with LoRA and Hugging Face",
+      "date": "2023-03-23",
+      "url": "https://www.philschmid.de/fine-tune-flan-t5-peft",
+      "summary": "Learn how to fine-tune Google's FLAN-T5 XXL on a Single GPU using LoRA And Hugging Face Transformers.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Deploy FLAN-UL2 20B on Amazon SageMaker",
+      "date": "2023-03-20",
+      "url": "https://www.philschmid.de/deploy-flan-ul2-sagemaker",
+      "summary": "Learn how to deploy Google's FLAN-UL 20B on Amazon SageMaker for inference.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Getting started with Pytorch 2.0 and Hugging Face Transformers",
+      "date": "2023-03-16",
+      "url": "https://www.philschmid.de/getting-started-pytorch-2-0-transformers",
+      "summary": "Learn how to get started with Pytorch 2.0 and Hugging Face Transformers and reduce your training time up to 2x.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Controlled text-to-image generation with ControlNet on Inference Endpoints",
+      "date": "2023-03-03",
+      "url": "https://www.philschmid.de/stable-diffusion-controlnet-endpoint",
+      "summary": "Learn how to deploy ControlNet Stable Diffusion Pipeline on Hugging Face Inference Endpoints to generate controlled images.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Combine Amazon SageMaker and DeepSpeed to fine-tune FLAN-T5 XXL",
+      "date": "2023-02-22",
+      "url": "https://www.philschmid.de/sagemaker-deepspeed",
+      "summary": "Learn how to fine-tune Google's FLAN-T5 XXL on Amazon SageMaker using DeepSpeed and Hugging Face Transformers.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Fine-tune FLAN-T5 XL/XXL using DeepSpeed & Hugging Face Transformers",
+      "date": "2023-02-16",
+      "url": "https://www.philschmid.de/fine-tune-flan-t5-deepspeed",
+      "summary": "Learn how to fine-tune Google's FLAN-T5 XXL using DeepSpeed & Hugging Face Transformers.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Deploy FLAN-T5 XXL on Amazon SageMaker",
+      "date": "2023-02-08",
+      "url": "https://www.philschmid.de/deploy-flan-t5-sagemaker",
+      "summary": "Learn how to deploy Google's FLAN-T5 XXL on Amazon SageMaker for inference.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Hugging Face Transformers Examples",
+      "date": "2023-01-26",
+      "url": "https://www.philschmid.de/huggingface-transformers-examples",
+      "summary": "Learn how to leverage Hugging Face Transformers to easily fine-tune your models.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Getting started with Transformers and TPU using PyTorch",
+      "date": "2023-01-16",
+      "url": "https://www.philschmid.de/getting-started-tpu-transformers",
+      "summary": "Learn how to get started with Hugging Face Transformers and TPUs using PyTorch, fine-tune a BERT model for Text Classification using the newest Google Cloud TPUs.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Fine-tune FLAN-T5 for chat & dialogue summarization",
+      "date": "2022-12-27",
+      "url": "https://www.philschmid.de/fine-tune-flan-t5",
+      "summary": "Learn how to fine-tune Google's FLAN-T5 for chat & dialogue summarization using Hugging Face Transformers.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Managed Transcription with OpenAI Whisper and Hugging Face Inference Endpoints",
+      "date": "2022-12-20",
+      "url": "https://www.philschmid.de/whisper-inference-endpoints",
+      "summary": "Learn how to deploy OpenAI Whisper for speech recognition and transcription using Hugging Face Inference Endpoints.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Stable Diffusion Inpainting example with Hugging Face inference Endpoints",
+      "date": "2022-12-15",
+      "url": "https://www.philschmid.de/stable-diffusion-inpainting-inference-endpoints",
+      "summary": "Learn how to deploy Stable Diffusion 2.0 Inpainting on Hugging Face Inference Endpoints to manipulate images.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Stable Diffusion with Hugging Face Inference Endpoints",
+      "date": "2022-11-28",
+      "url": "https://www.philschmid.de/stable-diffusion-inference-endpoints",
+      "summary": "Learn how to deploy Stable Diffusion 2.0 on Hugging Face Inference Endpoints to generate images based from text.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Document AI: LiLT a better language agnostic LayoutLM model",
+      "date": "2022-11-22",
+      "url": "https://www.philschmid.de/fine-tuning-lilt",
+      "summary": "Learn how to fine-tune LiLt (Language independent Layout Transformer) for document-understand/document-parsing using Hugging Face Transformers.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Multi-Model GPU Inference with Hugging Face Inference Endpoints",
+      "date": "2022-11-17",
+      "url": "https://www.philschmid.de/multi-model-inference-endpoints",
+      "summary": "Learn how to deploy a multiple models on to a GPU with Hugging Face multi-model inference endpoints.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Serverless Machine Learning Applications with Hugging Face Gradio and AWS Lambda",
+      "date": "2022-11-15",
+      "url": "https://www.philschmid.de/serverless-gradio",
+      "summary": "Learn how to deploy a Hugging Face Gradio Application using Hugging Face Transformers to AWS Lambda for serverless workloads.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Accelerate Stable Diffusion inference with DeepSpeed-Inference on GPUs",
+      "date": "2022-11-08",
+      "url": "https://www.philschmid.de/stable-diffusion-deepspeed-inference",
+      "summary": "Learn how to optimize Stable Diffusion for GPU inference with a 1-line of code using Hugging Face Diffusers and DeepSpeed.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Stable Diffusion on Amazon SageMaker",
+      "date": "2022-11-01",
+      "url": "https://www.philschmid.de/sagemaker-stable-diffusion",
+      "summary": "Learn how to deploy Stable Diffusion to Amazon SageMaker to generate images.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Deploy T5 11B for inference for less than $500",
+      "date": "2022-10-25",
+      "url": "https://www.philschmid.de/deploy-t5-11b",
+      "summary": "Learn how to deploy T5 11B on a single GPU using Hugging Face Inference Endpoints.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Outperform OpenAI GPT-3 with SetFit for text-classification",
+      "date": "2022-10-18",
+      "url": "https://www.philschmid.de/getting-started-setfit",
+      "summary": "Learn how to use SetFit to create a text-classification model with only a `8` labeled samples per class, or `32` samples in total. You will also learn how to improve your model by using hyperparamter tuning.",
+      "source": "Blog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Fine-tuning LayoutLM for document-understanding using Keras & Hugging Face Transformers",
+      "date": "2022-10-13",
+      "url": "https://www.philschmid.de/fine-tuning-layoutlm-keras",
+      "summary": "Learn how to fine-tune LayoutLM for document-understand using Keras & Hugging Face Transformers.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Deploy LayoutLM with Hugging Face Inference Endpoints",
+      "date": "2022-10-06",
+      "url": "https://www.philschmid.de/inference-endpoints-layoutlm",
+      "summary": "Learn how to deploy LayoutLM for document-understand using Hugging Face Inference Endpoints.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Document AI: Fine-tuning LayoutLM for document-understanding using Hugging Face Transformers",
+      "date": "2022-10-04",
+      "url": "https://www.philschmid.de/fine-tuning-layoutlm",
+      "summary": "Learn how to fine-tune LayoutLM for document-understand using Hugging Face Transformers. LayoutLM is a document image understanding and information extraction transformers.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Custom Inference with Hugging Face Inference Endpoints",
+      "date": "2022-09-29",
+      "url": "https://www.philschmid.de/custom-inference-handler",
+      "summary": "Welcome to this tutorial on how to create a custom inference handler for Hugging Face Inference Endpoints.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Accelerate GPT-J inference with DeepSpeed-Inference on GPUs",
+      "date": "2022-09-13",
+      "url": "https://www.philschmid.de/gptj-deepspeed-inference",
+      "summary": "Learn how to optimize GPT-J for GPU inference with a 1-line of code using Hugging Face Transformers and DeepSpeed.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Document AI: Fine-tuning Donut for document-parsing using Hugging Face Transformers",
+      "date": "2022-09-06",
+      "url": "https://www.philschmid.de/fine-tuning-donut",
+      "summary": "Learn how to fine-tune Donut-base for document-understand/document-parsing using Hugging Face Transformers. Donut is a new document-understanding model achieving state-of-art performance and can be used for commercial applications.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Use Sentence Transformers with TensorFlow",
+      "date": "2022-08-30",
+      "url": "https://www.philschmid.de/tensorflow-sentence-transformers",
+      "summary": "Learn how to Sentence Transformers model with TensorFlow and Keras for creating document embeddings",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Pre-Training BERT with Hugging Face Transformers and Habana Gaudi",
+      "date": "2022-08-24",
+      "url": "https://www.philschmid.de/pre-training-bert-habana",
+      "summary": "Learn how to pre-traing BERT from scratch using Hugging Face Transformers and Habana Gaudi.",
+      "source": "Blog",
+      "topics": [
+        "预训练与数据",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Accelerate BERT inference with DeepSpeed-Inference on GPUs",
+      "date": "2022-08-16",
+      "url": "https://www.philschmid.de/bert-deepspeed-inference",
+      "summary": "Learn how to optimize BERT for GPU inference with a 1-line of code using Hugging Face Transformers and DeepSpeed.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Accelerate Sentence Transformers with Hugging Face Optimum",
+      "date": "2022-08-02",
+      "url": "https://www.philschmid.de/optimize-sentence-transformers",
+      "summary": "Learn how to optimize Sentence Transformers using Hugging Face Optimum. You will learn how dynamically quantize and optimize a Sentence Transformer for ONNX Runtime.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Deep Learning setup made easy with EC2 Remote Runner and Habana Gaudi",
+      "date": "2022-07-26",
+      "url": "https://www.philschmid.de/habana-gaudi-ec2-runner",
+      "summary": "Learn how to migrate your training jobs to a Habana Gaudi-based DL1 instance on AWS using EC2 Remote Runner.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Accelerate Vision Transformer (ViT) with Quantization using Optimum",
+      "date": "2022-07-19",
+      "url": "https://www.philschmid.de/optimizing-vision-transformer",
+      "summary": "Learn how to optimize Vision Transformer (ViT) using Hugging Face Optimum. You will learn how dynamically quantize a ViT model for ONNX Runtime.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Optimizing Transformers for GPUs with Optimum",
+      "date": "2022-07-13",
+      "url": "https://www.philschmid.de/optimizing-transformers-with-optimum-gpu",
+      "summary": "Learn how to optimize Hugging Face Transformers models for NVIDIA GPUs using Optimum. You will learn how to optimize a DistilBERT for ONNX Runtime",
+      "source": "Blog",
+      "topics": [
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Hugging Face Transformers and Habana Gaudi AWS DL1 Instances",
+      "date": "2022-07-05",
+      "url": "https://www.philschmid.de/habana-distributed-training",
+      "summary": "Learn how to learn how to fine-tune XLM-RoBERTa for multi-lingual multi-class text-classification using a Habana Gaudi-based DL1 instance.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Optimizing Transformers with Hugging Face Optimum",
+      "date": "2022-06-30",
+      "url": "https://www.philschmid.de/optimizing-transformers-with-optimum",
+      "summary": "Learn how to optimize Hugging Face Transformers models using Optimum. The session will show you how to dynamically quantize and optimize a DistilBERT model using Hugging Face Optimum and ONNX Runtime. Hugging Face Optimum is an extension of 🤗 Transformers, providing a set of performance optimization tools enabling…",
+      "source": "Blog",
+      "topics": [
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Convert Transformers to ONNX with Hugging Face Optimum",
+      "date": "2022-06-21",
+      "url": "https://www.philschmid.de/convert-transformers-to-onnx",
+      "summary": "Introduction guide about ONNX and Transformers. Learn how to convert transformers like BERT to ONNX and what you can do with it.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Setup Deep Learning environment for Hugging Face Transformers with Habana Gaudi on AWS",
+      "date": "2022-06-14",
+      "url": "https://www.philschmid.de/getting-started-habana-gaudi",
+      "summary": "Learn how to setup a Deep Learning Environment for Hugging Face Transformers with Habana Gaudi on AWS using the DL1 instance type.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Static Quantization with Hugging Face `optimum` for ~3x latency improvements",
+      "date": "2022-06-07",
+      "url": "https://www.philschmid.de/static-quantization-optimum",
+      "summary": "Learn how to do post-training static quantization on Hugging Face Transformers model with `optimum` to achieve up to 3x latency improvements.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Advanced PII detection and anonymization with Hugging Face Transformers and Amazon SageMaker",
+      "date": "2022-05-31",
+      "url": "https://www.philschmid.de/pii-huggingface-sagemaker",
+      "summary": "Learn how to do advanced PII detection and anonymization with Hugging Face Transformers and Amazon SageMaker.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "An Amazon SageMaker Inference comparison with Hugging Face Transformers",
+      "date": "2022-05-17",
+      "url": "https://www.philschmid.de/sagemaker-inference-comparison",
+      "summary": "Learn about the different existing Amazon SageMaker Inference options and and how to use them.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Semantic Segmantion with Hugging Face's Transformers & Amazon SageMaker",
+      "date": "2022-05-03",
+      "url": "https://www.philschmid.de/image-segmentation-sagemaker",
+      "summary": "Learn how to do image segmentation with Hugging Face Transformers, SegFormer and Amazon SageMaker.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Automatic Speech Recogntion with Hugging Face's Transformers & Amazon SageMaker",
+      "date": "2022-04-28",
+      "url": "https://www.philschmid.de/automatic-speech-recognition-sagemaker",
+      "summary": "Learn how to do automatic speech recognition/speech-to-text with Hugging Face Transformers, Wav2vec2 and Amazon SageMaker.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Serverless Inference with Hugging Face's Transformers, DistilBERT and Amazon SageMaker",
+      "date": "2022-04-21",
+      "url": "https://www.philschmid.de/sagemaker-serverless-huggingface-distilbert",
+      "summary": "Learn how to deploy a Transformer model like BERT to Amazon SageMaker Serverless using the Python SageMaker SDK.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Accelerated document embeddings with Hugging Face Transformers and AWS Inferentia",
+      "date": "2022-04-19",
+      "url": "https://www.philschmid.de/huggingface-sentence-transformers-aws-inferentia",
+      "summary": "Learn how to accelerate Sentence Transformers inference inference using Hugging Face Transformers and AWS Inferentia.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "上下文与记忆",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Save up to 90% training cost with AWS Spot Instances and Hugging Face Transformers",
+      "date": "2022-03-22",
+      "url": "https://www.philschmid.de/sagemaker-spot-instance",
+      "summary": "Learn how to leverage AWS Spot Instances when training Hugging Face Transformers with Amazon SageMaker to save up to 90% training cost.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Speed up BERT inference with Hugging Face Transformers and AWS Inferentia",
+      "date": "2022-03-16",
+      "url": "https://www.philschmid.de/huggingface-bert-aws-inferentia",
+      "summary": "Learn how to accelerate BERT and Transformers inference using Hugging Face Transformers and AWS Inferentia.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Creating document embeddings with Hugging Face's Transformers & Amazon SageMaker",
+      "date": "2022-03-08",
+      "url": "https://www.philschmid.de/custom-inference-huggingface-sagemaker",
+      "summary": "Learn how to use a custom Inference script for creating document embeddings with Hugging Face's Transformers, Amazon SageMaker, and Sentence Transformers.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "上下文与记忆",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Autoscaling BERT with Hugging Face Transformers, Amazon SageMaker and Terraform module",
+      "date": "2022-03-01",
+      "url": "https://www.philschmid.de/terraform-huggingface-amazon-sagemaker-advanced",
+      "summary": "Learn how to apply autoscaling to Hugging Face Transformers and Amazon SageMaker using Terraform.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Multi-Container Endpoints with Hugging Face Transformers and Amazon SageMaker",
+      "date": "2022-02-22",
+      "url": "https://www.philschmid.de/sagemaker-huggingface-multi-container-endpoint",
+      "summary": "Learn how to deploy multiple Hugging Face Transformers for inference with Amazon SageMaker and Multi-Container Endpoints.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Asynchronous Inference with Hugging Face Transformers and Amazon SageMaker",
+      "date": "2022-02-15",
+      "url": "https://www.philschmid.de/sagemaker-huggingface-async-inference",
+      "summary": "Learn how to deploy an Asynchronous Inference model with Hugging Face Transformers and Amazon SageMaker, with autoscaling to zero.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Deploy BERT with Hugging Face Transformers, Amazon SageMaker and Terraform module",
+      "date": "2022-02-08",
+      "url": "https://www.philschmid.de/terraform-huggingface-amazon-sagemaker",
+      "summary": "Learn how to deploy BERT/DistilBERT with Hugging Face Transformers using Amazon SageMaker and Terraform module.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Task-specific knowledge distillation for BERT using Transformers & Amazon SageMaker",
+      "date": "2022-02-01",
+      "url": "https://www.philschmid.de/knowledge-distillation-bert-transformers",
+      "summary": "Learn how to run apply task-specific knowledge distillation for BERT and text-classification using Hugging Face Transformers & Amazon SageMaker including Hyperparameter search.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Distributed training on multilingual BERT with Hugging Face Transformers & Amazon SageMaker",
+      "date": "2022-01-25",
+      "url": "https://www.philschmid.de/pytorch-distributed-training-transformers",
+      "summary": "Learn how to run large-scale distributed training using multilingual BERT on over 1 million data points with Hugging Face Transformers & Amazon SageMaker",
+      "source": "Blog",
+      "topics": [
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Financial Text Summarization with Hugging Face Transformers, Keras & Amazon SageMaker",
+      "date": "2022-01-19",
+      "url": "https://www.philschmid.de/financial-summarizatio-huggingface-keras",
+      "summary": "Learn how to fine-tune a a Hugging Face Transformer for Financial Text Summarization using vanilla `Keras`, `Tensorflow` , `Transformers`, `Datasets` & Amazon SageMaker.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Deploy GPT-J 6B for inference using Hugging Face Transformers and Amazon SageMaker",
+      "date": "2022-01-11",
+      "url": "https://www.philschmid.de/deploy-gptj-sagemaker",
+      "summary": "Learn how to deploy EleutherAIs GPT-J 6B for inference using Hugging Face Transformers and Amazon SageMaker.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Image Classification with Hugging Face Transformers and `Keras`",
+      "date": "2022-01-04",
+      "url": "https://www.philschmid.de/image-classification-huggingface-transformers-keras",
+      "summary": "Learn how to fine-tune a Vision Transformer for Image Classification Example using vanilla `Keras`, `Transformers`, `Datasets`.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Workshop: Enterprise-Scale NLP with Hugging Face & Amazon SageMaker",
+      "date": "2021-12-29",
+      "url": "https://www.philschmid.de/hugginface-sagemaker-workshop",
+      "summary": "In October and November, we held a workshop series on “Enterprise-Scale NLP with Hugging Face & Amazon SageMaker”. This workshop series consisted out of 3 parts and covers: Getting Started, Going Production & MLOps.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Hugging Face Transformers with Keras: Fine-tune a non-English BERT for Named Entity Recognition",
+      "date": "2021-12-21",
+      "url": "https://www.philschmid.de/huggingface-transformers-keras-tf",
+      "summary": "Learn how to fine-tune a non-English BERT using Hugging Face Transformers and Keras/TF, Transformers, datasets.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "New Serverless Transformers using Amazon SageMaker Serverless Inference and Hugging Face",
+      "date": "2021-12-15",
+      "url": "https://www.philschmid.de/serverless-transformers-sagemaker-huggingface",
+      "summary": "Learn how to deploy Hugging Face Transformers serverless using the new Amazon SageMaker Serverless Inference.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Hugging Face Transformers BERT fine-tuning using Amazon SageMaker and Training Compiler",
+      "date": "2021-12-07",
+      "url": "https://www.philschmid.de/huggingface-amazon-sagemaker-training-compiler",
+      "summary": "Learn how to Compile and fine-tune a Multi-Class Classification Transformers with `Trainer` and `emotion` dataset using Amazon SageMaker Training Compiler.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "MLOps: Using the Hugging Face Hub as model registry with Amazon SageMaker",
+      "date": "2021-11-16",
+      "url": "https://www.philschmid.de/huggingface-hub-amazon-sagemaker",
+      "summary": "Learn how to automatically save your model weights, logs, and artifacts to the Hugging Face Hub using Amazon SageMaker and how to deploy the model afterwards for inference.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "A remote guide to re:Invent 2021 machine learning sessions",
+      "date": "2021-11-11",
+      "url": "https://www.philschmid.de/re-invent-2021",
+      "summary": "If you are like me you are not from the USA and cannot easily travel to Las Vegas. I have the perfect remote guide for your perfect virtual re:Invent 2021 focused on NLP and Machine Learning.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "MLOps: End-to-End Hugging Face Transformers with the Hub & SageMaker Pipelines",
+      "date": "2021-11-10",
+      "url": "https://www.philschmid.de/mlops-sagemaker-huggingface-transformers",
+      "summary": "Learn how to build an End-to-End MLOps Pipeline for Hugging Face Transformers from training to production using Amazon SageMaker.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Going Production: Auto-scaling Hugging Face Transformers with Amazon SageMaker",
+      "date": "2021-10-29",
+      "url": "https://www.philschmid.de/auto-scaling-sagemaker-huggingface",
+      "summary": "Learn how to add auto-scaling to your Hugging Face Transformers SageMaker Endpoints.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Deploy BigScience T0_3B to AWS & Amazon SageMaker",
+      "date": "2021-10-20",
+      "url": "https://www.philschmid.de/deploy-bigscience-t0-3b-to-aws-and-amazon-sagemaker",
+      "summary": "🌸 BigScience released their first modeling paper introducing T0 which outperforms GPT-3 on many zero-shot tasks while being 16x smaller! Deploy BigScience the 3 Billion version (T0_3B) to Amazon SageMaker with a few lines of code to run a scalable production workload!",
+      "source": "Blog",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Scalable, Secure Hugging Face Transformer Endpoints with Amazon SageMaker, AWS Lambda, and CDK",
+      "date": "2021-10-06",
+      "url": "https://www.philschmid.de/huggingface-transformers-cdk-sagemaker-lambda",
+      "summary": "Deploy Hugging Face Transformers to Amazon SageMaker and create an API for the Endpoint using AWS Lambda, API Gateway and AWS CDK.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Few-shot learning in practice with GPT-Neo",
+      "date": "2021-06-05",
+      "url": "https://www.philschmid.de/few-shot-learning-gpt-neo",
+      "summary": "The latest developments in NLP show that you can overcome this limitation by providing a few examples at inference time with a large language model - a technique known as Few-Shot Learning. In this blog post, we'll explain what Few-Shot Learning is, and explore how a large language model called GPT-Neo.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Distributed Training: Train BART/T5 for Summarization using 🤗 Transformers and Amazon SageMaker",
+      "date": "2021-04-09",
+      "url": "https://www.philschmid.de/sagemaker-distributed-training",
+      "summary": "Learn how to train distributed models for summarization using Hugging Face Transformers and Amazon SageMaker and upload them afterwards to huggingface.co.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Multilingual Serverless XLM RoBERTa with HuggingFace, AWS Lambda",
+      "date": "2020-12-17",
+      "url": "https://www.philschmid.de/multilingual-serverless-xlm-roberta-with-huggingface",
+      "summary": "Learn how to build a Multilingual Serverless BERT Question Answering API with a model size of more than 2GB and then testing it in German and France.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Serverless BERT with HuggingFace, AWS Lambda, and Docker",
+      "date": "2020-12-06",
+      "url": "https://www.philschmid.de/serverless-bert-with-huggingface-aws-lambda-docker",
+      "summary": "Learn how to use the newest cutting edge computing power of AWS with the benefits of serverless architectures to leverage Google's \"State-of-the-Art\" NLP Model.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "AWS Lambda with custom docker images as runtime",
+      "date": "2020-12-02",
+      "url": "https://www.philschmid.de/aws-lambda-with-custom-docker-image",
+      "summary": "Learn how to build and deploy an AWS Lambda function with a custom python docker container as runtime with the use of Amazon ECR.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "New Serverless BERT with Huggingface, AWS Lambda, and AWS EFS",
+      "date": "2020-11-15",
+      "url": "https://www.philschmid.de/new-serverless-bert-with-huggingface-aws-lambda",
+      "summary": "Build a serverless Question-Answering API using the Serverless Framework, AWS Lambda, AWS EFS, efsync, Terraform, the transformers Library from HuggingFace, and a `mobileBert` model from Google fine-tuned on SQuADv2.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "efsync my first open-source MLOps toolkit",
+      "date": "2020-11-04",
+      "url": "https://www.philschmid.de/efsync-my-first-open-source-mlops-toolkit",
+      "summary": "efsync is a CLI/SDK tool, which syncs files from S3 or local filesystem automatically to AWS EFS and enables you to install dependencies with the AWS Lambda runtime directly into your EFS filesystem.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "My path to become a certified solution architect",
+      "date": "2020-10-24",
+      "url": "https://www.philschmid.de/my-path-to-become-a-certified-solution-architect",
+      "summary": "This is the Story of how I became a certified solution architect within 28 hours of preparation.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Create custom Github Action in 4 steps",
+      "date": "2020-09-25",
+      "url": "https://www.philschmid.de/create-custom-github-action-in-4-steps",
+      "summary": "Create a custom github action in 4 steps. Also learn how to test it offline and publish it in the Github Action marketplace.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Fine-tune a non-English GPT-2 Model with Huggingface",
+      "date": "2020-09-06",
+      "url": "https://www.philschmid.de/fine-tune-a-non-english-gpt-2-model-with-huggingface",
+      "summary": "Fine-tune non-English, German GPT-2 model with Huggingface on German recipes. Using their Trainer class and Pipeline objects.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Mount your AWS EFS volume into AWS Lambda with the Serverless Framework",
+      "date": "2020-08-12",
+      "url": "https://www.philschmid.de/mount-your-aws-efs-volume-into-aws-lambda-with-the-serverless-framework",
+      "summary": "Leverage your Serverless architectures with mounting your AWS EFS volume into your AWS Lambda with the Serverless Framework.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Serverless BERT with HuggingFace and AWS Lambda",
+      "date": "2020-06-30",
+      "url": "https://www.philschmid.de/serverless-bert-with-huggingface-and-aws-lambda",
+      "summary": "Build a serverless question-answering API with BERT, HuggingFace, the Serverless Framework and AWS Lambda.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How to use Google Tag Manager and Google Analytics without Cookies",
+      "date": "2020-06-06",
+      "url": "https://www.philschmid.de/how-to-use-google-tag-manager-and-google-analytics-without-cookies",
+      "summary": "Connect your user behavior with technical insights without using cookies to improve your customer experience.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "BERT Text Classification in a different language",
+      "date": "2020-05-22",
+      "url": "https://www.philschmid.de/bert-text-classification-in-a-different-language",
+      "summary": "Build a non-English (German) BERT multi-class text classification model with HuggingFace and Simple Transformers.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Scaling Machine Learning from ZERO to HERO",
+      "date": "2020-05-08",
+      "url": "https://www.philschmid.de/scaling-machine-learning-from-zero-to-hero",
+      "summary": "Scale your machine learning models by using AWS Lambda, the Serverless Framework, and PyTorch. I will show you how to build scalable deep learning inference architectures.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Getting Started with AutoML and AWS AutoGluon",
+      "date": "2020-04-20",
+      "url": "https://www.philschmid.de/getting-started-with-automl-and-aws-autogluon",
+      "summary": "Built an Object Detection Model with AWS AutoML library AutoGluon.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "K-Fold as Cross-Validation with a BERT Text-Classification Example",
+      "date": "2020-04-07",
+      "url": "https://www.philschmid.de/k-fold-as-cross-validation-with-a-bert-text-classification-example",
+      "summary": "Using the K-Fold Cross-Validation to improve your Transformers model validation by the example of BERT Text-Classification",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How to Set Up a CI/CD Pipeline for AWS Lambda With GitHub Actions and Serverless",
+      "date": "2020-04-01",
+      "url": "https://www.philschmid.de/how-to-set-up-a-ci-cd-pipeline-for-aws-lambda-with-github-actions-and-serverless",
+      "summary": "Automatically deploy your Python function with dependencies in less than five minutes",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Set up a CI/CD Pipeline for your Web app on AWS with Github Actions",
+      "date": "2020-03-25",
+      "url": "https://www.philschmid.de/set-up-a-ci-cd-pipeline-for-your-web-app-on-aws-s3-with-github-actions",
+      "summary": "Automatic deploy your React, Vue, Angular or Svelte app on s3 and create a cache Invalidation with Github Actions.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Getting started with CNNs by calculating LeNet-Layer manually",
+      "date": "2020-02-28",
+      "url": "https://www.philschmid.de/getting-started-with-cnn-by-calculating-lenet-layer-manually",
+      "summary": "Getting started explanation to CNNs by calculating Yann LeCun LeNet-5 manually for handwritten digits and learning about Padding and Stride.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Google Colab the free GPU/TPU Jupyter Notebook Service",
+      "date": "2020-02-26",
+      "url": "https://www.philschmid.de/google-cola-the-free-gpu-jupyter",
+      "summary": "A Short Introduction to Google Colab as a free Jupyter notebook service from Google. Learn how to use Accelerated Hardware like GPUs and TPUs to run your Machine learning completely for free in the cloud.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    }
+  ]
+}

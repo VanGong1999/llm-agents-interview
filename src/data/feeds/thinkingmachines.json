@@ -1,0 +1,245 @@
+{
+  "id": "thinkingmachines",
+  "fetchedAt": "2026-12-10",
+  "posts": [
+    {
+      "title": "Training a Scalable Forecasting Agent (Guest Post with Mantic)",
+      "date": "2026-11-24",
+      "url": "https://thinkingmachines.ai/news/training-a-scalable-forecasting-agent/",
+      "summary": "A forecasting agent post-trained from Inkling 2 Small on Tinker is about as accurate as strong frontier models at a fraction of their cost, enough to make 100,000 forecasts about the S&P 500.",
+      "source": "News",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introducing Inkling 2 Mini",
+      "date": "2026-11-20",
+      "url": "https://thinkingmachines.ai/news/inkling-2-mini/",
+      "summary": "Inkling 2 Mini is an open-weights model small enough to run on your laptop. It loops its middle layers to reason more per token and reach answers in fewer tokens.",
+      "source": "News",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "End‑to‑End 4‑Bit Training",
+      "date": "2026-11-13",
+      "url": "https://thinkingmachines.ai/blog/end-to-end-4-bit-training/",
+      "summary": "Training large language models involves calculating and storing a lot of numbers. Using fewer bits for each value reduces memory usage and allows GPUs to perform calculations faster. However, there is a tradeoff: fewer bits also mean fewer representable numbers, leading to more aggressive rounding. Lower-precision…",
+      "source": "Connectionism",
+      "topics": [
+        "上下文与记忆",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introducing Inkling 2 Small",
+      "date": "2026-11-05",
+      "url": "https://thinkingmachines.ai/news/inkling-2-small/",
+      "summary": "Today we are introducing the second generation of Inkling models with the release of Inkling 2 Small.",
+      "source": "News",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "One Year of Tinker: Turning Your Expertise into Custom Models",
+      "date": "2026-10-15",
+      "url": "https://thinkingmachines.ai/news/one-year-of-tinker/",
+      "summary": "Tinker handles the infrastructure, while our research and recipes make more training methods accessible.",
+      "source": "News",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Putting Task Expertise into RL Achieves State-of-the-Art Performance on Text-to-SQL",
+      "date": "2026-08-27",
+      "url": "https://thinkingmachines.ai/news/putting-task-expertise-into-rl/",
+      "summary": "An expert-verified training set and a reshaped reward let RLVR on Tinker train a single model past human-level text-to-SQL accuracy, at a fraction of frontier cost.",
+      "source": "News",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Announcing Safety Research Grants",
+      "date": "2026-08-24",
+      "url": "https://thinkingmachines.ai/news/safety-research-grants/",
+      "summary": "Funding for the community to strengthen the ecosystem’s defenses.",
+      "source": "News",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "A Safe Path to Open Weights",
+      "date": "2026-07-31",
+      "url": "https://thinkingmachines.ai/blog/a-safe-path-to-open-weights/",
+      "summary": "Strategic openness can strengthen AI safety and support broader access as defenses and safety science mature.",
+      "source": "Connectionism",
+      "topics": [
+        "对齐与安全",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introducing Inkling-Small",
+      "date": "2026-07-30",
+      "url": "https://thinkingmachines.ai/news/inkling-small/",
+      "summary": "An open-weights model that matches Inkling at a quarter of the size: multimodal, Mixture-of-Experts, with controllable reasoning effort. Fine-tune it on Tinker.",
+      "source": "News",
+      "topics": [
+        "后训练与 RL",
+        "模型发布",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Inkling: Our Open-Weights Model",
+      "date": "2026-07-15",
+      "url": "https://thinkingmachines.ai/news/introducing-inkling/",
+      "summary": "Our first open-weights model: multimodal, Mixture-of-Experts, with controllable reasoning effort. Available to fine-tune on Tinker.",
+      "source": "News",
+      "topics": [
+        "后训练与 RL",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The Future Worth Building Is Human",
+      "date": "2026-07-10",
+      "url": "https://thinkingmachines.ai/blog/the-future-worth-building-is-human/",
+      "summary": "AI built for autonomy crowds people out, making us passive observers of what’s coming. We’re building toward a different future.",
+      "source": "Connectionism",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Learning to Replicate Expert Judgment in Financial Tasks",
+      "date": "2026-06-30",
+      "url": "https://thinkingmachines.ai/news/learning-to-replicate-expert-judgment-in-financial-tasks/",
+      "summary": "With expert-labeled data and fine-tuning on Tinker, a custom model outperforms frontier LLMs on financial information-filtering tasks at a fraction of the cost.",
+      "source": "News",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Interaction Models: A Scalable Approach to Human-AI Collaboration",
+      "date": "2026-05-11",
+      "url": "https://thinkingmachines.ai/blog/interaction-models/",
+      "summary": "Interaction models move beyond turn-based AI interfaces by handling multimodal, real-time collaboration natively across audio, video, and text.",
+      "source": "Connectionism",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Training LLMs to Predict World Events (Guest Post with Mantic)",
+      "date": "2026-03-19",
+      "url": "https://thinkingmachines.ai/news/training-llms-to-predict-world-events/",
+      "summary": "Mantic have been using Tinker since it launched. This guest post is a technical deep dive on what they have built so far. The top AI forecasting systems are approaching superforecaster-level accuracy on geopolitics and current affairs.It’s over (Polymarket, 2026) This is exciting because scalable, automated forecasting…",
+      "source": "News",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Thinking Machines Lab and NVIDIA Announce Long-Term Gigawatt-Scale Strategic Partnership",
+      "date": "2026-03-10",
+      "url": "https://thinkingmachines.ai/news/nvidia-partnership/",
+      "summary": "Thinking Machines Lab and NVIDIA announce a multi-year strategic partnership to deploy at least one gigawatt of next-generation NVIDIA Vera Rubin systems.",
+      "source": "News",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Tinker: General Availability and Vision Input",
+      "date": "2025-12-12",
+      "url": "https://thinkingmachines.ai/news/tinker-general-availability/",
+      "summary": "Today we are announcing four updates to Tinker: No more waitlist New reasoning model: Kimi K2 Thinking New inference interface that is compatible with the OpenAI API Vision input support with Qwen3-VL General availability The waitlist is over! Everybody can use Tinker now; sign up here to get started. See the Tinker…",
+      "source": "News",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Tinker: Call for Community Projects",
+      "date": "2025-11-07",
+      "url": "https://thinkingmachines.ai/news/call-for-community-projects/",
+      "summary": "Announcing Tinker Community Projects",
+      "source": "News",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "On-Policy Distillation",
+      "date": "2025-10-27",
+      "url": "https://thinkingmachines.ai/blog/on-policy-distillation/",
+      "summary": "On-policy, dense supervision is a useful tool for distillation",
+      "source": "Connectionism",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Announcing Tinker",
+      "date": "2025-10-01",
+      "url": "https://thinkingmachines.ai/news/announcing-tinker/",
+      "summary": "Introducing Tinker: a flexible API for fine-tuning language models.",
+      "source": "News",
+      "topics": [
+        "后训练与 RL",
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "LoRA Without Regret",
+      "date": "2025-09-29",
+      "url": "https://thinkingmachines.ai/blog/lora/",
+      "summary": "How LoRA matches full training performance more broadly than expected.",
+      "source": "Connectionism",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Modular Manifolds",
+      "date": "2025-09-26",
+      "url": "https://thinkingmachines.ai/blog/modular-manifolds/",
+      "summary": "A geometric framework for co-designing neural net optimizers with manifold constraints.",
+      "source": "Connectionism",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Defeating Nondeterminism in LLM Inference",
+      "date": "2025-09-10",
+      "url": "https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/",
+      "summary": "Reproducibility is a bedrock of scientific progress. However, it’s remarkably difficult to get reproducible results out of large language models. For example, you might observe that asking ChatGPT the same question multiple times provides different results. This by itself is not surprising, since getting a result from…",
+      "source": "Connectionism",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,796 @@
+{
+  "id": "pinecone",
+  "fetchedAt": "2026-12-10",
+  "posts": [
+    {
+      "title": "Pinecone integrated embedding now supports Google's Gemini Embedding 2",
+      "date": "2026-11-12",
+      "url": "https://www.pinecone.io/blog/integrated-embedding-google/",
+      "summary": "Pinecone integrated embedding now supports Google's Gemini Embedding 2. Set it on a text field and send plain text.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Pinecone integrated embedding now supports OpenAI's text-embedding-3 models",
+      "date": "2026-11-10",
+      "url": "https://www.pinecone.io/blog/integrated-embedding-openai/",
+      "summary": "Pinecone integrated embedding now supports OpenAI's text-embedding-3-small and text-embedding-3-large. Set either model on a text field and send plain text.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Webinar Recap: From Data to Vectors to Context",
+      "date": "2026-11-06",
+      "url": "https://www.pinecone.io/blog/webinar-recap-data-to-vectors-to-context/",
+      "summary": "A recap of Jörg Schad's webinar: why an agent can retrieve every relevant document and still answer wrong, and what AI agents need beyond RAG.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Integrated embedding on the Documents API",
+      "date": "2026-10-22",
+      "url": "https://www.pinecone.io/blog/docs-api-integrated-embedding/",
+      "summary": "Pinecone’s Documents API now has integrated embedding, so one text field handles semantic and full-text search without a separate embedding pipeline.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "When vectors became an implementation detail",
+      "date": "2026-10-22",
+      "url": "https://www.pinecone.io/blog/when-vectors-became-an-implementation-detail/",
+      "summary": "How Pinecone built integrated embedding into the Documents API, combining full-text and vector search so you send text instead of vectors.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Pinecone Nexus Is Now in Public Preview",
+      "date": "2026-07-01",
+      "url": "https://www.pinecone.io/blog/pinecone-nexus-public-preview/",
+      "summary": "Pinecone Nexus, the knowledge engine for AI agents, is now in Public Preview. Compile enterprise knowledge once; query it from any agent.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Generating Test Data for Pinecone",
+      "date": "2026-06-29",
+      "url": "https://www.pinecone.io/blog/generating-test-data-for-pinecone/",
+      "summary": "A repeatable workflow for building large, realistic vector test datasets: CC News to Parquet to local embeddings to Pinecone bulk import.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Turn Azure Data into an AI-Ready Knowledge Base",
+      "date": "2026-05-27",
+      "url": "https://www.pinecone.io/blog/turn-azure-data-into-an-ai-ready-knowledge-base/",
+      "summary": "Learn how to turn Azure Blob Storage data into an AI-ready knowledge base using Pinecone. A deployable template automates the full ingestion pipeline—parsing, chunking, embedding, and indexing—so your documents are searchable in minutes.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Full Text Search in Pinecone, Now in Public Preview",
+      "date": "2026-05-07",
+      "url": "https://www.pinecone.io/blog/full-text-search/",
+      "summary": "Full text search in Pinecone, built for agents and RAG. Lucene queries, BM25, 17-language tokenization, and text-match filters in a single query alongside vectors.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introducing Pinecone Marketplace: Getting to Production in Minutes",
+      "date": "2026-05-05",
+      "url": "https://www.pinecone.io/blog/marketplace/",
+      "summary": "Stop answering the same questions. Turn docs into a \"system of knowledge\" with Marketplace. No-code RAG for support, legal, and onboarding with cited answers.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Pinecone Nexus: The Knowledge Engine for Agents",
+      "date": "2026-05-04",
+      "url": "https://www.pinecone.io/blog/knowledge-infrastructure-for-agents/",
+      "summary": "Pinecone Nexus is a knowledge engine for the agentic AI era, moving reasoning from retrieval to compilation — with KnowQL as the standard query language for agents.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Load Balancing AI Services for Availability and Speed",
+      "date": "2026-04-14",
+      "url": "https://www.pinecone.io/blog/load-balancing/",
+      "summary": "How Pinecone built a service-aware load balancer for Pinecone Assistant that routes across embeddings, rerankers, and LLMs in real time. Covers the tradeoffs of common load balancing strategies — least loaded, latency-aware, consistent hashing, round-robin — and explains why the power of two choices algorithm struck…",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Pinecone Assistant: A Managed Knowledge Layer for Production AI Applications",
+      "date": "2026-04-02",
+      "url": "https://www.pinecone.io/blog/assistant-managed-knowledge-layer/",
+      "summary": "Pinecone Assistant has evolved from a chat tool into a managed knowledge layer for production AI apps, with fully usage-based pricing with no per-assistant fees, multimodal support, and multi-model flexibility.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "When \"Performance\" Means Two Different Things",
+      "date": "2026-03-03",
+      "url": "https://www.pinecone.io/blog/performance-as-a-measurement/",
+      "summary": "> Stop talking about \"AI Performance\" as a single metric. To build successful RAG applications, teams must distinguish between Infrastructure Performance (latency, throughput, cost) and Result Quality (accuracy, relevance). This post explores why these two \"scoreboards\" often move in opposite directions and how to…",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Agentic RAG Costs: Retrieval Beats Every Other Fix Combined",
+      "date": "2026-02-19",
+      "url": "https://www.pinecone.io/blog/agentic-rag-costs-retrieval/",
+      "summary": "In a worked cost model for an agentic RAG support agent, cutting retrieved context saves $12,600 a month, more than every later fix combined.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Use the Pinecone Plugin for Claude Code to develop AI Applications Faster",
+      "date": "2026-02-11",
+      "url": "https://www.pinecone.io/blog/pinecone-plugin-for-claude-code/",
+      "summary": "An article on our new plugin for Claude Code, designed to help developers interact with their Pinecone indexes and Assistants using agents.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Pinecone Assistant Node in n8n: Turn Any Data Source Into Knowledge",
+      "date": "2026-01-28",
+      "url": "https://www.pinecone.io/blog/pinecone-assistant-node/",
+      "summary": "Introducing the Pinecone Assistant node in n8n. Connect Pinecone Assistant to any n8n integration and start building knowledgeable AI workflows that understand your data.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "The Hidden Cost of Building: Lessons from Aquant",
+      "date": "2025-10-22",
+      "url": "https://www.pinecone.io/blog/hidden-cost-of-building-aquant/",
+      "summary": "This blog post, \"The Hidden Cost of Building: Lessons from Aquant,\" discusses the challenges and hidden costs associated with building and maintaining in-house AI infrastructure, particularly vector databases. It highlights how what initially seems like a cost-effective solution can become a liability as systems scale,…",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Simplifying Vector Embeddings with Pinecone Integrated Inference Capabilities",
+      "date": "2025-10-09",
+      "url": "https://www.pinecone.io/blog/simplifying-vector-embeddings-with-pinecone-integrated-inference/",
+      "summary": "This article explores Pinecone’s integrated inference capabilities for generating vector embeddings directly within your Pinecone workflow. It walks through how integrated inference simplifies embedding pipelines by removing the need for separate model hosting or API calls, and explains a real-world customer scenario…",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Build an AI knowledge assistant with Google Docs and Pinecone",
+      "date": "2025-09-17",
+      "url": "https://www.pinecone.io/blog/build-an-ai-knowledge-assistant-with-google-docs-and-pinecone/",
+      "summary": "Build an AI knowledge assistant with your Googld Docs in minutes with Pinecone Assistant. Ask natural language questions and surface hidden knowledge in seconds.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "GTM Engineering: Clay + Pinecone for AI-powered Sales Outbound",
+      "date": "2025-09-17",
+      "url": "https://www.pinecone.io/blog/gtm-engineering-clay-pinecone-for-ai-powered-sales-outbound/",
+      "summary": "Learn how to build AI-powered sales outreach using Clay and Pinecone. Automate personalized emails with vector search, web crawling, and contextual case studies for GTM teams.",
+      "source": "Blog",
+      "topics": [
+        "对齐与安全",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Announcing Pinecone Pioneers: A Program for Builders, Organizers, and Community Leaders",
+      "date": "2025-08-07",
+      "url": "https://www.pinecone.io/blog/announcing-pinecone-pioneers-program/",
+      "summary": "We’ve launched Pinecone Pioneers: a program for developers, educators, and collaborators making AI knowledgeable with Pinecone. Learn how to get involved.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Build more knowledgeable AI applications with new LLMs and greater control in Pinecone Assistant",
+      "date": "2025-06-18",
+      "url": "https://www.pinecone.io/blog/assistant-new-llms/",
+      "summary": "Pinecone Assistant now has support for new OpenAI (gpt-4.1, o4-mini) and Anthropic (claude-3-7-sonnet) models, as well as Gemini (gemini-2.5-pro). In addition to the new selection of models, Pinecone Assistant now gives developers more control by exposing the temperature parameter for the chosen LLM.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Vector databases aren't just for large-scale enterprise AI",
+      "date": "2025-05-26",
+      "url": "https://www.pinecone.io/blog/vector-databases-not-just-for-large-enterprise-ai/",
+      "summary": "We recently partnered with the School of Code during their AI Week. The students used Pinecone to build working AI applications in just a few days. A short video captures their projects and impressions. While the apps are indeed beginner-level, they show that even newcomers can build practical AI experiences with…",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Build secure, scalable agentic AI workflows with Rubrik Annapurna and Pinecone",
+      "date": "2025-04-24",
+      "url": "https://www.pinecone.io/blog/secure-agentic-workflows-rubrik/",
+      "summary": "As AI systems become agentic and more autonomous, enterprises need infrastructure that delivers secure data access, real-time retrieval, and production-grade performance. Rubrik Annapurna, powered by Pinecone’s vector database, provides the infrastructure to deploy generative AI at scale, with RAG and agentic workloads…",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Add context to your agent with Pinecone Assistant MCP remote server",
+      "date": "2025-04-22",
+      "url": "https://www.pinecone.io/blog/assistant-MCP/",
+      "summary": "Pinecone has launched the first remote MCP server to bring knowledge to agentic workflows. Starting today, every Pinecone Assistant is now also an MCP server! Users can now connect their Assistant as a context tool in their agents and AI applications. This means that developers can now combine the simplicity of…",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Optimizing Pinecone for agents (and more)",
+      "date": "2025-03-17",
+      "url": "https://www.pinecone.io/blog/optimizing-pinecone/",
+      "summary": "This post describes what we mean by agentic workloads, their patterns, and how our new system optimizes for them. We also describe how we've improved performance for our search and recommendation systems workloads.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Retrieval Inference for scale and performance",
+      "date": "2025-03-12",
+      "url": "https://www.pinecone.io/blog/optimizing-retrieval-inference/",
+      "summary": "Explore how our optimized embedding and reranking inference uniquely enhances retrieval quality, simplifies the developer experience, and reduces the operational footprint of modern retrieval applications.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Evolving Pinecone's architecture to meet the demands of Knowledgeable AI",
+      "date": "2025-02-25",
+      "url": "https://www.pinecone.io/blog/evolving-pinecone-for-knowledgeable-ai/",
+      "summary": "A deep dive into the latest advancements behind Pinecone’s next-generation serverless vector database architecture.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Easily build knowledgeable chat and agent-based applications in minutes with Pinecone Assistant, now generally available",
+      "date": "2025-01-22",
+      "url": "https://www.pinecone.io/blog/pinecone-assistant-generally-available/",
+      "summary": "Pinecone Assistant is now generally available for all users. Expanded functionality makes it even easier to build knowledgeable AI assistants in just minutes.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Accelerate prototyping and development with Pinecone Local",
+      "date": "2024-12-06",
+      "url": "https://www.pinecone.io/blog/pinecone-local/",
+      "summary": "With Pinecone Local, you can now prototype, test, and develop AI applications locally while seamlessly integrating workflow testing into CI/CD pipelines.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Introducing integrated inference: Embed, rerank, and retrieve your data with a single API",
+      "date": "2024-12-02",
+      "url": "https://www.pinecone.io/blog/integrated-inference/",
+      "summary": "Announcing expanded inference capabilities alongside our core vector database to make it even easier and faster to build high-quality, knowledgeable AI applications with Pinecone.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Introducing Pinecone Rerank V0",
+      "date": "2024-12-02",
+      "url": "https://www.pinecone.io/blog/pinecone-rerank-v0-announcement/",
+      "summary": "Enhancing retrieval augmented generation (RAG) and enterprise search with pinecone-rerank-v0",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "From Idea to Action: How Pinecone Assistant Meaningfully Accelerates AI Business",
+      "date": "2024-11-21",
+      "url": "https://www.pinecone.io/blog/pinecone-assistant-accelerates-business/",
+      "summary": "How to use Pinecone Assistant to accelerate businesses that build RAG systems. Case study AI RAG",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Building AI apps on Azure with Pinecone just got a lot easier",
+      "date": "2024-11-19",
+      "url": "https://www.pinecone.io/blog/building-ai-apps-on-azure-with-pinecone-just-got-a-lot-easier/",
+      "summary": "At Microsoft Ignite, Microsoft announced that Pinecone is one of their first GenAI Azure Native Integration partners. This follows their recent announcement at GitHub Universe of Pinecone as one of the providers in their new AI App Template Gallery. Why is this great news? In short, both of those updates mean it’s…",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "September 2024 Product Update",
+      "date": "2024-10-01",
+      "url": "https://www.pinecone.io/blog/september-2024-product-update/",
+      "summary": "In September Pinecone serverless added an evaluation API to evaluate RAG and the ability to choose the LLM, among other updates.",
+      "source": "Blog",
+      "topics": [
+        "评测",
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introducing import from object storage for more efficient data transfer to Pinecone serverless",
+      "date": "2024-09-24",
+      "url": "https://www.pinecone.io/blog/import-from-object-storage/",
+      "summary": "Introducing the ability to bulk import from object storage for Pinecone’s serverless infrastructure. This new capability makes ingesting large amounts of data more efficient for developers building accurate, secure, and scalable AI applications.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Simplify, enhance, and evaluate RAG development with Pinecone Assistant, now in public preview",
+      "date": "2024-09-18",
+      "url": "https://www.pinecone.io/blog/pinecone-assistant-for-all/",
+      "summary": "Pinecone Assistant is now available in public preview, including new features like a built-in evaluation framework, expanded LLM support, and more.",
+      "source": "Blog",
+      "topics": [
+        "评测",
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "August 2024 Product Update",
+      "date": "2024-09-03",
+      "url": "https://www.pinecone.io/blog/august-2024-product-update/",
+      "summary": "In August Pinecone serverless became generally available to Google Cloud Platform (GCP) and Microsoft Azure and embedding and reranking were added to the Pinecone API.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Build knowledgeable AI with Pinecone serverless, now generally available on Microsoft Azure",
+      "date": "2024-08-27",
+      "url": "https://www.pinecone.io/blog/azure-serverless-ga/",
+      "summary": "Pinecone serverless is generally available (GA) on Microsoft Azure. Along with AWS and GCP, you can now build with serverless on the cloud and region that suits you best.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Pinecone serverless is now generally available on Google Cloud, adding knowledge to AI assistants and other applications",
+      "date": "2024-08-27",
+      "url": "https://www.pinecone.io/blog/gcp-serverless-ga/",
+      "summary": "Pinecone serverless is generally available (GA) on Google Cloud and Google Cloud Marketplace. Along with AWS and Azure, you can now build with serverless on the cloud and region that suits you best.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Introducing reranking to Pinecone Inference to simplify building accurate AI",
+      "date": "2024-08-15",
+      "url": "https://www.pinecone.io/blog/introducing-reranking-to-pinecone-inference/",
+      "summary": "Reranking capabilities are now available with Pinecone Inference, an API that provides instant access to fully managed models hosted on Pinecone’s infrastructure.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "July 2024 Product Update",
+      "date": "2024-08-01",
+      "url": "https://www.pinecone.io/blog/july-2024-product-update/",
+      "summary": "This month we expanded Pinecone serverless to Google Cloud Platform (GCP) and Microsoft Azure, launched Pinecone Inference, and introduced API versioning.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Connect to Pinecone within your platform to enable a seamless AI development experience",
+      "date": "2024-07-24",
+      "url": "https://www.pinecone.io/blog/connect-to-pinecone-within-your-platform/",
+      "summary": "Today, we’re announcing the general availability of Pinecone Connect. Pinecone Connect is an integration that allows developers to manage Pinecone resources directly from another platform via a simple authentication flow.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "RAG Brag with Inkeep Co-Founder Nick Gomez",
+      "date": "2024-07-17",
+      "url": "https://www.pinecone.io/blog/rag-brag-inkeep/",
+      "summary": "In a recent RAG Brag episode, Nick Gomez, Co-founder and CEO of Inkeep, shared insights about his journey and the inspiration behind starting a company focused on helping companies with technical products, improve self-help experiences with AI, and machine learning. He shared his background and the innovative ways…",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Introducing Pinecone Inference to streamline your AI workflow",
+      "date": "2024-07-09",
+      "url": "https://www.pinecone.io/blog/pinecone-inference/",
+      "summary": "Pinecone Inference provides easy and low-latency access to embedding and reranking models hosted on Pinecone’s infrastructure, and is now available in public preview.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Benchmarking AI Assistants",
+      "date": "2024-06-25",
+      "url": "https://www.pinecone.io/blog/ai-assistant-quality/",
+      "summary": "A look into where existing evaluation metrics fall short, the metric we propose for evaluating AI assistants, and how Pinecone Assistant performs across three benchmark datasets.",
+      "source": "Blog",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "RAG Brag with My AskAI founders, Mike Heap and Alex Rainey",
+      "date": "2024-06-14",
+      "url": "https://www.pinecone.io/blog/rag-brag-myaskai/",
+      "summary": "In a recent episode of RAG Brag, Mike Heap and Alex Rainey, founders of My AskAI, shared how they use LLMs and other modern AI tech to empower SaaS businesses to create AI customer support agents using their own documentation to reduce customer support volumes and gather actionable feedback for product improvement.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Expanding AI Development with Pinecone, GitHub CoPilot, and Azure OpenAI",
+      "date": "2024-05-21",
+      "url": "https://www.pinecone.io/blog/the-ultimate-developer-toolkit-for-genai/",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Build Better RAG Applications with Pinecone and Vectorize",
+      "date": "2024-05-14",
+      "url": "https://www.pinecone.io/blog/build-better-rag-applications-with-pinecone-and-vectorize/",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Free plan gets 3x more capacity with serverless upgrade",
+      "date": "2024-04-17",
+      "url": "https://www.pinecone.io/blog/serverless-free/",
+      "summary": "The Pinecone Starter (free) plan has become integral to the AI journey for hundreds of thousands of developers looking to build remarkably better AI applications. Starting today, the free plan gets 3x more capacity with Pinecone serverless.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Introducing the First Hallucination-Free LLM",
+      "date": "2024-04-01",
+      "url": "https://www.pinecone.io/blog/hallucination-free-llm/",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Simplify Stream Processing For GenAI Applications With Confluent Cloud for Apache Flink®",
+      "date": "2024-03-19",
+      "url": "https://www.pinecone.io/blog/confluent-apache-flink-service/",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "RAG Brag with Shortwave CEO Andrew Lee",
+      "date": "2024-03-14",
+      "url": "https://www.pinecone.io/blog/rag-brag-with-shortwave/",
+      "summary": "RAG Brag is a new livestream event series where we invite leading AI founders and innovators to share their experiences of building with AI. During our first session, Andrew Lee, CEO of Shortwave, provides insights into the benefits and challenges of building with AI.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Winning in AI means mastering the new stack",
+      "date": "2024-02-15",
+      "url": "https://www.pinecone.io/blog/the-new-ai-stack/",
+      "summary": "Over the past few years, our teams have collectively worked with thousands of companies that transform their businesses with AI. We want to share our insights on what separates those who succeed from those who struggle. Most companies understandably struggle because AI is evolving too rapidly to keep up. Those who…",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Memory for Open-Source LLMs",
+      "date": "2024-02-14",
+      "url": "https://www.pinecone.io/blog/memory-for-open-source-llms/",
+      "summary": "Giving large language models the ability to remember unlocks a lot of new potential, from being able to anticipate what a customer wants based on past experience, to being a more helpful friend by remembering what’s important to you like real friends do. Let’s talk about how you can enable this conversational memory…",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Vectors as AI Data Primitives",
+      "date": "2024-01-24",
+      "url": "https://www.pinecone.io/blog/vectors-as-ai-data-primitives/",
+      "summary": "Vector embeddings have a very different query behavior than what most databases were built for. Rather than finding something in rows and columns or document-oriented indexing, we are trying to find vectors in highly geometric, dimensional spaces. This type of data's query, write, and search paths necessitate a new,…",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Introducing Pinecone Serverless",
+      "date": "2024-01-16",
+      "url": "https://www.pinecone.io/blog/serverless/",
+      "summary": "We are announcing Pinecone serverless, a completely reinvented vector database that lets you easily build fast and accurate GenAI applications.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "RAG makes LLMs better and equal",
+      "date": "2024-01-16",
+      "url": "https://www.pinecone.io/blog/rag-study/",
+      "summary": "We investigated the impact of using Retrieval-Augmented Generation (RAG) to enhance Large Language Models (LLMs) with abundant data for GenAI applications. Our research shows that RAG with more data significantly improves the results of GenAI applications. Read the full study to learn more about our experiments and…",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Reimagining the vector database to enable knowledgeable AI",
+      "date": "2024-01-16",
+      "url": "https://www.pinecone.io/blog/serverless-architecture/",
+      "summary": "With Pinecone serverless, we set out to build the future of vector databases, and what we have created is an entirely novel solution to the problem of knowledge in the AI era. This article will describe why and how we rebuilt Pinecone, the results of more than a year of active development, and ultimately, what we see…",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Pinecone recognized as the most popular vector database",
+      "date": "2023-11-21",
+      "url": "https://www.pinecone.io/blog/pinecone-most-popular-vector-database-and-fortune-2023-50-ai-innovator-finalist/",
+      "summary": "Pinecone is named the most popular and most used vector database across industry reports. We are also the only vector database on the inaugural Fortune 2023 50 AI Innovator list.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Introducing Canopy: An easy, free, and flexible RAG framework powered by Pinecone",
+      "date": "2023-11-08",
+      "url": "https://www.pinecone.io/blog/canopy-rag-framework/",
+      "summary": "Canopy lets you build and host your own production-ready chat assistant in under an hour. Learn more and start building today.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Pinecone is now available on the Azure Marketplace",
+      "date": "2023-10-30",
+      "url": "https://www.pinecone.io/blog/azure-marketplace/",
+      "summary": "With this milestone, users already on Azure can quickly add Pinecone to their AI stack with just a few clicks.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Great Algorithms Are Not Enough",
+      "date": "2023-10-27",
+      "url": "https://www.pinecone.io/blog/hnsw-not-enough/",
+      "summary": "Compared to bolt-on vector databases, Pinecone is thoughtfully designed to meet the escalating demands of GenAI applications, ensuring enhanced performance and scalability.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "An (Opinionated) Checklist to Choose a Vector Database",
+      "date": "2023-09-13",
+      "url": "https://www.pinecone.io/learn/an-opinionated-checklist-to-choose-a-vector-database/",
+      "summary": "AI is estimated to deliver trillions of dollars across many business use cases. To make a holistic evaluation, review these three categories: technology, developer experience, and enterprise readiness.",
+      "source": "Blog",
+      "topics": [
+        "评测",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Monitor Pinecone with Datadog",
+      "date": "2023-08-03",
+      "url": "https://www.pinecone.io/blog/datadog-integration/",
+      "summary": "Pinecone users can now easily view and monitor usage and performance for AI applications in a single place with Datadog’s new integration for Pinecone.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Less is More: Why Use Retrieval Instead of Larger Context Windows",
+      "date": "2023-07-20",
+      "url": "https://www.pinecone.io/blog/why-use-retrieval-instead-of-larger-context/",
+      "summary": "The idea of a large context window seems appealing at first — just give the model all your data and let it figure it out. However, Research shows that LLMs provide the best results when given fewer, more relevant documents in the context, rather than large numbers of unfiltered documents.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introducing support for sparse-dense embeddings for better search result",
+      "date": "2023-02-23",
+      "url": "https://www.pinecone.io/blog/sparse-dense/",
+      "summary": "Index support for any sparse-dense embeddings now available in public preview for all users. Read announcement to learn more.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "History in the making: A year of learning, growing, and connecting together",
+      "date": "2022-12-23",
+      "url": "https://www.pinecone.io/blog/2022-highlights/",
+      "summary": "This has been an exciting year for vector search and vector databases. Embedding models got better and more accessible, the use cases for vector search expanded, and new applications powered by vector search generated a lot of buzz. While a lot happened over the past twelve months, we wanted to share a few highlights…",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Pinecone is now available on the Google Cloud Marketplace",
+      "date": "2022-12-22",
+      "url": "https://www.pinecone.io/blog/pinecone-gcp-marketplace/",
+      "summary": "We are excited to announce that Pinecone is now available on the Google Cloud Platform (GCP) Marketplace (and as the first vector database, no less). With Pinecone, you can build AI-powered search into your applications without needing to manage your own or modify legacy infrastructures.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Pinecone sponsors the 45th annual SIGIR conference",
+      "date": "2022-07-22",
+      "url": "https://www.pinecone.io/blog/sigit-2022/",
+      "summary": "Pinecone was a proud sponsor for the conference and for the Reaching Efficiency in Neural Information Retrieval (ReNeuIR) workshop, co-led by our very own Sebastian Bruch, Staff Research Scientist at Pinecone.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "$28M to Bring Search into the AI Age",
+      "date": "2022-03-29",
+      "url": "https://www.pinecone.io/blog/funding-search-ai-age/",
+      "summary": "Pinecone raised $28M in Series A funding to bring search into the AI age.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Pinecone Recognized as a 2021 Gartner® Cool Vendor",
+      "date": "2021-10-28",
+      "url": "https://www.pinecone.io/blog/cool-vendor-2021/",
+      "summary": "Pinecone created the category of Vector Databases to bring the power of vector similarity search to all companies. We are excited today to announce that Pinecone has been named a Gartner Cool Vendor in the October 2021 Gartner Cool Vendors&trade; in Data for Artificial Intelligence and Machine Learning.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "The Rise of Vector Data",
+      "date": "2021-05-21",
+      "url": "https://www.pinecone.io/blog/rise-vector-data/",
+      "summary": "In Machine Learning, transformer models — or more generally “embedding models” — serve the role of converting raw data into vector embeddings. They generate vector data.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Announcing the Pinecone Vector Database and $10M in Seed Funding",
+      "date": "2021-01-27",
+      "url": "https://www.pinecone.io/blog/announcing-vector-database/",
+      "summary": "Machine Learning (ML) represents everything as vectors, from documents, to videos, to user behaviors. This representation makes it possible to accurately search, retrieve, rank, and classify different items by similarity and relevance. This is useful in many applications such as product recommendations, semantic…",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    }
+  ]
+}

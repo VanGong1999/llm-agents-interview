@@ -1,0 +1,1825 @@
+{
+  "id": "lmsys",
+  "fetchedAt": "2026-12-10",
+  "posts": [
+    {
+      "title": "Announcing SGLang v1.0",
+      "date": "2026-12-04",
+      "url": "https://www.lmsys.org/blog/2026-12-04-sglang-v1",
+      "summary": "Today we are pleased to announce the release of SGLang v1.0.0. SGLang is an open-source inference framework for text-only and multimodal LLMs, as well as diffusion models. This release does not center on a single new feature.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Paged Experts: Serving MoE Models Larger Than Your GPU in SGLang",
+      "date": "2026-12-02",
+      "url": "https://www.lmsys.org/blog/2026-12-02-paged-experts",
+      "summary": "Mixture-of-Experts (MoE) models are now a popular shape of open-weight LLMs, and most of their parameters are experts. A token only uses topk of the E experts in each layer, but every expert has to be somewhere the GPU can reach quickly, and a consumer GPU has 8–16 GB of VRAM: Qwen3-30B-A3B in 4-bit is 17 GB, its FP8…",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "SGLang and Miles Add Day-0 Support for Amazon Ergo",
+      "date": "2026-12-01",
+      "url": "https://www.lmsys.org/blog/2026-12-01-amazon-ergo",
+      "summary": "We are excited to announce Day-0 support for Amazon Ergo in SGLang and Miles. Ergo is the first open-weights release from Amazon Frontier Model Research (FMR), announced today at the AWS re:Invent keynote. It is a mixture-of-experts (MoE) model built for agentic coding and professional work.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Safety monitoring in SGLang: Reflection's AI safety tools add activation monitors and per-token content classification",
+      "date": "2026-11-30",
+      "url": "https://www.lmsys.org/blog/2026-11-30-project-iris",
+      "summary": "SGLang is adding opt-in safety monitoring to the inference engine, starting with a partnership with Reflection. Reflection has published Iris Safety Evaluations (ISE) as an open-source benchmark and released two safeguards: Iris Cyber Probe (ICP) and Iris Content Guard (ICG).",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "对齐与安全",
+        "评测",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "SGLang on Intel Xeon CPUs and Intel GPUs as First-Class Platforms: Execution Paths and Low-Precision Inference",
+      "date": "2026-11-27",
+      "url": "https://www.lmsys.org/blog/2026-11-27-sglang-intel",
+      "summary": "Architecture-specific execution paths for Intel Xeon CPUs and Intel GPUs in SGLang, including AMX, attention and MoE kernels, graph execution, and packed MXFP4 expert weights.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Toward the Decode Limit: ERNIE 5.5 Flash at 1074 tokens/s on SGLang",
+      "date": "2026-11-23",
+      "url": "https://www.lmsys.org/blog/2026-11-23-ernie55-flash-low-latency",
+      "summary": "We have added low-latency decoding support for ERNIE 5.5 Flash to SGLang and optimized it end to end. On four SM100 GPUs, BS=1, 55K input tokens and 1K output tokens, we introduced low-latency GEMM and tensor parallelism, integrated DSpark speculative decoding, iteratively tuned compute-communication fusion,…",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "True On-Policy RL: Bit-Exact Rollout and Training with SGLang and Miles",
+      "date": "2026-11-23",
+      "url": "https://miles.radixark.com/blogs/true-on-policy-rl-bit-exact-rollout-and-training-with-sglang-and-miles",
+      "summary": "True on-policy RL (TOP): in SGLang and Miles, the trainer reproduces the rollout's log-probabilities bit for bit.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Optimizing DeepSeek-V4.1-Flash PD & Colocate Serving on H20-3e",
+      "date": "2026-11-19",
+      "url": "https://www.lmsys.org/blog/2026-11-19-deepseek-v41-h20",
+      "summary": "We optimized disaggregated DeepSeek-V4.1-Flash serving on H20-3e by tuning prefill and decode parallelism, supporting BCG with prefill CP and bounded SWA replay, and speeding up Indexer kernels.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Humming in SGLang: Flexible Low-Bit Kernels for Efficient MoE Serving",
+      "date": "2026-11-18",
+      "url": "https://www.lmsys.org/blog/2026-11-18-humming-sglang",
+      "summary": "Humming is a lightweight, JIT-compiled kernel library for quantized dense and mixture-of-experts (MoE) inference. Its SGLang integration connects low-bit checkpoints to specialized kernels while preserving the framework’s routing, scheduling, and distributed execution.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "SGLang Summit 2026 Recap: Building Open AI Infrastructure Together",
+      "date": "2026-11-17",
+      "url": "https://www.lmsys.org/blog/2026-11-17-sglang-summit-recap",
+      "summary": "More than 2,000 developers, researchers, and industry leaders gathered at Fort Mason in San Francisco on November 12–13 for the first SGLang Summit.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "RadixArk Miles runs agentic RL training on NVIDIA Vera CPUs: faster sandboxes, faster training",
+      "date": "2026-11-13",
+      "url": "https://www.lmsys.org/blog/2026-11-13-miles-vera-sandboxes",
+      "summary": "In agentic RL, the model does more than write text: it runs commands in a sandbox, compiles code and runs tests, and decides its next step from the results. A training run can keep hundreds of sandboxes or more open at once, and the CPUs that run them can affect the speed and scale of training.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "Agentic RL"
+      ]
+    },
+    {
+      "title": "SGLang and NVIDIA NIM: Advancing Enterprise Inference Together",
+      "date": "2026-11-13",
+      "url": "https://www.lmsys.org/blog/2026-11-13-sglang-nvidia-nim",
+      "summary": "SGLang now powers NVIDIA NIM Certified microservices. The open-source inference engine brings together high performance, broad model support, and a developer community that continues to push inference forward. It is already proven in large-scale production deployments.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "LMSYS Org Launches SGLang Consortium with NVIDIA, AMD, Intel, Google, Meta, Thinking Machines Lab, Cloudflare, Modal and RadixArk to Advance Open-Source AI Inference",
+      "date": "2026-11-12",
+      "url": "https://www.lmsys.org/blog/2026-11-12-sglang-consortium",
+      "summary": "Hardware, model and infrastructure leaders join SGLang’s maintainers to advance efficient inference for growing AI ecosystem",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "SGLang-Neuron v0.1.0: SGLang's Serving Stack on AWS Trainium",
+      "date": "2026-11-12",
+      "url": "https://www.lmsys.org/blog/2026-11-12-sglang-neuron-v0.1.0",
+      "summary": "Today we are releasing SGLang-Neuron v0.1.0, the first public release of SGLang's backend for AWS Trainium. Trainium is a portfolio of AWS AI chips that delivers the best economics for AI training and inference at scale. It follows the closed beta the SGLang team announced in October.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "可解释性",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Muse Spark Open Ultrafast: Pushing beyond 1,000 Tokens per second",
+      "date": "2026-11-11",
+      "url": "https://www.lmsys.org/blog/2026-11-05-muse-spark-open-ultrafast",
+      "summary": "In this post, we explain why SGLang (and ML infra in general) is moving towards larger GPU kernels, called megakernels, and what makes one different from a normal kernel. We built one for Muse Spark Open, from scratch in CUDA C++ and PTX, and it takes decoding 517 → 1,109 tok/s on Blackwell GPUs.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Unified Memory in SGLang: One Arena for Every Token Lifetime",
+      "date": "2026-11-11",
+      "url": "https://www.lmsys.org/blog/2026-11-11-unified-memory",
+      "summary": "Attention layers need their past to compute the next token, but not every layer remembers it the same way:",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "评测",
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Optimizing DeepSeek-V4.1 on H200 with SGLang PD Disaggregation",
+      "date": "2026-11-10",
+      "url": "https://www.lmsys.org/blog/2026-11-05-deepseek-v41-h200-pd-optimization",
+      "summary": "We optimized DeepSeek-V4.1-Flash on an eight-GPU H200 SGLang deployment with a 1P1D configuration: four GPUs for Prefill and four for Decode.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "XM-Sparse: Pushing the Throughput Frontier of Sparse Attention with Netpreme X-Mem™",
+      "date": "2026-11-05",
+      "url": "https://www.lmsys.org/blog/2026-11-04-xm-sparse",
+      "summary": "XM-Sparse integrates Netpreme X-Mem™ with SGLang HiSparse. High-bandwidth access to offloaded KV caches reduces decode latency, while the added capacity supports larger batches and higher concurrency.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "HiCache Across Multi-Parallelism and Distributed Serving",
+      "date": "2026-11-02",
+      "url": "https://www.lmsys.org/blog/2026-11-02-hicache-distributed-serving",
+      "summary": "Agentic workloads repeatedly send long, mostly unchanged histories to the model. Radix cache reuses prefix KV in GPU memory, and HiCache extends that reuse to host memory and external storage.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Accelerating GLM-5.3-Flash on H200: High-Throughput Disaggregated Serving",
+      "date": "2026-11-01",
+      "url": "https://www.lmsys.org/blog/2026-11-01-glm53-h200-pd",
+      "summary": "GLM-5.3-Flash combines sparse attention, recurrent linear attention, and MoE. Serving it efficiently at long context lengths requires sufficient memory to sustain high concurrency, low execution cost per output token, and sufficient prefill throughput to keep decode busy.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Training SWE agents with Miles on MI355X: taming long-tail trajectories and complex sandbox coordination",
+      "date": "2026-10-29",
+      "url": "https://www.lmsys.org/blog/2026-10-22-miles-mi355x-agentic-rl",
+      "summary": "We trained Qwen3-30B-A3B-Instruct with fully asynchronous agentic RL on AMD Instinct MI355X using Miles, SGLang, Megatron-LM, and Harbor, nearly quadrupling its pass@1 score on a 100-task stratified subset of SWE-bench Verified, from 7.3% to 27.5%.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "Agentic RL",
+        "推理工程",
+        "模型发布",
+        "评测",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "SGLang security update: improving request isolation",
+      "date": "2026-10-26",
+      "url": "https://www.lmsys.org/blog/2026-10-26-cf-security",
+      "summary": "On September 9, 2026, Cloudflare notified us of cross-request KV cache exposure in its GLM-5.3 deployment on Workers AI. We worked with Cloudflare to address the request-rejection path involved and strengthen related cache-lifetime handling in disaggregated serving.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "miniTE Technical Report: Stable and Efficient Reinforcement Learning with Native NVFP4",
+      "date": "2026-10-25",
+      "url": "https://www.lmsys.org/blog/2026-10-25-minite",
+      "summary": "Native NVFP4 reinforcement learning must remain stable under quantization and execution error while delivering practical efficiency gains. We investigate late-training instability by examining quantization formats, activation scaling, KV-cache precision, and framework differences that affect policy probabilities.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "More Than DeepInfer: What SGLang Delivers",
+      "date": "2026-10-24",
+      "url": "https://www.lmsys.org/blog/2026-10-24-dsv41-deepinfer",
+      "summary": "DeepSeek open-sourced DeepInfer, the inference engine behind its own service, together with the kernels it runs on. It sets the bar for how fast DeepSeek-V4.1-Flash can run, so we measured SGLang against it with DeepInfer's own benchmarks on the same hardware.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "评测",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Announcing the SGLang AWS Trainium Plugin Beta",
+      "date": "2026-10-22",
+      "url": "https://www.lmsys.org/blog/2026-10-22-sglang-trainium-beta",
+      "summary": "In collaboration with AWS and alongside the TorchNeuron launch, we are announcing the beta of the SGLang Trainium plugin, enabling both inference serving and RL rollouts on AWS Trainium.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "推理工程",
+        "可解释性",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Elastic Expert Parallelism Scaling in SGLang: Growing a Live MoE Deployment with NIXL",
+      "date": "2026-10-21",
+      "url": "https://www.lmsys.org/blog/2026-10-21-elastic-ep-scaling-nixl",
+      "summary": "Inference deployments operate under changing load and must adapt their capacity while maintaining throughput and latency targets. For large Mixture-of-Experts (MoE) models, the standard options are horizontal scaling, which adds another complete replica, and vertical scaling, which restarts the deployment with a wider…",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "SGLang-TorchTPU: PyTorch-Native Production Serving on TPUs",
+      "date": "2026-10-20",
+      "url": "https://www.lmsys.org/blog/2026-10-20-sglang-torchtpu",
+      "summary": "Today we are launching SGLang-TorchTPU, a native PyTorch backend that brings SGLang's full serving stack to Google Cloud TPU. SGLang's serving engine and model implementations are built on PyTorch, and with TorchTPU the same codebase serves on both GPUs and TPUs, so you can pick the hardware that best fits each…",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "SGLang Low-Latency Mode: Kernels and Runtime",
+      "date": "2026-10-18",
+      "url": "https://www.lmsys.org/blog/2026-10-18-sglang-low-latency-mode",
+      "summary": "Low-latency inference offers many opportunities for optimizations tailored to specific models, hardware and workloads. These optimizations often require extensive kernel fusion and duplicate code across implementations, making them difficult to maintain.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "SGLang Powers Beam in Production",
+      "date": "2026-10-16",
+      "url": "https://www.lmsys.org/blog/2026-10-16-beam",
+      "summary": "Reflection’s Beam is a 501B-parameter mixture-of-experts model with 23B active parameters per token, built for software engineering and long-horizon agentic tasks.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "SGLang Adds Day-0 Support for NVIDIA Nemotron 3.5 Super VL",
+      "date": "2026-10-15",
+      "url": "https://www.lmsys.org/blog/2026-10-15-nvidia-nemotron-3-5-super-vl",
+      "summary": "Always-on AI agents must do more than generate text. They need to interpret visual information, reason across long-running tasks, and use tools reliably across documents, applications, and video.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "SGLang and Miles Add Day-0 Support for Muse Spark Open",
+      "date": "2026-10-15",
+      "url": "https://www.lmsys.org/blog/2026-10-15-meta-muse-spark-open",
+      "summary": "Muse Spark Open combines a sparse language decoder with visual and audio encoders, bringing multimodal inputs into a shared token-generation pipeline.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "SGLang and Miles on NVIDIA Vera Rubin",
+      "date": "2026-10-09",
+      "url": "https://www.lmsys.org/blog/2026-10-09-vera-rubin",
+      "summary": "We had early access to two NVIDIA Vera Rubin nodes (8 GPUs) and used them to bring SGLang and Miles up on the platform: SGLang for inference and Miles for RL training.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Scaling JEV-like Decision Models with SGLang",
+      "date": "2026-09-25",
+      "url": "https://www.lmsys.org/blog/2026-09-25-sglang-decision-models",
+      "summary": "A customer asks whether an order has shipped. An agent already has the order ID and three possible next actions: query the order-status service, search general delivery-policy documentation, or ask the customer for the ID. Before it can act, it needs to choose.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Accelerating Long-Context and Agentic Inference with NVFP4 KV Cache",
+      "date": "2026-09-16",
+      "url": "https://www.lmsys.org/blog/2026-09-16-nvfp4-kv-cache",
+      "summary": "The KV cache is a fundamental building block of the modern LLM inference system. The context from multiple conversation rounds in agent sessions is cached as keys and values (KV) in GPU memory, allowing the model to reuse them during subsequent decoding steps.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "上下文与记忆",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "SGLang and Miles Add Day-0 Support for DeepSeek-V4.1",
+      "date": "2026-09-10",
+      "url": "https://www.lmsys.org/blog/2026-09-10-deepseek-v41",
+      "summary": "DeepSeek-V4.1 introduces several architecture choices that shape the serving stack.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Running DeepSeek-V4-Flash and Kimi-K3 on Consumer Hardware with SSD Expert Pack",
+      "date": "2026-08-29",
+      "url": "https://www.lmsys.org/blog/2026-08-29-sglang-ssd-expert-pack",
+      "summary": "The total parameter capacity of DeepSeek-V4-Flash and Kimi-K3 is far beyond the VRAM of a single consumer GPU. A conventional deployment therefore needs multiple GPUs or hundreds of gigabytes, and sometimes terabytes, of host memory.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Infer-forge: Harness, Loop, and Graph Engineering Around SGLang",
+      "date": "2026-08-28",
+      "url": "https://www.lmsys.org/blog/2026-08-28-infer-forge-loop-engineering",
+      "summary": "Inference optimization may look local in code, but its validity is global. A kernel, communication path, or scheduling change becomes meaningful only at a specific deployment point defined by the model, workload, SLO, serving topology, runtime version, and accelerator platform.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "MiniMax-H3 on 8×H200: 1.95× Lossless, Up to 6.24× at 0.76–0.91 SSIM",
+      "date": "2026-08-27",
+      "url": "https://www.lmsys.org/blog/2026-08-27-minimax-h3-h200",
+      "summary": "We benchmarked MiniMax-H3 video generation on 8× NVIDIA H200 with SGLang Diffusion, holding prompts, seeds, resolution, frame rate, and denoising steps fixed across six workloads.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "评测",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Qwen3.8-Flash-Next: Day-0 Support in SGLang",
+      "date": "2026-08-26",
+      "url": "https://www.lmsys.org/blog/2026-08-26-qwen-flash-next",
+      "summary": "Today, the Qwen team open-sourced Qwen3.8-Flash-Next, a multimodal MoE model and an early preview of the Qwen4 architecture. It plays the same role for Qwen4 that Qwen3-Next played for Qwen3.5. The Gated DeltaNet + Gated Attention hybrid design has been used from Qwen3.5 through Qwen3.8.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Chasing the Batch-1 Floor: Ling-3.0-flash Speculative Decode on Blackwell",
+      "date": "2026-08-21",
+      "url": "https://www.lmsys.org/blog/2026-08-21-ling3-flash-spec-decode-blackwell",
+      "summary": "Batch-1 decode keeps getting more important. Xiaomi MiMo, for example, announced MiMo-V2.5-Pro UltraSpeed in June, claiming 1,000 tok/s decode on a one-trillion-parameter MoE model.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Fast Engine Recovery: Sub-Second Engine Restart for SGLang via Weight Cache Daemon",
+      "date": "2026-08-21",
+      "url": "https://www.lmsys.org/blog/2026-08-21-sglang-fast-recovery",
+      "summary": "Nowadays, State-of-the-Art (SOTA) models are getting much bigger and reloading the model service after a crash is very expensive. Therefore, we are introducing the Weight Cache Daemon, a persistent GPU process that holds post-quantized model weights in GPU memory and serves them to new SGLang engine instances via CUDA…",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Mooncake for Miles: From Fragmented Rollout Data to Efficient Bulk I/O",
+      "date": "2026-08-20",
+      "url": "https://www.lmsys.org/blog/2026-08-20-miles-mooncake-rollout-data-transfer",
+      "summary": "Reinforcement learning for large language models combines two very different workloads: rollout generation and model training.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Pushing the Limits of Serving DeepSeek-V4-Pro",
+      "date": "2026-08-19",
+      "url": "https://www.lmsys.org/blog/2026-08-19-deepseek-v4-pro-engine-optimization-h20",
+      "summary": "DeepSeek-V4-Pro is a 1.6-trillion-parameter Mixture-of-Experts (MoE) model released with both FP8 and FP4 weights. Models at this scale naturally benefit from accelerators such as NVIDIA Blackwell GPUs, which offer more HBM, higher compute throughput, and native FP4 Tensor Cores.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Miles v0.1: Production-level Post-training",
+      "date": "2026-08-18",
+      "url": "https://www.lmsys.org/blog/2026-08-18-miles-v0-1",
+      "summary": "We present Miles v0.1, a full-stack production-ready system for frontier post-training, the successor to our first Miles release. Building upon slime's clean design, Miles optimizes every stage in the RL training loop around a simple principle: verified, clean, and customizable everywhere.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Advanced CUDA Graph Techniques in SGLang",
+      "date": "2026-08-17",
+      "url": "https://www.lmsys.org/blog/2026-08-17-advanced-cuda-graph",
+      "summary": "CUDA Graphs promise to remove kernel-launch overhead, but getting close to that benefit in a real inference engine requires graphing as much of the workload as possible without sacrificing compatibility, startup time, or memory.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "SGLang and Miles Add Day-0 Support for Qwen3.8",
+      "date": "2026-08-12",
+      "url": "https://www.lmsys.org/blog/2026-08-12-qwen3-8-day0-support",
+      "summary": "We are excited to announce Day-0 support for Qwen3.8-2.4T-A95B in SGLang and Miles. It is Qwen's largest open-source model, with 2.4T total parameters and 95B active per token, and its hybrid attention architecture puts pressure on most of the assumptions a serving stack makes about state.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "SGLang Adds Day-0 Support for NVIDIA Nemotron 3.5 Lightning",
+      "date": "2026-08-11",
+      "url": "https://www.lmsys.org/blog/2026-08-11-nemotron-3-5-lightning",
+      "summary": "SGLang is excited to announce Day-0 support for NVIDIA Nemotron 3.5 Lightning, a customizable open model built to power always-on agents across local systems, the edge, the datacenter, and the cloud.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Unified Radix Cache: One Tree for Hybrid Model Prefix Caching",
+      "date": "2026-08-11",
+      "url": "https://www.lmsys.org/blog/2026-08-11-unified-radix-cache",
+      "summary": "Prefix caching reuses KV when requests share the same token prefix. Under full attention, once the KV for a shared prefix is computed, it remains valid as more tokens are appended. A later request with the same prefix can reuse those KV entries instead of recomputing them during prefill.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "SGLang Adds Day-0 Support for Muse Glimmer, a Multimodal Model Built for Local Agentic Workflows",
+      "date": "2026-08-10",
+      "url": "https://www.lmsys.org/blog/2026-08-10-meta-muse-glimmer",
+      "summary": "We're excited to partner with Meta Superintelligence Labs to bring Day-0 support for Muse Glimmer to SGLang, with dedicated optimizations tailored for high-performance inference of agentic workflows on local hardware.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "HPC-Ops × SGLang: High-Performance Attention, Router GEMM, and MoE Kernels from Tencent Hunyuan",
+      "date": "2026-08-07",
+      "url": "https://www.lmsys.org/blog/2026-08-07-hpc-ops-sglang",
+      "summary": "HPC-Ops is an open-source operator library for LLM inference, deployed in Tencent's large-scale production serving. Its core operators, including Dynamic Attention and Fused MoE, play a critical role in Hunyuan's online inference, reducing TPOT of Hy3 model by up to 48.8%.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Full-Stack Performance Optimization of AR+DiT in SGL-Diffusion",
+      "date": "2026-08-05",
+      "url": "https://www.lmsys.org/blog/2026-08-05-glmImage-optimization",
+      "summary": "Hybrid autoregressive–diffusion (AR+DiT) generation is a unified framework that combines AR modeling for global context with DiT methods for local detail refinement.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "SpecForge v0.3.0: a Unified Disaggregated and Colocated Speculative Decoding Stack, and New Open SpecBundle Draft Models",
+      "date": "2026-08-04",
+      "url": "https://www.lmsys.org/blog/2026-08-04-specforge-v0-3",
+      "summary": "When we first released SpecForge, a training job owned both the frozen target model and the draft model being optimized. This made EAGLE3 draft-model training practical and directly compatible with SGLang, but it also tied two very different workloads to the same process lifecycle and resource topology.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "RadixArk Joins Forces with Google to Bring Full SGLang Features to TPUs",
+      "date": "2026-07-30",
+      "url": "https://www.lmsys.org/blog/2026-07-30-sglang-google-tpu",
+      "summary": "RadixArk and Google Cloud are partnering to bring SGLang to TPUs, giving developers ultimate flexibility for running workloads on their choice of hardware.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Towards Blackwell-Native 8-bit and 4-bit RL: End-to-End MXFP8 and NVFP4 RL in Miles",
+      "date": "2026-07-29",
+      "url": "https://www.lmsys.org/blog/2026-07-29-mxfp8-nvfp4-rl",
+      "summary": "In low-precision RL, rollout, training, checkpoint conversion, and live weight updates must agree on one precision contract, or the sampler and trainer policies will diverge.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Toward a Cleaner Quantization Stack in SGLang",
+      "date": "2026-07-28",
+      "url": "https://www.lmsys.org/blog/2026-07-31-cleaner-quantization-stack",
+      "summary": "Quantization has moved from an advanced feature to an essential part of high-throughput LLM serving. As the number of checkpoint formats, model architectures, and hardware backends grows, the quantization stack becomes increasingly difficult to maintain.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "SGLang and Miles Add Day-0 Support for Kimi K3",
+      "date": "2026-07-27",
+      "url": "https://www.lmsys.org/blog/2026-07-27-kimi-k3-day0-support",
+      "summary": "We are excited to announce Day-0 support for Kimi K3 in SGLang and Miles. K3 is the first open-source model in the 3-trillion-parameter class, and its hybrid architecture departs from convention in almost every place a serving stack has assumptions.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "OPD Support in Miles",
+      "date": "2026-07-18",
+      "url": "https://www.lmsys.org/blog/2026-07-18-opd-support-in-miles",
+      "summary": "We recently implemented On-Policy Distillation (OPD) as an important feature in Miles. OPD is now integrated into Miles rollout and training flow, so users can train a student model either solely with a teacher model's guidance, or combine teacher guidance with GRPO/PPO-style reinforcement learning objectives.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "SGLang and Miles Add Day-0 Support for Inkling, a Frontier Multimodal Model",
+      "date": "2026-07-15",
+      "url": "https://www.lmsys.org/blog/2026-07-15-inkling-day0-support",
+      "summary": "We're excited to partner with the Thinking Machines team to bring Day-0 support for Inkling to SGLang and Miles, with dedicated optimizations for its new architecture and broad feature coverage, and with Modal to train a DFlash draft model for Inkling.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Serving GLM5.2 NVFP4 Agentic Workload with SGLang: Reaching 500 TPS in 2 Weeks",
+      "date": "2026-07-14",
+      "url": "https://www.lmsys.org/blog/2026-07-13-glm52-optimization",
+      "summary": "Figure 0. Performance comparison between Day-0 and v0.5.15.post1 on 8\\B300",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Bringing DeepSeek-V4 Flash RL Training to AMD Instinct MI355X GPUs with Miles",
+      "date": "2026-07-10",
+      "url": "https://www.lmsys.org/blog/2026-07-10-rocm-miles-dsv4",
+      "summary": "DeepSeek-V4 RL is now supported in Miles on AMD Instinct™ MI355X GPUs with ROCm™! RL requires SGLang rollout and Megatron training to implement the same policy closely enough that token probabilities remain aligned, even as Miles repeatedly transfers updated weights back to the live rollout engine.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Accelerating SGLang HiCache with Netpreme X-Mem™ MPU",
+      "date": "2026-07-08",
+      "url": "https://www.lmsys.org/blog/2026-06-27-netpreme-xmem",
+      "summary": "Prefix caching is designed to reduce expensive prefill compute for workloads where requests repeatedly share long, token-identical prompts that only differ in the short last part. SGLang has already built a strong software foundation for prefix reuse with RadixAttention and HiCache.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "DSpark in SGLang: Speculative Decoding with Confidence-Driven, Variable-Length Verification",
+      "date": "2026-07-06",
+      "url": "https://www.lmsys.org/blog/2026-07-06-dspark-sglang",
+      "summary": "Speculative decoding trades extra compute for fewer decode steps, and the trade sours as load grows: at batch size B with K speculative tokens the target verifies B K tokens every step, and past a point that costs more than it saves.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Agent-Assisted SGLang Development: An Initial Exploration",
+      "date": "2026-07-02",
+      "url": "https://www.lmsys.org/blog/2026-07-02-agent-assisted-sglang-development",
+      "summary": "SGLang development increasingly goes beyond isolated code changes. The same repository now spans LLM serving, distributed runtime, GPU kernels, diffusion pipelines, model-specific execution paths, and production incident handling.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Improving DeepEP MoE Load Balance in SGLang with Waterfill and LPLB",
+      "date": "2026-06-26",
+      "url": "https://www.lmsys.org/blog/2026-06-26-waterfill-lplb",
+      "summary": "Mixture-of-Experts (MoE) models rely on Expert Parallelism (EP) to scale inference across multiple GPUs. In SGLang, DeepEP and EPLB provide high-performance serving under EP, but the workload seen by each rank can still be imbalanced because tokens are not routed uniformly across experts.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "MOSS-TTS Local Transformer v1.5 on SGLang-Omni: Serving Native-Streaming 48 kHz Speech",
+      "date": "2026-06-17",
+      "url": "https://www.lmsys.org/blog/2026-06-17-moss-tts-local-v15",
+      "summary": "Today we are announcing end-to-end serving for MOSS-TTS-Local-Transformer-v1.5 on SGLang-Omni, together with MOSI and the OpenMOSS Team.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Optimizing Ling-2.6-1T on TPU with SGLang-JAX: Hiding MoE Data Movement Behind Compute with One Pallas Kernel",
+      "date": "2026-06-17",
+      "url": "https://www.lmsys.org/blog/2026-06-17-ling-2-6-tpu",
+      "summary": "SGLang-JAX now supports efficient serving of inclusionAI's Ling-2.6-1T on TPU v7x. With a working baseline in place, profiling pointed to the Mixture-of-Experts (MoE) path as the main bottleneck: each layer scatters tokens across 32 JAX devices (two per v7x chip), runs the expert FFNs, and gathers the outputs back.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "The next generation of speculative decoding: DFlash and Spec V2",
+      "date": "2026-06-15",
+      "url": "https://www.lmsys.org/blog/2026-06-15-next-generation-speculative-decoding-dflash-v2",
+      "summary": "Using Modal and Z Lab's DFlash speculative decoding models with SGLang’s newly default Spec V2 engine, you can achieve state-of-the-art latencies for LLM inference serving.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Announcing the Recipient of the 2026 LMSYS PhD Fellowship",
+      "date": "2026-06-08",
+      "url": "https://www.lmsys.org/blog/2026-06-08-lmsys-phd-fellowship",
+      "summary": "We are delighted to announce the first recipient of the LMSYS Fellowship Program: Will Lin.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "No Token Left Behind: Demystifying Token-In-Token-Out in Miles",
+      "date": "2026-06-05",
+      "url": "https://www.lmsys.org/blog/2026-05-13-no-token-left-behind",
+      "summary": "In agentic RL, a rollout is not a single generation. It is a chain of model calls, tool outputs, harness messages, and resumed generations. Token-In-Token-Out (TITO) is a design principle that addresses one critical source of training–inference mismatch in this process: whether the trainer evaluates the exact same…",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "Agentic RL",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Higgs Audio v3 TTS on SGLang-Omni: Real-Time, Controllable Speech for Voice Agents",
+      "date": "2026-06-04",
+      "url": "https://www.lmsys.org/blog/2026-06-04-higgs-audio-v3-tts",
+      "summary": "Today we are announcing end-to-end serving for Higgs Audio v3 TTS on SGLang-Omni. Higgs Audio v3 TTS is Boson AI's text-to-speech model for conversational voice agents: it generates natural and expressive speech at low latency, supports 100 languages with single-digit WER/CER, and lets developers control emotion,…",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "SGLang and Miles Add Day-0 Support for NVIDIA Nemotron 3 Ultra for Long-Running Autonomous Agents",
+      "date": "2026-06-04",
+      "url": "https://www.lmsys.org/blog/2026-06-04-nvidia-run-nemotron-3-ultra",
+      "summary": "We are excited to announce that SGLang and Miles support NVIDIA Nemotron 3 Ultra on Day 0\\.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Heterogeneous CPU + GPU EPD Disaggregation to Boost VLM Serving",
+      "date": "2026-05-29",
+      "url": "https://www.lmsys.org/blog/2026-06-01-hetero-epd",
+      "summary": "We enabled heterogeneous Encode-Prefill-Decode (EPD) disaggregation via Dynamo and SGLang for Vision-Language Models (VLMs). By offloading vision encoding tasks to CPUs (the easiest-getting CPU resource is the CPU in head node), we achieved consistent performance improvements across metrics: TTFT (Time to First Token),…",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Win on TCO: How AMD Instinct™ MI355X Achieves Cost-Competitive Distributed Inference Through SGLang with MoRI",
+      "date": "2026-05-28",
+      "url": "https://www.lmsys.org/blog/2026-05-28-mori",
+      "summary": "The SGLang and AMD team has worked closely to unlock competitive Total Cost of Ownership (TCO) for large-scale DeepSeek-R1 disaggregated inference on AMD Instinct™ MI355X GPUs.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Updating 1T parameters in seconds — P2P weight transfer in Large Scale Distributed RL",
+      "date": "2026-04-29",
+      "url": "https://www.lmsys.org/blog/2026-04-29-p2p-update",
+      "summary": "We introduced a RDMA-based, Peer to Peer weight update mechanism for RL workloads in SGLang as a supplement to traditional NCCL broadcast methods, compatible with all major open source models.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "DeepSeek-V4 on Day 0: From Fast Inference to Verified RL with SGLang and Miles",
+      "date": "2026-04-25",
+      "url": "https://www.lmsys.org/blog/2026-04-25-deepseek-v4",
+      "summary": "We are thrilled to announce Day-0 support for DeepSeek-V4 across both inference and RL training. SGLang and Miles form the first open-source stack to serve and train DeepSeek-V4 on launch day — with systems purpose-built for its hybrid sparse-attention architecture, manifold-constrained hyper-connections (mHC), and FP4…",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "HiSparse: Turbocharging Sparse Attention with Hierarchical Memory",
+      "date": "2026-04-10",
+      "url": "https://www.lmsys.org/blog/2026-04-10-sglang-hisparse",
+      "summary": "However, sparse attention—typically top-k selection—does not eliminate the memory capacity bottleneck. In practice, the KV cache for the full context must remain in GPU HBM for fast access, even though only a small fraction of entries are active at any given decoding step.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Highlights of SGLang at NVIDIA GTC 2026",
+      "date": "2026-03-31",
+      "url": "https://www.lmsys.org/blog/2026-03-25-gtc2026",
+      "summary": "SGLang came to NVIDIA GTC 2026 with panels, a happy hour, a 200-person meetup, and a hands-on training lab. Three days, five events, one packed week at the center of the LLM ecosystem and left with a lot to share. If you missed it, here's the full recap.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Elastic EP in SGLang: Achieving Partial Failure Tolerance for DeepSeek MoE Deployments",
+      "date": "2026-03-25",
+      "url": "https://www.lmsys.org/blog/2026-03-25-eep-partial-failure-tolerance",
+      "summary": "To serve massive Mixture-of-Experts (MoE) models efficiently, deploying a \"wide\" Expert Parallelism (EP) strategy—often spanning 32 GPUs or more per inference instance—is not just an option; it is a necessity. We need wide EP for two critical reasons:",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "ROCm Support for Miles: Large-Scale RL Post-Training on AMD Instinct™ GPUs",
+      "date": "2026-03-17",
+      "url": "https://www.lmsys.org/blog/2026-03-17-rocm-miles-rl-amd",
+      "summary": "Reinforcement learning (RL) has rapidly become a core stage of modern foundation-model development. While large-scale pretraining remains essential, today's most capable models rely heavily on post-training techniques to improve reasoning, tool use, and multi-turn interaction.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "预训练与数据",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "SGLang Adds Day-0 Support for NVIDIA Nemotron 3 Super for building High-Efficiency Multi-Agent Systems",
+      "date": "2026-03-11",
+      "url": "https://www.lmsys.org/blog/2026-03-11-run-nvidia-nemotron-3-super",
+      "summary": "We are excited to announce that SGLang supports NVIDIA Nemotron 3 Super on Day 0.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Unlocking 25x Inference Performance with SGLang on NVIDIA GB300 NVL72",
+      "date": "2026-02-20",
+      "url": "https://www.lmsys.org/blog/2026-02-20-gb300-inferencex",
+      "summary": "The SGLang team has worked closely with NVIDIA across multiple GPU generations to unlock step-function gains in inference performance for large-scale deployments of Mixture of Expert (MoE) reasoning models.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Deploying DeepSeek on GB300 NVL72: Big Wins in Long-Context Inference",
+      "date": "2026-02-19",
+      "url": "https://www.lmsys.org/blog/2026-02-19-gb300-longctx",
+      "summary": "As the latest addition to the Blackwell family, the GB300 NVL72 is the most powerful platform for long-context LLM inference. In this blog post, we share our latest progress on optimizing DeepSeek R1-NVFP4 for 128K/8K ISL/OSL (Input Sequence Length/Output Sequence Length) long-context serving using prefill–decode…",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "上下文与记忆",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "SGLang-Diffusion: Advanced Optimizations for Production-Ready Video Generation",
+      "date": "2026-02-16",
+      "url": "https://www.lmsys.org/blog/2026-02-16-sglang-diffusion-advanced-optimizations",
+      "summary": "Following our two-month progress update, we're excited to share a deeper dive into the advanced optimizations that make SGLang-Diffusion a production-ready framework for video generation.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Unleashing Computational Power: Ultimate Latency Optimization of Qwen3 and Qwen3-VL on AMD MI300X Series",
+      "date": "2026-02-11",
+      "url": "https://www.lmsys.org/blog/2026-02-11-Qwen-latency",
+      "summary": "Qwen is a series of large-scale, high-performance Large Language Models (LLMs) developed by the Qwen Team of Alibaba Cloud. From the first generation to the latest third-generation flagship models, all Qwen variants have undergone dedicated training and fine-grained tuning, endowing them with strong…",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Squeezing 1TB Model Rollout into a Single H200: INT4 QAT RL End-to-End Practice",
+      "date": "2026-01-26",
+      "url": "https://www.lmsys.org/blog/2026-01-26-int4-qat",
+      "summary": "Recently, the SGLang RL team has made significant progress in RL training stability, efficiency, and application scenarios, including:",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Optimizing GLM4-MoE for Production: 65% Faster TTFT with SGLang",
+      "date": "2026-01-21",
+      "url": "https://www.lmsys.org/blog/2026-01-21-novita-glm4",
+      "summary": "All results were validated on H200 clusters under TP8 and FP8 configurations, providing a battle-tested blueprint for achieving both optimal throughput and low latency in demanding production environments.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "SGLang-Diffusion: Two Months In",
+      "date": "2026-01-16",
+      "url": "https://www.lmsys.org/blog/2026-01-16-sglang-diffusion",
+      "summary": "Since its release in early Nov. 2025, SGLang-Diffusion has gained significant attention and widespread adoption within the community. We are deeply grateful for the extensive feedback and growing number of contributions from open-source developers.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Pipeline Parallelism in SGLang: Scaling to Million-Token Contexts and Beyond",
+      "date": "2026-01-15",
+      "url": "https://www.lmsys.org/blog/2026-01-15-chunked-pipeline",
+      "summary": "We are excited to introduce SGLang's highly optimized Pipeline Parallelism (PP) implementation, specifically engineered to tackle the challenges of ultra-long context inference.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "EPD Disaggregation: Elastic Encoder Scaling for Vision-Language Models in SGLang",
+      "date": "2026-01-12",
+      "url": "https://www.lmsys.org/blog/2026-01-12-epd",
+      "summary": "EPD is highly effective in image-heavy scenarios (e.g., multi-image inputs), where the visual encoding process is the primary computational bottleneck.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "SpecBundle & SpecForge v0.2: Production-Ready Speculative Decoding Models and Framework",
+      "date": "2025-12-23",
+      "url": "https://www.lmsys.org/blog/2025-12-23-spec-bundle-phase-1",
+      "summary": "The SpecForge team has collaborated with multiple industry partners - including Ant, Meituan, Nex-AGI, and EigenAI - to release SpecBundle (Phase 1), a collection of production-grade EAGLE-3 model checkpoints trained on large-scale datasets.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Power Up Diffusion LLMs: Day‑0 Support for LLaDA 2.0",
+      "date": "2025-12-19",
+      "url": "https://www.lmsys.org/blog/2025-12-19-diffusion-llm",
+      "summary": "We are excited to introduce the design and implementation of the Diffusion Large Language Model (dLLM) framework within SGLang. By leveraging the existing Chunked-Prefill mechanism, our system achieves:",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Mini-SGLang: Efficient Inference Engine in a Nutshell",
+      "date": "2025-12-17",
+      "url": "https://www.lmsys.org/blog/2025-12-17-minisgl",
+      "summary": "We're excited to introduce Mini-SGLang, a lightweight yet high-performance inference framework for Large Language Models (LLMs). Derived from the SGLang project, Mini-SGLang is designed to demystify the complexities of modern serving systems.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "SGLang Day-0 Support for MiMo-V2-Flash Model",
+      "date": "2025-12-16",
+      "url": "https://www.lmsys.org/blog/2025-12-16-mimo-v2-flash",
+      "summary": "1. Sliding Window Attention (SWA): In SWA, each token’s receptive field is limited to a fixed, constant-sized window, to reduce the attention's complexity on the sequence dimension. 2.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "SGLang Adds Day-0 Support for the Highly Efficient, Open Nemotron 3 Nano Hybrid MoE Model",
+      "date": "2025-12-15",
+      "url": "https://www.lmsys.org/blog/2025-12-15-run-nvidia-nemotron-3-nano",
+      "summary": "Jan 28th Update: NVIDIA just released their Nemotron 3 Nano model in NVFP4 precision. This model is supported by SGLang out of the box and it uses a new method called Quantization-Aware Distillation (QAD) to maintain accuracy on NVFP4 while delivering 4x throughput on B200 compared to FP8-H100.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "推理工程",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Let Tensors Fly — Accelerating Large Model Weight Loading with R-Fork",
+      "date": "2025-12-10",
+      "url": "https://www.lmsys.org/blog/2025-12-10-rfork",
+      "summary": "For instance, when applied to Deepseek-R1 model, the loading time is reduced from several minutes to mere seconds, while local disk and/or DRAM storage usage is reduced by 600GB and inference service quality maintains during model transfers.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Boost SGLang Inference: Native NVIDIA Model Optimizer Integration for Seamless Quantization and Deployment",
+      "date": "2025-12-02",
+      "url": "https://www.lmsys.org/blog/2025-12-02-modelopt-quantization",
+      "summary": "We are thrilled to announce a major new feature in SGLang: native support for NVIDIA Model Optimizer quantization! This integration streamlines the entire model optimization and deployment process, allowing you to go from a full-precision model to a high-performance, quantized endpoint entirely within the SGLang…",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "From research to production: Accelerate OSS LLM with EAGLE-3 on Vertex",
+      "date": "2025-12-01",
+      "url": "https://www.lmsys.org/blog/2025-12-01-eagle3-vertex",
+      "summary": "Speculative decoding boosts LLM inference, but traditional methods require a separate, inefficient draft model. Vertex AI utilizes EAGLE-3, adding a small draft head (2-5% of the target model) to internal layers, simplifying training and achieving 2x-3x decoding speedup.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Unified FP8: Moving Beyond Mixed Precision for Stable and Accelerated MoE RL",
+      "date": "2025-11-25",
+      "url": "https://www.lmsys.org/blog/2025-11-25-fp8-rl",
+      "summary": "SGLang RL Team and the Miles community have conducted some interesting explorations around RL training stability and acceleration:",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "LMSYS Fellowship Program",
+      "date": "2025-11-23",
+      "url": "https://www.lmsys.org/blog/2025-11-23-fellowship-apply",
+      "summary": "We are thrilled to announce the launch of the LMSYS Fellowship Program!",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Introducing Miles — RL Framework To Fire Up Large-Scale MoE Training",
+      "date": "2025-11-19",
+      "url": "https://www.lmsys.org/blog/2025-11-19-miles",
+      "summary": "Today, we are releasing Miles, an enterprise-grade reinforcement learning framework tailored for large-scale MoE training and production workloads.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "🚀 AutoRound Meets SGLang: Enabling Quantized Model Inference with AutoRound",
+      "date": "2025-11-14",
+      "url": "https://www.lmsys.org/blog/2025-11-13-AutoRound",
+      "summary": "We are thrilled to announce an official collaboration between SGLang and AutoRound, enabling low-bit quantization for efficient LLM inference.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "SGLang Diffusion: Accelerating Video and Image Generation",
+      "date": "2025-11-07",
+      "url": "https://www.lmsys.org/blog/2025-11-07-sglang-diffusion",
+      "summary": "We are excited to introduce SGLang Diffusion, which brings SGLang's state-of-the-art performance to accelerate image and video generation for diffusion models.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "\"No Free Lunch\": Deconstruct Efficient Attention with MiniMax M2",
+      "date": "2025-11-04",
+      "url": "https://www.lmsys.org/blog/2025-11-04-miminmax-m2",
+      "summary": "We are excited to announce day-one support for the new flagship model, MiniMax M2, on SGLang. The MiniMax M2 redefines efficiency for agents: it is a compact, fast, and cost-effective Mixture of Experts (MoE) model (230 billion total parameters, 10 billion active) built for elite performance in coding and agentic…",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Optimizing GPT-OSS on NVIDIA DGX Spark: Getting the Most Out of Your Spark",
+      "date": "2025-11-03",
+      "url": "https://www.lmsys.org/blog/2025-11-03-gpt-oss-on-nvidia-dgx-spark",
+      "summary": "We’ve got some exciting updates about the NVIDIA DGX Spark\\! In the week following the official launch, we collaborated closely with NVIDIA and successfully brought GPT-OSS 20B and GPT-OSS 120B support to SGLang on the DGX Spark.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "SGLang-Jax: An Open-Source Solution for Native TPU Inference",
+      "date": "2025-10-29",
+      "url": "https://www.lmsys.org/blog/2025-10-29-sglang-jax",
+      "summary": "We're excited to introduce SGLang-Jax, a state-of-the-art open-source inference engine built entirely on Jax and XLA. It leverages SGLang's high-performance server architecture and uses Jax to compile the model's forward pass.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Accelerating Hybrid Inference in SGLang with KTransformers CPU Kernels",
+      "date": "2025-10-22",
+      "url": "https://www.lmsys.org/blog/2025-10-22-KTransformers",
+      "summary": "This sparse activation pattern makes MoE models ideal for CPU/GPU hybrid inference: the sparsely activated experts can run efficiently on CPUs with large memory capacity, while the dense and compute-intensive components — attention and shared experts — execute on GPUs with higher bandwidth and throughput.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "上下文与记忆",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "SGLang and NVIDIA Accelerating SemiAnalysis InferenceMAX and GB200 Together",
+      "date": "2025-10-14",
+      "url": "https://www.lmsys.org/blog/2025-10-14-sa-inference-max",
+      "summary": "The SGLang and NVIDIA teams have a strong track record of collaboration, consistently delivering inference optimizations and system-level improvements to ensure exceptional performance of the SGLang framework.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "NVIDIA DGX Spark In-Depth Review: A New Standard for Local AI Inference",
+      "date": "2025-10-13",
+      "url": "https://www.lmsys.org/blog/2025-10-13-nvidia-dgx-spark",
+      "summary": "Thanks to NVIDIA’s early access program, we are thrilled to get our hands on the NVIDIA DGX™ Spark. It’s quite an unconventional system, as NVIDIA rarely releases compact, all-in-one machines that bring supercomputing-class performance to a desktop workstation form factor.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "SGLang Day 0 Support for DeepSeek-V3.2 with Sparse Attention",
+      "date": "2025-09-29",
+      "url": "https://www.lmsys.org/blog/2025-09-29-deepseek-V32",
+      "summary": "We are excited to announce that SGLang supports DeepSeek-V3.2 on Day 0! According to the DeepSeek tech report, it equips DeepSeek-V3.1-Terminus with DeepSeek Sparse Attention (DSA) through continued training.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "PD-Multiplexing: Unlocking High-Goodput LLM Serving with GreenContext",
+      "date": "2025-09-28",
+      "url": "https://www.lmsys.org/blog/2025-09-28-pdmux",
+      "summary": "This post highlights our initial efforts to support a new serving paradigm, PD-Multiplexing, in SGLang. It is designed to deliver higher goodput in LLM serving.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Together with SGLang: Best Practices for Serving DeepSeek-R1 on H20-96G",
+      "date": "2025-09-26",
+      "url": "https://www.lmsys.org/blog/2025-09-26-sglang-ant-group",
+      "summary": "Our experiments demonstrate that, with our deployment strategy, each node achieves 16.5k input tokens per second and 5.7k output tokens per second on 4096-token input sequences. To the best of our knowledge, this represents the state-of-the-art(SOTA) performance on H20.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Deploying DeepSeek on GB200 NVL72 with PD and Large Scale EP (Part II): 3.8x Prefill, 4.8x Decode Throughput",
+      "date": "2025-09-25",
+      "url": "https://www.lmsys.org/blog/2025-09-25-gb200-part-2",
+      "summary": "The GB200 NVL72 is one of the most powerful hardware for deep learning. In this blog post, we share our progress after our previous blog post to optimize the inference performance of DeepSeek V3/R1 with FP8 attention, NVFP4 MoE, large-scale expert parallelism, prefill-decode disaggregation, and various other…",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Towards Deterministic Inference in SGLang and Reproducible RL Training",
+      "date": "2025-09-22",
+      "url": "https://www.lmsys.org/blog/2025-09-22-sglang-deterministic",
+      "summary": "This post shares our efforts to enable deterministic inference in SGLang and our collaboration with slime to work towards reproducible RL training.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Optimizing FP4 Mixed-Precision Inference on AMD GPUs",
+      "date": "2025-09-21",
+      "url": "https://www.lmsys.org/blog/2025-09-21-petit-amdgpu",
+      "summary": "As frontier large language models (LLMs) continue scaling to unprecedented sizes, they demand increasingly more compute power and memory bandwidth from GPUs. Both GPU manufacturers and model developers are shifting toward low-precision floating-point formats.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "上下文与记忆",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "SGLang HiCache: Fast Hierarchical KV Caching with Your Favorite Storage Backends",
+      "date": "2025-09-10",
+      "url": "https://www.lmsys.org/blog/2025-09-10-sglang-hicache",
+      "summary": "In a coding agent scenario using Qwen3-Coder-480B, the observed dialogues often stretched past 25K tokens around 8 turns per session. Without full KV cache retention, nearly every request required costly re-computation.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "LongCat-Flash: Deploying Meituan's Agentic Model with SGLang",
+      "date": "2025-09-01",
+      "url": "https://www.lmsys.org/blog/2025-09-01-sglang-longcat-flash",
+      "summary": "LongCat-Flash, Meituan's open-source Agentic Mixture-of-Experts (MoE) model is now available from huggingface LongCat-Flash-Chat. Released by Meituan LongCat Team, it features: - 560B total params - 18.6B–31.3B (27B on average) per token activation - 512 FFN experts and 256 zero-computation experts - Shortcut-Connected…",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Fine-tune and deploy gpt-oss MXFP4: ModelOpt + SGLang",
+      "date": "2025-08-28",
+      "url": "https://www.lmsys.org/blog/2025-08-28-gpt-oss-qat",
+      "summary": "OpenAI recently released gpt-oss, the first open source model family from OpenAI's lab since GPT-2. These models demonstrate strong math, coding, and general capabilities. Part of the model's uniqueness is that it was released in native MXFP4 weight only quantization.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "推理工程",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "SGLang for gpt-oss: From Day 0 Support to Enhanced Performance",
+      "date": "2025-08-27",
+      "url": "https://www.lmsys.org/blog/2025-08-27-gpt-oss",
+      "summary": "We are excited to announce a major update for SGLang, focusing on deep performance optimizations and new features for the recently released openai/gpt-oss-120b model. While we had support from day zero, we took the last few weeks to enhance our engine to ensure you get the best possible performance.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "GLM-4.5 Meets SGLang: Reasoning, Coding, and Agentic Abilities",
+      "date": "2025-07-31",
+      "url": "https://www.lmsys.org/blog/2025-07-31-glm4-5",
+      "summary": "Today, we are excited to introduce our latest flagship models GLM-4.5 and GLM-4.5-Air, along with their FP8 variants. All models are now available with day-one support on SGLang.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "SpecForge: Accelerating Speculative Decoding Training for SGLang",
+      "date": "2025-07-25",
+      "url": "https://www.lmsys.org/blog/2025-07-25-spec-forge",
+      "summary": "Speculative decoding is a powerful technique for accelerating Large Language Model (LLM) inference. In this blog post, we are excited to announce the open-sourcing of SpecForge, our new training framework for Eagle3-based speculative decoding.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Deploying Kimi K2 with PD Disaggregation and Large-Scale Expert Parallelism on 128 H200 GPUs",
+      "date": "2025-07-20",
+      "url": "https://www.lmsys.org/blog/2025-07-20-k2-large-scale-ep",
+      "summary": "Kimi K2 is currently the most advanced open-source Mixture-of-Experts (MoE) model available.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Accelerating SGLang with Multiple Token Prediction",
+      "date": "2025-07-17",
+      "url": "https://www.lmsys.org/blog/2025-07-17-mtp",
+      "summary": "SGLang now supports smooth combination of these advanced features: Multiple Token Prediction (MTP), Large-Scale Expert Parallelism (EP), and Prefill-Decode disaggregation.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "How to support new VLMs into SGLang: A Case Study with NVILA",
+      "date": "2025-07-16",
+      "url": "https://www.lmsys.org/blog/2025-07-16-nvila",
+      "summary": "The world of LLMs is evolving at a remarkable pace, with Visual Language Models (VLMs) at the forefront of this revolution. These models power applications that can understand and reason about both images and text.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Cost Effective Deployment of DeepSeek R1 with Intel® Xeon® 6 CPU on SGLang",
+      "date": "2025-07-14",
+      "url": "https://www.lmsys.org/blog/2025-07-14-intel-xeon-optimization",
+      "summary": "The impressive performance of DeepSeek R1 marked a rise of giant Mixture of Experts (MoE) models in Large Language Models (LLM). However, its massive model size and unique architecture have posed new challenges on deployment.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "slime: An SGLang-Native Post-Training Framework for RL Scaling",
+      "date": "2025-07-09",
+      "url": "https://www.lmsys.org/blog/2025-07-09-slime",
+      "summary": "We believe in RL. We believe RL is the final piece toward AGI.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "OME: Revolutionizing LLM Infrastructure with Model-Driven Architecture",
+      "date": "2025-07-08",
+      "url": "https://www.lmsys.org/blog/2025-07-08-ome",
+      "summary": "In any large organization deploying LLMs, two distinct teams emerge with conflicting needs:",
+      "source": "Blog",
+      "topics": [
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Deploying DeepSeek on GB200 NVL72 with PD and Large Scale EP (Part I): 2.7x Higher Decoding Throughput",
+      "date": "2025-06-16",
+      "url": "https://www.lmsys.org/blog/2025-06-16-gb200-part-1",
+      "summary": "The GB200 NVL72 is the world's most advanced hardware for AI training and inference. In this blog post, we're excited to share early results from running DeepSeek 671B with prefill-decode disaggregation and large-scale expert parallelism on the GB200 NVL72.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Deploying DeepSeek with PD Disaggregation and Large-Scale Expert Parallelism on 96 H100 GPUs",
+      "date": "2025-05-05",
+      "url": "https://www.lmsys.org/blog/2025-05-05-large-scale-ep",
+      "summary": "DeepSeek is a popular open-source large language model (LLM) praised for its strong performance. However, its large size and unique architecture, which uses Multi-head Latent Attention (MLA) and Mixture of Experts (MoE), require an advanced system for efficient serving at scale.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "SGLang v0.4: Zero-Overhead Batch Scheduler, Cache-Aware Load Balancer, Faster Structured Outputs",
+      "date": "2024-12-04",
+      "url": "https://www.lmsys.org/blog/2024-12-04-sglang-v0-4",
+      "summary": "We’re excited to release SGLang v0.4, featuring significant performance improvements and new features:",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Announcing a New Site for Chatbot Arena",
+      "date": "2024-09-20",
+      "url": "https://www.lmsys.org/blog/2024-09-20-arena-new-site",
+      "summary": "We’re excited to share that Chatbot Arena now has its own dedicated website: lmarena.ai and blog!",
+      "source": "Blog",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "RedTeam Arena: An Open-Source, Community-driven Jailbreaking Platform",
+      "date": "2024-09-13",
+      "url": "https://www.lmsys.org/blog/2024-09-13-redteam-arena",
+      "summary": "We are excited to launch RedTeam Arena, a community-driven redteaming platform, built in collaboration with Pliny and the BASI community!",
+      "source": "Blog",
+      "topics": [
+        "对齐与安全",
+        "评测"
+      ]
+    },
+    {
+      "title": "SGLang v0.3 Release: 7x Faster DeepSeek MLA, 1.5x Faster torch.compile, Multi-Image/Video LLaVA-OneVision",
+      "date": "2024-09-04",
+      "url": "https://www.lmsys.org/blog/2024-09-04-sglang-v0-3",
+      "summary": "We're excited to announce the release of SGLang v0.3, which brings significant performance enhancements and expanded support for novel model architectures. Here are the key updates:",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Does style matter? Disentangling style and substance in Chatbot Arena",
+      "date": "2024-08-29",
+      "url": "https://www.lmsys.org/blog/2024-08-28-style-control",
+      "summary": "Why is GPT-4o-mini so good? Why does Claude rank so low, when anecdotal experience suggests otherwise?",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "评测"
+      ]
+    },
+    {
+      "title": "Achieving Faster Open-Source Llama3 Serving with SGLang Runtime (vs. TensorRT-LLM, vLLM)",
+      "date": "2024-07-25",
+      "url": "https://www.lmsys.org/blog/2024-07-25-sglang-llama3",
+      "summary": "At LMSYS.org, we've been running the Chatbot Arena platform for over a year, serving millions of users. We know firsthand how crucial efficient serving is for AI products and research.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "评测",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "RouteLLM: An Open-Source Framework for Cost-Effective LLM Routing",
+      "date": "2024-07-01",
+      "url": "https://www.lmsys.org/blog/2024-07-01-routellm",
+      "summary": "LLMs have demonstrated remarkable capabilities across a range of tasks, but there exists wide variation in their costs and capabilities, as seen from the plot of performance against cost in Figure 1. Very broadly, more capable models tend to be more expensive than less capable models.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The Multimodal Arena is Here!",
+      "date": "2024-06-27",
+      "url": "https://www.lmsys.org/blog/2024-06-27-multimodal",
+      "summary": "We added image support to Chatbot Arena! You can now chat with your favorite vision-language models from OpenAI, Anthropic, Google, and most other major LLM providers to help discover how these models stack up against eachother.",
+      "source": "Blog",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introducing Hard Prompts Category in Chatbot Arena",
+      "date": "2024-05-20",
+      "url": "https://www.lmsys.org/blog/2024-05-17-category-hard",
+      "summary": "Introducing Hard Prompts, a new and challenging category in the Chatbot Arena Leaderboard.",
+      "source": "Blog",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "What’s up with Llama 3? Arena data analysis",
+      "date": "2024-05-08",
+      "url": "https://www.lmsys.org/blog/2024-05-08-llama3",
+      "summary": "On April 18th, Meta released Llama 3, their newest open-weight large language model. Since then, Llama 3-70B has quickly risen to the top of the English Chatbot Arena leaderboard with over 50,000 battles. This remarkable achievement by Meta is excellent news for the open-source community.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "LMSYS Kaggle Competition – Predicting Human Preference with $100,000 in Prizes",
+      "date": "2024-05-02",
+      "url": "https://www.lmsys.org/blog/2024-05-02-kaggle-competition",
+      "summary": "LMSYS and Kaggle are launching a human preference prediction competition! You are challenged to predict which responses users will prefer in head-to-head battles between Large Language Models (LLMs).",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "From Live Data to High-Quality Benchmarks: The Arena-Hard Pipeline",
+      "date": "2024-04-19",
+      "url": "https://www.lmsys.org/blog/2024-04-19-arena-hard",
+      "summary": "Building an affordable and reliable benchmark for LLM chatbots has become a critical challenge. A high-quality benchmark should 1) robustly separate model capability, 2) reflect human preference in real-world use cases, and 3) frequently update to avoid over-fitting or test set leakage.",
+      "source": "Blog",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "LMSYS Chatbot Arena: Live and Community-Driven LLM Evaluation",
+      "date": "2024-03-01",
+      "url": "https://www.lmsys.org/blog/2024-03-01-policy",
+      "summary": "Chatbot Arena (lmarena.ai) is an open-source project developed by members from LMSYS and UC Berkeley SkyLab. Our mission is to advance LLM development and understanding through live, open, and community-driven evaluations.",
+      "source": "Blog",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Fast JSON Decoding for Local LLMs with Compressed Finite State Machine",
+      "date": "2024-02-05",
+      "url": "https://www.lmsys.org/blog/2024-02-05-compressed-fsm",
+      "summary": "Constraining an LLM to consistently generate valid JSON or YAML that adheres to a specific schema is a critical feature for many applications. In this blog post, we introduce an optimization that significantly accelerates this type of constrained decoding.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "大模型研究",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Fast and Expressive LLM Inference with RadixAttention and SGLang",
+      "date": "2024-01-17",
+      "url": "https://www.lmsys.org/blog/2024-01-17-sglang",
+      "summary": "Large Language Models (LLMs) are increasingly utilized for complex tasks that require multiple chained generation calls, advanced prompting techniques, control flow, and interaction with external environments.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Chatbot Arena: New models & Elo system update",
+      "date": "2023-12-07",
+      "url": "https://www.lmsys.org/blog/2023-12-07-leaderboard",
+      "summary": "Welcome to our latest update on the Chatbot Arena, our open evaluation platform to test the most advanced LLMs. We're excited to share that over 130,000 votes that are now collected to rank the most capable 40+ models! In this blog post, we'll cover the results of several new models: 1.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Break the Sequential Dependency of LLM Inference Using Lookahead Decoding",
+      "date": "2023-11-21",
+      "url": "https://www.lmsys.org/blog/2023-11-21-lookahead-decoding",
+      "summary": "We introduce lookahead decoding, a new, exact, and parallel decoding algorithm to accelerate LLM inference. Lookahead decoding breaks the sequential dependency in autoregressive decoding by concurrently extracting and verifying n-grams directly with the LLM, utilizing the Jacobi iteration method.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Recipe for Serving Thousands of Concurrent LoRA Adapters",
+      "date": "2023-11-15",
+      "url": "https://www.lmsys.org/blog/2023-11-15-slora",
+      "summary": "In this blog post, we introduce S-LoRA (code), a system designed for the scalable serving of many LoRA adapters. S-LoRA adopts the idea of",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Catch me if you can! How to beat GPT-4 with a 13B model",
+      "date": "2023-11-14",
+      "url": "https://www.lmsys.org/blog/2023-11-14-llm-decontaminator",
+      "summary": "Announcing Llama-rephraser: 13B models reaching GPT-4 performance in major benchmarks (MMLU/GSK-8K/HumanEval)! To ensure result validity, we followed OpenAI's decontamination method and found no evidence of data contamination.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "ToxicChat: A Benchmark for Content Moderation in Real-world User-AI Interactions",
+      "date": "2023-10-30",
+      "url": "https://www.lmsys.org/blog/2023-10-30-toxicchat",
+      "summary": "In this blogpost, we introduce ToxicChat, a benchmark consisting of 10K high-quality data for content moderation in real-world user-AI interactions. Evaluation results show that fine-tuning on this benchmark notably improves a baseline model’s ability to detect toxic queries in user-AI interactions.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "评测"
+      ]
+    },
+    {
+      "title": "Chatbot Arena Conversation Dataset Release",
+      "date": "2023-07-20",
+      "url": "https://www.lmsys.org/blog/2023-07-20-dataset",
+      "summary": "Since its launch three months ago, Chatbot Arena has become a widely cited LLM evaluation platform that emphasizes large-scale, community-based, and interactive human evaluation. In that short time span, we collected around 53K votes from 19K unique IP addresses for 22 models.",
+      "source": "Blog",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How Long Can Open-Source LLMs Truly Promise on Context Length?",
+      "date": "2023-06-29",
+      "url": "https://www.lmsys.org/blog/2023-06-29-longchat",
+      "summary": "In this blogpost, we introduce our latest series of chatbot models, LongChat-7B and LongChat-13B, featuring a new level of extended context length up to 16K tokens.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Chatbot Arena Leaderboard Week 8: Introducing MT-Bench and Vicuna-33B",
+      "date": "2023-06-22",
+      "url": "https://www.lmsys.org/blog/2023-06-22-leaderboard",
+      "summary": "In this blog post, we share the latest update on Chatbot Arena leaderboard, which now includes more open models and three metrics:",
+      "source": "Blog",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "Building a Truly \"Open\" OpenAI API Server with Open Models Locally",
+      "date": "2023-06-09",
+      "url": "https://www.lmsys.org/blog/2023-06-09-api-server",
+      "summary": "Many applications have been built on closed-source OpenAI APIs, but now you can effortlessly port them to use open-source alternatives without modifying the code. FastChat's OpenAI-compatible API server enables this seamless transition.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Chatbot Arena Leaderboard Updates (Week 4)",
+      "date": "2023-05-25",
+      "url": "https://www.lmsys.org/blog/2023-05-25-leaderboard",
+      "summary": "In this update, we are excited to welcome the following models joining the Chatbot Arena:",
+      "source": "Blog",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "Chatbot Arena Leaderboard Updates (Week 2)",
+      "date": "2023-05-10",
+      "url": "https://www.lmsys.org/blog/2023-05-10-leaderboard",
+      "summary": "We release an updated leaderboard with more models and new data we collected last week, after the announcement of the anonymous Chatbot Arena. We are actively iterating on the design of the arena and leaderboard scores.",
+      "source": "Blog",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "Chatbot Arena: Benchmarking LLMs in the Wild with Elo Ratings",
+      "date": "2023-05-03",
+      "url": "https://www.lmsys.org/blog/2023-05-03-arena",
+      "summary": "We present Chatbot Arena, a benchmark platform for large language models (LLMs) that features anonymous, randomized battles in a crowdsourced manner.",
+      "source": "Blog",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Vicuna: An Open-Source Chatbot Impressing GPT-4 with 90%* ChatGPT Quality",
+      "date": "2023-03-30",
+      "url": "https://www.lmsys.org/blog/2023-03-30-vicuna",
+      "summary": "We introduce Vicuna-13B, an open-source chatbot trained by fine-tuning LLaMA on user-shared conversations collected from ShareGPT. Preliminary evaluation using GPT-4 as a judge shows Vicuna-13B achieves more than 90% quality of OpenAI ChatGPT and Google Bard while outperforming other models like LLaMA and Stanford…",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "模型发布",
+        "评测"
+      ]
+    }
+  ]
+}

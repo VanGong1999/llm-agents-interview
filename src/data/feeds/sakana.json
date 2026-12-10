@@ -1,0 +1,873 @@
+{
+  "id": "sakana",
+  "fetchedAt": "2026-12-10",
+  "posts": [
+    {
+      "title": "Sakana AIアプリをリリースしました",
+      "date": "2026-12-02",
+      "url": "https://sakana.ai/sakana-ai-app/",
+      "summary": "Sakana AIアプリをリリースしました",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "マイケル・ロジャース米退役海軍大将、トム・モラン元CIA支局長がSakana AIのシニアアドバイザーに就任",
+      "date": "2026-11-11",
+      "url": "https://sakana.ai/michael-tom/",
+      "summary": "マイケル・ロジャース米退役海軍大将、トム・モラン元CIA支局長がSakana AIのシニアアドバイザーに就任",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "【開催レポート】Sakana AIシンポジウム：Jürgen Schmidhuberが語るAIのこれまでとこれから、日本から挑む言語モデル・世界モデル・Physical AI",
+      "date": "2026-11-02",
+      "url": "https://sakana.ai/symposium-2026/",
+      "summary": "【開催レポート】Sakana AIシンポジウム：Jürgen Schmidhuberが語るAIのこれまでとこれから、日本から挑む言語モデル・世界モデル・Physical AI",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Intelligence Report: SNSのAI分析からみる米中間選挙",
+      "date": "2026-10-30",
+      "url": "https://sakana.ai/us-midterms-analysis/",
+      "summary": "Intelligence Report: SNSのAI分析からみる米中間選挙",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Taking Japan-Born AI Products to the World: An Interview with Sakana AI’s VP of GTM",
+      "date": "2026-10-27",
+      "url": "https://sakana.ai/vp-of-gtm-interview/",
+      "summary": "Taking Japan-Born AI Products to the World: An Interview with Sakana AI’s VP of GTM",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "オントロジーを基盤に、意思決定・実行を支援するAIエージェントプラットフォーム「Sakana Aquarium」",
+      "date": "2026-10-23",
+      "url": "https://sakana.ai/aquarium-release/",
+      "summary": "オントロジーを基盤に、意思決定・実行を支援するAIエージェントプラットフォーム「Sakana Aquarium」",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "【イベントレポート】Sakana AI Engineer Open House 2026",
+      "date": "2026-10-21",
+      "url": "https://sakana.ai/open-house-2026/",
+      "summary": "【イベントレポート】Sakana AI Engineer Open House 2026",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The Agentic Scientist: Orchestrating Coding Agents for End-to-End Scientific Co-Discovery",
+      "date": "2026-10-15",
+      "url": "https://sakana.ai/agentic-scientist/",
+      "summary": "The Agentic Scientist: Orchestrating Coding Agents for End-to-End Scientific Co-Discovery",
+      "source": "Research Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Recursive Self-Improvement through Collective Intelligence",
+      "date": "2026-10-12",
+      "url": "https://sakana.ai/mass/",
+      "summary": "Recursive Self-Improvement through Collective Intelligence",
+      "source": "Research Blog",
+      "topics": [
+        "RSI 与自改进"
+      ]
+    },
+    {
+      "title": "医師向け検索ツール「Evidence Finder」にSakana Namazuを導入：日本仕様のAIを、医療の現場へ",
+      "date": "2026-10-09",
+      "url": "https://sakana.ai/namazu-aillis/",
+      "summary": "医師向け検索ツール「Evidence Finder」にSakana Namazuを導入：日本仕様のAIを、医療の現場へ",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "研究、産業実装、プロダクトの最前線へ―Sakana AIニュースレター「Sakana AI Insider」―",
+      "date": "2026-10-08",
+      "url": "https://sakana.ai/sakana-ai-insider/",
+      "summary": "研究、産業実装、プロダクトの最前線へ―Sakana AIニュースレター「Sakana AI Insider」―",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Sakana AI、「日本スタートアップ大賞2026」で総務大臣賞（情報通信分野）を受賞",
+      "date": "2026-09-25",
+      "url": "https://sakana.ai/japan-startup-award-2026/",
+      "summary": "Sakana AI、「日本スタートアップ大賞2026」で総務大臣賞（情報通信分野）を受賞",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Inside Sakana AI's Product Team",
+      "date": "2026-09-17",
+      "url": "https://sakana.ai/inside-product-team/",
+      "summary": "Inside Sakana AI's Product Team",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "英国王立協会特集号に見る、世界モデルの最前線とAIの未来",
+      "date": "2026-09-12",
+      "url": "https://sakana.ai/world-models-royal-society-issue/",
+      "summary": "英国王立協会特集号に見る、世界モデルの最前線とAIの未来",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Sakana AI、ＳＣＳＫ、住友商事の3社、AI活用による日本の産業変革と社会課題解決に向け包括業務提携 ～日本発の技術力・完遂力を核に、AIの社会実装を加速～",
+      "date": "2026-09-10",
+      "url": "https://sakana.ai/scsk-sc-partnership/",
+      "summary": "Sakana AI、ＳＣＳＫ、住友商事の3社、AI活用による日本の産業変革と社会課題解決に向け包括業務提携 ～日本発の技術力・完遂力を核に、AIの社会実装を加速～",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Percept-Lens: A Deep Dive into AI-Generated Image Detection",
+      "date": "2026-09-03",
+      "url": "https://sakana.ai/percept-lens/",
+      "summary": "Percept-Lens: A Deep Dive into AI-Generated Image Detection",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Sakana AI、防衛省から「総合分析業務に必要なAI機能の調査・実証」を受注",
+      "date": "2026-08-24",
+      "url": "https://sakana.ai/defense-integrated-analysis/",
+      "summary": "Sakana AI、防衛省から「総合分析業務に必要なAI機能の調査・実証」を受注",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Sakana AI、大和証券グループとの共同AIプロジェクトを本格展開フェーズへ移行 ウェルスマネジメント業務支援AIの開発を開始",
+      "date": "2026-08-05",
+      "url": "https://sakana.ai/daiwa-shoken-full-scale/",
+      "summary": "Sakana AI、大和証券グループとの共同AIプロジェクトを本格展開フェーズへ移行 ウェルスマネジメント業務支援AIの開発を開始",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Sakana AI、日本語特化のLLM API「Sakana Namazu」を提供開始",
+      "date": "2026-08-03",
+      "url": "https://sakana.ai/namazu-api/",
+      "summary": "Sakana AI、日本語特化のLLM API「Sakana Namazu」を提供開始",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "From Japan, Products the World Will Use: An Interview with Sakana AI's Head of Product Development",
+      "date": "2026-07-31",
+      "url": "https://sakana.ai/product-development-interview/",
+      "summary": "From Japan, Products the World Will Use: An Interview with Sakana AI's Head of Product Development",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Sakana AI防衛・インテリジェンスチーム、「DIVER OSINT CTF 2026」で5位入賞 Fuguを活用したOSINTエージェントの可能性",
+      "date": "2026-07-30",
+      "url": "https://sakana.ai/diver-osint/",
+      "summary": "Sakana AI防衛・インテリジェンスチーム、「DIVER OSINT CTF 2026」で5位入賞 Fuguを活用したOSINTエージェントの可能性",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Dreaming in Voxels: How AI is Generating Playable Minecraft Worlds",
+      "date": "2026-07-29",
+      "url": "https://sakana.ai/dream-cubed/",
+      "summary": "Dreaming in Voxels: How AI is Generating Playable Minecraft Worlds",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Announcing Fugu-Ultra v1.1 and Claude Code interface for Fugu",
+      "date": "2026-07-24",
+      "url": "https://sakana.ai/fugu-1-1-claude-code-interface/",
+      "summary": "Announcing Fugu-Ultra v1.1 and Claude Code interface for Fugu",
+      "source": "Research Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Sakana AI Teams With NVIDIA to Advance Open Model Innovation from Japan",
+      "date": "2026-07-16",
+      "url": "https://sakana.ai/nvidia-open-model-innovation/",
+      "summary": "Sakana AI Teams With NVIDIA to Advance Open Model Innovation from Japan",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The AI Picbreeder Experiment: Can AI agents be creative when nobody tells them what to create?",
+      "date": "2026-07-10",
+      "url": "https://sakana.ai/picbreeder-ai/",
+      "summary": "The AI Picbreeder Experiment: Can AI agents be creative when nobody tells them what to create?",
+      "source": "Research Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Sakana AI 伊藤錬、国連「AI for Good」グローバル委員会創設委員に就任",
+      "date": "2026-07-03",
+      "url": "https://sakana.ai/ai-for-good-commission/",
+      "summary": "Sakana AI 伊藤錬、国連「AI for Good」グローバル委員会創設委員に就任",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "CoffeeBench: マルチエージェント経済環境におけるLLMエージェントの長期タスクベンチマーク",
+      "date": "2026-06-26",
+      "url": "https://sakana.ai/coffee-bench/",
+      "summary": "CoffeeBench: マルチエージェント経済環境におけるLLMエージェントの長期タスクベンチマーク",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Sakana AI、初の商用プロダクト「Sakana Marlin」を提供開始",
+      "date": "2026-06-15",
+      "url": "https://sakana.ai/marlin-release/",
+      "summary": "Sakana AI、初の商用プロダクト「Sakana Marlin」を提供開始",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "金融領域の業務をAIエージェントで変える：Sakana AI、Software Engineerインタビュー",
+      "date": "2026-06-01",
+      "url": "https://sakana.ai/finance-swe-interview-2026/",
+      "summary": "金融領域の業務をAIエージェントで変える：Sakana AI、Software Engineerインタビュー",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Sakana AI、一般社団法人DEEP DIVEとAIを活用した情報分析に関するパートナーシップを締結",
+      "date": "2026-05-29",
+      "url": "https://sakana.ai/deep-dive-partnership/",
+      "summary": "Sakana AI、一般社団法人DEEP DIVEとAIを活用した情報分析に関するパートナーシップを締結",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "DiffusionBlocks: Training Neural Networks One Block at a Time",
+      "date": "2026-05-28",
+      "url": "https://sakana.ai/diffusion-blocks/",
+      "summary": "DiffusionBlocks: Training Neural Networks One Block at a Time",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "防衛分野における開発の最前線：Sakana AI、Software Engineerインタビュー",
+      "date": "2026-05-11",
+      "url": "https://sakana.ai/defense-swe-interview-2026/",
+      "summary": "防衛分野における開発の最前線：Sakana AI、Software Engineerインタビュー",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Sparser, Faster, Lighter Transformer Language Models",
+      "date": "2026-05-09",
+      "url": "https://sakana.ai/twell/",
+      "summary": "Sparser, Faster, Lighter Transformer Language Models",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Sakana AI、SMBCグループと共同で複数AIエージェントを活用する「提案書自動生成アプリケーション」を開発",
+      "date": "2026-04-30",
+      "url": "https://sakana.ai/smbc-proposal-ai/",
+      "summary": "Sakana AI、SMBCグループと共同で複数AIエージェントを活用する「提案書自動生成アプリケーション」を開発",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "KAME: Tandem Architecture for Enhancing Knowledge in Real-Time Speech-to-Speech Conversational AI",
+      "date": "2026-04-29",
+      "url": "https://sakana.ai/kame-icassp-2026/",
+      "summary": "KAME: Tandem Architecture for Enhancing Knowledge in Real-Time Speech-to-Speech Conversational AI",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Trinity: An Evolved LLM Coordinator",
+      "date": "2026-04-26",
+      "url": "https://sakana.ai/trinity/",
+      "summary": "Trinity: An Evolved LLM Coordinator",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "String Seed of Thought: Prompting LLMs for Distribution-Faithful and Diverse Generation",
+      "date": "2026-04-21",
+      "url": "https://sakana.ai/ssot/",
+      "summary": "String Seed of Thought: Prompting LLMs for Distribution-Faithful and Diverse Generation",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Digital Ecosystems: Interactive Multi-Agent Neural Cellular Automata",
+      "date": "2026-04-19",
+      "url": "https://sakana.ai/digital-ecosystem/",
+      "summary": "Digital Ecosystems: Interactive Multi-Agent Neural Cellular Automata",
+      "source": "Research Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Sakana AI、総務省事業においてSNS空間の可視化と偽・誤情報対策を行う独自技術を開発",
+      "date": "2026-04-07",
+      "url": "https://sakana.ai/mic-project/",
+      "summary": "Sakana AI、総務省事業においてSNS空間の可視化と偽・誤情報対策を行う独自技術を開発",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "AIによるAI研究の実現へ：AIサイエンティスト論文がNature誌に掲載",
+      "date": "2026-03-26",
+      "url": "https://sakana.ai/ai-scientist-nature-jp/",
+      "summary": "AIによるAI研究の実現へ：AIサイエンティスト論文がNature誌に掲載",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introducing Sakana AI’s Recursive Self-Improvement (RSI) Lab",
+      "date": "2026-03-26",
+      "url": "https://sakana.ai/rsi-lab/",
+      "summary": "Introducing Sakana AI’s Recursive Self-Improvement (RSI) Lab",
+      "source": "Research Blog",
+      "topics": [
+        "RSI 与自改进"
+      ]
+    },
+    {
+      "title": "The AI Scientist: Towards Fully Automated AI Research, Now Published in Nature",
+      "date": "2026-03-26",
+      "url": "https://sakana.ai/ai-scientist-nature/",
+      "summary": "The AI Scientist: Towards Fully Automated AI Research, Now Published in <i>Nature</i>",
+      "source": "Research Blog",
+      "topics": [
+        "RSI 与自改进"
+      ]
+    },
+    {
+      "title": "【読売新聞】Sakana AIの独自システムがSNS上の「認知戦」を可視化",
+      "date": "2026-03-23",
+      "url": "https://sakana.ai/narrative-intelligence/",
+      "summary": "【読売新聞】Sakana AIの独自システムがSNS上の「認知戦」を可視化",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "【Sakana AI Applied Case Interview】銀行業務へのAIエージェント実装に向けた開発の舞台裏",
+      "date": "2026-03-19",
+      "url": "https://sakana.ai/mufg-ai-lending-interview/",
+      "summary": "【Sakana AI Applied Case Interview】銀行業務へのAIエージェント実装に向けた開発の舞台裏",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Sakana AI、防衛イノベーション科学技術研究所からの委託研究を開始",
+      "date": "2026-03-13",
+      "url": "https://sakana.ai/atla-contract-2026/",
+      "summary": "Sakana AI、防衛イノベーション科学技術研究所からの委託研究を開始",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "MUFGとSakana AIの「AI融資エキスパート」、実案件での検証フェーズへ",
+      "date": "2026-03-06",
+      "url": "https://sakana.ai/mufg-ai-lending/",
+      "summary": "MUFGとSakana AIの「AI融資エキスパート」、実案件での検証フェーズへ",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Instant LLM Updates with Doc-to-LoRA and Text-to-LoRA",
+      "date": "2026-02-27",
+      "url": "https://sakana.ai/doc-to-lora/",
+      "summary": "Instant LLM Updates with Doc-to-LoRA and Text-to-LoRA",
+      "source": "Research Blog",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Salesforce Ventures invests in Sakana AI",
+      "date": "2026-02-19",
+      "url": "https://sakana.ai/salesforce-ventures/",
+      "summary": "Salesforce Ventures invests in Sakana AI",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Sakana AI、Googleとの戦略的パートナーシップ締結を発表",
+      "date": "2026-01-23",
+      "url": "https://sakana.ai/google/",
+      "summary": "Sakana AI、Googleとの戦略的パートナーシップ締結を発表",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "RePo: Language Models with Context Re-Positioning",
+      "date": "2026-01-19",
+      "url": "https://sakana.ai/repo/",
+      "summary": "RePo: Language Models with Context Re-Positioning",
+      "source": "Research Blog",
+      "topics": [
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Extending the Context of Pretrained LLMs by Dropping Their Positional Embeddings",
+      "date": "2026-01-12",
+      "url": "https://sakana.ai/drope/",
+      "summary": "Extending the Context of Pretrained LLMs by Dropping Their Positional Embeddings",
+      "source": "Research Blog",
+      "topics": [
+        "预训练与数据",
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Digital Red Queen: Adversarial Program Evolution in Core War with LLMs",
+      "date": "2026-01-08",
+      "url": "https://sakana.ai/drq/",
+      "summary": "Digital Red Queen: Adversarial Program Evolution in Core War with LLMs",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Sakana AI Agent Wins AtCoder Heuristic Contest (First AI to Place 1st)",
+      "date": "2026-01-05",
+      "url": "https://sakana.ai/ahc058/",
+      "summary": "Sakana AI Agent Wins AtCoder Heuristic Contest (First AI to Place 1st)",
+      "source": "Research Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "AIエージェントが最適化プログラミングコンテストで初優勝",
+      "date": "2025-12-23",
+      "url": "https://sakana.ai/ahc-2025/",
+      "summary": "AIエージェントが最適化プログラミングコンテストで初優勝",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "AIを駆使してAI実装を加速する：Sakana AI、Software Engineerインタビュー",
+      "date": "2025-11-19",
+      "url": "https://sakana.ai/swe-interview-2025/",
+      "summary": "AIを駆使してAI実装を加速する：Sakana AI、Software Engineerインタビュー",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Petri Dish Neural Cellular Automata",
+      "date": "2025-11-05",
+      "url": "https://sakana.ai/pd-nca/",
+      "summary": "Petri Dish Neural Cellular Automata",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "採用候補者向け Sakana AI Applied Team 紹介",
+      "date": "2025-10-30",
+      "url": "https://sakana.ai/applied-team-intro/",
+      "summary": "採用候補者向け Sakana AI Applied Team 紹介",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "ShinkaEvolve in Action: How a Human-AI Partnership Conquered a Coding Challenge",
+      "date": "2025-10-16",
+      "url": "https://sakana.ai/icfp-2025/",
+      "summary": "ShinkaEvolve in Action: How a Human-AI Partnership Conquered a Coding Challenge",
+      "source": "Research Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Sakana AI and Daiwa Securities Group to Develop AI for Advanced Asset Consulting",
+      "date": "2025-10-03",
+      "url": "https://sakana.ai/daiwa-securities/",
+      "summary": "Sakana AI and Daiwa Securities Group to Develop AI for Advanced Asset Consulting",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Sakana AI、大和証券グループと総資産コンサルティング高度化AIの開発へ",
+      "date": "2025-10-03",
+      "url": "https://sakana.ai/daiwa-shoken/",
+      "summary": "Sakana AI、大和証券グループと総資産コンサルティング高度化AIの開発へ",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "ShinkaEvolve: Evolving New Algorithms with LLMs, Orders of Magnitude More Efficiently",
+      "date": "2025-09-25",
+      "url": "https://sakana.ai/shinka-evolve/",
+      "summary": "ShinkaEvolve: Evolving New Algorithms with LLMs, Orders of Magnitude More Efficiently",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "AI CUDA Engineer続報：堅牢なベンチマークの構築と中間報告",
+      "date": "2025-09-17",
+      "url": "https://sakana.ai/ai-cuda-engineer-update/",
+      "summary": "AI CUDA Engineer続報：堅牢なベンチマークの構築と中間報告",
+      "source": "Research Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "【イベントレポート】Applied Research Engineer Open House 2025：金融・防衛の難関課題に挑む、AI社会実装の最前線",
+      "date": "2025-08-14",
+      "url": "https://sakana.ai/open-house-2025/",
+      "summary": "【イベントレポート】Applied Research Engineer Open House 2025：金融・防衛の難関課題に挑む、AI社会実装の最前線",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "最先端のAI技術をビジネスへ：Sakana AI、Applied Teamメンバーインタビュー",
+      "date": "2025-07-29",
+      "url": "https://sakana.ai/applied-team-interview-2025/",
+      "summary": "最先端のAI技術をビジネスへ：Sakana AI、Applied Teamメンバーインタビュー",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "「集合知」と「試行錯誤」によるフロンティアAIの推論時スケーリング",
+      "date": "2025-07-01",
+      "url": "https://sakana.ai/ab-mcts-jp/",
+      "summary": "「集合知」と「試行錯誤」によるフロンティアAIの推論時スケーリング",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Inference-Time Scaling and Collective Intelligence for Frontier AI",
+      "date": "2025-07-01",
+      "url": "https://sakana.ai/ab-mcts/",
+      "summary": "Inference-Time Scaling and Collective Intelligence for Frontier AI",
+      "source": "Research Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Reinforcement Learning Teachers of Test Time Scaling",
+      "date": "2025-06-23",
+      "url": "https://sakana.ai/rlt/",
+      "summary": "Reinforcement Learning Teachers of Test Time Scaling",
+      "source": "Research Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Text-to-LoRA: Instant Transformer Adaption",
+      "date": "2025-06-12",
+      "url": "https://sakana.ai/text-to-lora/",
+      "summary": "Text-to-LoRA: Instant Transformer Adaption",
+      "source": "Research Blog",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The Darwin Gödel Machine: AI that improves itself by rewriting its own code",
+      "date": "2025-05-30",
+      "url": "https://sakana.ai/dgm/",
+      "summary": "The Darwin Gödel Machine: AI that improves itself by rewriting its own code",
+      "source": "Research Blog",
+      "topics": [
+        "RSI 与自改进"
+      ]
+    },
+    {
+      "title": "自らのコードを書き換え自己改善するAI：「ダーウィン・ゲーデルマシン」（DGM）の提案",
+      "date": "2025-05-30",
+      "url": "https://sakana.ai/dgm-jp/",
+      "summary": "自らのコードを書き換え自己改善するAI：「ダーウィン・ゲーデルマシン」（DGM）の提案",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "AIの創造的な推論力を測る：Sudoku-Benchリーダーボード公開",
+      "date": "2025-05-26",
+      "url": "https://sakana.ai/sudoku-bench-jp/",
+      "summary": "AIの創造的な推論力を測る：Sudoku-Benchリーダーボード公開",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Sakana AI、三菱UFJ銀行と今後数年にわたる包括的パートナーシップ契約締結",
+      "date": "2025-05-19",
+      "url": "https://sakana.ai/mufg/",
+      "summary": "Sakana AI、三菱UFJ銀行と今後数年にわたる包括的パートナーシップ契約締結",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "「時間を使って考える」AIの新パラダイム、Continuous Thought Machine（CTM）を提案",
+      "date": "2025-05-12",
+      "url": "https://sakana.ai/ctm-jp/",
+      "summary": "「時間を使って考える」AIの新パラダイム、Continuous Thought Machine（CTM）を提案",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Sakana AIで働く研究者インタビュー（2025年3月メディア掲載）",
+      "date": "2025-04-04",
+      "url": "https://sakana.ai/cv-interview-2025/",
+      "summary": "Sakana AIで働く研究者インタビュー（2025年3月メディア掲載）",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Sakana AI、防衛イノベーションの日米コンペティションで受賞",
+      "date": "2025-03-24",
+      "url": "https://sakana.ai/defense-challenge-2025-jp/",
+      "summary": "Sakana AI、防衛イノベーションの日米コンペティションで受賞",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Sakana AI super-powers AI reasoning using Japan’s own Sudoku Puzzles",
+      "date": "2025-03-21",
+      "url": "https://sakana.ai/sudoku-bench/",
+      "summary": "Sakana AI super-powers AI reasoning using Japan’s own Sudoku Puzzles",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "世界初、100%AI生成の論文が査読通過 「AIサイエンティスト」が達成",
+      "date": "2025-03-13",
+      "url": "https://sakana.ai/ai-scientist-first-publication-jp/",
+      "summary": "世界初、100%AI生成の論文が査読通過 「AIサイエンティスト」が達成",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The AI Scientist Generates its First Peer-Reviewed Scientific Publication",
+      "date": "2025-03-12",
+      "url": "https://sakana.ai/ai-scientist-first-publication/",
+      "summary": "The AI Scientist Generates its First Peer-Reviewed Scientific Publication",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Sakana AI「事業開発本部」を立ち上げ：AI技術のビジネス展開に着手",
+      "date": "2025-03-04",
+      "url": "https://sakana.ai/business-team/",
+      "summary": "Sakana AI「事業開発本部」を立ち上げ：AI技術のビジネス展開に着手",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "TAID: A Novel Method for Efficient Knowledge Transfer from Large Language Models to Small Language Models",
+      "date": "2025-02-25",
+      "url": "https://sakana.ai/taid/",
+      "summary": "TAID: A Novel Method for Efficient Knowledge Transfer from Large Language Models to Small Language Models",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Transformer²: Self-Adaptive LLMs",
+      "date": "2025-01-15",
+      "url": "https://sakana.ai/transformer-squared/",
+      "summary": "Transformer²: Self-Adaptive LLMs",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "An Evolved Universal Transformer Memory",
+      "date": "2024-12-10",
+      "url": "https://sakana.ai/namm/",
+      "summary": "An Evolved Universal Transformer Memory",
+      "source": "Research Blog",
+      "topics": [
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "「AIサイエンティスト」： AIが自ら研究する時代へ",
+      "date": "2024-08-13",
+      "url": "https://sakana.ai/ai-scientist-jp/",
+      "summary": "「AIサイエンティスト」： AIが自ら研究する時代へ",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery",
+      "date": "2024-08-13",
+      "url": "https://sakana.ai/ai-scientist/",
+      "summary": "The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "日本の美を学んだAI：浮世絵風画像生成モデルEvo-Ukiyoeと浮世絵カラー化モデルEvo-Nishikieを公開",
+      "date": "2024-07-21",
+      "url": "https://sakana.ai/evo-ukiyoe/",
+      "summary": "日本の美を学んだAI：浮世絵風画像生成モデルEvo-Ukiyoeと浮世絵カラー化モデルEvo-Nishikieを公開",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Can LLMs invent better ways to train LLMs?",
+      "date": "2024-06-13",
+      "url": "https://sakana.ai/llm-squared/",
+      "summary": "Can LLMs invent better ways to train LLMs?",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    }
+  ]
+}

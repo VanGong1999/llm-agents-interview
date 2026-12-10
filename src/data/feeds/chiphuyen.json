@@ -1,0 +1,259 @@
+{
+  "id": "chiphuyen",
+  "fetchedAt": "2026-12-09",
+  "posts": [
+    {
+      "title": "Common pitfalls when building generative AI applications",
+      "date": "2025-01-16",
+      "url": "https://huyenchip.com/2025/01/16/ai-engineering-pitfalls.html",
+      "summary": "As we’re still in the early days of building applications with foundation models, it’s normal to make mistakes. This is a quick note with examples of some of...",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Agents",
+      "date": "2025-01-07",
+      "url": "https://huyenchip.com/2025/01/07/agents.html",
+      "summary": "Intelligent agents are considered by many to be the ultimate goal of AI. The classic book by Stuart Russell and Peter Norvig, Artificial Intelligence: A Mode...",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Building A Generative AI Platform",
+      "date": "2024-07-25",
+      "url": "https://huyenchip.com/2024/07/25/genai-platform.html",
+      "summary": "After studying how companies deploy generative AI applications, I noticed many similarities in their platforms. This post outlines the common components of a...",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "What I learned from looking at 900 most popular open source AI tools",
+      "date": "2024-03-14",
+      "url": "https://huyenchip.com/2024/03/14/ai-oss.html",
+      "summary": "Update (Feb 2026) : The full list of open source AI repos is hosted at Good AI List , updated daily. It’s balooned to 15K repos, and you can submit missing repos. You can also find some of them on my cool-llm-repos list on GitHub.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Predictive Human Preference: From Model Ranking to Model Routing",
+      "date": "2024-02-28",
+      "url": "https://huyenchip.com/2024/02/28/predictive-human-preference.html",
+      "summary": "A challenge of building AI applications is choosing which model to use. What if we don’t have to? What if we can predict the best model for any prompt? Predi...",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Generation configurations: temperature, top-k, top-p, and test time compute",
+      "date": "2024-01-16",
+      "url": "https://huyenchip.com/2024/01/16/sampling.html",
+      "summary": "ML models are probabilistic. Imagine that you want to know what’s the best cuisine in the world. If you ask someone this question twice, a minute apart, thei...",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Multimodality and Large Multimodal Models (LMMs)",
+      "date": "2023-10-10",
+      "url": "https://huyenchip.com/2023/10/10/multimodal.html",
+      "summary": "For a long time, each ML model operated in one data mode – text (translation, language modeling), image (object detection, image classification), or audio (s...",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Open challenges in LLM research",
+      "date": "2023-08-16",
+      "url": "https://huyenchip.com/2023/08/16/llm-research-open-challenges.html",
+      "summary": "Never before in my life had I seen so many smart people working on the same goal: making LLMs better. After talking to many people working in both industry and academia, I noticed the 10 major research directions that emerged. The first two directions, hallucinations and context learning, are probably the most talked…",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Generative AI Strategy",
+      "date": "2023-06-07",
+      "url": "https://huyenchip.com/2023/06/07/generative-ai-strategy.html",
+      "summary": "I had a lot of fun preparing the talk: “Leadership needs us to do generative AI. What do we do?” for Fully Connected. The idea for the talk came from many co...",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "RLHF: Reinforcement Learning from Human Feedback",
+      "date": "2023-05-02",
+      "url": "https://huyenchip.com/2023/05/02/rlhf.html",
+      "summary": "In literature discussing why ChatGPT is able to capture so much of our imagination, I often come across two narratives:",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Building LLM applications for production",
+      "date": "2023-04-11",
+      "url": "https://huyenchip.com/2023/04/11/llm-engineering.html",
+      "summary": "Update: My upcoming book, AI Engineering (late 2024/early 2025) will cover building aplications with foundation models in depth.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Self-serve feature platforms: architectures and APIs",
+      "date": "2023-01-08",
+      "url": "https://huyenchip.com/2023/01/08/self-serve-feature-platforms.html",
+      "summary": "I work to bring AI into production. I write about AI system design.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introduction to streaming for data scientists",
+      "date": "2022-08-03",
+      "url": "https://huyenchip.com/2022/08/03/stream-processing-for-data-scientists.html",
+      "summary": "As machine learning moves towards real-time, streaming technology is becoming increasingly important for data scientists. Like many people coming from a mach...",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Data Distribution Shifts and Monitoring",
+      "date": "2022-02-07",
+      "url": "https://huyenchip.com/2022/02/07/data-distribution-shifts-and-monitoring.html",
+      "summary": "Note: This note is a work-in-progress, created for the course CS 329S: Machine Learning Systems Design (Stanford, 2022).",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Real-time machine learning: challenges and solutions",
+      "date": "2022-01-02",
+      "url": "https://huyenchip.com/2022/01/02/real-time-machine-learning-challenges-and-solutions.html",
+      "summary": "Real-time machine learning is the approach of using real-time data to generate more accurate predictions and adapt models to changing environments. A year ago, I wrote a post on how machine learning is going real-time . The post must have captured many data scientists’ pain points because, after the post, many…",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "A friendly introduction to machine learning compilers and optimizers",
+      "date": "2021-09-07",
+      "url": "https://huyenchip.com/2021/09/07/a-friendly-introduction-to-machine-learning-compilers-and-optimizers.html",
+      "summary": "I have a confession to make. I cried during the compiler class in college. I became a machine learning engineer so that I wouldn’t have to worry about compilers.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Machine Learning Tools Landscape v2 (+84 new tools)",
+      "date": "2020-12-30",
+      "url": "https://huyenchip.com/2020/12/30/mlops-v2.html",
+      "summary": "Last June, I published the post What I learned from looking at 200 machine learning tools . The post got some attention and I got a lot of messages from people telling me about new tools. I updated the old list to now include 284 tools. I’ll keep on updating the list as I find out about new tools. Any lead would be…",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Machine learning is going real-time",
+      "date": "2020-12-27",
+      "url": "https://huyenchip.com/2020/12/27/real-time-machine-learning.html",
+      "summary": "For a follow up of this post, see Real-time machine learning: challenges and solutions (2022).",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Course announcement - Machine Learning Systems Design at Stanford!",
+      "date": "2020-10-27",
+      "url": "https://huyenchip.com/2020/10/27/ml-systems-design-stanford.html",
+      "summary": "Update: The course website is up, which contains the latest syllabus, lecture notes, and slides. The course has been adapted into the book Designing Machine ...",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "What I learned from looking at 200 machine learning tools",
+      "date": "2020-06-22",
+      "url": "https://huyenchip.com/2020/06/22/mlops.html",
+      "summary": "Click here to see the new version of this list with an interactive chart (updated December 30, 2020).",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Free online machine learning curriculum",
+      "date": "2019-08-05",
+      "url": "https://huyenchip.com/2019/08/05/free-online-machine-learning-curriculum.html",
+      "summary": "Update (Jan 11, 2025): I’m working on a minimum viable curriculum for ML/AI engineering. Here’s the interest form if you want to test out the curriculum.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Update on Machine Learning Interviews Book",
+      "date": "2019-07-21",
+      "url": "https://huyenchip.com/2019/07/21/machine-learning-interviews.html",
+      "summary": "I recently shared on Twitter that I’m working on a book on machine learning interviews. It’s written with the candidates in mind, but hiring managers who saw...",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Top 8 trends from ICLR 2019",
+      "date": "2019-05-12",
+      "url": "https://huyenchip.com/2019/05/12/top-8-trends-from-iclr-2019.html",
+      "summary": "[ Twitter thread ] Disclaimer: This post doesn’t reflect the view of any of the organizations I’m associated with and is probably peppered with my personal and institutional biases. The Reinforcement Learning section was written by my wonderful intern and colleague Oleksii Hrinchuk .",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "SOTAWHAT - A script to keep track of state-of-the-art AI research",
+      "date": "2018-10-04",
+      "url": "https://huyenchip.com/2018/10/04/sotawhat.html",
+      "summary": "While doing research, I often find myself wondering: “What’s the state-of-the-art result for XYZ right now?” I just want a tool that returns the summary of t...",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Confession of a so-called AI expert",
+      "date": "2017-07-28",
+      "url": "https://huyenchip.com/2017/07/28/confession.html",
+      "summary": "Every few days, I receive an email from either a friend, a friend of a friend, or a random company that asks me for my insights in Artificial Intelligence. These include entrepreneurs who have just sold their startups, Stanford MBA graduates who reject half a million dollar offers, venture capitalists, even major bank…",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    }
+  ]
+}

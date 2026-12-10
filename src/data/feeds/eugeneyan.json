@@ -1,0 +1,645 @@
+{
+  "id": "eugeneyan",
+  "fetchedAt": "2026-12-10",
+  "posts": [
+    {
+      "title": "Lessons from 12 Evals: Where They Break and What to Measure Instead",
+      "date": "2026-11-22",
+      "url": "https://eugeneyan.com/writing/public-evals",
+      "summary": "How benchmarks are built, the bugs they have, and hot takes on what should change.",
+      "source": "Blog",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "AI Engineer 2026 - Using LLMs to Secure Source Code",
+      "date": "2026-06-30",
+      "url": "https://eugeneyan.com/speaking/aie-2026",
+      "summary": "Sharing what we learned from Project Glasswing.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Patterns for Building Cybersecurity Evals",
+      "date": "2026-06-21",
+      "url": "https://eugeneyan.com/writing/cybersecurity-evals",
+      "summary": "A sandboxed target, inputs that influence task difficulty, tools, and a grader.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "对齐与安全",
+        "评测"
+      ]
+    },
+    {
+      "title": "Using LLMs to Secure Source Code",
+      "date": "2026-05-27",
+      "url": "https://eugeneyan.com/writing/secure-source-code",
+      "summary": "Build a threat model, discover vulnerabilities, verify, triage, and patch.",
+      "source": "Blog",
+      "topics": [
+        "对齐与安全",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How to Work and Compound with AI",
+      "date": "2026-05-03",
+      "url": "https://eugeneyan.com/writing/working-with-ai",
+      "summary": "Context as infra, taste as config, verify for autonomy, scale via delegation, close the loop.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Product Evals in Three Simple Steps",
+      "date": "2025-11-23",
+      "url": "https://eugeneyan.com/writing/product-evals",
+      "summary": "Label some data, align LLM-evaluators, and run the eval harness with each change.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Training an LLM-RecSys Hybrid for Steerable Recs with Semantic IDs",
+      "date": "2025-09-14",
+      "url": "https://eugeneyan.com/writing/semantic-ids",
+      "summary": "An LLM that can converse in English & item IDs, and make recommendations w/o retrieval or tools.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Evaluating Long-Context Question & Answer Systems",
+      "date": "2025-06-22",
+      "url": "https://eugeneyan.com/writing/qa-evals",
+      "summary": "Evaluation metrics, how to build eval datasets, eval methodology, and a review of several benchmarks.",
+      "source": "Blog",
+      "topics": [
+        "评测",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "AI Engineer 2025 - Improving RecSys & Search with LLM techniques",
+      "date": "2025-06-04",
+      "url": "https://eugeneyan.com/speaking/aie-2025",
+      "summary": "Recsys & search are converging with LLMs via semantic IDs, data augmentation, and unified foundation models.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Building News Agents for Daily News Recaps with MCP, Q, and tmux",
+      "date": "2025-05-04",
+      "url": "https://eugeneyan.com/writing/news-agents",
+      "summary": "Learning to automate simple agentic workflows with Amazon Q CLI, Anthropic MCP, and tmux.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "An LLM-as-Judge Won't Save The Product—Fixing Your Process Will",
+      "date": "2025-04-20",
+      "url": "https://eugeneyan.com/writing/eval-process",
+      "summary": "Applying the scientific method, building via eval-driven development, and monitoring AI output.",
+      "source": "Blog",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "NVIDIA GTC 2025 - Building LLM-Powered Applications",
+      "date": "2025-03-18",
+      "url": "https://eugeneyan.com/speaking/nvidia-gtc-2025",
+      "summary": "Chip Huyen and I share what we've learned, best practices, and insights at NVIDIA GTC 2025.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Improving Recommendation Systems & Search in the Age of LLMs",
+      "date": "2025-03-16",
+      "url": "https://eugeneyan.com/writing/recsys-llm",
+      "summary": "Model architectures, data generation, training paradigms, and unified frameworks inspired by LLMs.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "AlignEval: Building an App to Make Evals Easy, Fun, and Automated",
+      "date": "2024-10-27",
+      "url": "https://eugeneyan.com/writing/aligneval",
+      "summary": "Look at and label your data, build and evaluate your LLM-evaluator, and optimize it against your labels.",
+      "source": "Blog",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Weights & Biases LLM-Evaluator Hackathon - Hackathon Judge",
+      "date": "2024-09-22",
+      "url": "https://eugeneyan.com/speaking/hackathon-judge",
+      "summary": "Being a human judge at the Weights & Biases LLM-as-a-Judge Hackathon",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Building the Same App Using Various Web Frameworks",
+      "date": "2024-09-08",
+      "url": "https://eugeneyan.com/writing/web-frameworks",
+      "summary": "FastAPI, FastHTML, Next.js, SvelteKit, and thoughts on how coding assistants influence builders' choices.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Evaluating the Effectiveness of LLM-Evaluators (aka LLM-as-Judge)",
+      "date": "2024-08-18",
+      "url": "https://eugeneyan.com/writing/llm-evaluators",
+      "summary": "Use cases, techniques, alignment, finetuning, and critiques against LLM-evaluators.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "对齐与安全",
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "AI Engineer 2024 Keynote - What We Learned from a Year of LLMs",
+      "date": "2024-06-27",
+      "url": "https://eugeneyan.com/speaking/aie-2024",
+      "summary": "Special double-feature closing keynote from the 6 authors of the hit O'Reilly article on Applied LLMs.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Netflix PRS 2024 - Applying LLMs to Recommendation Experiences",
+      "date": "2024-05-31",
+      "url": "https://eugeneyan.com/speaking/netflix-prs",
+      "summary": "Challenges and lessons from deploying LLM experiences: evals, scalability, guardrails.",
+      "source": "Blog",
+      "topics": [
+        "评测",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Prompting Fundamentals and How to Apply them Effectively",
+      "date": "2024-05-26",
+      "url": "https://eugeneyan.com/writing/prompting",
+      "summary": "Structured input/output, prefilling, n-shots prompting, chain-of-thought, reducing hallucinations, etc.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "What We've Learned From A Year of Building with LLMs",
+      "date": "2024-05-12",
+      "url": "https://eugeneyan.com/writing/llm-lessons",
+      "summary": "From the tactical nuts & bolts to the operational day-to-day to the long-term business strategy.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Building an AI Coach to Help Tame My Monkey Mind",
+      "date": "2024-04-07",
+      "url": "https://eugeneyan.com/writing/ai-coach",
+      "summary": "Building an AI coach with speech-to-text, text-to-speech, an LLM, and a virtual number.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Task-Specific LLM Evals that Do & Don't Work",
+      "date": "2024-03-31",
+      "url": "https://eugeneyan.com/writing/evals",
+      "summary": "Evals for classification, summarization, translation, copyright regurgitation, and toxicity.",
+      "source": "Blog",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How to Generate and Use Synthetic Data for Finetuning",
+      "date": "2024-02-11",
+      "url": "https://eugeneyan.com/writing/synthetic",
+      "summary": "Overcoming the bottleneck of human annotations in instruction-tuning, preference-tuning, and pretraining.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "预训练与数据",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Language Modeling Reading List (to Start Your Paper Club)",
+      "date": "2024-01-07",
+      "url": "https://eugeneyan.com/writing/llm-reading-list",
+      "summary": "Some fundamental papers and a one-sentence summary for each; start your own paper club!",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Out-of-Domain Finetuning to Bootstrap Hallucination Detection",
+      "date": "2023-11-05",
+      "url": "https://eugeneyan.com/writing/finetuning",
+      "summary": "How to use open-source, permissive-use data and collect less labeled samples for our tasks.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "AI Engineer 2023 Keynote - Building Blocks for LLM Systems",
+      "date": "2023-10-09",
+      "url": "https://eugeneyan.com/speaking/ai-eng-summit",
+      "summary": "Evals, retrieval-augmented generation, guardrails, and collecting feedback; all that good stuff.",
+      "source": "Blog",
+      "topics": [
+        "评测",
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Evaluation & Hallucination Detection for Abstractive Summaries",
+      "date": "2023-09-03",
+      "url": "https://eugeneyan.com/writing/abstractive",
+      "summary": "Reference, context, and preference-based metrics, self-consistency, and catching hallucinations.",
+      "source": "Blog",
+      "topics": [
+        "评测",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "How to Match LLM Patterns to Problems",
+      "date": "2023-08-13",
+      "url": "https://eugeneyan.com/writing/llm-problems",
+      "summary": "Distinguishing problems with external vs. internal LLMs, and data vs non-data patterns",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Patterns for Building LLM-based Systems & Products",
+      "date": "2023-07-30",
+      "url": "https://eugeneyan.com/writing/llm-patterns",
+      "summary": "Evals, RAG, fine-tuning, caching, guardrails, defensive UX, and collecting user feedback.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "评测",
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Obsidian-Copilot: An Assistant for Writing & Reflecting",
+      "date": "2023-06-11",
+      "url": "https://eugeneyan.com/writing/obsidian-copilot",
+      "summary": "Writing drafts via retrieval-augmented generation. Also reflecting on the week's journal entries.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Some Intuition on Attention and the Transformer",
+      "date": "2023-05-21",
+      "url": "https://eugeneyan.com/writing/attention",
+      "summary": "What's the big deal, intuition on query-key-value vectors, multiple heads, multiple layers, and more.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Open-LLMs - A list of LLMs for Commercial Use",
+      "date": "2023-05-07",
+      "url": "https://eugeneyan.com/writing/open-llms",
+      "summary": "It started with a question that had no clear answer, and led to eight PRs from the community.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Interacting with LLMs with Minimal Chat",
+      "date": "2023-04-30",
+      "url": "https://eugeneyan.com/writing/llm-ux",
+      "summary": "Should chat be the main UX for LLMs? I don't think so and believe we can do better.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Raspberry-LLM - Making My Raspberry Pico a Little Smarter",
+      "date": "2023-04-16",
+      "url": "https://eugeneyan.com/writing/raspberry-llm",
+      "summary": "Generating Dr. Seuss headlines, fake WSJ quotes, HackerNews troll comments, and more.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Experimenting with LLMs to Research, Reflect, and Plan",
+      "date": "2023-04-09",
+      "url": "https://eugeneyan.com/writing/llm-experiments",
+      "summary": "Also, shortcomings in document retrieval and how to overcome them with search & recsys techniques.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "LLM-powered Biographies",
+      "date": "2023-03-19",
+      "url": "https://eugeneyan.com/writing/llm-bio",
+      "summary": "Asking LLMs to generate biographies to get a sense of how they memorize and regurgitate.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How to Write Data Labeling/Annotation Guidelines",
+      "date": "2023-03-12",
+      "url": "https://eugeneyan.com/writing/labeling-guidelines",
+      "summary": "Writing good instructions to achieve high precision and throughput.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Mechanisms for Effective Machine Learning Projects",
+      "date": "2023-01-22",
+      "url": "https://eugeneyan.com/writing/mechanisms-for-projects",
+      "summary": "Pilot & copilot, literature review, methodology review, and timeboxing.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Autoencoders and Diffusers: A Brief Comparison",
+      "date": "2022-12-11",
+      "url": "https://eugeneyan.com/writing/autoencoders-vs-diffusers",
+      "summary": "A quick overview of variational and denoising autoencoders and comparing them to diffusers.",
+      "source": "Blog",
+      "topics": [
+        "可解释性"
+      ]
+    },
+    {
+      "title": "Bandits for Recommender Systems",
+      "date": "2022-05-08",
+      "url": "https://eugeneyan.com/writing/bandits",
+      "summary": "Industry examples, exploration strategies, warm-starting, off-policy evaluation, and more.",
+      "source": "Blog",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "Counterfactual Evaluation for Recommendation Systems",
+      "date": "2022-04-10",
+      "url": "https://eugeneyan.com/writing/counterfactual-evaluation",
+      "summary": "Thinking about recsys as interventional vs. observational, and inverse propensity scoring.",
+      "source": "Blog",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "MLOps Community - System Design for RecSys & Search",
+      "date": "2021-09-15",
+      "url": "https://eugeneyan.com/speaking/mlops-community-recsys",
+      "summary": "An overview of system design, candidate retrieval, and ranking, with industry examples.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Reinforcement Learning for Recommendations and Search",
+      "date": "2021-09-05",
+      "url": "https://eugeneyan.com/writing/reinforcement-learning-for-recsys-and-search",
+      "summary": "Focusing on long-term rewards, exploration, and frequently updated item.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "System Design for Recommendations and Search",
+      "date": "2021-06-27",
+      "url": "https://eugeneyan.com/writing/system-design-for-discovery",
+      "summary": "Breaking it into offline vs. online environments, and candidate retrieval vs. ranking steps.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Patterns for Personalization in Recommendations and Search",
+      "date": "2021-06-13",
+      "url": "https://eugeneyan.com/writing/patterns-for-personalization",
+      "summary": "A whirlwind tour of bandits, embedding+MLP, sequences, graph, and user embeddings.",
+      "source": "Blog",
+      "topics": [
+        "对齐与安全",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Search: Query Matching via Lexical, Graph, and Embedding Methods",
+      "date": "2021-04-25",
+      "url": "https://eugeneyan.com/writing/search-query-matching",
+      "summary": "An overview and comparison of the various approaches, with examples from industry search systems.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Feature Stores: A Hierarchy of Needs",
+      "date": "2021-02-21",
+      "url": "https://eugeneyan.com/writing/feature-stores",
+      "summary": "Access, serving, integrity, convenience, autopilot; use what you need.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Applied / Research Scientist, ML Engineer: What’s the Difference?",
+      "date": "2020-11-08",
+      "url": "https://eugeneyan.com/writing/data-science-roles",
+      "summary": "A personal take on their deliverables and skills, and what it means for the industry and your team.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Chip Huyen on Her Career, Writing, and Machine Learning",
+      "date": "2020-11-01",
+      "url": "https://eugeneyan.com/writing/informal-mentors-chip-huyen",
+      "summary": "Setbacks she faced, overcoming them, and how writing changed her life.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Is Writing as Important as Coding?",
+      "date": "2020-10-04",
+      "url": "https://eugeneyan.com/writing/writing-and-coding",
+      "summary": "As careers grow, how does the balance between writing & coding change? Hear from 4 tech leaders.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "RecSys 2020: Takeaways and Notable Papers",
+      "date": "2020-09-27",
+      "url": "https://eugeneyan.com/writing/recsys2020",
+      "summary": "Emphasis on bias, more sequential models & bandits, robust offline evaluation, and recsys in the wild.",
+      "source": "Blog",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "Routines and Tools to Optimize My Day (Guest Post by Susan Shu)",
+      "date": "2020-09-20",
+      "url": "https://eugeneyan.com/writing/favorite-productivity-coffee-routines-habits",
+      "summary": "For years I've refined my routines and found tools to manage my time. Here I share it with readers.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How to Accomplish More with Less - Useful Tools & Routines",
+      "date": "2020-09-13",
+      "url": "https://eugeneyan.com/writing/how-to-accomplish-more-with-less",
+      "summary": "My tools for organization and creation, autopilot routines, and Maker's schedule",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How to Set Up a HTML App with FastAPI, Jinja, Forms & Templates",
+      "date": "2020-07-23",
+      "url": "https://eugeneyan.com/writing/how-to-set-up-html-app-with-fastapi-jinja-forms-templates",
+      "summary": "I couldn't find any guides on serving HTML with FastAPI, thus I wrote this to plug the hole on the internet.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Stop Taking Regular Notes; Use a Zettelkasten Instead",
+      "date": "2020-04-05",
+      "url": "https://eugeneyan.com/writing/note-taking-zettelkasten",
+      "summary": "Using a Zettelkasten helps you make connections between notes, improving learning and memory.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "OMSCS CS7642 (Reinforcement Learning) Review and Tips",
+      "date": "2018-07-30",
+      "url": "https://eugeneyan.com/writing/omscs-cs7642-reinforcement-learning",
+      "summary": "OMSCS CS7642 (Reinforcement Learning) - Landing rockets (fun!) via deep Q-Learning (and its variants).",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "SMU Masters in IT - How to get started in Data Science",
+      "date": "2017-06-26",
+      "url": "https://eugeneyan.com/speaking/how-to-get-started-in-data-science-talk",
+      "summary": "Tools and skills to pick up and how to practice them. An Invited Talk with Masters in IT candidates.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How to get started in Data Science",
+      "date": "2017-06-25",
+      "url": "https://eugeneyan.com/writing/how-to-get-started-in-data-science",
+      "summary": "Tools and skills to pick up, and how to practice them.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "SortMySkills is now live!",
+      "date": "2016-10-23",
+      "url": "https://eugeneyan.com/writing/sortmyskills-is-now-live",
+      "summary": "A card sorting game to discover youl passion by identifying skills you like and dislike.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "DataKind Singapore’s Latest Project Accelerator",
+      "date": "2015-09-17",
+      "url": "https://eugeneyan.com/writing/datakind-sg-project-accelerator",
+      "summary": "Guest post of how DataKind SG worked with NGOs to frame their problems and suggests solutions",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    }
+  ]
+}

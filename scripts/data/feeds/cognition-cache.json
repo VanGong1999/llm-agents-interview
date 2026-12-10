@@ -1,0 +1,76 @@
+{
+  "excluded": [
+    {
+      "title": "Welcoming Dioxus to Cognition",
+      "date": "2026-09-10",
+      "url": "https://cognition.com/blog/welcoming-dioxus",
+      "summary": "Jonathan Kelley and the Dioxus team are joining Cognition. We will continue supporting Dioxus, Blitz, Taffy, and Subsecond while increasing investment in…",
+      "source": "Blog"
+    },
+    {
+      "title": "Do it all with Devin: Announcing our Series E",
+      "date": "2026-09-08",
+      "url": "https://cognition.com/blog/series-e",
+      "summary": "Cognition has raised over $2B at a $48B valuation, led by Andreessen Horowitz and Accel, to build the future of software engineering.",
+      "source": "Blog"
+    },
+    {
+      "title": "Welcoming The Interaction Company",
+      "date": "2026-07-23",
+      "url": "https://cognition.com/blog/interaction",
+      "summary": "Today, we’re welcoming The Interaction Company of California, the makers of Poke, to Cognition.",
+      "source": "Blog"
+    },
+    {
+      "title": "Welcoming TierZero to Cognition",
+      "date": "2026-07-20",
+      "url": "https://cognition.com/blog/welcoming-tierzero",
+      "summary": "Anhang and Yun have gone deep on everything that keeps software running once it ships, and we are excited to bring their work on automations into Devin.",
+      "source": "Blog"
+    },
+    {
+      "title": "Engineering in the fast lane: Mercedes-Benz partners with Cognition",
+      "date": "2026-04-27",
+      "url": "https://cognition.com/blog/mercedes-benz-cognition",
+      "summary": "Mercedes-Benz is deploying Devin and Windsurf across its global engineering organization, starting with legacy modernization, cloud-native development…",
+      "source": "Blog"
+    },
+    {
+      "title": "Introducing Cognition for Government",
+      "date": "2026-02-25",
+      "url": "https://cognition.com/blog/cognition-for-government",
+      "summary": "Today, we launch Cognition for Government to modernize America’s critical infrastructure with AI software engineering.",
+      "source": "Blog"
+    },
+    {
+      "title": "Infosys partners with Cognition to expand engineering capacity and help scale its enterprise business",
+      "date": "2026-01-07",
+      "url": "https://cognition.com/blog/infosys-cognition",
+      "summary": "Infosys, a global leader in digital services and consulting, has partnered with Cognition to deploy Devin, the AI software engineer, across its…",
+      "source": "Blog"
+    },
+    {
+      "title": "How Eight Sleep Uses Devin as a Data Analyst",
+      "date": "2025-09-04",
+      "url": "https://cognition.com/blog/how-eight-sleep-uses-devin-as-a-data-analyst",
+      "summary": "Building the future of sleep requires us to make data-driven product, operations, and finance decisions. But as a small team, we faced a challenge every…",
+      "source": "Blog"
+    },
+    {
+      "title": "Cognition’s acquisition of Windsurf",
+      "date": "2025-07-14",
+      "url": "https://cognition.com/blog/windsurf",
+      "summary": "Cognition has signed a definitive agreement to acquire Windsurf, the agentic IDE.",
+      "source": "Blog"
+    },
+    {
+      "title": "Scaling Open Source Development of GOAT with Devin: A Crossmint Case Study",
+      "date": "2025-01-14",
+      "url": "https://cognition.com/blog/crossmint-devin",
+      "summary": "How Crossmint is scaling Open Source Development of GOAT with Devin as part of the Devin Open Source Initiative",
+      "source": "Blog"
+    }
+  ],
+  "ignored": [],
+  "aliases": {}
+}

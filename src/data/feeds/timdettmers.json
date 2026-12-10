@@ -1,0 +1,176 @@
+{
+  "id": "timdettmers",
+  "fetchedAt": "2026-12-10",
+  "posts": [
+    {
+      "title": "dlab Open Source Week: Frontier AI on Your Own Hardware",
+      "date": "2026-09-21",
+      "url": "https://timdettmers.com/2026/09/21/dlab-open-source-week/",
+      "summary": "In one of my classes I asked the question I was afraid to ask but I just needed the answer to: “Who is afraid of not getting a job after graduating?” About eighty percent of the 150 people in the room raised their hands. That is roughly 120 students answering, in one motion, that they…",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "My Journey Towards Coding Agents: Building SERA",
+      "date": "2026-01-27",
+      "url": "https://timdettmers.com/2026/01/27/building-open-coding-agent-sera/",
+      "summary": "If you look at how people cook coding agents today, they have an industrial kitchen: large-scale reinforcement learning systems with many components for efficiency spanning hundreds of GPUs, complex repository mixing, and large teams working on all angles to optimize the data pipeline for training. For the family of…",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "AI Infra",
+        "Agentic RL"
+      ]
+    },
+    {
+      "title": "Why AGI Will Not Happen",
+      "date": "2025-12-10",
+      "url": "https://timdettmers.com/2025/12/10/why-agi-will-not-happen/",
+      "summary": "If you are reading this, you probably have strong opinions about AGI, superintelligence, and the future of AI. Maybe you believe we are on the cusp of a transformative breakthrough. Maybe you are skeptical. This blog post is for those who want to think more carefully about these claims and examine them from a…",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Which GPU(s) to Get for Deep Learning: My Experience and Advice for Using GPUs in Deep Learning",
+      "date": "2023-01-30",
+      "url": "https://timdettmers.com/2023/01/30/which-gpu-for-deep-learning/",
+      "summary": "Making the right choice when it comes to buying a GPU is critical. So how do you select the GPU which is right for you? This blog post will delve into that question and will lend you advice which will help you to make choice that is right for you.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "LLM.int8() and Emergent Features",
+      "date": "2022-08-17",
+      "url": "https://timdettmers.com/2022/08/17/llm-int8-and-emergent-features/",
+      "summary": "When I attended NAACL, I wanted to do a little test. I had two pitches for my LLM.int8() paper. One pitch is about how I use advanced quantization methods to achieve no performance degradation transformer inference at scale that makes large models more accessible. The other pitch talks about emergent outliers in…",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Sparse Networks from Scratch: Faster Training without Losing Performance",
+      "date": "2019-07-11",
+      "url": "https://timdettmers.com/2019/07/11/sparse-networks-from-scratch/",
+      "summary": "This blog post is about my work with Luke Zettlemoyer on fast training of neural networks which we keep sparse throughout training. We show that by developing an algorithm, sparse momentum, we can initialize a neural network with sparse random weights and train it to dense performance levels — all while doing just a…",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "A Full Hardware Guide to Deep Learning",
+      "date": "2018-12-16",
+      "url": "https://timdettmers.com/2018/12/16/deep-learning-hardware-guide/",
+      "summary": "Here I will guide you step by step through the hardware you will need for a cheap high performance system for deep learning.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Machine Learning PhD Applications — Everything You Need to Know",
+      "date": "2018-11-26",
+      "url": "https://timdettmers.com/2018/11/26/phd-applications/",
+      "summary": "I studied in depth how to be successful in my PhD applications and it paid off: I got admitted to Stanford, University of Washington, UCL, CMU, and NYU. This blog post is a mish-mash of how to proceed in your PhD applications from A to Z. It discusses what is important and what is not.…",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "TPUs vs GPUs for Transformers (BERT)",
+      "date": "2018-10-17",
+      "url": "https://timdettmers.com/2018/10/17/tpus-vs-gpus-for-transformers-bert/",
+      "summary": "On the computational side, there have been confusions about how TPUs and GPUs relate to BERT. BERT base was trained with 4 TPU pods (16 TPU chips) in 4 days and BERT large with 16 TPUs (64 TPU chips) in 4 days. Does this mean only Google can train a BERT model? Does this mean…",
+      "source": "Blog",
+      "topics": [
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Deep Learning Hardware Limbo",
+      "date": "2017-12-21",
+      "url": "https://timdettmers.com/2017/12/21/deep-learning-hardware-limbo/",
+      "summary": "With the release of the Titan V, we now entered deep learning hardware limbo. It is unclear if NVIDIA will be able to keep its spot as the main deep learning hardware vendor in 2018 and both AMD and Intel Nervana will have a shot at overtaking NVIDIA. So for consumers, I cannot recommend buying any hardware right now.…",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Credit Assignment in Deep Learning",
+      "date": "2017-09-16",
+      "url": "https://timdettmers.com/2017/09/16/credit-assignment-deep-learning/",
+      "summary": "This morning I got an email about my blog post discussing the history of deep learning which rattled me back into a time of my academic career which I rather not think about. It was a low point which nearly ended my Master studies at the University of Lugano, and it made me feel so…",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The Brain vs Deep Learning Part I: Computational Complexity — Or Why the Singularity Is Nowhere Near",
+      "date": "2015-07-27",
+      "url": "https://timdettmers.com/2015/07/27/brain-vs-deep-learning-singularity/",
+      "summary": "In this blog post I will delve into the brain and explain its basic information processing machinery and compare it to deep learning. I do this by moving step-by-step along with the brains electrochemical and biological information processing pipeline and relating it directly to the architecture of convolutional nets.…",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Understanding Convolution in Deep Learning",
+      "date": "2015-03-26",
+      "url": "https://timdettmers.com/2015/03/26/convolution-deep-learning/",
+      "summary": "Convolution is probably the most important concept in deep learning right now. It was convolution and convolutional nets that catapulted deep learning to the forefront of almost any machine learning task there is. But what makes convolution so powerful? How does it work? In this blog post I will explain convolution and…",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How to Parallelize Deep Learning on GPUs Part 2/2: Model Parallelism",
+      "date": "2014-11-09",
+      "url": "https://timdettmers.com/2014/11/09/model-parallelism-deep-learning/",
+      "summary": "Model parallelism enables fast training of large neural networks: Read on to understand how it is done and why it is so good for large networks.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How to Parallelize Deep Learning on GPUs Part 1/2: Data Parallelism",
+      "date": "2014-10-09",
+      "url": "https://timdettmers.com/2014/10/09/deep-learning-data-parallelism/",
+      "summary": "Model parallelism is the bread and butter parallelism algorithm for deep learning. Here I explain how it works, and where the bottlenecks lie, which may cripple performance.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How To Build and Use a Multi GPU System for Deep Learning",
+      "date": "2014-09-21",
+      "url": "https://timdettmers.com/2014/09/21/how-to-build-and-use-a-multi-gpu-system-for-deep-learning/",
+      "summary": "You can use a GPU cluster to accelerate deep learning dramatically. Here you learn how to build and use a successful cluster and how to make sure that you avoid the bottlenecks in large deep learning systems.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra",
+        "大模型研究"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1126 @@
+{
+  "excluded": [
+    {
+      "title": "Building the Agent Host Protocol for sessions that continue across devices",
+      "date": "2026-11-17",
+      "url": "https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/",
+      "summary": "Discover how we built the open Agent Host Protocol to keep your agent sessions accessible across editors, apps, phones, and the cloud.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Inside GitHub’s new Git storage architecture",
+      "date": "2026-11-05",
+      "url": "https://blog.github.com/engineering/architecture-optimization/inside-githubs-new-git-storage-architecture/",
+      "summary": "GitHub’s new Git storage architecture is built so thousands of agents can push to a single repository at once. Here’s how it works.",
+      "source": "Engineering"
+    },
+    {
+      "title": "The bridge to agent-scale Git infrastructure",
+      "date": "2026-10-21",
+      "url": "https://blog.github.com/engineering/architecture-optimization/the-bridge-to-agent-scale-git-infrastructure/",
+      "summary": "We moved a copy of 99.99999% of GitHub’s repositories to Azure. Here’s how per-reference quorums will bring over the rest, and how object storage lets reads scale independently.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Staying Evergreen: How we automated secure access and repo hygiene in a shared org",
+      "date": "2026-10-15",
+      "url": "https://blog.github.com/engineering/platform-security/staying-evergreen-how-we-automated-secure-access-and-repo-hygiene-in-a-shared-org/",
+      "summary": "Put native GitHub features to work to review outside collaborator access and archive stale repositories.",
+      "source": "Engineering"
+    },
+    {
+      "title": "From 2,500 requests to 24: Rebuilding star history without the stargazers",
+      "date": "2026-10-14",
+      "url": "https://blog.github.com/engineering/architecture-optimization/from-2500-requests-to-24-rebuilding-star-history-without-the-stargazers/",
+      "summary": "Our new repo star history API now provides trends without returning individual identities or requiring unbounded database work. These are the engineering tradeoffs we made.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Building Git infrastructure for agent-scale development",
+      "date": "2026-10-06",
+      "url": "https://blog.github.com/engineering/architecture-optimization/building-git-infrastructure-for-agent-scale-development/",
+      "summary": "We’re rebuilding GitHub’s Git infrastructure while GitHub keeps running, creating a foundation for agent-scale software development.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Improving site performance by shipping more CSS",
+      "date": "2026-09-25",
+      "url": "https://blog.github.com/engineering/architecture-optimization/improving-site-performance-by-shipping-more-css/",
+      "summary": "How we fully migrated github.com away from CSS-in-JS.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Your alt text passes automated checks. That doesn’t mean it’s any good.",
+      "date": "2026-08-24",
+      "url": "https://blog.github.com/engineering/user-experience/your-alt-text-passes-automated-checks-that-doesnt-mean-its-any-good/",
+      "summary": "We built a plugin for the GitHub Accessibility Scanner to make sure your alt text is actually accessible. Here’s how it works.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Don’t stop early: Case-folding source code at memory speed",
+      "date": "2026-07-31",
+      "url": "https://blog.github.com/engineering/architecture-optimization/dont-stop-early-case-folding-source-code-at-memory-speed/",
+      "summary": "",
+      "source": "Engineering"
+    },
+    {
+      "title": "From latency to instant: Modernizing GitHub Issues navigation performance",
+      "date": "2026-05-14",
+      "url": "https://blog.github.com/engineering/architecture-optimization/from-latency-to-instant-modernizing-github-issues-navigation-performance/",
+      "summary": "How the GitHub Issues team used client-side caching, smart prefetching, and service workers to make navigation feel instant.",
+      "source": "Engineering"
+    },
+    {
+      "title": "How GitHub uses eBPF to improve deployment safety",
+      "date": "2026-04-16",
+      "url": "https://blog.github.com/engineering/infrastructure/how-github-uses-ebpf-to-improve-deployment-safety/",
+      "summary": "Learn how Github uses eBPF to detect and prevent circular dependencies in its deployment tooling.",
+      "source": "Engineering"
+    },
+    {
+      "title": "The uphill climb of making diff lines performant",
+      "date": "2026-04-03",
+      "url": "https://blog.github.com/engineering/architecture-optimization/the-uphill-climb-of-making-diff-lines-performant/",
+      "summary": "The path to better performance is often found in simplicity.",
+      "source": "Engineering"
+    },
+    {
+      "title": "How we rebuilt the search architecture for high availability in GitHub Enterprise Server",
+      "date": "2026-03-03",
+      "url": "https://blog.github.com/engineering/architecture-optimization/how-we-rebuilt-the-search-architecture-for-high-availability-in-github-enterprise-server/",
+      "summary": "Here’s how we made the search experience better, faster, and more resilient for GHES customers.",
+      "source": "Engineering"
+    },
+    {
+      "title": "When protections outlive their purpose: A lesson on managing defense systems at scale",
+      "date": "2026-01-15",
+      "url": "https://blog.github.com/engineering/infrastructure/when-protections-outlive-their-purpose-a-lesson-on-managing-defense-systems-at-scale/",
+      "summary": "User feedback led us to clean up outdated mitigations. See why observability and lifecycle management are critical for defense systems.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Post-quantum security for SSH access on GitHub",
+      "date": "2025-09-15",
+      "url": "https://blog.github.com/engineering/platform-security/post-quantum-security-for-ssh-access-on-github/",
+      "summary": "GitHub is introducing post-quantum secure key exchange methods for SSH access to better protect Git data in transit.",
+      "source": "Engineering"
+    },
+    {
+      "title": "How GitHub engineers tackle platform problems",
+      "date": "2025-06-10",
+      "url": "https://blog.github.com/engineering/infrastructure/how-github-engineers-tackle-platform-problems/",
+      "summary": "Our best practices for quickly identifying, resolving, and preventing issues at scale.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Design system annotations, part 1: How accessibility gets left out of components",
+      "date": "2025-05-09",
+      "url": "https://blog.github.com/engineering/user-experience/design-system-annotations-part-1-how-accessibility-gets-left-out-of-components/",
+      "summary": "The Accessibility Design team created a set of annotations to bridge the gaps that design systems alone can’t fix and proactively addresses accessibility issues within Primer components.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Design system annotations, part 2: Advanced methods of annotating components",
+      "date": "2025-05-09",
+      "url": "https://blog.github.com/engineering/user-experience/design-system-annotations-part-2-advanced-methods-of-annotating-components/",
+      "summary": "How to build custom annotations for your design system components or use Figma’s Code Connect to help capture important accessibility details before development.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Building a more accessible GitHub CLI",
+      "date": "2025-05-02",
+      "url": "https://blog.github.com/engineering/user-experience/building-a-more-accessible-github-cli/",
+      "summary": "How do we translate web accessibility standards to command line applications? This is GitHub CLI’s journey toward making terminal experiences for all developers.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Introducing sub-issues: Enhancing issue management on GitHub",
+      "date": "2025-04-11",
+      "url": "https://blog.github.com/engineering/architecture-optimization/introducing-sub-issues-enhancing-issue-management-on-github/",
+      "summary": "Explore the iterative development journey of GitHub’s sub-issues feature. Learn how we leveraged sub-issues to build and refine sub-issues, breaking down larger tasks into smaller, manageable ones.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Considerations for making a tree view component accessible",
+      "date": "2025-01-28",
+      "url": "https://blog.github.com/engineering/user-experience/considerations-for-making-a-tree-view-component-accessible/",
+      "summary": "A deep dive on the work that went into making the component that powers repository and pull request file trees.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Breaking down CPU speed: How utilization impacts performance",
+      "date": "2024-11-25",
+      "url": "https://blog.github.com/engineering/architecture-optimization/breaking-down-cpu-speed-how-utilization-impacts-performance/",
+      "summary": "The Performance Engineering team at GitHub assessed how CPU performance degrades as utilization increases and how this relates to capacity.",
+      "source": "Engineering"
+    },
+    {
+      "title": "How to make Storybook Interactions respect user motion preferences",
+      "date": "2024-11-20",
+      "url": "https://blog.github.com/engineering/user-experience/how-to-make-storybook-interactions-respect-user-motion-preferences/",
+      "summary": "With this custom addon, you can ensure your workplace remains accessible to users with motion sensitivities while benefiting from Storybook’s Interactions.",
+      "source": "Engineering"
+    },
+    {
+      "title": "GitHub Enterprise Cloud with data residency: How we built the next evolution of GitHub Enterprise using GitHub",
+      "date": "2024-09-24",
+      "url": "https://blog.github.com/engineering/engineering-principles/github-enterprise-cloud-with-data-residency/",
+      "summary": "How we used GitHub to build GitHub Enterprise Cloud with data residency.",
+      "source": "Engineering"
+    },
+    {
+      "title": "The ultimate guide to developer happiness",
+      "date": "2024-08-13",
+      "url": "https://blog.github.com/engineering/engineering-principles/the-ultimate-guide-to-developer-happiness/",
+      "summary": "Five actionable tips and strategies to supercharge developer happiness—and a more innovative workplace.",
+      "source": "Engineering"
+    },
+    {
+      "title": "How GitHub supports neurodiverse employees (and how your company can, too)",
+      "date": "2024-07-29",
+      "url": "https://blog.github.com/engineering/engineering-principles/how-github-supports-neurodiverse-employees-and-how-your-company-can-too/",
+      "summary": "Teams with neurodivergent employees can be up to 30 percent more productive. Discover tips on how best to support them in your workplace.",
+      "source": "Engineering"
+    },
+    {
+      "title": "How we improved availability through iterative simplification",
+      "date": "2024-07-23",
+      "url": "https://blog.github.com/engineering/engineering-principles/how-we-improved-availability-through-iterative-simplification/",
+      "summary": "Solving and staying ahead of problems when scaling up a system of GitHub’s size is a delicate process. Here’s a look at some of the tools in GitHub’s toolbox, and how we’ve used them to solve problems.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Exploring the challenges in creating an accessible sortable list (drag-and-drop)",
+      "date": "2024-07-09",
+      "url": "https://blog.github.com/engineering/user-experience/exploring-the-challenges-in-creating-an-accessible-sortable-list-drag-and-drop/",
+      "summary": "Drag-and-drop is a highly interactive and visual interface. We often use drag-and-drop to perform tasks like uploading files, reordering browser bookmarks, or even moving a card in solitaire.",
+      "source": "Engineering"
+    },
+    {
+      "title": "How we improved push processing on GitHub",
+      "date": "2024-06-11",
+      "url": "https://blog.github.com/engineering/architecture-optimization/how-we-improved-push-processing-on-github/",
+      "summary": "Pushing code to GitHub is one of the most fundamental interactions that developers have with GitHub every day. Read how we have significantly improved the ability of our monolith to correctly and fully process pushes from our users.",
+      "source": "Engineering"
+    },
+    {
+      "title": "How GitHub reduced testing time for iOS apps with new runner features",
+      "date": "2024-06-03",
+      "url": "https://blog.github.com/engineering/infrastructure/how-github-reduced-testing-time-for-ios-apps-with-new-runner-features/",
+      "summary": "Learn how GitHub used macOS and Apple Silicon runners for GitHub Actions to build, test, and deploy our iOS app faster.",
+      "source": "Engineering"
+    },
+    {
+      "title": "How we’re building more inclusive and accessible components at GitHub",
+      "date": "2024-05-07",
+      "url": "https://blog.github.com/engineering/user-experience/how-were-building-more-inclusive-and-accessible-components-at-github/",
+      "summary": "We’ve made improvements to the way users of assistive technology can interact with and navigate lists of issues and pull requests and tables across GitHub.com.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Empowering accessibility: GitHub’s journey building an in-house Champions program",
+      "date": "2024-05-01",
+      "url": "https://blog.github.com/engineering/engineering-principles/empowering-accessibility-githubs-journey-building-an-in-house-champions-program/",
+      "summary": "As part of GitHub’s dedication to accessibility, we expanded our internal accessibility program and scaled up our assessment process to help remove or lower barriers for users with disabilities. Then, we empowered employees from various disciplines to drive accessibility efforts within their teams.",
+      "source": "Engineering"
+    },
+    {
+      "title": "How GitHub uses merge queue to ship hundreds of changes every day",
+      "date": "2024-03-06",
+      "url": "https://blog.github.com/engineering/engineering-principles/how-github-uses-merge-queue-to-ship-hundreds-of-changes-every-day/",
+      "summary": "Here’s how merge queue transformed the way GitHub deploys changes to production at scale, so you can do the same for your organization.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Bringing npm registry services to GitHub Codespaces",
+      "date": "2024-02-13",
+      "url": "https://blog.github.com/engineering/engineering-principles/bringing-npm-registry-services-to-github-codespaces/",
+      "summary": "The npm engineering team recently transitioned to using GitHub Codespaces for local development for npm registry services. This shift to Codespaces has substantially reduced the friction of our inner development loop and boosted developer productivity.",
+      "source": "Engineering"
+    },
+    {
+      "title": "GitHub’s Engineering Fundamentals program: How we deliver on availability, security, and accessibility",
+      "date": "2024-02-08",
+      "url": "https://blog.github.com/engineering/engineering-principles/githubs-engineering-fundamentals-program-how-we-deliver-on-availability-security-and-accessibility/",
+      "summary": "The Fundamentals program has helped us address tech debt, improve reliability, and enhance observability of our engineering systems.",
+      "source": "Engineering"
+    },
+    {
+      "title": "How GitHub’s Developer Experience team improved innerloop development",
+      "date": "2024-01-24",
+      "url": "https://blog.github.com/engineering/engineering-principles/how-githubs-developer-experience-team-improved-innerloop-development/",
+      "summary": "Our latest solution to the ubiquitous engineering problem of integration testing in a distributed service ecosystem here at GitHub.",
+      "source": "Engineering"
+    },
+    {
+      "title": "How we organize and get things done with SERVICEOWNERS",
+      "date": "2023-12-19",
+      "url": "https://blog.github.com/engineering/architecture-optimization/how-we-organize-and-get-things-done-with-serviceowners/",
+      "summary": "Take CODEOWNERS and GitHub teams to the next level. Learn about how GitHub engineering solves the age old problem of who owns what.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Upgrading GitHub.com to MySQL 8.0",
+      "date": "2023-12-07",
+      "url": "https://blog.github.com/engineering/infrastructure/upgrading-github-com-to-mysql-8-0/",
+      "summary": "GitHub uses MySQL to store vast amounts of relational data. This is the story of how we seamlessly upgraded our production fleet to MySQL 8.0.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Measuring Git performance with OpenTelemetry",
+      "date": "2023-10-16",
+      "url": "https://blog.github.com/engineering/architecture-optimization/measuring-git-performance-with-opentelemetry/",
+      "summary": "Use our new open source Trace2 receiver component and OpenTelemetry to capture and visualize telemetry from your Git commands.",
+      "source": "Engineering"
+    },
+    {
+      "title": "How to communicate like a GitHub engineer: our principles, practices, and tools",
+      "date": "2023-10-04",
+      "url": "https://blog.github.com/engineering/engineering-principles/how-to-communicate-like-a-github-engineer-our-principles-practices-and-tools/",
+      "summary": "Learn more about how we use GitHub to build GitHub, how we turned our guiding communications principles into prescriptive practices to manage our internal communications signal-to-noise ratio, and how you can contribute to the ongoing conversation.",
+      "source": "Engineering"
+    },
+    {
+      "title": "How GitHub uses GitHub Actions and Actions larger runners to build and test GitHub.com",
+      "date": "2023-09-26",
+      "url": "https://blog.github.com/engineering/infrastructure/how-github-uses-github-actions-and-actions-larger-runners-to-build-and-test-github-com/",
+      "summary": "Recently, we’ve been working to make our CI experience better by leveraging the newly released GitHub feature, Actions larger runners, to run our CI.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Optimize your GitHub Codespaces costs with upgraded virtual machines",
+      "date": "2023-08-31",
+      "url": "https://blog.github.com/engineering/architecture-optimization/how-github-reduces-costs-with-upgraded-codespaces/",
+      "summary": "See how much more you can get out of GitHub Codespaces by taking advantage of the improved processing power and increased headroom in the next generation of virtual machines.",
+      "source": "Engineering"
+    },
+    {
+      "title": "How we build containerized services at GitHub using GitHub",
+      "date": "2023-08-02",
+      "url": "https://blog.github.com/engineering/architecture-optimization/how-we-build-containerized-services-at-github-using-github/",
+      "summary": "Learn about how we build containerized services that power microservices on the GitHub.com platform and many internal tools.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Scaling merge-ort across GitHub",
+      "date": "2023-07-27",
+      "url": "https://blog.github.com/engineering/infrastructure/scaling-merge-ort-across-github/",
+      "summary": "GitHub switched to performing merges and rebases using merge-ort. Come behind the scenes to see why and how we made this change.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Exploring developer happiness, inclusion, and productivity at GitHub’s Design Conference",
+      "date": "2023-07-19",
+      "url": "https://blog.github.com/engineering/user-experience/exploring-developer-happiness-inclusion-and-productivity-at-githubs-design-conference/",
+      "summary": "As a design organization, we have the opportunity to make a significant impact on designing the platform for all developers. How does the emergence of creative AI impact our work? How can we achieve an inclusive experience for a spectrum of all abilities? What does designing for developer happiness look like?",
+      "source": "Engineering"
+    },
+    {
+      "title": "Accessibility considerations behind code search and code view",
+      "date": "2023-07-06",
+      "url": "https://blog.github.com/engineering/user-experience/accessibility-considerations-behind-code-search-and-code-view/",
+      "summary": "A look at how we improved the readability of code on GitHub.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Crafting a better, faster code view",
+      "date": "2023-06-21",
+      "url": "https://blog.github.com/engineering/architecture-optimization/crafting-a-better-faster-code-view/",
+      "summary": "The new GitHub Code View brings users many new features to improve the code reading and exploration experiences, and we overcame a number of unique technical hurdles in order to deliver those features without compromising performance.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Design’s journey towards accessibility",
+      "date": "2023-05-17",
+      "url": "https://blog.github.com/engineering/user-experience/designs-journey-towards-accessibility/",
+      "summary": "Design can have a significant impact on delivering accessible experiences to our users. It takes a cultural shift, dedicated experts, and permission to make progress over perfection in order to build momentum. We’ve got a long way to go, but we’re starting to see a real shift in our journey to make GitHub a true home…",
+      "source": "Engineering"
+    },
+    {
+      "title": "Unlocking inclusive design: how Primer’s color system is making GitHub.com more inclusive",
+      "date": "2023-05-11",
+      "url": "https://blog.github.com/engineering/user-experience/unlocking-inclusive-design-how-primers-color-system-is-making-github-com-more-inclusive/",
+      "summary": "How Primer’s updated light and dark theme color contrast strategy resolved hundreds of color-contrast-related accessibility issues over one thousand use cases.",
+      "source": "Engineering"
+    },
+    {
+      "title": "How we work: inclusive retrospectives for the GitHub Accessibility leadership team",
+      "date": "2023-05-08",
+      "url": "https://blog.github.com/engineering/engineering-principles/how-we-work-inclusive-retrospectives-for-the-github-accessibility-leadership-team/",
+      "summary": "Learn about tools and processes the GitHub Accessibility leadership team uses for retrospectives that fully engage every team member.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Building GitHub with Ruby and Rails",
+      "date": "2023-04-06",
+      "url": "https://blog.github.com/engineering/architecture-optimization/building-github-with-ruby-and-rails/",
+      "summary": "Since the beginning, GitHub.com has been a Ruby on Rails monolith. Today, the application is nearly two million lines of code and more than 1,000 engineers collaborate on it daily. We deploy as often…",
+      "source": "Engineering"
+    },
+    {
+      "title": "How the Grafana Alerting team scales their issue management with GitHub Projects",
+      "date": "2023-03-15",
+      "url": "https://blog.github.com/engineering/engineering-principles/how-the-grafana-alerting-team-scales-their-issue-management-with-github-projects/",
+      "summary": "Hear from Grafana Labs’ Armand Grillet about how his team uses GitHub Projects.",
+      "source": "Engineering"
+    },
+    {
+      "title": "How GitHub Docs’ new search works",
+      "date": "2023-03-09",
+      "url": "https://blog.github.com/engineering/architecture-optimization/how-github-docs-new-search-works/",
+      "summary": "GitHub Docs recently changed its site-search to Elasticsearch. Here’s how it was implemented.",
+      "source": "Engineering"
+    },
+    {
+      "title": "The technology behind GitHub’s new code search",
+      "date": "2023-02-06",
+      "url": "https://blog.github.com/engineering/architecture-optimization/the-technology-behind-githubs-new-code-search/",
+      "summary": "A look at what went into building the world’s largest public code search index.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Enabling branch deployments through IssueOps with GitHub Actions",
+      "date": "2023-02-02",
+      "url": "https://blog.github.com/engineering/engineering-principles/enabling-branch-deployments-through-issueops-with-github-actions/",
+      "summary": "What if developers want to leverage branch deployments but don’t have a full ChatOps stack integrated with their repositories? We wanted to set out to find a way for all developers to be able to take advantage of branch deployments with ease, right from their GitHub repository, and so the branch-deploy Action was born!",
+      "source": "Engineering"
+    },
+    {
+      "title": "How the GitHub Docs team uses GitHub Projects",
+      "date": "2023-02-02",
+      "url": "https://blog.github.com/engineering/engineering-principles/how-the-github-docs-team-uses-github-projects/",
+      "summary": "Explore how the GitHub Docs team uses GitHub Projects for content coordination, reviews, and publishing.",
+      "source": "Engineering"
+    },
+    {
+      "title": "How GitHub coordinates product releases with GitHub Projects and GitHub Actions",
+      "date": "2023-01-19",
+      "url": "https://blog.github.com/engineering/engineering-principles/how-github-coordinates-product-releases-with-github-projects-and-github-actions/",
+      "summary": "When teams work cross-functionally, good things happen. See how our teams use GitHub Projects to coordinate and ship new products and features.",
+      "source": "Engineering"
+    },
+    {
+      "title": "What’s with all the ducks?",
+      "date": "2022-12-23",
+      "url": "https://blog.github.com/engineering/engineering-principles/whats-with-all-the-ducks/",
+      "summary": "What in the world do rubber ducks have to do with programming? And why were they everywhere at GitHub Universe? A lot of you asked, so I’m here to help explain.",
+      "source": "Engineering"
+    },
+    {
+      "title": "How we use GitHub to be more productive, collaborative, and secure",
+      "date": "2022-12-20",
+      "url": "https://blog.github.com/engineering/engineering-principles/how-we-use-github-to-be-more-productive-collaborative-and-secure/",
+      "summary": "Our engineering and security teams do some incredible work. Let’s take a look at how we use GitHub to be more productive, build collaboratively, and shift security left.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Creating an accessible search experience with the QueryBuilder component",
+      "date": "2022-12-13",
+      "url": "https://blog.github.com/engineering/user-experience/creating-an-accessible-search-experience-with-the-querybuilder-component/",
+      "summary": "GitHub’s search inputs have several complex accessibility considerations. Let’s dive into what those are, how we addressed them, and talk about the standalone, reusable component that was ultimately built.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Experiment: The hidden costs of waiting on slow build times",
+      "date": "2022-12-08",
+      "url": "https://blog.github.com/engineering/infrastructure/experiment-the-hidden-costs-of-waiting-on-slow-build-times/",
+      "summary": "How much does it really cost to buy more powerful cloud compute resources for development work? A lot less than you think.",
+      "source": "Engineering"
+    },
+    {
+      "title": "How GitHub converts previously encrypted and unencrypted columns to ActiveRecord encrypted columns",
+      "date": "2022-11-03",
+      "url": "https://blog.github.com/engineering/infrastructure/how-github-converts-previously-encrypted-and-unencrypted-columns-to-activerecord-encrypted-columns/",
+      "summary": "This post is the second part in a series about ActiveRecord::Encryption that shows how GitHub upgrades previously encrypted and unencrypted columns to ActiveRecord::Encryption.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Why and how GitHub encrypts sensitive database columns using ActiveRecord::Encryption",
+      "date": "2022-10-26",
+      "url": "https://blog.github.com/engineering/infrastructure/why-and-how-github-encrypts-sensitive-database-columns-using-activerecordencryption/",
+      "summary": "You may know that GitHub encrypts your source code at rest, but you may not have known that we encrypt sensitive database columns as well. Read about our column encryption strategy and our decision to adopt the Rails column encryption standard.",
+      "source": "Engineering"
+    },
+    {
+      "title": "How we tripled max concurrent jobs to boost performance of GitHub Actions",
+      "date": "2022-09-16",
+      "url": "https://blog.github.com/engineering/architecture-optimization/how-we-tripled-max-concurrent-jobs-to-boost-performance-of-github-actions/",
+      "summary": "The GitHub Actions team has done lots of work to improve the performance and resource consumption of Actions on GHES in the past year.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Scaling Git’s garbage collection",
+      "date": "2022-09-13",
+      "url": "https://blog.github.com/engineering/architecture-optimization/scaling-gits-garbage-collection/",
+      "summary": "A tour of recent work to re-engineer Git’s garbage collection process to scale to our largest and most active repositories.",
+      "source": "Engineering"
+    },
+    {
+      "title": "How the GitHub Security Team uses projects and GitHub Actions for planning, tracking, and more",
+      "date": "2022-07-01",
+      "url": "https://blog.github.com/engineering/engineering-principles/how-the-github-security-team-uses-projects-and-github-actions-for-planning-tracking-and-more/",
+      "summary": "Can projects and GitHub Actions be used by your non-developer teams? They absolutely can. Check out how our Security Team uses GitHub to run the department effortlessly.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Improve Git monorepo performance with a file system monitor",
+      "date": "2022-06-29",
+      "url": "https://blog.github.com/engineering/infrastructure/improve-git-monorepo-performance-with-a-file-system-monitor/",
+      "summary": "Monorepo performance can suffer due to the sheer number of files in your working directory. Git’s new builtin file system monitor makes it easy to speed up monorepo performance.",
+      "source": "Engineering"
+    },
+    {
+      "title": "How we think about browsers",
+      "date": "2022-06-10",
+      "url": "https://blog.github.com/engineering/infrastructure/how-we-think-about-browsers/",
+      "summary": "Discover how GitHub thinks about browser support, look at usage patterns, and learn about the tools we use to make sure our customers are getting the best experience.",
+      "source": "Engineering"
+    },
+    {
+      "title": "How we use Dependabot to secure GitHub",
+      "date": "2022-05-25",
+      "url": "https://blog.github.com/engineering/platform-security/how-we-use-dependabot-to-secure-github/",
+      "summary": "A two-part story about how GitHub’s Product Security Engineering team rolled out Dependabot internally to track vulnerable dependencies, and how GitHub tracks and prioritizes technical debt.",
+      "source": "Engineering"
+    },
+    {
+      "title": "How we’re continuing to enable all developers to build",
+      "date": "2022-05-19",
+      "url": "https://blog.github.com/engineering/user-experience/how-were-continuing-to-enable-all-developers-to-build/",
+      "summary": "Learn about what GitHub is doing to make their products more inclusive, and what’s next.",
+      "source": "Engineering"
+    },
+    {
+      "title": "How we’re using projects to build projects",
+      "date": "2022-05-16",
+      "url": "https://blog.github.com/engineering/architecture-optimization/how-were-using-projects-to-build-projects/",
+      "summary": "At GitHub we use GitHub to build our own products, and the new projects experience is no different. Check out how our team uses projects to build powerful project planning for developers.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Improving Git push times through faster server side hooks",
+      "date": "2022-04-21",
+      "url": "https://blog.github.com/engineering/architecture-optimization/improving-git-push-times-through-faster-server-side-hooks/",
+      "summary": "The history of pre-receive hooks, how we discovered that the performance was problematic, and how we went about safely replacing them.",
+      "source": "Engineering"
+    },
+    {
+      "title": "4 ways we use GitHub Actions to build GitHub",
+      "date": "2022-04-05",
+      "url": "https://blog.github.com/engineering/infrastructure/4-ways-we-use-github-actions-to-build-github/",
+      "summary": "From automating builds and releases to taking care of large-scale regression testing, here are a few ways we use GitHub Actions to build GitHub.",
+      "source": "Engineering"
+    },
+    {
+      "title": "How we ship GitHub Mobile every week",
+      "date": "2022-01-12",
+      "url": "https://blog.github.com/engineering/infrastructure/how-we-ship-github-mobile-every-week/",
+      "summary": "Learn how the GitHub Mobile Team automates their release process with GitHub Actions.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Technical interviews via Codespaces",
+      "date": "2021-12-16",
+      "url": "https://blog.github.com/engineering/engineering-principles/technical-interviews-via-codespaces/",
+      "summary": "Codespaces is a great tool for technical hiring exercises and helps level the playing field for candidates.",
+      "source": "Engineering"
+    },
+    {
+      "title": "A brief history of code search at GitHub",
+      "date": "2021-12-15",
+      "url": "https://blog.github.com/engineering/architecture-optimization/a-brief-history-of-code-search-at-github/",
+      "summary": "This blog post tells the story of why we built a new search engine optimized for code.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Improving GitHub code search",
+      "date": "2021-12-08",
+      "url": "https://blog.github.com/engineering/architecture-optimization/improving-github-code-search/",
+      "summary": "Today, we are rolling out a technology preview for GitHub code search, the next iteration for search, discovery, and navigation on GitHub.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Using ChatOps to help Actions on-call engineers",
+      "date": "2021-12-01",
+      "url": "https://blog.github.com/engineering/infrastructure/using-chatops-to-help-actions-on-call-engineers/",
+      "summary": "You can multiply the impact of your domain experts by building their common workflows into ChatOps.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Partitioning GitHub’s relational databases to handle scale",
+      "date": "2021-09-27",
+      "url": "https://blog.github.com/engineering/infrastructure/partitioning-githubs-relational-databases-scale/",
+      "summary": "In 2019, to meet GitHub’s growth and availability challenges, we set a plan in motion to improve our tooling and ability to partition relational databases.",
+      "source": "Engineering"
+    },
+    {
+      "title": "GitHub’s Engineering Team has moved to Codespaces",
+      "date": "2021-08-11",
+      "url": "https://blog.github.com/engineering/infrastructure/githubs-engineering-team-moved-codespaces/",
+      "summary": "Over the past months, we’ve left our macOS model behind and moved to Codespaces for the majority of GitHub.com development.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Why (and how) GitHub is adopting OpenTelemetry",
+      "date": "2021-05-26",
+      "url": "https://blog.github.com/engineering/infrastructure/why-and-how-github-is-adopting-opentelemetry/",
+      "summary": "Over the years, GitHub engineers have developed many ways to observe how our systems behave. We mostly make use of statsd for metrics, the syslog format for plain text logs and OpenTracing for reques…",
+      "source": "Engineering"
+    },
+    {
+      "title": "Security keys are now supported for SSH Git operations",
+      "date": "2021-05-10",
+      "url": "https://blog.github.com/engineering/platform-security/security-keys-supported-ssh-git-operations/",
+      "summary": "GitHub has been at the forefront of security key adoption for many years. We were an early adopter of Universal 2nd Factor (“U2F”) and were also one of the first sites to transition to Webauthn. We’r…",
+      "source": "Engineering"
+    },
+    {
+      "title": "How we use Web Components at GitHub",
+      "date": "2021-05-04",
+      "url": "https://blog.github.com/engineering/architecture-optimization/how-we-use-web-components-at-github/",
+      "summary": "At GitHub, we pride ourselves on delivering a first-class developer experience. A considerable part of our work is on our front end, which we strive to keep as lightweight, fast, and accessible as po…",
+      "source": "Engineering"
+    },
+    {
+      "title": "How we use GitHub Actions to manage GitHub Docs",
+      "date": "2021-04-28",
+      "url": "https://blog.github.com/engineering/engineering-principles/use-github-actions-manage-docs/",
+      "summary": "👋 Hello from the GitHub Docs team! We build everything you see at docs.github.com. Over the past year, we’ve written a bunch of GitHub Actions workflows to do some fun automation that saves us time…",
+      "source": "Engineering"
+    },
+    {
+      "title": "How we ship code faster and safer with feature flags",
+      "date": "2021-04-27",
+      "url": "https://blog.github.com/engineering/infrastructure/ship-code-faster-safer-feature-flags/",
+      "summary": "At GitHub, we’re continually working to improve existing features and shipping new ones all the time. From our launch of GitHub Discussions to the release of manual approvals for GitHub Actions—in or…",
+      "source": "Engineering"
+    },
+    {
+      "title": "Behind GitHub’s new authentication token formats",
+      "date": "2021-04-05",
+      "url": "https://blog.github.com/engineering/platform-security/behind-githubs-new-authentication-token-formats/",
+      "summary": "We’re excited to share a deep dive into how our new authentication token formats are built and how these improvements are keeping your tokens more secure. As we continue to focus on the security of o…",
+      "source": "Engineering"
+    },
+    {
+      "title": "How we scaled the GitHub API with a sharded, replicated rate limiter in Redis",
+      "date": "2021-04-05",
+      "url": "https://blog.github.com/engineering/infrastructure/how-we-scaled-github-api-sharded-replicated-rate-limiter-redis/",
+      "summary": "About a year ago, we migrated an old rate limiter in order to serve more traffic and accommodate a more resilient platform architecture. We adopted a replicated Redis backend with client-side shardin…",
+      "source": "Engineering"
+    },
+    {
+      "title": "How GitHub Actions renders large-scale logs",
+      "date": "2021-03-25",
+      "url": "https://blog.github.com/engineering/architecture-optimization/how-github-actions-renders-large-scale-logs/",
+      "summary": "Rendering logs in a web UI might seem simple: they are just lines of plain text. However, there are a lot of additional features that make them more useful to our users: coloring, grouping, search, p…",
+      "source": "Engineering"
+    },
+    {
+      "title": "Scripting with GitHub CLI",
+      "date": "2021-03-11",
+      "url": "https://blog.github.com/engineering/engineering-principles/scripting-with-github-cli/",
+      "summary": "It has been a year since we’ve launched the first public release of GitHub CLI. Since, we have added functionality to manage your repositories, comment on issues, enable auto-merge for pull requests,…",
+      "source": "Engineering"
+    },
+    {
+      "title": "How we illustrate at GitHub",
+      "date": "2021-02-04",
+      "url": "https://blog.github.com/engineering/user-experience/how-we-illustrate-at-github/",
+      "summary": "In the fourth installment of our five-part series on building GitHub’s new homepage, we’ll explore the artistic pipeline at GitHub to explain story, character and color, and to show how we collaborat…",
+      "source": "Engineering"
+    },
+    {
+      "title": "Making GitHub’s new homepage fast and performant",
+      "date": "2021-01-29",
+      "url": "https://blog.github.com/engineering/user-experience/making-githubs-new-homepage-fast-and-performant/",
+      "summary": "This post is the third installment of our five-part series on building GitHub’s new homepage:",
+      "source": "Engineering"
+    },
+    {
+      "title": "Building On-Call Culture at GitHub",
+      "date": "2021-01-06",
+      "url": "https://blog.github.com/engineering/engineering-principles/building-on-call-culture-at-github/",
+      "summary": "GitHub’s engineering group moved from a monolithic, hero-based on-call rotation to a more balanced on-call culture in order to increase our on-call expertise and improve the experience for our customers.",
+      "source": "Engineering"
+    },
+    {
+      "title": "How we built the GitHub globe",
+      "date": "2020-12-21",
+      "url": "https://blog.github.com/engineering/engineering-principles/how-we-built-the-github-globe/",
+      "summary": "GitHub is where the world builds software. More than 56 million developers around the world build and work together on GitHub. With our new homepage, we wanted to show how open source development tra…",
+      "source": "Engineering"
+    },
+    {
+      "title": "Visualizing GitHub’s global community",
+      "date": "2020-12-21",
+      "url": "https://blog.github.com/engineering/engineering-principles/visualizing-githubs-global-community/",
+      "summary": "This is the second post in a series about how we built our new homepage.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Reducing flaky builds by 18x",
+      "date": "2020-12-16",
+      "url": "https://blog.github.com/engineering/engineering-principles/reducing-flaky-builds-by-18x/",
+      "summary": "Part of the Building GitHub blog series.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Improving the GHES release process: release candidates",
+      "date": "2020-12-03",
+      "url": "https://blog.github.com/engineering/engineering-principles/improving-the-ghes-release-process-release-candidates/",
+      "summary": "In our ongoing “Building GitHub” series, we talk about some of the projects we’re working on to improve how efficiently we build GitHub, as well as increase GitHub’s availability, stability, and resi…",
+      "source": "Engineering"
+    },
+    {
+      "title": "Building GitHub: introduction",
+      "date": "2020-10-29",
+      "url": "https://blog.github.com/engineering/infrastructure/building-github-introduction/",
+      "summary": "An introduction to our blog series on GitHub’s investments in technical excellence.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Making GitHub CI workflow 3x faster",
+      "date": "2020-10-29",
+      "url": "https://blog.github.com/engineering/infrastructure/making-github-ci-workflow-3x-faster/",
+      "summary": "Using deferred compliance in GitHub’s CI process to improve developer productivity.",
+      "source": "Engineering"
+    },
+    {
+      "title": "GitHub Mobile and GraphQL",
+      "date": "2020-09-23",
+      "url": "https://blog.github.com/engineering/architecture-optimization/github-mobile-and-graphql/",
+      "summary": "GitHub’s mobile applications have used GraphQL to power new features. We’ve now been able to move faster and get more done with less hassle and no over-fetching.",
+      "source": "Engineering"
+    },
+    {
+      "title": "How we threat model",
+      "date": "2020-09-03",
+      "url": "https://blog.github.com/engineering/platform-security/how-we-threat-model/",
+      "summary": "At GitHub, we spend a lot of time thinking about and building secure products—and one key facet of that is threat modeling. This practice involves bringing security and engineering teams together to…",
+      "source": "Engineering"
+    },
+    {
+      "title": "Upgrading GitHub to Ruby 2.7",
+      "date": "2020-08-25",
+      "url": "https://blog.github.com/engineering/infrastructure/upgrading-github-to-ruby-2-7/",
+      "summary": "GitHub recently upgraded to Ruby 2.7. Learn how the team approached the deprecation warnings, why upgrading is important, and the notable performance improvements.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Why Write ADRs",
+      "date": "2020-08-13",
+      "url": "https://blog.github.com/engineering/architecture-optimization/why-write-adrs/",
+      "summary": "How architecture decision records can help your team.",
+      "source": "Engineering"
+    },
+    {
+      "title": "CodeGen: Semantic’s improved language support system",
+      "date": "2020-08-04",
+      "url": "https://blog.github.com/engineering/architecture-optimization/codegen-semantics-improved-language-support-system/",
+      "summary": "The Semantic Code team shipped a massive improvement to the language support system that powers code navigation. Code navigation features only scratch the surface of possibilities that start to open up when we combine Semantic‘s program analysis potential with GitHub’s scale.",
+      "source": "Engineering"
+    },
+    {
+      "title": "How we launched docs.github.com",
+      "date": "2020-07-02",
+      "url": "https://blog.github.com/engineering/engineering-principles/how-we-launched-docs-github-com/",
+      "summary": "ICYMI: docs.github.com is the new place to discover all of GitHub’s product documentation!",
+      "source": "Engineering"
+    },
+    {
+      "title": "Three bugs in the Go MySQL Driver",
+      "date": "2020-05-20",
+      "url": "https://blog.github.com/engineering/infrastructure/three-bugs-in-the-go-mysql-driver/",
+      "summary": "Check out what we learned from shipping our busiest Go service in production—we found 3 bugs in the Go MySQL driver.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Remote work: Engineering’s perspective on humanizing the remote work experience",
+      "date": "2020-04-24",
+      "url": "https://blog.github.com/engineering/engineering-principles/remote-work-engineerings-perspective-on-humanizing-the-remote-work-experience/",
+      "summary": "The GitHub engineering team shares best practices for making remote work part of your company culture.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Remote work: Working together when we’re not together",
+      "date": "2020-04-17",
+      "url": "https://blog.github.com/engineering/engineering-principles/remote-work-working-together-when-were-not-together/",
+      "summary": "GitHub shares best practices for making remote work part of your company culture.",
+      "source": "Engineering"
+    },
+    {
+      "title": "From 48k lines of code to 10—the story of GitHub’s JavaScript SDK",
+      "date": "2020-04-09",
+      "url": "https://blog.github.com/engineering/architecture-optimization/from-48k-lines-of-code-to-10-the-story-of-githubs-javascript-sdk/",
+      "summary": "Learn about the legacy, architecture, and methods used to reduce 48k lines of code to 10 as we take a deep dive into GitHub’s Javascript SDK.",
+      "source": "Engineering"
+    },
+    {
+      "title": "CERT partners with GitHub Security Lab for automated remediation",
+      "date": "2020-03-18",
+      "url": "https://blog.github.com/engineering/platform-security/cert-partners-with-github-security-lab-for-automated-remediation/",
+      "summary": "Learn more about how we found ways to scale our vulnerability hunting efforts and empower others to do the same. In this post, we’ll take a deep-dive in the remediation of a security vulnerability with CERT.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Behind the scenes: GitHub security alerts",
+      "date": "2019-12-11",
+      "url": "https://blog.github.com/engineering/platform-security/behind-the-scenes-github-vulnerability-alerts/",
+      "summary": "Learn more about what’s behind the scenes with GitHub vulnerability alerts.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Debugging network stalls on Kubernetes",
+      "date": "2019-11-22",
+      "url": "https://blog.github.com/engineering/infrastructure/debugging-network-stalls-on-kubernetes/",
+      "summary": "In this deep-dive, we identified and worked through sporadic latency issues with services running on Kubernetes in our environment.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Introducing the CodeSearchNet challenge",
+      "date": "2019-09-26",
+      "url": "https://blog.github.com/engineering/infrastructure/introducing-the-codesearchnet-challenge/",
+      "summary": "We’re announcing the CodeSearchNet Challenge and releasing a large dataset for natural language processing and machine learning.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Running GitHub on Rails 6.0",
+      "date": "2019-09-09",
+      "url": "https://blog.github.com/engineering/engineering-principles/running-github-on-rails-6-0/",
+      "summary": "On August 26, 2019, the GitHub application was deployed to production with 100% of traffic on the newest Rails version: 6.0. Read more about our process for upgrading, what we learned, and what’s next.",
+      "source": "Engineering"
+    },
+    {
+      "title": "GitHub Token Scanning—one billion tokens identified and five new partners",
+      "date": "2019-08-19",
+      "url": "https://blog.github.com/engineering/platform-security/github-token-scanning-one-billion-tokens-identified-and-five-new-partners/",
+      "summary": "Token scanning has reached a new milestone: one billion tokens identified. We’ve also added five new partners—Atlassian, Dropbox, Discord, Proctorio, and Pulumi.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Commit signing support for bots and other GitHub Apps",
+      "date": "2019-08-15",
+      "url": "https://blog.github.com/engineering/platform-security/commit-signing-support-for-bots-and-other-github-apps/",
+      "summary": "Commit signing is now enabled for all bots by default.",
+      "source": "Engineering"
+    },
+    {
+      "title": "SSH certificate authentication for GitHub Enterprise Cloud",
+      "date": "2019-08-14",
+      "url": "https://blog.github.com/engineering/platform-security/ssh-certificate-authentication-for-github-enterprise-cloud/",
+      "summary": "Enterprise and organization admins can now register their SSH certificate authorities with GitHub, helping their team access repositories over Git using SSH certificates.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Direct instruction marking in Ruby 2.6",
+      "date": "2019-06-04",
+      "url": "https://blog.github.com/engineering/infrastructure/direct-instruction-marking-in-ruby-2-6/",
+      "summary": "We recently upgraded GitHub to use the latest version of Ruby 2.6. Ruby 2.6 contains an optimization for reducing memory usage.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Five years of the GitHub Bug Bounty program",
+      "date": "2019-02-19",
+      "url": "https://blog.github.com/engineering/platform-security/five-years-of-the-github-bug-bounty-program/",
+      "summary": "Read about some big changes for the coming year: full legal protection for researchers, more GitHub properties eligible for rewards, and increased reward amounts.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Introducing the new GitHub Status Site",
+      "date": "2018-12-11",
+      "url": "https://blog.github.com/engineering/infrastructure/introducing-the-new-github-status-site/",
+      "summary": "Performance and reliability conversations as a GitHub product",
+      "source": "Engineering"
+    },
+    {
+      "title": "Behind the scenes of GitHub Token Scanning",
+      "date": "2018-10-17",
+      "url": "https://blog.github.com/engineering/platform-security/behind-the-scenes-of-github-token-scanning/",
+      "summary": "We’ve extended GitHub Token Scanning to include tokens from cloud service providers and additional credentials.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Applying machine intelligence to GitHub security alerts",
+      "date": "2018-10-09",
+      "url": "https://blog.github.com/engineering/platform-security/applying-machine-intelligence-to-security-alerts/",
+      "summary": "Learn how we use machine learning to power and build on security alerts and make GitHub more secure.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Upgrading GitHub from Rails 3.2 to 5.2",
+      "date": "2018-09-28",
+      "url": "https://blog.github.com/engineering/infrastructure/upgrading-github-from-rails-3-2-to-5-2/",
+      "summary": "On August 15th GitHub celebrated a major milestone: our main application is now running on the latest version of Rails: 5.2.1! 🎉",
+      "source": "Engineering"
+    },
+    {
+      "title": "Removing jQuery from GitHub.com frontend",
+      "date": "2018-09-06",
+      "url": "https://blog.github.com/engineering/engineering-principles/removing-jquery-from-github-frontend/",
+      "summary": "We have recently completed a milestone where we were able to drop jQuery as a dependency of the frontend code for GitHub.com. This marks the end of a gradual, years-long transition of increasingly de…",
+      "source": "Engineering"
+    },
+    {
+      "title": "GLB: GitHub’s open source load balancer",
+      "date": "2018-08-08",
+      "url": "https://blog.github.com/engineering/infrastructure/glb-director-open-source-load-balancer/",
+      "summary": "At GitHub, we serve tens of thousands of requests every second out of our network edge, operating on GitHub’s metal cloud. We’ve previously introduced GLB, our scalable load balancing solution for ba…",
+      "source": "Engineering"
+    },
+    {
+      "title": "MySQL High Availability at GitHub",
+      "date": "2018-06-20",
+      "url": "https://blog.github.com/engineering/infrastructure/mysql-high-availability-at-github/",
+      "summary": "GitHub uses MySQL as its main datastore for all things non-git, and its availability is critical to GitHub’s operation. The site itself, GitHub’s API, authentication and more, all require database ac…",
+      "source": "Engineering"
+    },
+    {
+      "title": "Using Figma designs to build the Octicons icon library",
+      "date": "2018-04-12",
+      "url": "https://blog.github.com/engineering/user-experience/driving-changes-from-designs/",
+      "summary": "How we use Figma files to keep the Octicons icon library up to date",
+      "source": "Engineering"
+    },
+    {
+      "title": "Mitigating replication lag and reducing read load with freno",
+      "date": "2017-10-13",
+      "url": "https://blog.github.com/engineering/infrastructure/mitigating-replication-lag-and-reducing-read-load-with-freno/",
+      "summary": "At GitHub, we use MySQL as the main database technology backing our services. We run classic MySQL master-replica setups, where writes go to the master, and replicas replay master’s changes asynchronously. To be able to serve our traffic we read data from the MySQL replicas.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Stretching Spokes",
+      "date": "2017-10-13",
+      "url": "https://blog.github.com/engineering/infrastructure/stretching-spokes/",
+      "summary": "GitHub’s Spokes system stores multiple distributed copies of Git repositories. This article discusses how we got Spokes replication to span widely separated datacenters.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Evolution of GitHub’s data centers",
+      "date": "2017-10-12",
+      "url": "https://blog.github.com/engineering/infrastructure/evolution-of-our-data-centers/",
+      "summary": "Over the past 18 months we’ve made a significant investment in GitHub’s physical infrastructure. The goal of this work is to improve the redundancy and global availability of our system. In doing so…",
+      "source": "Engineering"
+    },
+    {
+      "title": "Transit and Peering: How your requests reach GitHub",
+      "date": "2017-10-12",
+      "url": "https://blog.github.com/engineering/infrastructure/transit-and-peering-how-your-requests-reach-github/",
+      "summary": "GitHub is at a scale that provides exposure to interesting aspects of running a major site and are working to mature and level-up many parts of our infrastructure as we grow. One of the areas where t…",
+      "source": "Engineering"
+    },
+    {
+      "title": "Kubernetes at GitHub",
+      "date": "2017-08-16",
+      "url": "https://blog.github.com/engineering/infrastructure/kubernetes-at-github/",
+      "summary": "Over the last year, GitHub has gradually evolved the infrastructure that runs the Ruby on Rails application responsible for github.com and api.github.com. We reached a big milestone recently: all web…",
+      "source": "Engineering"
+    },
+    {
+      "title": "Topic Suggestions for Millions of Repositories",
+      "date": "2017-07-31",
+      "url": "https://blog.github.com/engineering/user-experience/topics/",
+      "summary": "We recently launched Topics, a new feature that lets you tag your repositories with descriptive words or phrases, making it easy to discover projects and explore GitHub.com. Topic suggestions on publ…",
+      "source": "Engineering"
+    },
+    {
+      "title": "Soft U2F",
+      "date": "2017-07-20",
+      "url": "https://blog.github.com/engineering/platform-security/soft-u2f/",
+      "summary": "In an effort to increase the adoption of FIDO U2F second factor authentication, we’re releasing Soft U2F: a software-based U2F authenticator for macOS.",
+      "source": "Engineering"
+    },
+    {
+      "title": "MySQL infrastructure testing automation at GitHub",
+      "date": "2017-07-06",
+      "url": "https://blog.github.com/engineering/infrastructure/mysql-testing-automation-at-github/",
+      "summary": "Our MySQL infrastructure is a critical component to GitHub. MySQL serves GitHub.com, GitHub’s API, authentication and more. Every git request touches MySQL in some way. We are tasked with keeping the…",
+      "source": "Engineering"
+    },
+    {
+      "title": "DNS Infrastructure at GitHub",
+      "date": "2017-05-31",
+      "url": "https://blog.github.com/engineering/infrastructure/dns-infrastructure-at-github/",
+      "summary": "At GitHub we recently revamped how we do DNS from the ground up. This included both how we interact with external DNS providers and how we serve records internally to our hosts. To do this, we had to…",
+      "source": "Engineering"
+    },
+    {
+      "title": "How Four Native Developers Wrote An Electron App",
+      "date": "2017-05-16",
+      "url": "https://blog.github.com/engineering/architecture-optimization/how-four-native-developers-wrote-an-electron-app/",
+      "summary": "Today we released the new GitHub Desktop Beta, rewritten on Electron.Electron is a well-known on-ramp for web developers to build desktop apps using familiar web technologies: HTML, CSS, and JavaScript.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Enabling DNS split authority with OctoDNS",
+      "date": "2017-04-27",
+      "url": "https://blog.github.com/engineering/infrastructure/enabling-split-authority-dns-with-octodns/",
+      "summary": "Building robust systems involves designing for failure. As Site Reliability Engineers at GitHub, we’re always on the lookout for places where redundancy can help to mitigate problems, and today we’ll…",
+      "source": "Engineering"
+    },
+    {
+      "title": "A formal spec for GitHub Flavored Markdown",
+      "date": "2017-03-14",
+      "url": "https://blog.github.com/engineering/user-experience/a-formal-spec-for-github-markdown/",
+      "summary": "We’re releasing a formal specification of the syntax for GitHub Flavored Markdown, and its corresponding reference implementation.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Discontinue support for weak cryptographic standards",
+      "date": "2017-02-27",
+      "url": "https://blog.github.com/engineering/platform-security/crypto-deprecation-notice/",
+      "summary": "Cryptographic standards are ever evolving. It is the canonical game of security cat and mouse, with attacks rendering older standards ill-suited, and driving the community to develop newer and strong…",
+      "source": "Engineering"
+    },
+    {
+      "title": "A glimpse into GitHub’s Bug Bounty workflow",
+      "date": "2017-02-22",
+      "url": "https://blog.github.com/engineering/platform-security/githubs-bug-bounty-workflow/",
+      "summary": "Last month, we announced the third anniversary of our Bug Bounty Program. While there’s still time to disclose your findings through the program, we wanted to pull back the curtain and give you a gli…",
+      "source": "Engineering"
+    },
+    {
+      "title": "GitHub’s post-CSP journey",
+      "date": "2017-01-19",
+      "url": "https://blog.github.com/engineering/platform-security/githubs-post-csp-journey/",
+      "summary": "Last year we shared some details on GitHub’s CSP journey. A journey was a good way to describe it, as our usage of Content Security Policy (CSP) significantly changed from our initial release nearly…",
+      "source": "Engineering"
+    },
+    {
+      "title": "Moving persistent data out of Redis",
+      "date": "2017-01-10",
+      "url": "https://blog.github.com/engineering/infrastructure/moving-persistent-data-out-of-redis/",
+      "summary": "Historically, we have used Redis in two ways at GitHub:",
+      "source": "Engineering"
+    },
+    {
+      "title": "Orchestrator at GitHub",
+      "date": "2016-12-08",
+      "url": "https://blog.github.com/engineering/infrastructure/orchestrator-github/",
+      "summary": "GitHub uses MySQL to store its metadata: Issues, Pull Requests, comments, organizations, notifications and so forth. While git repository data does not need MySQL to exist and persist, GitHub’s servi…",
+      "source": "Engineering"
+    },
+    {
+      "title": "How we made diff pages three times faster",
+      "date": "2016-12-06",
+      "url": "https://blog.github.com/engineering/architecture-optimization/how-we-made-diff-pages-3x-faster/",
+      "summary": "We serve a lot of diffs here at GitHub. Because it is computationally expensive to generate and display a diff, we’ve traditionally had to apply some very conservative limits on what gets loaded. We…",
+      "source": "Engineering"
+    },
+    {
+      "title": "Introducing the GitHub Load Balancer",
+      "date": "2016-09-22",
+      "url": "https://blog.github.com/engineering/infrastructure/introducing-glb/",
+      "summary": "Over the last year we’ve developed our new load balancer, called GLB (GitHub Load Balancer). Today, and over the next few weeks, we will be sharing the design and releasing its components as open source software.",
+      "source": "Engineering"
+    },
+    {
+      "title": "Building resilience in Spokes",
+      "date": "2016-09-07",
+      "url": "https://blog.github.com/engineering/infrastructure/building-resilience-in-spokes/",
+      "summary": "Spokes is the replication system for the file servers where we store over 38 million Git repositories and over 36 million gists.It keeps at least three copies of every repository and every gist so th…",
+      "source": "Engineering"
+    },
+    {
+      "title": "Context aware MySQL pools via HAProxy",
+      "date": "2016-08-17",
+      "url": "https://blog.github.com/engineering/infrastructure/context-aware-mysql-pools-via-haproxy/",
+      "summary": "At GitHub we use MySQL as our main datastore. While repository data lies in git, metadata is stored in MySQL. This includes Issues, Pull Requests, Comments etc. We also auth against MySQL via a custo…",
+      "source": "Engineering"
+    },
+    {
+      "title": "SYN Flood Mitigation with synsanity",
+      "date": "2016-07-12",
+      "url": "https://blog.github.com/engineering/platform-security/syn-flood-mitigation-with-synsanity/",
+      "summary": "GitHub hosts a wide range of user content, and like all large websites this often causes us to become a target of denial of service attacks. Around a year ago, GitHub was on the receiving end of a la…",
+      "source": "Engineering"
+    },
+    {
+      "title": "GitHub’s CSP journey",
+      "date": "2016-04-12",
+      "url": "https://blog.github.com/engineering/platform-security/githubs-csp-journey/",
+      "summary": "We shipped subresource integrity a few months back to reduce the risk of a compromised CDN serving malicious JavaScript. That is a big win, but does not address related content injection issues that…",
+      "source": "Engineering"
+    },
+    {
+      "title": "Introducing DGit",
+      "date": "2016-04-05",
+      "url": "https://blog.github.com/engineering/architecture-optimization/introducing-dgit/",
+      "summary": "Edit: DGit is now called Spokes",
+      "source": "Engineering"
+    },
+    {
+      "title": "Delivering Octicons with SVG",
+      "date": "2016-02-23",
+      "url": "https://blog.github.com/engineering/architecture-optimization/delivering-octicons-with-svg/",
+      "summary": "GitHub.com no longer delivers its icons via icon font. Instead, we’ve replaced all the Octicons throughout our codebase with SVG alternatives. While the changes are mostly under-the-hood, you’ll imme…",
+      "source": "Engineering"
+    },
+    {
+      "title": "Move Fast and Fix Things",
+      "date": "2015-12-15",
+      "url": "https://blog.github.com/engineering/engineering-principles/move-fast/",
+      "summary": "Anyone who has worked on a large enough codebase knows that technical debt is an inescapable reality: The more rapidly an application grows in size and complexity, the more technical debt is accrued.…",
+      "source": "Engineering"
+    },
+    {
+      "title": "GitHub’s Metal Cloud",
+      "date": "2015-12-01",
+      "url": "https://blog.github.com/engineering/infrastructure/githubs-metal-cloud/",
+      "summary": "At GitHub we place an emphasis on stability, availability, and performance. A large component of ensuring we excel in these areas is deploying services on bare-metal hardware. This allows us to tailo…",
+      "source": "Engineering"
+    },
+    {
+      "title": "LIKE injection",
+      "date": "2015-11-03",
+      "url": "https://blog.github.com/engineering/user-experience/like-injection/",
+      "summary": "Looking through our exception tracker the other day, I ran across a notice from our slow-query logger that caught my eye. I saw a SELECT … WHERE … LIKE query with lots of percent signs in the LIKE cl…",
+      "source": "Engineering"
+    },
+    {
+      "title": "Scripts to Rule Them All",
+      "date": "2015-06-30",
+      "url": "https://blog.github.com/engineering/engineering-principles/scripts-to-rule-them-all/",
+      "summary": "At GitHub we have a lot of software running our product and company. We also have a lot of potential contributing members. Being able to get from git clone to an up-and-running project in a developme…",
+      "source": "Engineering"
+    },
+    {
+      "title": "Deploying branches to GitHub.com",
+      "date": "2015-06-02",
+      "url": "https://blog.github.com/engineering/engineering-principles/deploying-branches-to-github-com/",
+      "summary": "At GitHub, we use a variant of the Flow pattern to deploy changes: new code is always deployed from a pull request branch, and merged only once it has been confirmed in production. master is our stab…",
+      "source": "Engineering"
+    },
+    {
+      "title": "Eight lessons learned hacking on GitHub Pages for six months",
+      "date": "2015-04-28",
+      "url": "https://blog.github.com/engineering/engineering-principles/eight-lessons-learned-hacking-on-github-pages-for-six-months/",
+      "summary": "Believe it or not, just over a year ago, GitHub Pages, the documentation hosting service that powers nearly three-quarters of a million sites, was little more than a 100-line shell script. Today, it’…",
+      "source": "Engineering"
+    },
+    {
+      "title": "How GitHub uses GitHub to document GitHub",
+      "date": "2015-01-07",
+      "url": "https://blog.github.com/engineering/engineering-principles/how-github-uses-github-to-document-github/",
+      "summary": "Providing well-written documentation helps people understand, make use of, and contribute back to your project, but it’s only half of the documentation equation. The underlying system used to serve d…",
+      "source": "Engineering"
+    },
+    {
+      "title": "Yummy cookies across domains",
+      "date": "2013-04-10",
+      "url": "https://blog.github.com/engineering/infrastructure/yummy-cookies-across-domains/",
+      "summary": "Last Friday we announced and performed a migration of all GitHub Pages to their own github.io domain. This was a long-planned migration, with the specific goal of mitigating phishing attacks and cros…",
+      "source": "Engineering"
+    },
+    {
+      "title": "TCMalloc and MySQL",
+      "date": "2013-02-22",
+      "url": "https://blog.github.com/engineering/infrastructure/tcmalloc-and-mysql/",
+      "summary": "Over the last month or so, we noticed steady week-over-week rises in overall MySQL query time. A poorly-performing database makes for a slow site and a slow site makes for a terrible experience, so w…",
+      "source": "Engineering"
+    }
+  ],
+  "ignored": [],
+  "aliases": {}
+}
