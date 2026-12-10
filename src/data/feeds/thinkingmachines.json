@@ -3,6 +3,16 @@
   "fetchedAt": "2026-12-10",
   "posts": [
     {
+      "title": "Tinker Serving: Public Beta",
+      "date": "2026-12-09",
+      "url": "https://thinkingmachines.ai/news/tinker-serving/",
+      "summary": "Now, your custom model goes from training run to production API in one place.",
+      "source": "News",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
       "title": "Training a Scalable Forecasting Agent (Guest Post with Mantic)",
       "date": "2026-11-24",
       "url": "https://thinkingmachines.ai/news/training-a-scalable-forecasting-agent/",

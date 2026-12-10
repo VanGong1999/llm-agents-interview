@@ -107,5 +107,8 @@
     }
   ],
   "ignored": [],
-  "aliases": {}
+  "aliases": {},
+  "archives": [
+    "https://cursor.com/sitemap.xml"
+  ]
 }

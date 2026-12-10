@@ -1,0 +1,9 @@
+{
+  "excluded": [],
+  "ignored": [],
+  "aliases": {},
+  "archives": [
+    "https://karpathy.bearblog.dev/sitemap.xml",
+    "https://karpathy.github.io/"
+  ]
+}

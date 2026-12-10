@@ -1080,5 +1080,8 @@
     }
   ],
   "ignored": [],
-  "aliases": {}
+  "aliases": {},
+  "archives": [
+    "https://eugeneyan.com/rss/"
+  ]
 }

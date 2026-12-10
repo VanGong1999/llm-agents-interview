@@ -3,6 +3,37 @@
   "fetchedAt": "2026-12-10",
   "posts": [
     {
+      "date": "2026-12-10",
+      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "summary": "On December 9th, 2026, the European Commission published *Evaluating AI Models for Harmful Manipulation*, with evaluators at CeSIA, Apart Research, Transluce, Equistamp, Prolific, FAR.AI, and Princeton University, commissioned by the European AI Office. The results and run details for an initial sixteen of the report's…",
+      "source": "Blog",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "date": "2026-12-10",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "summary": "A Blog post by QVAC on Hugging Face",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "date": "2026-12-10",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
       "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
       "date": "2026-12-09",
       "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
@@ -25,10 +56,20 @@
       ]
     },
     {
+      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "date": "2026-12-09",
+      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
       "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
       "date": "2026-12-08",
       "url": "https://huggingface.co/blog/allenai/specter3",
-      "summary": "A Blog post by Ai2 on Hugging Face",
+      "summary": "",
       "source": "Blog",
       "topics": [
         "上下文与记忆"
@@ -353,7 +394,7 @@
       "title": "Turning Database Grading into RL Rewards: Post-Training Agents with ThinkingBox",
       "date": "2026-10-22",
       "url": "https://huggingface.co/blog/microsoft/thinkingbox-training",
-      "summary": "A Blog post by Microsoft on Hugging Face",
+      "summary": "",
       "source": "Blog",
       "topics": [
         "Agent",
@@ -365,7 +406,7 @@
       "title": "Profiling TorchNeuron (Part 1): System-level profiling on AWS Trainium.",
       "date": "2026-10-21",
       "url": "https://huggingface.co/blog/amazon/profiling-torchneuron-part-1",
-      "summary": "A Blog post by Amazon on Hugging Face",
+      "summary": "",
       "source": "Blog",
       "topics": [
         "可解释性",
@@ -452,7 +493,7 @@
       "title": "The Agent Said It Was Done. The Database Disagreed.",
       "date": "2026-10-03",
       "url": "https://huggingface.co/blog/microsoft/thinkingbox",
-      "summary": "A Blog post by Microsoft on Hugging Face",
+      "summary": "",
       "source": "Blog",
       "topics": [
         "Agent"
@@ -462,7 +503,7 @@
       "title": "AutoSynthData: Generating Training Data for Enterprise Agents",
       "date": "2026-10-02",
       "url": "https://huggingface.co/blog/ServiceNow-AI/autosynthdata",
-      "summary": "A Blog post by ServiceNow-AI on Hugging Face",
+      "summary": "",
       "source": "Blog",
       "topics": [
         "Agent",
@@ -493,7 +534,7 @@
       "title": "Holo4: powering generalist computer-use agents",
       "date": "2026-09-28",
       "url": "https://huggingface.co/blog/Hcompany/holo4",
-      "summary": "A Blog post by H company on Hugging Face",
+      "summary": "",
       "source": "Blog",
       "topics": [
         "Agent"
@@ -593,7 +634,7 @@
       "title": "NeoMME: an efficient Multimodal-native and Multilingual Encoder",
       "date": "2026-09-03",
       "url": "https://huggingface.co/blog/Hcompany/neomme",
-      "summary": "A Blog post by H company on Hugging Face",
+      "summary": "",
       "source": "Blog",
       "topics": [
         "大模型研究"
@@ -614,7 +655,7 @@
       "title": "BenchMIRT: What are LLM benchmarks actually measuring?",
       "date": "2026-09-01",
       "url": "https://huggingface.co/blog/allenai/benchmirt",
-      "summary": "A Blog post by Ai2 on Hugging Face",
+      "summary": "",
       "source": "Blog",
       "topics": [
         "评测",
@@ -743,7 +784,7 @@
       "title": "Record, train, and deploy from one place with Strands Agents, LeRobot, and Hugging Face Storage Buckets",
       "date": "2026-08-13",
       "url": "https://huggingface.co/blog/amazon/strands-lerobot-streaming-data-loop",
-      "summary": "A Blog post by Amazon on Hugging Face",
+      "summary": "",
       "source": "Blog",
       "topics": [
         "Agent"
@@ -763,7 +804,7 @@
       "title": "Introducing OlmoEarth embeddings: Custom embedding exports from OlmoEarth Studio for downstream analysis",
       "date": "2026-08-12",
       "url": "https://huggingface.co/blog/allenai/olmoearth-embeddings",
-      "summary": "A Blog post by Ai2 on Hugging Face",
+      "summary": "",
       "source": "Blog",
       "topics": [
         "上下文与记忆"
@@ -773,7 +814,7 @@
       "title": "Build Low-Latency Multilingual Voice Agents: Open Weights & Full Deployment Control with NVIDIA Magpie TTS",
       "date": "2026-08-10",
       "url": "https://huggingface.co/blog/nvidia/magpie-tts-multilingual-voice-agents",
-      "summary": "A Blog post by NVIDIA on Hugging Face",
+      "summary": "",
       "source": "Blog",
       "topics": [
         "Agent",
@@ -810,6 +851,16 @@
       "source": "Blog",
       "topics": [
         "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "GPU Management: Why Idle GPUs Are the New Grounded Aircraft",
+      "date": "2026-07-30",
+      "url": "https://huggingface.co/blog/Dharma-AI/gpu-management",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
         "AI Infra"
       ]
     },
@@ -869,6 +920,16 @@
       ]
     },
     {
+      "title": "Hugging Face Models on Foundry Managed Compute",
+      "date": "2026-07-07",
+      "url": "https://huggingface.co/blog/microsoft/foundry-managed-compute",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
       "date": "2026-07-07",
       "title": "LeRobot v0.6.0: Imagine, Evaluate, Improve",
       "url": "https://huggingface.co/blog/lerobot-release-v060",
@@ -922,6 +983,27 @@
       ]
     },
     {
+      "title": "ScarfBench: Benchmarking AI Agents for Enterprise Java Framework Migration",
+      "date": "2026-06-30",
+      "url": "https://huggingface.co/blog/ibm-research/scarfbench",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "评测"
+      ]
+    },
+    {
+      "title": "DiScoFormer: One transformer for density and score, across distributions",
+      "date": "2026-06-29",
+      "url": "https://huggingface.co/blog/allenai/discoformer",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
       "date": "2026-06-26",
       "title": "Run a vLLM Server on HF Jobs in One Command",
       "url": "https://huggingface.co/blog/vllm-jobs",
@@ -930,6 +1012,17 @@
       "topics": [
         "推理工程",
         "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Accelerating Transformers Fine-Tuning with NVIDIA NeMo AutoModel",
+      "date": "2026-06-24",
+      "url": "https://huggingface.co/blog/nvidia/accelerating-fine-tuning-nvidia-nemo-automodel",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
         "大模型研究"
       ]
     },
@@ -998,10 +1091,30 @@
       ]
     },
     {
+      "title": "MosaicLeaks: Can your research agent keep a secret?",
+      "date": "2026-06-18",
+      "url": "https://huggingface.co/blog/ServiceNow/mosaicleaks",
+      "summary": "A Blog post by ServiceNow on Hugging Face",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
       "date": "2026-06-17",
       "title": "Agentic Resource Discovery: Let agents search for tools, skills, and other agents.",
       "url": "https://huggingface.co/blog/agentic-resource-discovery-launch",
       "summary": "If you build with agents today, you probably know three protocols. MCP gives agents a standard way to call tools. Skills give agents a way of consuming instructions. A2A gives agents a way to call other agents. All three assume the user already knows which tool, instruction, or agent they need. The user is still…",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "From the Hugging Face Hub to robot hardware with Strands Agents and LeRobot",
+      "date": "2026-06-17",
+      "url": "https://huggingface.co/blog/amazon/strands-lerobot-hub-to-hardware",
+      "summary": "",
       "source": "Blog",
       "topics": [
         "Agent"
@@ -1031,6 +1144,18 @@
       ]
     },
     {
+      "title": "Nemotron 3.5 Content Safety: Customizable Multimodal Safety for Global Enterprise AI",
+      "date": "2026-06-04",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-3-5-content-safety",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "对齐与安全",
+        "大模型研究"
+      ]
+    },
+    {
       "date": "2026-06-03",
       "title": "Adding MCP Tools to Reachy Mini",
       "url": "https://huggingface.co/blog/adding-mcp-tools-to-reachy-mini",
@@ -1038,6 +1163,48 @@
       "source": "Blog",
       "topics": [
         "Agent"
+      ]
+    },
+    {
+      "title": "Direct Preference Optimization Beyond Chatbots",
+      "date": "2026-06-03",
+      "url": "https://huggingface.co/blog/Dharma-AI/direct-preference-optimization-beyond-chatbots",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Holo3.1: Fast & Local Computer Use Agents",
+      "date": "2026-06-02",
+      "url": "https://huggingface.co/blog/Hcompany/holo31",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Beyond LLMs: Why Scalable Enterprise AI Adoption Depends on Agent Logic",
+      "date": "2026-06-01",
+      "url": "https://huggingface.co/blog/ibm-research/agent-logic-and-scalable-ai-adoption",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introducing Mellum2: A 12B Mixture-of-Experts Model by JetBrains",
+      "date": "2026-06-01",
+      "url": "https://huggingface.co/blog/JetBrains/mellum2-launch",
+      "summary": "A Blog post by JetBrains on Hugging Face",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "AI Infra"
       ]
     },
     {
@@ -1074,6 +1241,26 @@
       ]
     },
     {
+      "title": "PaddleOCR 3.5: Running OCR and Document Parsing Tasks with a Transformers Backend",
+      "date": "2026-05-18",
+      "url": "https://huggingface.co/blog/PaddlePaddle/paddleocr-transformers",
+      "summary": "A Blog post by PaddlePaddle on Hugging Face",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Granite Embedding Multilingual R2: Open Apache 2.0 Multilingual Embeddings with 32K Context — Best Sub-100M Retrieval Quality",
+      "date": "2026-05-14",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-embedding-multilingual-r2",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
       "date": "2026-05-14",
       "title": "Unlocking asynchronicity in continuous batching",
       "url": "https://huggingface.co/blog/continuous_async",
@@ -1082,6 +1269,18 @@
       "topics": [
         "推理工程",
         "AI Infra"
+      ]
+    },
+    {
+      "title": "Building Blocks for Foundation Model Training and Inference on AWS",
+      "date": "2026-05-11",
+      "url": "https://huggingface.co/blog/amazon/foundation-model-building-blocks",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
       ]
     },
     {
@@ -1095,6 +1294,18 @@
       ]
     },
     {
+      "title": "vLLM V0 to V1: Correctness Before Corrections in RL",
+      "date": "2026-05-06",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/correctness-before-corrections",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
       "date": "2026-04-29",
       "title": "DeepInfra on Hugging Face Inference Providers 🔥",
       "url": "https://huggingface.co/blog/inference-providers-deepinfra",
@@ -1103,6 +1314,29 @@
       "topics": [
         "推理工程",
         "AI Infra"
+      ]
+    },
+    {
+      "title": "Granite 4.1 LLMs: How They’re Built",
+      "date": "2026-04-29",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-4-1",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introducing NVIDIA Nemotron 3 Nano Omni: Long-Context Multimodal Intelligence for Documents, Audio and Video Agents",
+      "date": "2026-04-28",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-3-nano-omni-multimodal-intelligence",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "模型发布",
+        "上下文与记忆",
+        "大模型研究"
       ]
     },
     {
@@ -1151,6 +1385,17 @@
       ]
     },
     {
+      "title": "QIMMA قِمّة ⛰: A Quality-First Arabic LLM Leaderboard",
+      "date": "2026-04-21",
+      "url": "https://huggingface.co/blog/tiiuae/qimma-arabic-leaderboard",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
       "date": "2026-04-16",
       "title": "Ecom-RLVE: Adaptive Verifiable Environments for E-Commerce Conversational Agents",
       "url": "https://huggingface.co/blog/ecom-rlve",
@@ -1181,6 +1426,17 @@
         "后训练与 RL",
         "上下文与记忆",
         "大模型研究"
+      ]
+    },
+    {
+      "title": "Inside VAKRA: Reasoning, Tool Use, and Failure Modes of Agents",
+      "date": "2026-04-15",
+      "url": "https://huggingface.co/blog/ibm-research/vakra-benchmark-analysis",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "评测"
       ]
     },
     {
@@ -1232,6 +1488,26 @@
       ]
     },
     {
+      "title": "Granite 4.0 3B Vision: Compact Multimodal Intelligence for Enterprise Documents",
+      "date": "2026-03-31",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-4-vision",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Training mRNA Language Models Across 25 Species for $165",
+      "date": "2026-03-31",
+      "url": "https://huggingface.co/blog/OpenMed/training-mrna-models-25-species",
+      "summary": "A Blog post by OpenMed on Hugging Face",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
       "date": "2026-03-31",
       "title": "TRL v1.0: Post-Training Library Built to Move with the Field",
       "url": "https://huggingface.co/blog/trl-v1",
@@ -1249,6 +1525,39 @@
       "source": "Blog",
       "topics": [
         "Agent"
+      ]
+    },
+    {
+      "title": "A New Framework for Evaluating Voice Agents (EVA)",
+      "date": "2026-03-24",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "评测"
+      ]
+    },
+    {
+      "title": "Build a Domain-Specific Embedding Model in Under a Day",
+      "date": "2026-03-20",
+      "url": "https://huggingface.co/blog/nvidia/domain-specific-embedding-finetune",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Holotron-12B - High Throughput Computer Use Agent",
+      "date": "2026-03-17",
+      "url": "https://huggingface.co/blog/Hcompany/holotron-12b",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "AI Infra"
       ]
     },
     {
@@ -1306,6 +1615,16 @@
         "Agent",
         "后训练与 RL",
         "大模型研究"
+      ]
+    },
+    {
+      "title": "IBM and UC Berkeley Diagnose Why Enterprise Agents Fail Using IT-Bench and MAST",
+      "date": "2026-02-18",
+      "url": "https://huggingface.co/blog/ibm-research/itbenchandmast",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "Agent"
       ]
     },
     {
@@ -1373,6 +1692,51 @@
       ]
     },
     {
+      "title": "Alyah ⭐️: Toward Robust Evaluation of Emirati Dialect Capabilities in Arabic LLMs",
+      "date": "2026-01-27",
+      "url": "https://huggingface.co/blog/tiiuae/emirati-benchmarks",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Unlocking Agentic RL Training for GPT-OSS: A Practical Retrospective",
+      "date": "2026-01-27",
+      "url": "https://huggingface.co/blog/LinkedIn/gpt-oss-agentic-rl",
+      "summary": "A Blog post by LinkedIn on Hugging Face",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "Agentic RL",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "AssetOpsBench: Bridging the Gap Between AI Agent Benchmarks and Industrial Reality",
+      "date": "2026-01-21",
+      "url": "https://huggingface.co/blog/ibm-research/assetopsbench-playground-on-hugging-face",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "评测"
+      ]
+    },
+    {
+      "title": "Differential Transformer V2",
+      "date": "2026-01-20",
+      "url": "https://huggingface.co/blog/microsoft/diff-attn-v2",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
       "date": "2026-01-20",
       "title": "Waypoint-1: Real-time Interactive Video Diffusion from [Overworld](http://over.world)",
       "url": "https://huggingface.co/blog/waypoint-1",
@@ -1393,6 +1757,17 @@
       ]
     },
     {
+      "title": "AprielGuard: A Guardrail for Safety and Adversarial Robustness in Modern LLM Systems",
+      "date": "2025-12-23",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/aprielguard",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "对齐与安全",
+        "大模型研究"
+      ]
+    },
+    {
       "date": "2025-12-18",
       "title": "Tokenization in Transformers v5: Simpler, Clearer, and More Modular",
       "url": "https://huggingface.co/blog/tokenizers",
@@ -1400,6 +1775,27 @@
       "source": "Blog",
       "topics": [
         "大模型研究"
+      ]
+    },
+    {
+      "title": "The Open Evaluation Standard: Benchmarking NVIDIA Nemotron 3 Nano with NeMo Evaluator",
+      "date": "2025-12-17",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-3-nano-evaluation-recipe",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "评测"
+      ]
+    },
+    {
+      "title": "CUGA on Hugging Face: Democratizing Configurable AI Agents",
+      "date": "2025-12-15",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-on-hugging-face",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "Agent"
       ]
     },
     {
@@ -1463,6 +1859,17 @@
       ]
     },
     {
+      "title": "OVHcloud on Hugging Face Inference Providers 🔥",
+      "date": "2025-11-24",
+      "url": "https://huggingface.co/blog/OVHcloud/inference-providers-ovhcloud",
+      "summary": "A Blog post by OVHcloud on Hugging Face",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
       "date": "2025-11-21",
       "title": "20x Faster TRL Fine-tuning with RapidFire AI",
       "url": "https://huggingface.co/blog/rapidfireai",
@@ -1484,10 +1891,40 @@
       ]
     },
     {
+      "title": "Apriel-H1: The Surprising Key to Distilling Efficient Reasoning Models",
+      "date": "2025-11-19",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/apriel-h1",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
       "date": "2025-11-17",
       "title": "Install cachix and configure the cache",
       "url": "https://huggingface.co/blog/build-rocm-kernels",
       "summary": "```bash # Use cachix without installing it nix run nixpkgs#cachix -- use huggingface ```",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Aligning to What? Rethinking Agent Generalization in MiniMax M2",
+      "date": "2025-10-30",
+      "url": "https://huggingface.co/blog/MiniMax-AI/aligning-to-what",
+      "summary": "A Blog post by MiniMax on Hugging Face",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "On the Shifting Global Compute Landscape",
+      "date": "2025-10-29",
+      "url": "https://huggingface.co/blog/huggingface/shifting-compute-landscape",
+      "summary": "",
       "source": "Blog",
       "topics": [
         "AI Infra"
@@ -1546,6 +1983,26 @@
       ]
     },
     {
+      "title": "Nemotron-Personas-India: Synthesized Data for Sovereign AI",
+      "date": "2025-10-13",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-personas-india",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "BigCodeArena: Judging code generations end to end with code executions",
+      "date": "2025-10-07",
+      "url": "https://huggingface.co/blog/bigcode/arena",
+      "summary": "A Blog post by BigCode on Hugging Face",
+      "source": "Blog",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
       "date": "2025-10-01",
       "title": "Introducing RTEB: A New Standard for Retrieval Evaluation",
       "url": "https://huggingface.co/blog/rteb",
@@ -1579,6 +2036,16 @@
       ]
     },
     {
+      "title": "Nemotron-Personas-Japan: ソブリン AI のための合成データセット",
+      "date": "2025-09-26",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-personas-japan-ja",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
       "date": "2025-09-26",
       "title": "Swift Transformers Reaches 1.0 – and Looks to the Future",
       "url": "https://huggingface.co/blog/swift-transformers",
@@ -1609,6 +2076,16 @@
       "source": "Blog",
       "topics": [
         "Agent"
+      ]
+    },
+    {
+      "title": "SyGra: The One-Stop Framework for Building Data for LLMs and SLMs",
+      "date": "2025-09-22",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/sygra-data-gen-framework",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
       ]
     },
     {
@@ -1666,6 +2143,17 @@
       ]
     },
     {
+      "title": "Fine-tune Any LLM from the Hugging Face Hub with Together AI",
+      "date": "2025-09-10",
+      "url": "https://huggingface.co/blog/togethercomputer/together-ft",
+      "summary": "A Blog post by Together on Hugging Face",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
       "date": "2025-09-10",
       "title": "Jupyter Agents: training LLMs to reason with notebooks",
       "url": "https://huggingface.co/blog/jupyter-agent-2",
@@ -1698,6 +2186,16 @@
       ]
     },
     {
+      "title": "SAIR: Accelerating Pharma R&D with AI-Powered Structural Intelligence",
+      "date": "2025-09-02",
+      "url": "https://huggingface.co/blog/SandboxAQ/sair-data-accelerating-drug-discovery-with-ai",
+      "summary": "A Blog post by SandboxAQ on Hugging Face",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
       "date": "2025-08-19",
       "title": "Generate Images with Claude and Hugging Face",
       "url": "https://huggingface.co/blog/claude-and-mcp",
@@ -1725,6 +2223,16 @@
       "source": "Blog",
       "topics": [
         "Agent"
+      ]
+    },
+    {
+      "title": "Kimina-Prover-RL",
+      "date": "2025-08-14",
+      "url": "https://huggingface.co/blog/project-numina/kimina-prover-rl",
+      "summary": "A Blog post by Project-Numina on Hugging Face",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL"
       ]
     },
     {
@@ -1798,6 +2306,27 @@
       ]
     },
     {
+      "title": "Measuring Open-Source Llama Nemotron Models on DeepResearch Bench",
+      "date": "2025-08-04",
+      "url": "https://huggingface.co/blog/nvidia/ai-q-top-ranking-open-portable-deep-research-agent",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "📚 3LM: A Benchmark for Arabic LLMs in STEM and Code",
+      "date": "2025-08-01",
+      "url": "https://huggingface.co/blog/tiiuae/3lm-benchmark",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
       "date": "2025-07-31",
       "title": "Implementing MCP Servers in Python: An AI Shopping Assistant with Gradio",
       "url": "https://huggingface.co/blog/gradio-vton-mcp",
@@ -1830,6 +2359,16 @@
       "topics": [
         "评测",
         "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Accelerate a World of LLMs on Hugging Face with NVIDIA NIM",
+      "date": "2025-07-21",
+      "url": "https://huggingface.co/blog/nvidia/multi-llm-nim",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
         "大模型研究"
       ]
     },
@@ -1908,6 +2447,17 @@
       ]
     },
     {
+      "title": "Kimina-Prover: Applying Test-time RL Search on Large Formal Reasoning Models",
+      "date": "2025-07-10",
+      "url": "https://huggingface.co/blog/project-numina/kimina-prover",
+      "summary": "A Blog post by Project-Numina on Hugging Face",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
       "date": "2025-07-10",
       "title": "ScreenEnv: Deploy your full stack Desktop Agent",
       "url": "https://huggingface.co/blog/screenenv",
@@ -1963,6 +2513,18 @@
       ]
     },
     {
+      "title": "Announcing NeurIPS 2025 E2LM Competition: Early Training Evaluation of Language Models",
+      "date": "2025-07-04",
+      "url": "https://huggingface.co/blog/tiiuae/e2lm-competition",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
       "date": "2025-07-01",
       "title": "Training and Finetuning Sparse Embedding Models with Sentence Transformers",
       "url": "https://huggingface.co/blog/train-sparse-encoder",
@@ -1972,6 +2534,16 @@
         "后训练与 RL",
         "上下文与记忆",
         "大模型研究"
+      ]
+    },
+    {
+      "title": "Welcome the NVIDIA Llama Nemotron Nano VLM to Hugging Face Hub",
+      "date": "2025-06-27",
+      "url": "https://huggingface.co/blog/nvidia/llama-nemotron-nano-vl",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "模型发布"
       ]
     },
     {
@@ -2044,6 +2616,16 @@
       ]
     },
     {
+      "title": "How Long Prompts Block Other Requests - Optimizing LLM Performance",
+      "date": "2025-06-12",
+      "url": "https://huggingface.co/blog/tngtech/llm-performance-blocked-by-long-prompts",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
       "date": "2025-06-11",
       "title": "Introducing Training Cluster as a Service - a new collaboration with NVIDIA",
       "url": "https://huggingface.co/blog/nvidia-training-cluster",
@@ -2051,6 +2633,16 @@
       "source": "Blog",
       "topics": [
         "AI Infra"
+      ]
+    },
+    {
+      "title": "Post-Training Isaac GR00T N1.5 for LeRobot SO-101 Arm",
+      "date": "2025-06-11",
+      "url": "https://huggingface.co/blog/nvidia/gr00t-n1-5-so101-tuning",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL"
       ]
     },
     {
@@ -2066,6 +2658,16 @@
       ]
     },
     {
+      "title": "Holo1: New family of GUI automation VLMs powering GUI agent Surfer-H",
+      "date": "2025-06-03",
+      "url": "https://huggingface.co/blog/Hcompany/holo1",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
       "date": "2025-06-03",
       "title": "No GPU left behind: Unlocking Efficiency with Co-located vLLM in TRL",
       "url": "https://huggingface.co/blog/vllm-colocate",
@@ -2076,6 +2678,17 @@
         "推理工程",
         "AI Infra",
         "大模型研究"
+      ]
+    },
+    {
+      "title": "Real-Time AI Sound Generation on Arm: A Personal Tool for Creative Freedom",
+      "date": "2025-06-03",
+      "url": "https://huggingface.co/blog/Arm/ai-sound-gen-on-arm",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "对齐与安全"
       ]
     },
     {
@@ -2136,12 +2749,43 @@
       ]
     },
     {
+      "title": "Falcon-Arabic: A Breakthrough in Arabic Language Models",
+      "date": "2025-05-21",
+      "url": "https://huggingface.co/blog/tiiuae/falcon-arabic",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Falcon-H1: A Family of Hybrid-Head Language Models Redefining Efficiency and Performance",
+      "date": "2025-05-21",
+      "url": "https://huggingface.co/blog/tiiuae/falcon-h1",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
       "date": "2025-05-21",
       "title": "nanoVLM: The simplest repository to train your VLM in pure PyTorch",
       "url": "https://huggingface.co/blog/nanovlm",
       "summary": "**nanoVLM** is the *simplest* way to get started with **training** your very own Vision Language Model (VLM) using pure PyTorch. It is lightweight *toolkit* which allows you to launch a VLM training on a free tier colab notebook.",
       "source": "Blog",
       "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Falcon-Edge: A series of powerful, universal, fine-tunable 1.58bit language models.",
+      "date": "2025-05-15",
+      "url": "https://huggingface.co/blog/tiiuae/falcon-edge",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
         "大模型研究"
       ]
     },
@@ -2200,6 +2844,16 @@
       ]
     },
     {
+      "title": "Finetuning olmOCR to be a faithful OCR-Engine",
+      "date": "2025-04-22",
+      "url": "https://huggingface.co/blog/tngtech/finetuning-olmocr-to-be-a-faithful-ocr-engine",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
       "date": "2025-04-16",
       "title": "Cohere on Hugging Face Inference Providers 🔥",
       "url": "https://huggingface.co/blog/inference-providers-cohere",
@@ -2208,6 +2862,28 @@
       "topics": [
         "推理工程",
         "AI Infra"
+      ]
+    },
+    {
+      "title": "Prefill and Decode for Concurrent Requests - Optimizing LLM Performance",
+      "date": "2025-04-16",
+      "url": "https://huggingface.co/blog/tngtech/llm-performance-prefill-decode-concurrent-requests",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "大模型研究",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Visual Salamandra: Pushing the Boundaries of Multimodal Understanding",
+      "date": "2025-04-11",
+      "url": "https://huggingface.co/blog/BSC-LT/visualsalamandra7b",
+      "summary": "A Blog post by Language Technologies Laboratory @ Barcelona Supercomputing Center on Hugging Face",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
       ]
     },
     {
@@ -2240,6 +2916,16 @@
       "title": "The NLP Course is becoming the LLM Course!",
       "url": "https://huggingface.co/blog/llm-course",
       "summary": "Education has always been at the heart of Hugging Face’s mission to democratize AI and we’re doubling down on that by giving hf.co/learn a big upgrade! Our NLP course has been a go-to resource for the open-source AI community for the past 3 years, and it’s now time for a refresh. We’re updating and expanding it to keep…",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Efficient Request Queueing – Optimizing LLM Performance",
+      "date": "2025-04-02",
+      "url": "https://huggingface.co/blog/tngtech/llm-performance-request-queueing",
+      "summary": "",
       "source": "Blog",
       "topics": [
         "大模型研究"
@@ -2477,6 +3163,16 @@
       ]
     },
     {
+      "title": "Mini-R1: Reproduce Deepseek R1 „aha moment“ a RL tutorial",
+      "date": "2025-01-31",
+      "url": "https://huggingface.co/blog/open-r1/mini-r1-contdown-game",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
       "date": "2025-01-30",
       "title": "How to deploy and fine-tune DeepSeek models on AWS",
       "url": "https://huggingface.co/blog/deepseek-r1-aws",
@@ -2529,6 +3225,17 @@
       "topics": [
         "预训练与数据",
         "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Mastering Long Contexts in LLMs with KVPress",
+      "date": "2025-01-23",
+      "url": "https://huggingface.co/blog/nvidia/kvpress",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆",
         "大模型研究"
       ]
     },

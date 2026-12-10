@@ -163,5 +163,8 @@
     }
   ],
   "ignored": [],
-  "aliases": {}
+  "aliases": {},
+  "archives": [
+    "https://sierra.ai/sitemap.xml"
+  ]
 }

@@ -3,6 +3,16 @@
   "fetchedAt": "2026-12-10",
   "posts": [
     {
+      "title": "Solve NCCL Communication Issues Faster with Runtime Diagnostics",
+      "date": "2026-12-09",
+      "url": "https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/",
+      "summary": "The NVIDIA Collective Communications Library (NCCL) implements multi-GPU and multi-node communication primitives optimized for NVIDIA GPUs and networking. When applications fail during communication, the resulting error is often surfaced as a NCCL error. NCCL is a high layer of the communication stack: it connects…",
+      "source": "Technical Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
       "title": "Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation",
       "date": "2026-12-08",
       "url": "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/",

@@ -1,0 +1,344 @@
+{
+  "excluded": [
+    {
+      "title": "Always-on defense with Perplexity Teammates",
+      "date": "2026-12-08",
+      "url": "https://www.perplexity.ai/hub/blog/always-on-defense-with-perplexity-teammates",
+      "summary": "Security Teammates investigate alerts, draft containment plans, and prepare tested fixes across a team's existing tools.",
+      "source": "Hub"
+    },
+    {
+      "title": "Perplexity achieves FedRAMP Moderate certification",
+      "date": "2026-10-28",
+      "url": "https://www.perplexity.ai/hub/blog/new-fedramp-certification-brings-perplexity-to-more-government-workflows",
+      "summary": "Federal agencies can search the live web with Perplexity and get cited answers in a FedRAMP Moderate-certified platform.",
+      "source": "Hub"
+    },
+    {
+      "title": "Introducing the Perplexity Health Advisory Board",
+      "date": "2026-03-19",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-the-perplexity-health-advisory-board",
+      "summary": "The Perplexity Health Advisory Board is a small group of practicing physicians, researchers, and health technology leaders who will help ensure that our…",
+      "source": "Hub"
+    },
+    {
+      "title": "Perplexity Joins the NVIDIA Nemotron Coalition",
+      "date": "2026-03-16",
+      "url": "https://www.perplexity.ai/hub/blog/perplexity-joins-the-nvidia-nemotron-coalition",
+      "summary": "The NVIDIA Nemotron Coalition is a collaboration of AI labs working together to advance open models. Today we are announcing Perplexity is a founding…",
+      "source": "Hub"
+    },
+    {
+      "title": "How People Use AI Agents",
+      "date": "2025-12-09",
+      "url": "https://www.perplexity.ai/hub/blog/how-people-use-ai-agents",
+      "summary": "New Perplexity and Harvard research: most agent use is cognitive work, not errands.",
+      "source": "Hub"
+    },
+    {
+      "title": "Announcing Comet Plus Launch Partners",
+      "date": "2025-10-01",
+      "url": "https://www.perplexity.ai/hub/blog/announcing-comet-plus-launch-partners",
+      "summary": "Delivering premium journalism to a more curious, empowered internet while ensuring that publishers benefit too",
+      "source": "Hub"
+    },
+    {
+      "title": "Introducing Perplexity for Government",
+      "date": "2025-09-08",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-government",
+      "summary": "An initiative that centralizes and expands our efforts to serve those who serve America",
+      "source": "Hub"
+    },
+    {
+      "title": "Welcoming Gannett to the Perplexity Publisher Program",
+      "date": "2025-07-30",
+      "url": "https://www.perplexity.ai/hub/blog/welcoming-gannett-to-the-perplexity-publisher-program",
+      "summary": "Gannett (USA TODAY + 200 local outlets) licenses content to Perplexity, enriching its AI search and Comet browser with trusted journalism while adopting…",
+      "source": "Hub"
+    },
+    {
+      "title": "Perplexity Partners with Wiley to Power Educational AI Search",
+      "date": "2025-05-08",
+      "url": "https://www.perplexity.ai/hub/blog/perplexity-partners-with-wiley-to-power-educational-ai-search",
+      "summary": "Perplexity is partnering with Wiley, one of the world’s largest publishers and trusted leader in research and learning to combine our answer engine with…",
+      "source": "Hub"
+    },
+    {
+      "title": "Announcing Our Global Partnership with Motorola",
+      "date": "2025-04-24",
+      "url": "https://www.perplexity.ai/hub/blog/announcing-our-global-partnership-with-motorola",
+      "summary": "We're excited to announce our global partnership with Motorola. Starting with the new generation of Motorola devices, Perplexity will be pre-installed on…",
+      "source": "Hub"
+    },
+    {
+      "title": "Perplexity Expands Partnership with SoftBank to Launch Enterprise Pro Japan",
+      "date": "2025-03-17",
+      "url": "https://www.perplexity.ai/hub/blog/perplexity-expands-partnership-with-softbank-to-launch-enterprise-pro-japan",
+      "summary": "Perplexity partners with SoftBank to bring Enterprise Pro to Japanese corporations.",
+      "source": "Hub"
+    },
+    {
+      "title": "Welcoming Carbon to the Perplexity Team",
+      "date": "2024-12-18",
+      "url": "https://www.perplexity.ai/hub/blog/welcoming-carbon-to-the-perplexity-team",
+      "summary": "We're excited to announce that we've acquired Carbon, a retrieval engine that connects external data sources to large language models.",
+      "source": "Hub"
+    },
+    {
+      "title": "Perplexity Expands Publisher Program with 15 New Media Partners",
+      "date": "2024-12-05",
+      "url": "https://www.perplexity.ai/hub/blog/perplexity-expands-publisher-program-with-15-new-media-partners",
+      "summary": "Perplexity added major media companies to its publisher revenue-sharing program, including the Los Angeles Times, The Independent, and ADWEEK12. The…",
+      "source": "Hub"
+    },
+    {
+      "title": "Research nonprofits with Charity Navigator on Perplexity",
+      "date": "2024-12-03",
+      "url": "https://www.perplexity.ai/hub/blog/research-nonprofits-with-charity-navigator-on-perplexity",
+      "summary": "Today is Giving Tuesday, and we're making it easier than ever to research and donate to U.S. nonprofits thanks to a new collaboration with Charity…",
+      "source": "Hub"
+    },
+    {
+      "title": "Introducing the Election Information Hub",
+      "date": "2024-11-01",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-the-election-information-hub",
+      "summary": "Understand key issues, vote intelligently, and track election results all on Perplexity.",
+      "source": "Hub"
+    },
+    {
+      "title": "Meet our First Channel Partners & Data Integrators",
+      "date": "2024-10-17",
+      "url": "https://www.perplexity.ai/hub/blog/meet-our-first-channel-partners-data-integrators",
+      "summary": "Expanding our footprint for Enterprise Pro by partnering with industry leaders",
+      "source": "Hub"
+    },
+    {
+      "title": "Perplexity Partners with ElevenLabs to launch 'Discover Daily' Podcast",
+      "date": "2024-02-23",
+      "url": "https://www.perplexity.ai/hub/blog/perplexity-partners-with-elevenlabs-to-launch-discover-daily-podcast",
+      "summary": "Bringing cutting-edge knowledge to your ears",
+      "source": "Hub"
+    },
+    {
+      "title": "Perplexity raises Series B funding round",
+      "date": "2024-01-04",
+      "url": "https://www.perplexity.ai/hub/blog/perplexity-raises-series-b-funding-round",
+      "summary": "Announcing Perplexity's Series B Funding Round",
+      "source": "Hub"
+    },
+    {
+      "title": "Perplexity raises Series A funding round",
+      "date": "2023-03-28",
+      "url": "https://www.perplexity.ai/hub/blog/announcing-our-series-a-funding-round-and-mobile-app-launch",
+      "summary": "Announcing Perplexity's Series A Funding Round and Mobile App Launch",
+      "source": "Hub"
+    }
+  ],
+  "ignored": [],
+  "aliases": {},
+  "archives": [
+    "https://www.perplexity.ai/sitemap.xml"
+  ],
+  "retry": [
+    {
+      "url": "https://www.perplexity.ai/hub/blog/a-local-first-agent-for-private-and-cost-effective-knowledge-work",
+      "source": "Hub",
+      "listed": {}
+    },
+    {
+      "url": "https://www.perplexity.ai/hub/blog/a-student-s-guide-to-using-perplexity-spaces",
+      "source": "Hub",
+      "listed": {}
+    },
+    {
+      "url": "https://www.perplexity.ai/hub/blog/about-the-dow-jones-lawsuit",
+      "source": "Hub",
+      "listed": {}
+    },
+    {
+      "url": "https://www.perplexity.ai/hub/blog/accelerating-sonar-through-speculation",
+      "source": "Hub",
+      "listed": {}
+    },
+    {
+      "url": "https://www.perplexity.ai/hub/blog/advancing-search-augmented-language-models",
+      "source": "Hub",
+      "listed": {}
+    },
+    {
+      "url": "https://www.perplexity.ai/hub/blog/agent-api-now-supports-reusable-agents",
+      "source": "Hub",
+      "listed": {}
+    },
+    {
+      "url": "https://www.perplexity.ai/hub/blog/agent-api-one-place-to-build-with-llms-the-web-and-agents",
+      "source": "Hub",
+      "listed": {}
+    },
+    {
+      "url": "https://www.perplexity.ai/hub/blog/agent-vs-mcp",
+      "source": "Hub",
+      "listed": {}
+    },
+    {
+      "url": "https://www.perplexity.ai/hub/blog/agents-or-bots-making-sense-of-ai-on-the-open-web",
+      "source": "Hub",
+      "listed": {}
+    },
+    {
+      "url": "https://www.perplexity.ai/hub/blog/ai-agent-memory",
+      "source": "Hub",
+      "listed": {}
+    },
+    {
+      "url": "https://www.perplexity.ai/hub/blog/ai-alignment",
+      "source": "Hub",
+      "listed": {}
+    },
+    {
+      "url": "https://www.perplexity.ai/hub/blog/ai-compliance",
+      "source": "Hub",
+      "listed": {}
+    },
+    {
+      "url": "https://www.perplexity.ai/hub/blog/ai-costs",
+      "source": "Hub",
+      "listed": {}
+    },
+    {
+      "url": "https://www.perplexity.ai/hub/blog/ai-data-enrichment",
+      "source": "Hub",
+      "listed": {}
+    },
+    {
+      "url": "https://www.perplexity.ai/hub/blog/ai-for-market-research",
+      "source": "Hub",
+      "listed": {}
+    },
+    {
+      "url": "https://www.perplexity.ai/hub/blog/ai-gateway",
+      "source": "Hub",
+      "listed": {}
+    },
+    {
+      "url": "https://www.perplexity.ai/hub/blog/ai-hallucination",
+      "source": "Hub",
+      "listed": {}
+    },
+    {
+      "url": "https://www.perplexity.ai/hub/blog/ai-in-the-workplace",
+      "source": "Hub",
+      "listed": {}
+    },
+    {
+      "url": "https://www.perplexity.ai/hub/blog/ai-integration",
+      "source": "Hub",
+      "listed": {}
+    },
+    {
+      "url": "https://www.perplexity.ai/hub/blog/ai-memory",
+      "source": "Hub",
+      "listed": {}
+    },
+    {
+      "url": "https://www.perplexity.ai/hub/blog/ai-personal-assistants",
+      "source": "Hub",
+      "listed": {}
+    },
+    {
+      "url": "https://www.perplexity.ai/hub/blog/ai-research",
+      "source": "Hub",
+      "listed": {}
+    },
+    {
+      "url": "https://www.perplexity.ai/hub/blog/ai-sycophancy",
+      "source": "Hub",
+      "listed": {}
+    },
+    {
+      "url": "https://www.perplexity.ai/hub/blog/ai-tools-for-consultants",
+      "source": "Hub",
+      "listed": {}
+    },
+    {
+      "url": "https://www.perplexity.ai/hub/blog/announcing-our-partnership-with-the-united-states-government",
+      "source": "Hub",
+      "listed": {}
+    },
+    {
+      "url": "https://www.perplexity.ai/hub/blog/announcing-premium-health-sources",
+      "source": "Hub",
+      "listed": {}
+    },
+    {
+      "url": "https://www.perplexity.ai/hub/blog/answers-for-every-investor",
+      "source": "Hub",
+      "listed": {}
+    },
+    {
+      "url": "https://www.perplexity.ai/hub/blog/architecting-and-evaluating-an-ai-first-search-api",
+      "source": "Hub",
+      "listed": {}
+    },
+    {
+      "url": "https://www.perplexity.ai/hub/blog/autonomous-agent",
+      "source": "Hub",
+      "listed": {}
+    },
+    {
+      "url": "https://www.perplexity.ai/hub/blog/book-a-table-with-perplexity-and-opentable",
+      "source": "Hub",
+      "listed": {}
+    },
+    {
+      "url": "https://www.perplexity.ai/hub/blog/brain-agentic-memory-as-a-knowledge-wiki",
+      "source": "Hub",
+      "listed": {}
+    },
+    {
+      "url": "https://www.perplexity.ai/hub/blog/bringing-perplexity-to-education-and-not-for-profits",
+      "source": "Hub",
+      "listed": {}
+    },
+    {
+      "url": "https://www.perplexity.ai/hub/blog/bullying-is-not-innovation",
+      "source": "Hub",
+      "listed": {}
+    },
+    {
+      "url": "https://www.perplexity.ai/hub/blog/cobbledb",
+      "source": "Hub",
+      "listed": {}
+    },
+    {
+      "url": "https://www.perplexity.ai/hub/blog/comet-for-android-is-here",
+      "source": "Hub",
+      "listed": {}
+    },
+    {
+      "url": "https://www.perplexity.ai/hub/blog/comet-is-now-available-to-everyone-worldwide",
+      "source": "Hub",
+      "listed": {}
+    },
+    {
+      "url": "https://www.perplexity.ai/hub/blog/computer-adds-automations-for-ongoing-work",
+      "source": "Hub",
+      "listed": {}
+    },
+    {
+      "url": "https://www.perplexity.ai/hub/blog/computer-adds-effort-mode-for-model-selection",
+      "source": "Hub",
+      "listed": {}
+    },
+    {
+      "url": "https://www.perplexity.ai/hub/blog/computer-in-slack-from-shared-context-to-finished-work",
+      "source": "Hub",
+      "listed": {}
+    },
+    {
+      "url": "https://www.perplexity.ai/hub/blog/contextual-embedding-beyond-the-gold-passage",
+      "source": "Hub",
+      "listed": {}
+    }
+  ]
+}

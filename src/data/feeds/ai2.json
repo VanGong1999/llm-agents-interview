@@ -3,6 +3,40 @@
   "fetchedAt": "2026-12-10",
   "posts": [
     {
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "date": "2026-12-08",
+      "url": "https://allenai.org/blog/specter3",
+      "summary": "SPECTER3 is a family of open embedding models for scientific papers and patents, released alongside SPECTER-Bench for training and evaluating scientific search and patent retrieval systems.",
+      "source": "Blog",
+      "topics": [
+        "评测",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Introducing Vernier, our new model that learns how the land shapes surface weather at high resolutions",
+      "date": "2026-12-07",
+      "url": "https://allenai.org/blog/weather-downscaling",
+      "summary": "Vernier increases the resolution of NOAA’s operational forecasts 30-fold, using OlmoEarth embeddings and terrain, trained only on weather stations.",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "date": "2026-12-03",
+      "url": "https://allenai.org/blog/molmo3",
+      "summary": "Molmo 3 is an open vision-language model family combining 3D perception, visual grounding, and spatial and embodied reasoning with general image and video understanding, with 4B and 8B weights, training data, and code.",
+      "source": "Blog",
+      "topics": [
+        "预训练与数据",
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
       "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
       "date": "2026-12-02",
       "url": "https://allenai.org/blog/molmoweb2",

@@ -12896,5 +12896,8 @@
     }
   ],
   "ignored": [],
-  "aliases": {}
+  "aliases": {},
+  "archives": [
+    "https://developer.nvidia.com/blog/wp-json/wp/v2/posts"
+  ]
 }

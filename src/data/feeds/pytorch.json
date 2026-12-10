@@ -3,6 +3,16 @@
   "fetchedAt": "2026-12-10",
   "posts": [
     {
+      "title": "PyTorch Profiler Integration with Spyre",
+      "date": "2026-12-10",
+      "url": "https://pytorch.org/blog/pytorch-profiler-integration-with-spyre/",
+      "summary": "TL;DR Earlier PyTorch Profiler supported accelerator profiling by requiring accelerator backends to check in backend specific profiling code into PyTorch Kineto. With the new REGISTER_PRIVATEUSE1_PROFILER macro, any out-of-tree backend can... The post PyTorch Profiler Integration with Spyre appeared first on PyTorch .",
+      "source": "PyTorch Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
       "title": "Building the Open Intelligence Layer: Quarterly Progress Across PyTorch Foundation Projects",
       "date": "2026-12-04",
       "url": "https://pytorch.org/blog/building-the-open-intelligence-layer-quarterly-progress-across-pytorch-foundation-projects/",

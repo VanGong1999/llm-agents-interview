@@ -101,5 +101,8 @@
     "https://www.together.ai/blog/sota-search-stack-for-llms",
     "https://www.together.ai/blog/what-are-llms"
   ],
-  "aliases": {}
+  "aliases": {},
+  "archives": [
+    "https://www.together.ai/sitemap.xml"
+  ]
 }

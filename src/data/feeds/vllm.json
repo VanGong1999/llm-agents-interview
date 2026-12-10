@@ -3,6 +3,17 @@
   "fetchedAt": "2026-12-10",
   "posts": [
     {
+      "title": "How vLLM and NVIDIA NIM Accelerate Open Model Inference",
+      "date": "2026-12-09",
+      "url": "https://vllm.ai/blog/2026-12-09-vllm-nvidia-nim-open-model-inference",
+      "summary": "vLLM powers NVIDIA NIM deployments for a wide range of open models, with validated profiles for NVIDIA GPUs and Kubernetes deployment options through NVIDIA Dyn",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
       "title": "MixFusion in vLLM-Omni: Mixed-Resolution Batching for Diffusion Serving",
       "date": "2026-12-07",
       "url": "https://vllm.ai/blog/2026-12-07-mixfusion",

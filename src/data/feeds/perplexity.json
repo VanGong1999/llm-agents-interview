@@ -1,5 +1,2075 @@
 {
   "id": "perplexity",
   "fetchedAt": "2026-12-10",
-  "posts": []
+  "posts": [
+    {
+      "title": "Teammates now work together, and with your whole team",
+      "date": "2026-12-09",
+      "url": "https://www.perplexity.ai/hub/blog/multiplayer-teammates",
+      "summary": "Bring colleagues and multiple Perplexity Teammates into one shared Project to edit deliverables and move work forward.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "What Is a Non-Human Identity (NHI)? How to Govern It",
+      "date": "2026-12-09",
+      "url": "https://www.perplexity.ai/hub/blog/non-human-identity",
+      "summary": "Learn what a non-human identity (NHI) is, why NHIs are the #1 identity threat, and how to govern them in four steps.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "AI watermarking: how it works and what it proves",
+      "date": "2026-12-08",
+      "url": "https://www.perplexity.ai/hub/blog/ai-watermarking",
+      "summary": "Learn how AI watermarking works for text, images, and video, which AI tools add watermarks, and how to check for them.",
+      "source": "Hub",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Deterministic AI: Definitions, Limits, and LLM Consistency",
+      "date": "2026-12-07",
+      "url": "https://www.perplexity.ai/hub/blog/deterministic-ai",
+      "summary": "Learn what deterministic AI is, how it differs from probabilistic AI, its limits, and how close LLMs can get.",
+      "source": "Hub",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How Perplexity defends at machine speed",
+      "date": "2026-12-07",
+      "url": "https://www.perplexity.ai/hub/blog/how-perplexity-defends-at-machine-speed",
+      "summary": "Perplexity uses agents to triage alerts, patch vulnerabilities, and contain threats with human approval.",
+      "source": "Hub",
+      "topics": [
+        "Agent",
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Pre-built teammates get work started faster",
+      "date": "2026-12-07",
+      "url": "https://www.perplexity.ai/hub/blog/pre-built-teammates-get-work-started-faster",
+      "summary": "Perplexity's pre-built Teammates include workflows, schedules, and approval rules, so teams can hand off recurring work.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Introducing Code Mode in the Agent API",
+      "date": "2026-12-03",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-code-mode-in-the-agent-api",
+      "summary": "Code Mode in the Agent API replaces tool-call round-trips with one parallel script, raising WANDR scores at lower cost.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Prompt bloat: causes, costs, and fixes",
+      "date": "2026-12-03",
+      "url": "https://www.perplexity.ai/hub/blog/prompt-bloat",
+      "summary": "What prompt bloat is, why it raises LLM costs and slows responses, and 9 ways to cut bloat without losing accuracy.",
+      "source": "Hub",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "AI tokens explained: the cost of every AI prompt",
+      "date": "2026-12-02",
+      "url": "https://www.perplexity.ai/hub/blog/ai-tokens",
+      "summary": "Learn what AI tokens are, how tokenization works, how to count tokens across models, and how to cut AI prompt costs.",
+      "source": "Hub",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How Perplexity defended against an autonomous AI attacker",
+      "date": "2026-12-02",
+      "url": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
+      "summary": "Perplexity detected and contained an autonomous AI agent probing its systems for cloud and AI-service credentials.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Comet Browser vs. Chrome: Key Differences & Comparison",
+      "date": "2026-12-01",
+      "url": "https://www.perplexity.ai/hub/blog/comet-browser-vs-chrome",
+      "summary": "Compare Comet Browser vs. Chrome across search, AI assistants, agentic browsing, privacy, and extensions.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "MCP vs. Skills: Key Differences & When to Use Each",
+      "date": "2026-11-30",
+      "url": "https://www.perplexity.ai/hub/blog/mcp-vs-skills",
+      "summary": "Compare MCP vs. skills: key differences, pros and cons, practical examples, and when to use each or both together.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Context compaction in AI: how it works and what to do",
+      "date": "2026-11-25",
+      "url": "https://www.perplexity.ai/hub/blog/context-compaction",
+      "summary": "Learn what context compaction is, how AI summarizes long chats, its limits, and how to keep long sessions accurate.",
+      "source": "Hub",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Freeze the web with Perplexity Time Machine",
+      "date": "2026-11-25",
+      "url": "https://www.perplexity.ai/hub/blog/freeze-the-web-with-perplexity-time-machine",
+      "summary": "Time Machine adds a date cutoff to the Search API and Context API so agents see the web as it was, up to 365 days back.",
+      "source": "Hub",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Perplexity Pro now includes weekly Computer usage",
+      "date": "2026-11-25",
+      "url": "https://www.perplexity.ai/hub/blog/perplexity-pro-now-includes-weekly-computer-usage",
+      "summary": "Run Computer tasks on desktop and mobile with a weekly usage meter in Pro. See how resets, credits and auto-refill work.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How to create an internal search engine: a guide",
+      "date": "2026-11-24",
+      "url": "https://www.perplexity.ai/hub/blog/internal-search",
+      "summary": "Learn how to create an internal search engine for your website or workplace: indexing, permissions, ranking, and more.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "AI orchestration layer for enterprises: explained",
+      "date": "2026-11-23",
+      "url": "https://www.perplexity.ai/hub/blog/orchestration-layer",
+      "summary": "Learn what an AI orchestration layer is, how it works, when enterprises need one, and how to implement it.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "What Is RAG as a Service (RaaS)? Use Cases and Top Providers",
+      "date": "2026-11-19",
+      "url": "https://www.perplexity.ai/hub/blog/rag-as-a-service",
+      "summary": "Learn what RAG as a service (RaaS) is, how it compares to self-hosted RAG, key enterprise use cases, and top providers.",
+      "source": "Hub",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Context Rot in AI Agents: Why Long Tasks Lose Accuracy",
+      "date": "2026-11-18",
+      "url": "https://www.perplexity.ai/hub/blog/context-rot",
+      "summary": "Context rot makes AI agents lose accuracy on long tasks. Learn what causes it and how to keep agent tasks reliable.",
+      "source": "Hub",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Self-improving skills",
+      "date": "2026-11-18",
+      "url": "https://www.perplexity.ai/hub/blog/self-improving-skills",
+      "summary": "How Perplexity Brain learns recurring procedures from experience and keeps them current.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Work with teammates on mobile with voice mode",
+      "date": "2026-11-18",
+      "url": "https://www.perplexity.ai/hub/blog/work-with-teammates-on-mobile-with-voice-mode",
+      "summary": "Perplexity Max subscribers can call teammates to assign tasks, review findings, and change priorities from their phones.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Context API extracts full context from any web page",
+      "date": "2026-11-17",
+      "url": "https://www.perplexity.ai/hub/blog/context-api-extracts-full-context-from-any-web-page",
+      "summary": "Use Perplexity Context API to give AI agents clean Markdown, links, and relevant passages from cached or live web pages.",
+      "source": "Hub",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Introducing Computer’s Multiagent effort level",
+      "date": "2026-11-17",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-computer-multiagent",
+      "summary": "Perplexity Computer’s Multiagent effort level coordinates AI models to analyze complex tasks and cross-check their work.",
+      "source": "Hub",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Orchestrator: One API for frontier and open-weight models",
+      "date": "2026-11-17",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-orchestrator",
+      "summary": "Perplexity Orchestrator provides access to frontier and open-weight models with unified billing and failover in one API.",
+      "source": "Hub",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Orchestrator: one API for reliable inference",
+      "date": "2026-11-17",
+      "url": "https://www.perplexity.ai/hub/blog/orchestrator-one-api-for-reliable-inference",
+      "summary": "Connect to open-weight and proprietary AI models through one API with unified billing and automatic same-model failover.",
+      "source": "Hub",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "What Is RAG? Retrieval-Augmented Generation Explained",
+      "date": "2026-11-17",
+      "url": "https://www.perplexity.ai/hub/blog/rag",
+      "summary": "What is RAG? Learn how retrieval-augmented generation works, the main types of RAG, and real-world use cases.",
+      "source": "Hub",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "AGI vs. AI: Key differences and how to evaluate AGI claims",
+      "date": "2026-11-16",
+      "url": "https://www.perplexity.ai/hub/blog/agi-vs-ai",
+      "summary": "Compare AI and AGI, explore competing definitions and learn how to assess benchmarks and claims of general intelligence.",
+      "source": "Hub",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "Introducing Perplexity Frontier Research",
+      "date": "2026-11-16",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-frontier-research",
+      "summary": "Our mission and research agenda for advancing autonomous discovery through open algorithms, models, and evaluations.",
+      "source": "Hub",
+      "topics": [
+        "模型发布",
+        "评测"
+      ]
+    },
+    {
+      "title": "Introducing Perplexity’s Monitor API",
+      "date": "2026-11-16",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-perplexitys-monitor-api",
+      "summary": "Track web developments and page changes with Perplexity’s Monitor API. Get relevant updates delivered through a webhook.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Types of Search Engines: Crawlers, Meta Search, and AI",
+      "date": "2026-11-13",
+      "url": "https://www.perplexity.ai/hub/blog/types-of-search-engine",
+      "summary": "Types of search engine explained: crawler-based, meta search, and AI answer engines, plus privacy, vertical, and more.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Context window: what it is and how it affects AI use",
+      "date": "2026-11-12",
+      "url": "https://www.perplexity.ai/hub/blog/context-window",
+      "summary": "A context window is how much text an AI can use at once. Learn how it's measured, what fills it, and how to manage it.",
+      "source": "Hub",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Perplexity Decider v1.3: Training, eval, and use cases",
+      "date": "2026-11-12",
+      "url": "https://www.perplexity.ai/hub/blog/perplexity-decider",
+      "summary": "How we train and evaluate Decider v1.3 and Decider Flash, with locate extraction, real-world results, and costs.",
+      "source": "Hub",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "Escaping SPACE: Part II",
+      "date": "2026-11-11",
+      "url": "https://www.perplexity.ai/hub/blog/escaping-space-part-ii",
+      "summary": "Model behavior in red-teaming experiments.",
+      "source": "Hub",
+      "topics": [
+        "对齐与安全",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "MCP Architecture: Full Technical Breakdown With Diagrams",
+      "date": "2026-11-10",
+      "url": "https://www.perplexity.ai/hub/blog/mcp-architecture",
+      "summary": "MCP architecture explained: how hosts, clients, and servers work, plus the data and transport layers, with diagrams.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "AI Accessibility: A Guide to Uses, Tools, and Limits",
+      "date": "2026-11-06",
+      "url": "https://www.perplexity.ai/hub/blog/ai-accessibility",
+      "summary": "How AI helps people with disabilities, how to use it to make content accessible, and where AI accessibility falls short.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "AI Agent Orchestration: Failures, Approvals, and Retries",
+      "date": "2026-11-05",
+      "url": "https://www.perplexity.ai/hub/blog/ai-agent-orchestration",
+      "summary": "AI agent orchestration best practices for handling failures, retries, approvals, and state in production workflows.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Improvements to every Agent API effort level",
+      "date": "2026-11-05",
+      "url": "https://www.perplexity.ai/hub/blog/improvements-to-every-agent-api-effort-level",
+      "summary": "Perplexity Agent API effort levels now cost less, with equal or better research quality and a new ultra level for depth.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "MCP Security: 11 Risks and How to Protect Against Them",
+      "date": "2026-11-04",
+      "url": "https://www.perplexity.ai/hub/blog/mcp-security",
+      "summary": "MCP security: learn 11 common MCP risks, from prompt injection to token misuse, and how to protect your MCP system.",
+      "source": "Hub",
+      "topics": [
+        "Agent",
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Teammates are agents for complex, ongoing work",
+      "date": "2026-11-04",
+      "url": "https://www.perplexity.ai/hub/blog/teammates-are-agents-for-complex-ongoing-work",
+      "summary": "Perplexity teammates coordinate AI agents, manage ongoing projects, and follow through across ops, marketing, and more.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Web grounding for the Decisions API",
+      "date": "2026-11-04",
+      "url": "https://www.perplexity.ai/hub/blog/web-grounding-for-the-decisions-api",
+      "summary": "Ground decisions in current web facts with Perplexity’s Decisions API. Add live search for accurate, up-to-date answers.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Computer for e-commerce is built for brand growth",
+      "date": "2026-11-03",
+      "url": "https://www.perplexity.ai/hub/blog/computer-for-e-commerce-is-built-for-brand-growth",
+      "summary": "Use Computer for e-commerce to analyze Shopify sales, build product pages, and create ad and email campaigns for growth.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Building stronger defenses for real-world prompt injection",
+      "date": "2026-11-02",
+      "url": "https://www.perplexity.ai/hub/blog/browsesafe-plus-plus",
+      "summary": "BrowseSafe++ is an open benchmark built from real-world injections. We also release a pair of lightweight detectors and adaptive testing for browser agents.",
+      "source": "Hub",
+      "topics": [
+        "Agent",
+        "对齐与安全",
+        "评测"
+      ]
+    },
+    {
+      "title": "The Knowledge Talk",
+      "date": "2026-11-01",
+      "url": "https://www.perplexity.ai/hub/blog/the-knowledge-talk",
+      "summary": "Aravind Srinivas at the Cambridge Union on why knowledge decays, compounds like money, and what AI is really for.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How to Fine-Tune an LLM [+When to Use RAG]",
+      "date": "2026-10-30",
+      "url": "https://www.perplexity.ai/hub/blog/fine-tuning-llm",
+      "summary": "Learn how to fine-tune an LLM step by step, compare LoRA and QLoRA, and see when RAG or prompting is the better choice.",
+      "source": "Hub",
+      "topics": [
+        "后训练与 RL",
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Text embeddings explained: how they work [+examples]",
+      "date": "2026-10-29",
+      "url": "https://www.perplexity.ai/hub/blog/text-embeddings",
+      "summary": "Learn what text embeddings are, how they work, and how to choose the right embedding model, with real-world examples.",
+      "source": "Hub",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Basic RAG Implementation: A Step-by-Step Tutorial",
+      "date": "2026-10-28",
+      "url": "https://www.perplexity.ai/hub/blog/rag-implementation",
+      "summary": "Learn RAG implementation step by step: build a basic RAG system with Python, ChromaDB, and Perplexity's API.",
+      "source": "Hub",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "How Does an LLM Gateway Work? A Practical Guide",
+      "date": "2026-10-27",
+      "url": "https://www.perplexity.ai/hub/blog/llm-gateway",
+      "summary": "Learn how an LLM gateway routes, secures, and logs model calls, plus the risks and features to weigh before production.",
+      "source": "Hub",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "What Is RAG Architecture? Definition and Examples",
+      "date": "2026-10-26",
+      "url": "https://www.perplexity.ai/hub/blog/rag-architecture",
+      "summary": "Learn the types of RAG architecture, how they differ and overlap, with detailed real-world examples.",
+      "source": "Hub",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "How to evaluate AI agents: test sets, graders, regressions",
+      "date": "2026-10-22",
+      "url": "https://www.perplexity.ai/hub/blog/ai-agent-evaluation",
+      "summary": "Learn how to evaluate AI agents with test sets, code and LLM graders, repeated trials, and regression checks.",
+      "source": "Hub",
+      "topics": [
+        "Agent",
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "A good teacher meets the student where they are",
+      "date": "2026-10-21",
+      "url": "https://www.perplexity.ai/hub/blog/a-good-teacher-meets-the-student-where-they-are",
+      "summary": "JOLT jointly trains a teacher and student to improve reasoning, agentic performance, and training efficiency.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How to Track and Control Team Token Spend",
+      "date": "2026-10-21",
+      "url": "https://www.perplexity.ai/hub/blog/token-spend",
+      "summary": "Learn how to track team token spend, what drives it up, and how to use controls and budgets to reduce it.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Computer on enterprise infrastructure with Valarian",
+      "date": "2026-10-20",
+      "url": "https://www.perplexity.ai/hub/blog/perplexity-brings-computer-to-enterprise-infrastructure-with-valarian",
+      "summary": "Perplexity and Valarian bring Computer to institutional infrastructure with controls for sensitive data and regulated workloads",
+      "source": "Hub",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Perplexity Computer runs fully local on Mac",
+      "date": "2026-10-20",
+      "url": "https://www.perplexity.ai/hub/blog/perplexity-computer-now-runs-fully-local-on-mac",
+      "summary": "Perplexity Computer runs fully local on Mac: Work across private files and native apps with AI that stays on your device",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Harness engineering: what it is and how it works",
+      "date": "2026-10-19",
+      "url": "https://www.perplexity.ai/hub/blog/harness-engineering",
+      "summary": "Harness engineering explained: how the code around an AI model runs agents, manages context, and checks their work.",
+      "source": "Hub",
+      "topics": [
+        "Agent",
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "What Is LLM Security? How to Mitigate the OWASP Top 10",
+      "date": "2026-10-16",
+      "url": "https://www.perplexity.ai/hub/blog/llm-security",
+      "summary": "LLM security explained: the OWASP Top 10 risks for LLM apps, with real examples and practical ways to limit the damage.",
+      "source": "Hub",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "How to use AI for studying: 5 methods that work",
+      "date": "2026-10-15",
+      "url": "https://www.perplexity.ai/hub/blog/how-to-use-ai-for-studying",
+      "summary": "Turn AI into a study partner with quizzes, spaced review and prompts that build recall instead of giving you the answers",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Open-sourcing SPACE, the sandbox platform behind Computer",
+      "date": "2026-10-15",
+      "url": "https://www.perplexity.ai/hub/blog/open-sourcing-space",
+      "summary": "Perplexity open-sources SPACE, the sandbox platform behind Computer, to help developers build safer autonomous AI agents",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How SPACE routes requests to the right sandbox execution",
+      "date": "2026-10-14",
+      "url": "https://www.perplexity.ai/hub/blog/how-space-routes-requests-to-the-right-sandbox-execution",
+      "summary": "Discover how SPACE binds AI agent requests to the right sandbox execution with signed routes and identity checks.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "What Are MCP Tools and How Do AI Models Use Them?",
+      "date": "2026-10-14",
+      "url": "https://www.perplexity.ai/hub/blog/mcp-tools",
+      "summary": "Learn what MCP tools are, how AI models discover and call them, and how to avoid common MCP tool problems.",
+      "source": "Hub",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Building shared workspaces for people and agents",
+      "date": "2026-10-12",
+      "url": "https://www.perplexity.ai/hub/blog/building-shared-workspaces-for-people-and-agents",
+      "summary": "How Perplexity Projects keep long-running work persistent, concurrent, and traceable.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "AI guardrails: What they are and seven practical examples",
+      "date": "2026-10-08",
+      "url": "https://www.perplexity.ai/hub/blog/ai-guardrails",
+      "summary": "Learn what AI guardrails are, how they work at each stage of an AI system, and see seven practical examples in action.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Multimodal embeddings beyond a single vector",
+      "date": "2026-10-07",
+      "url": "https://www.perplexity.ai/hub/blog/multimodal-embeddings-beyond-a-single-vector",
+      "summary": "A new family of late-interaction models for text and image retrieval, with a shared embedding space across model sizes.",
+      "source": "Hub",
+      "topics": [
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "RAG vs. LLM: Definitions, Differences, and Use Cases",
+      "date": "2026-10-07",
+      "url": "https://www.perplexity.ai/hub/blog/rag-vs-llm",
+      "summary": "RAG vs. LLM: how retrieval-augmented generation differs from LLM-only AI, key use cases, and when to combine them.",
+      "source": "Hub",
+      "topics": [
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "10 Best AI Collaboration Tools",
+      "date": "2026-10-06",
+      "url": "https://www.perplexity.ai/hub/blog/ai-collaboration-tools",
+      "summary": "Compare the 10 best AI collaboration tools, including Slack, Notion, ClickUp, and Asana, by AI features and pricing.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "9 RAG Examples: Real-World Use Cases and Architectures",
+      "date": "2026-10-05",
+      "url": "https://www.perplexity.ai/hub/blog/rag-example",
+      "summary": "Explore 9 real-world RAG examples, from web search to agentic commerce, and the RAG architectures that power them.",
+      "source": "Hub",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "AI maturity: what it means for your organization",
+      "date": "2026-10-02",
+      "url": "https://www.perplexity.ai/hub/blog/ai-maturity",
+      "summary": "Explore AI maturity stages, frameworks, and practical steps to assess and advance AI in your organization.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Perplexity and American Express: AI for growing businesses",
+      "date": "2026-10-01",
+      "url": "https://www.perplexity.ai/hub/blog/perplexity-and-american-express-make-ai-easier-for-growing-businesses",
+      "summary": "Explore 10 business Skills by Perplexity and American Express for cash flow forecasting, marketing and more in Computer.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How we engineer safer agents",
+      "date": "2026-09-29",
+      "url": "https://www.perplexity.ai/hub/blog/how-we-engineer-safer-agents",
+      "summary": "Layered safeguards, independent monitoring, and human oversight across Perplexity’s cloud, browser, and endpoint agents.",
+      "source": "Hub",
+      "topics": [
+        "Agent",
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "MCP vs. API: Definitions, Differences, and Use Cases",
+      "date": "2026-09-28",
+      "url": "https://www.perplexity.ai/hub/blog/mcp-vs-api",
+      "summary": "Compare MCP vs. API: key differences, technical examples, benefits, and when to use each for AI integrations.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Photon: Building a Retrieval and Ranking Engine From Scratch",
+      "date": "2026-09-24",
+      "url": "https://www.perplexity.ai/hub/blog/photon",
+      "summary": "How specialized data formats, batched reads, and the separation of index building from query serving improve AI-native search.",
+      "source": "Hub",
+      "topics": [
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Portable Computer comes to AMD-Powered Agentic PCs",
+      "date": "2026-09-24",
+      "url": "https://www.perplexity.ai/hub/blog/portable-computer-comes-to-amd-powered-agentic-pcs",
+      "summary": "Portable Computer runs on AMD Ryzen AI Max systems. Run local AI tasks and recurring workflows without spending credits.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Escaping SPACE: Part I",
+      "date": "2026-09-23",
+      "url": "https://www.perplexity.ai/hub/blog/escaping-space-part-i",
+      "summary": "Red-Teaming VM Isolation and Network Confinement for AI Agents.",
+      "source": "Hub",
+      "topics": [
+        "Agent",
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "The AI literacy gap is growing. Here’s how to close it.",
+      "date": "2026-09-22",
+      "url": "https://www.perplexity.ai/hub/blog/ai-literacy",
+      "summary": "Learn what AI literacy is and how to build it with hands-on practice, checking sources, and evaluating AI output safely.",
+      "source": "Hub",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "Learning from Real-World Experience",
+      "date": "2026-09-21",
+      "url": "https://www.perplexity.ai/hub/blog/learning-from-real-world-experience",
+      "summary": "Post-training a Perplexity Computer model to imitate successful behaviors, reduce the need for user corrections, and avoid tool errors.",
+      "source": "Hub",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "How AI Detectors Work and Why Scores Don’t Prove Authorship",
+      "date": "2026-09-15",
+      "url": "https://www.perplexity.ai/hub/blog/ai-detector",
+      "summary": "Learn how AI detectors analyze writing, what scores mean, and why a percentage alone cannot prove who wrote the text.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Perplexity comes to more Windows PCs with HP",
+      "date": "2026-09-15",
+      "url": "https://www.perplexity.ai/hub/blog/perplexity-comes-to-more-windows-pcs-with-hp",
+      "summary": "HP pre-loads the Perplexity Windows app onto Windows PCs for sourced answers, local work, and connected apps.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Shadow AI: Why employees go around IT, and what ends It",
+      "date": "2026-09-15",
+      "url": "https://www.perplexity.ai/hub/blog/shadow-ai",
+      "summary": "Discover why employees use shadow AI, the risks it creates, why bans fail, and how companies can end workarounds safely.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Portable Computer for Windows is here",
+      "date": "2026-09-14",
+      "url": "https://www.perplexity.ai/hub/blog/portable-computer-for-windows-is-here",
+      "summary": "Portable Computer for Windows keeps sensitive work local, runs recurring tasks and long workflows without using credits.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Q2D-Web: Evaluating First-Stage Retrievers at Scale",
+      "date": "2026-09-09",
+      "url": "https://www.perplexity.ai/hub/blog/q2d-web",
+      "summary": "A benchmark and leaderboard with 70 thousand agent queries, 190 million web documents, and three sets of relevance judgements.",
+      "source": "Hub",
+      "topics": [
+        "Agent",
+        "评测"
+      ]
+    },
+    {
+      "title": "Fast Embeddings on GPUs",
+      "date": "2026-09-04",
+      "url": "https://www.perplexity.ai/hub/blog/fast-embeddings-on-gpus",
+      "summary": "Fast and accurate search is vital to all of Perplexity, from Search and Computer to our API Platform. Behind the scenes, the heavy lifting is done by embedding",
+      "source": "Hub",
+      "topics": [
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Introducing Hybrid Compute on Mac",
+      "date": "2026-09-01",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-hybrid-compute-on-mac",
+      "summary": "Perplexity Computer uses cloud AI and local models on Mac, keeping sensitive files and information on the device.",
+      "source": "Hub",
+      "topics": [
+        "Agent",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Optimizing On-Device Inference for Apple Silicon",
+      "date": "2026-09-01",
+      "url": "https://www.perplexity.ai/hub/blog/optimizing-on-device-inference-for-apple-silicon",
+      "summary": "A custom local engine that improves prefill and decode throughput",
+      "source": "Hub",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "PII-TRACE: Detecting Personal Data Before It Leaves a Device",
+      "date": "2026-09-01",
+      "url": "https://www.perplexity.ai/hub/blog/pii-trace-detecting-personal-data-before-it-leaves-the-device",
+      "summary": "Discover how PII-TRACE tests recurring PII detection in long multilingual conversations with a compact 0.6B local model.",
+      "source": "Hub",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Computer Connects to 20+ New Licensed Finance Data Sources",
+      "date": "2026-08-25",
+      "url": "https://www.perplexity.ai/hub/blog/computer-connects-to-20-new-licensed-finance-data-sources",
+      "summary": "Perplexity Computer connects to new licensed finance data sources, including D&B, Guidepoint, IBISWorld, and 20+ others.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Introducing Portable Computer for local-first AI",
+      "date": "2026-08-25",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-portable-computer-for-local-first-ai",
+      "summary": "Perplexity's Portable Computer brings local-first AI to NVIDIA's DGX Spark.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Computer now works in email",
+      "date": "2026-08-18",
+      "url": "https://www.perplexity.ai/hub/blog/computer-now-works-in-email",
+      "summary": "Send, forward, or cc computer@perplexity.com to run a full Computer task from your inbox. Deliverables come back in the same thread.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How to use AI in a small business",
+      "date": "2026-08-18",
+      "url": "https://www.perplexity.ai/hub/blog/how-to-use-ai-in-a-small-business",
+      "summary": "Ready-to-use prompts, a pilot framework, ROI math, and hire-vs-AI calls for small businesses using AI.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Computer for Builders",
+      "date": "2026-08-06",
+      "url": "https://www.perplexity.ai/hub/blog/computer-for-builders",
+      "summary": "Perplexity automates coding, deploying, monitoring, and growth reporting for solo founders and small engineering teams.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Spaces are now Projects",
+      "date": "2026-07-30",
+      "url": "https://www.perplexity.ai/hub/blog/spaces-are-now-projects",
+      "summary": "Projects are a single place to manage, create, and collaborate on tasks with shared files and memory.",
+      "source": "Hub",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Securing Agents Across Perplexity’s Client Endpoints with Numbat",
+      "date": "2026-07-29",
+      "url": "https://www.perplexity.ai/hub/blog/securing-agents-across-perplexity-s-client-endpoints-with-numbat",
+      "summary": "Numbat is Perplexity’s open-source agent security suite for client endpoints. It detects, prevents, and investigates risky AI agent behavior on macOS",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Model Council comes to Computer",
+      "date": "2026-07-28",
+      "url": "https://www.perplexity.ai/hub/blog/model-council-comes-to-computer",
+      "summary": "Model Council now runs in Computer, turning multi-model consensus into reports, decks, and work-ready assets.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Personal Computer is now available on Windows",
+      "date": "2026-07-28",
+      "url": "https://www.perplexity.ai/hub/blog/personal-computer-on-windows",
+      "summary": "Perplexity’s Personal Computer runs on Windows. Work across local files, Microsoft 365, and the web in one place.",
+      "source": "Hub",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Making SPACE: Secure Runtimes for Long-Running Agents",
+      "date": "2026-07-15",
+      "url": "https://www.perplexity.ai/hub/blog/making-space-secure-and-efficient-runtimes-for-long-running-agents",
+      "summary": "SPACE is Perplexity’s secure, efficient sandbox platform powering long‑running agentic workflows and fast, isolated code execution.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Secure Sandboxes for Agents",
+      "date": "2026-07-15",
+      "url": "https://www.perplexity.ai/hub/blog/secure-sandboxes-for-agents",
+      "summary": "SPACE is Perplexity’s purpose-built sandbox platform for AI agents, increasing functionality, efficiency, and security.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "WANDR Benchmark: Evaluating Research Agents That Must Search Wide and Deep",
+      "date": "2026-07-14",
+      "url": "https://www.perplexity.ai/hub/blog/wandr-benchmark-evaluating-research-agents-that-must-search-wide-and-deep",
+      "summary": "A benchmark for high-volume, evidence-heavy knowledge work",
+      "source": "Hub",
+      "topics": [
+        "Agent",
+        "评测"
+      ]
+    },
+    {
+      "title": "Introducing Computer for Counsel",
+      "date": "2026-06-24",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-computer-for-counsel",
+      "summary": "Computer for Counsel connects legal research, document, and contract tools so lawyers spend less time on admin work.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Self-improving Memory for Agents",
+      "date": "2026-06-18",
+      "url": "https://www.perplexity.ai/hub/blog/self-improving-memory-for-agents",
+      "summary": "Brain is Perplexity's self-improving memory system for Computer that learns from past work to deliver faster, more accurate results over time.",
+      "source": "Hub",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Deep Research, now in Computer",
+      "date": "2026-06-11",
+      "url": "https://www.perplexity.ai/hub/blog/deep-research-now-in-computer",
+      "summary": "Deep Research in Computer answers hard questions with trusted data, then delivers reports, dashboards, and decks.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How Computer is Reshaping Knowledge Work",
+      "date": "2026-06-10",
+      "url": "https://www.perplexity.ai/hub/blog/how-computer-is-reshaping-knowledge-work",
+      "summary": "This week, in collaboration with researchers at Harvard Business School, we published a new study looking at how people actually use Perplexity Computer…",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How AI Agents Reshape Knowledge Work",
+      "date": "2026-06-08",
+      "url": "https://www.perplexity.ai/hub/blog/how-ai-agents-reshape-knowledge-work",
+      "summary": "Computer raises task autonomy, lowers cost, and widens the scope of work users take on.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Perplexity Computer for Growing Businesses",
+      "date": "2026-06-04",
+      "url": "https://www.perplexity.ai/hub/blog/perplexity-computer-for-growing-businesses",
+      "summary": "Today Perplexity is announcing the Main Street AI Accelerator, a $25 million Computer credits program, in collaboration with the Small Business…",
+      "source": "Hub",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Personal Computer is Coming to Windows",
+      "date": "2026-06-03",
+      "url": "https://www.perplexity.ai/hub/blog/personal-computer-is-coming-to-windows",
+      "summary": "Computer for Windows acts on local files, orchestrates Microsoft apps, and works across the web.",
+      "source": "Hub",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "The Data Center Moves to Your Machine",
+      "date": "2026-06-02",
+      "url": "https://www.perplexity.ai/hub/blog/the-data-center-moves-to-your-machine",
+      "summary": "Today we announced the next step for Personal Computer: the first hybrid local-server inference orchestrator.",
+      "source": "Hub",
+      "topics": [
+        "推理工程",
+        "对齐与安全",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Rethinking Search as Code Generation",
+      "date": "2026-06-01",
+      "url": "https://www.perplexity.ai/hub/blog/rethinking-search-as-code-generation",
+      "summary": "Evolving search from monolithic services to programmable primitives for the era of agent harnesses.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Computer comes to Excel, Word, PowerPoint, and Outlook",
+      "date": "2026-05-28",
+      "url": "https://www.perplexity.ai/hub/blog/computer-comes-to-word-excel-powerpoint-and-outlook",
+      "summary": "Perplexity Computer runs inside Microsoft 365 apps. Draft docs, build models, generate decks, and compose email in-app.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Perplexity Is Open-Sourcing Bumblebee",
+      "date": "2026-05-22",
+      "url": "https://www.perplexity.ai/hub/blog/perplexity-is-open-sourcing-bumblebee",
+      "summary": "Today we are open-sourcing one of the internal tools we use to protect the developer systems behind Perplexity, Comet, and Computer.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Improving Unigram Tokenizer CPU Performance",
+      "date": "2026-05-20",
+      "url": "https://www.perplexity.ai/hub/blog/improving-unigram-tokenizer-cpu-performance",
+      "summary": "We reimplemented our Unigram tokenizer from scratch as a focused performance project.",
+      "source": "Hub",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Computer brings data science to every team",
+      "date": "2026-05-14",
+      "url": "https://www.perplexity.ai/hub/blog/computer-brings-data-science-to-every-team",
+      "summary": "Make data accessible with Computer. Query Snowflake in plain language, uncover insights, and drive faster decisions.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Query-Aware Context Compression for Better Snippets",
+      "date": "2026-05-14",
+      "url": "https://www.perplexity.ai/hub/blog/query-aware-context-compression-for-better-snippets",
+      "summary": "Improving the quality-efficiency frontier of model context through query-aware context compression models.",
+      "source": "Hub",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "How We Built Security Into Computer",
+      "date": "2026-05-13",
+      "url": "https://www.perplexity.ai/hub/blog/how-we-built-security-into-computer",
+      "summary": "Perplexity Computer is built directly on Perplexity's existing infrastructure, which has completed its 2026 SOC 2 Type II attestation, and inherits…",
+      "source": "Hub",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Hosting Qwen on Blackwell",
+      "date": "2026-05-12",
+      "url": "https://www.perplexity.ai/hub/blog/hosting-qwen-on-blackwell",
+      "summary": "How we serve Qwen3 235B on NVIDIA GB200 NVL72 racks, cutting inference cost while preserving model accuracy.",
+      "source": "Hub",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Personal Computer is Available to All Mac Users",
+      "date": "2026-05-07",
+      "url": "https://www.perplexity.ai/hub/blog/personal-computer-is-available-to-all-mac-users",
+      "summary": "Personal Computer is now available in the new Perplexity Mac app.",
+      "source": "Hub",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "CuTeDSL at Perplexity",
+      "date": "2026-05-06",
+      "url": "https://www.perplexity.ai/hub/blog/cutedsl-at-perplexity",
+      "summary": "How we use CuTeDSL to build the GPU kernels that bring our models to peak performance on NVIDIA GPUs.",
+      "source": "Hub",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Introducing Finance Search in the Agent API",
+      "date": "2026-05-06",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-finance-search-in-the-agent-api",
+      "summary": "Today we're launching Finance Search in the Perplexity Agent API. In a single tool call, Finance Search combines licensed financial datasets, real-time…",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Computer for Professional Finance",
+      "date": "2026-05-05",
+      "url": "https://www.perplexity.ai/hub/blog/computer-for-professional-finance",
+      "summary": "Today we are launching Perplexity Computer for Professional Finance, a version of Computer built for the research, analysis, and decision workflows…",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Computer in Teams is here",
+      "date": "2026-05-04",
+      "url": "https://www.perplexity.ai/hub/blog/computer-in-teams-is-here",
+      "summary": "Perplexity brings AI orchestration to Microsoft Teams for analysis, creation, and workflows where work happens",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Designing, Refining, and Maintaining Agent Skills at Perplexity",
+      "date": "2026-05-01",
+      "url": "https://www.perplexity.ai/hub/blog/designing-refining-and-maintaining-agent-skills-at-perplexity",
+      "summary": "How Perplexity writes, reviews, and maintains Agent Skills, plus the guide our engineers use to build them.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Computer at Work",
+      "date": "2026-04-30",
+      "url": "https://www.perplexity.ai/hub/blog/computer-at-work",
+      "summary": "Last month, we launched Computer for Enterprise. At Ask NYC 2026, our inaugural enterprise conference, we shared what's next: more integrations, data…",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How Perplexity Builds Accuracy into Frontier AI",
+      "date": "2026-04-22",
+      "url": "https://www.perplexity.ai/hub/blog/how-perplexity-builds-accuracy-into-frontier-ai",
+      "summary": "Our central focus has always been to build accuracy into frontier AI. For the first time, we’re sharing some of the technology behind how we do that.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Personal Computer Is Here",
+      "date": "2026-04-16",
+      "url": "https://www.perplexity.ai/hub/blog/personal-computer-is-here",
+      "summary": "Personal Computer brings the multi-model orchestration of Computer to your machine, working across files, apps, and the web.",
+      "source": "Hub",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Computer is Now Your Personal CFO",
+      "date": "2026-04-09",
+      "url": "https://www.perplexity.ai/hub/blog/plaid-integration-provides-full-view-of-personal-finances",
+      "summary": "Perplexity links to accounts through Plaid for personalized debt plans, retirement dashboards, and cash flow forecasts.",
+      "source": "Hub",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Introducing Computer for Taxes",
+      "date": "2026-04-02",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-computer-for-taxes",
+      "summary": "Computer for Taxes answers U.S. tax questions fast and accurately, drafting returns and reviewing for compliance",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Announcing the Secure Intelligence Institute",
+      "date": "2026-03-31",
+      "url": "https://www.perplexity.ai/hub/blog/announcing-the-secure-intelligence-institute",
+      "summary": "Today we're launching the Secure Intelligence Institute (SII). The Secure Intelligence Institute is Perplexity's flagship research center for advancing…",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Perplexity APIs Power AI Browsing on Samsung Devices",
+      "date": "2026-03-26",
+      "url": "https://www.perplexity.ai/hub/blog/perplexity-apis-power-ai-browsing-on-samsung-devices",
+      "summary": "This week, Samsung launched Browsing Assist, a conversational AI assistant built directly into Samsung Browser on Galaxy Android devices and Windows PC…",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Introducing Perplexity Health",
+      "date": "2026-03-19",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-health",
+      "summary": "Today we are launching Perplexity Health, a suite of connectors to your personal health data that allows for powerful personal uses of Perplexity…",
+      "source": "Hub",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Comet is Now Available on iOS",
+      "date": "2026-03-18",
+      "url": "https://www.perplexity.ai/hub/blog/meet-comet-for-ios",
+      "summary": "Comet for iOS brings AI-powered browsing, instant answers, and seamless research to the iPhone.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Comet Enterprise is here",
+      "date": "2026-03-17",
+      "url": "https://www.perplexity.ai/hub/blog/comet-enterprise-is-here",
+      "summary": "Comet Enterprise is a secure, team-ready AI browser that boosts productivity with admin controls and CrowdStrike protection.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Announcing Premium Sources",
+      "date": "2026-03-12",
+      "url": "https://www.perplexity.ai/hub/blog/announcing-premium-sources",
+      "summary": "Computer can now access select Statista, CB Insights, and PitchBook data directly as part of your research workflow.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Computer for Enterprise",
+      "date": "2026-03-12",
+      "url": "https://www.perplexity.ai/hub/blog/computer-for-enterprise",
+      "summary": "The enterprise-ready version of Computer orchestrates 20 advanced models to execute multi-step projects for businesses.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Agent API: A Managed Runtime for Agentic Workflows",
+      "date": "2026-03-11",
+      "url": "https://www.perplexity.ai/hub/blog/agent-api-a-managed-runtime-for-agentic-workflows",
+      "summary": "Today we are releasing the Perplexity Agent API, a managed runtime for building agentic workflows with integrated search, tool execution, and multi-model…",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Everything is Computer",
+      "date": "2026-03-11",
+      "url": "https://www.perplexity.ai/hub/blog/everything-is-computer",
+      "summary": "Today we are announcing Personal Computer. Personal Computer runs on a dedicated Mac mini that can run 24/7, connected to your local apps and Perplexity’s…",
+      "source": "Hub",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Sandbox API: Isolated Code Execution for AI Agents",
+      "date": "2026-03-11",
+      "url": "https://www.perplexity.ai/hub/blog/sandbox-api-isolated-code-execution-for-ai-agents",
+      "summary": "Perplexity is a free AI-powered answer engine that provides accurate, trusted, and real-time answers to any question.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Search API: Better Extraction, Dynamic Benchmarks",
+      "date": "2026-03-11",
+      "url": "https://www.perplexity.ai/hub/blog/search-api-better-extraction-dynamic-benchmarks",
+      "summary": "Our Search API snippet quality has been optimized along two dimensions: relevance and size.",
+      "source": "Hub",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "The AI is the Computer",
+      "date": "2026-03-03",
+      "url": "https://www.perplexity.ai/hub/blog/the-ai-is-the-computer",
+      "summary": "Perplexity is a free AI-powered answer engine that provides accurate, trusted, and real-time answers to any question.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Perplexity APIs deliver powerful AI to the world’s largest Android device maker",
+      "date": "2026-02-26",
+      "url": "https://www.perplexity.ai/hub/blog/perplexity-apis-deliver-powerful-ai-to-the-world-s-largest-android-device-maker",
+      "summary": "Perplexity is now integrated into Samsung Galaxy S26 phones at a deep level, powering search and reasoning for both the Perplexity assistant and Samsung's…",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "pplx-embed: State-of-the-Art Embedding Models for Web-Scale Retrieval",
+      "date": "2026-02-26",
+      "url": "https://www.perplexity.ai/hub/blog/pplx-embed-state-of-the-art-embedding-models-for-web-scale-retrieval",
+      "summary": "Today we are releasing pplx-embed-v1 and pplx-embed-context-v1, two state-of-the-art text embedding models built for real-world, web-scale retrieval.",
+      "source": "Hub",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Introducing Perplexity Computer",
+      "date": "2026-02-25",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-computer",
+      "summary": "Perplexity Computer unifies every current AI capability into a single system. Computer is a general-purpose digital worker that operates the same…",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How We Built Security Into Comet From Day One",
+      "date": "2026-02-20",
+      "url": "https://www.perplexity.ai/hub/blog/how-we-built-security-into-comet-from-day-one",
+      "summary": "Inside Comet's security work: external audits, layered prompt-injection defenses, and open-sourced research.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Introducing Model Council",
+      "date": "2026-02-05",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-model-council",
+      "summary": "Today we are launching Model Council, a multi-model research feature that brings several models together for one answer.",
+      "source": "Hub",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Evaluating Deep Research Performance in the Wild with the DRACO Benchmark",
+      "date": "2026-02-04",
+      "url": "https://www.perplexity.ai/hub/blog/evaluating-deep-research-performance-in-the-wild-with-the-draco-benchmark",
+      "summary": "DRACO: a Cross-Domain Benchmark for Deep Research Accuracy, Completeness, and Objectivity",
+      "source": "Hub",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "Inside the Rise of Enterprise AI Model-Switching",
+      "date": "2026-02-03",
+      "url": "https://www.perplexity.ai/hub/blog/inside-the-rise-of-enterprise-ai-model-switching",
+      "summary": "Enterprise usage data shows employees are now treating models as a menu of options, not a single default tool.",
+      "source": "Hub",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Finish Your Annual Plan Faster With Perplexity",
+      "date": "2026-01-26",
+      "url": "https://www.perplexity.ai/hub/blog/finish-your-annual-plan-faster-with-perplexity",
+      "summary": "Use Perplexity to turn messy annual planning into a fast, focused system your team can actually execute.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Happy 25th Birthday, Wikipedia",
+      "date": "2026-01-15",
+      "url": "https://www.perplexity.ai/hub/blog/happy-25th-birthday-wikipedia",
+      "summary": "Twenty-five years ago today, Wikipedia launched with a simple idea: that wisdom is everywhere, and technology should help more people access it.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Introducing Perplexity for Public Safety Organizations",
+      "date": "2026-01-08",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-public-safety-organizations",
+      "summary": "Perplexity is now the first frontier AI company to offer Enterprise Pro specifically to law enforcement and public safety agencies.",
+      "source": "Hub",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "BrowseSafe: Understanding and Preventing Prompt Injection Within AI Browser Agents",
+      "date": "2025-12-02",
+      "url": "https://www.perplexity.ai/hub/blog/browsesafe",
+      "summary": "Defense architecture, benchmark, and detection model for securing AI agents in open-world web environments.",
+      "source": "Hub",
+      "topics": [
+        "Agent",
+        "对齐与安全",
+        "评测"
+      ]
+    },
+    {
+      "title": "Building Safer AI Browsers with BrowseSafe",
+      "date": "2025-12-02",
+      "url": "https://www.perplexity.ai/hub/blog/building-safer-ai-browsers-with-browsesafe",
+      "summary": "BrowseSafe is our open detection model and benchmark for catching malicious instructions hidden in web pages.",
+      "source": "Hub",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "Introducing AI assistants with memory",
+      "date": "2025-11-26",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-ai-assistants-with-memory",
+      "summary": "With our upgraded personalization and memory, Perplexity remembers key details across conversations so future answers are more personalized and efficient.",
+      "source": "Hub",
+      "topics": [
+        "对齐与安全",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Shopping That Puts You First",
+      "date": "2025-11-25",
+      "url": "https://www.perplexity.ai/hub/blog/shopping-that-puts-you-first",
+      "summary": "Shopping on Perplexity is here: discovery that knows your taste, plus instant checkout with PayPal.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Comet Assistant puts you in control",
+      "date": "2025-11-14",
+      "url": "https://www.perplexity.ai/hub/blog/comet-assistant-puts-you-in-control",
+      "summary": "Comet Assistant upgrades built on three principles: transparency, user control, and sound judgment.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "The New Comet Assistant",
+      "date": "2025-11-06",
+      "url": "https://www.perplexity.ai/hub/blog/the-new-comet-assistant",
+      "summary": "Meet the reimagined Comet Assistant: new tools for reading the web and finishing harder jobs.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "RDMA Point-to-Point Communication for LLM Systems",
+      "date": "2025-11-05",
+      "url": "https://www.perplexity.ai/hub/blog/rdma-point-to-point-communication-for-llm-systems",
+      "summary": "Elegant tool to address emerging LLM communication patterns",
+      "source": "Hub",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Enabling Trillion-Parameter Models on AWS EFA",
+      "date": "2025-11-04",
+      "url": "https://www.perplexity.ai/hub/blog/enabling-trillion-parameter-models-on-aws-efa",
+      "summary": "Make trillion-parameter models available with cloud platform portability",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Introducing Privacy Snapshot",
+      "date": "2025-10-31",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-privacy-snapshot",
+      "summary": "Comet is the world’s first browser built from the ground up to be an AI assistant. Knowing we were building one of the first AI browsers and powerful…",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Introducing Perplexity Patents: AI-Powered Patent Search for Everyone",
+      "date": "2025-10-30",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-patents",
+      "summary": "The world's first AI patent research agent brings IP intelligence to everyone, not just specialists.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "AI at work: getting more done with less hype",
+      "date": "2025-10-28",
+      "url": "https://www.perplexity.ai/hub/blog/ai-at-work-getting-more-done-with-less-hype",
+      "summary": "Our view of AI is pretty simple: the most powerful application of AI is for it to be useful to people.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Mitigating Prompt Injection in Comet",
+      "date": "2025-10-22",
+      "url": "https://www.perplexity.ai/hub/blog/mitigating-prompt-injection-in-comet",
+      "summary": "Inside Comet's layered defenses: real-time classifiers, guardrails, confirmations, and clear alerts.",
+      "source": "Hub",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Introducing the Perplexity Search API",
+      "date": "2025-09-25",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-the-perplexity-search-api",
+      "summary": "Providing access to the same global-scale infrastructure that powers Perplexity’s public answer engine",
+      "source": "Hub",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Weight Transfer for RL Post-Training in under 2 seconds",
+      "date": "2025-09-24",
+      "url": "https://www.perplexity.ai/hub/blog/weight-transfer-for-rl-post-training-in-under-2-seconds",
+      "summary": "Ultra-fast cross-GPU model sync",
+      "source": "Hub",
+      "topics": [
+        "后训练与 RL",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Power your organization’s full potential",
+      "date": "2025-09-17",
+      "url": "https://www.perplexity.ai/hub/blog/power-your-organization-s-full-potential",
+      "summary": "Today, we're excited to announce Perplexity Enterprise Max, our most advanced tier that combines all the advanced capabilities of Max with the…",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Secure Credentials on Comet with 1Password",
+      "date": "2025-09-17",
+      "url": "https://www.perplexity.ai/hub/blog/secure-credentials-on-comet-with-1password",
+      "summary": "Perplexity Partners with 1Password in First AI Browser Partnership for Password Security",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Introducing Comet Plus",
+      "date": "2025-08-25",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-comet-plus",
+      "summary": "Comet Plus is a new subscription that gives Perplexity users access to premium content from a group of trusted publishers and journalists.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Perplexity x Theo Von’s This Past Weekend",
+      "date": "2025-08-14",
+      "url": "https://www.perplexity.ai/hub/blog/perplexity-x-theo-von-s-this-past-weekend",
+      "summary": "Today we’re announcing a new partnership with The Roost Podcast Network and Theo Von’s hit show, “This Past Weekend.” Our partnership pairs one of the…",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "The Intelligent Business: Introducing Comet for Enterprise Pro",
+      "date": "2025-08-14",
+      "url": "https://www.perplexity.ai/hub/blog/the-intelligent-business-introducing-comet-for-enterprise-pro",
+      "summary": "Yesterday we launched Comet to all US Perplexity Pro subscribers. Today we are shipping Comet to all Perplexity Enterprise Pro users.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "GPT-OSS on Day 0",
+      "date": "2025-08-08",
+      "url": "https://www.perplexity.ai/hub/blog/gpt-oss-on-day-0",
+      "summary": "Day‑0 support for GPT‑OSS on H200 by adapting ROSE with FP8, sink attention, and MoE optimizations",
+      "source": "Hub",
+      "topics": [
+        "模型发布",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Disaggregated Prefill and Decode",
+      "date": "2025-08-01",
+      "url": "https://www.perplexity.ai/hub/blog/disaggregated-prefill-and-decode",
+      "summary": "Separating prefill and decode across devices speeds up LLM inference and improves performance",
+      "source": "Hub",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introducing Comet: Browse at the speed of thought",
+      "date": "2025-07-09",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-comet",
+      "summary": "Comet is a web browser built for today’s internet. In the last 30 years, the internet has evolved from something we simply “browse” or “search.” The…",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Introducing Perplexity Max",
+      "date": "2025-07-02",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-max",
+      "summary": "Our most advanced subscription tier yet, built for those who demand limitless AI productivity and immediate access to the newest products and features…",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Bringing European AI Models to Global Audiences",
+      "date": "2025-06-11",
+      "url": "https://www.perplexity.ai/hub/blog/bringing-european-ai-models-to-global-audiences",
+      "summary": "Perplexity will integrate sovereign European AI models into our answer engine, bringing locally-optimized, culturally-aware AI to users worldwide while…",
+      "source": "Hub",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introducing Perplexity Labs",
+      "date": "2025-05-29",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-labs",
+      "summary": "Perplexity Labs are a way to bring your projects to life faster than ever before",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Perplexity x Lewis Hamilton",
+      "date": "2025-05-28",
+      "url": "https://www.perplexity.ai/hub/blog/perplexity-x-lewis-hamilton",
+      "summary": "Today we’re announcing a global partnership between Perplexity and Lewis Hamilton - a collaboration that brings together the relentless pursuit of speed…",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "More Value In Every Answer: New Benefits For Every Level of Perplexity User",
+      "date": "2025-05-21",
+      "url": "https://www.perplexity.ai/hub/blog/more-value-in-every-answer-new-benefits-for-every-level-of-perplexity-user",
+      "summary": "Perplexity Pro Perks gives Pro users special deals and offers from top brands in travel, health, finance, and more. These offers are built right into…",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Perplexity and SAP: Turbocharging Joule with Real-Time Answers for Every Enterprise",
+      "date": "2025-05-20",
+      "url": "https://www.perplexity.ai/hub/blog/perplexity-and-sap-turbocharging-joule-with-real-time-answers-for-every-enterprise",
+      "summary": "Perplexity has teamed up with SAP to integrate its AI-powered answer engine into SAP Joule, providing businesses with instant, context-driven insights to…",
+      "source": "Hub",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "RL Training For Math Reasoning",
+      "date": "2025-05-05",
+      "url": "https://www.perplexity.ai/hub/blog/rl-training-for-math-reasoning",
+      "summary": "Boosting Math Reasoning in LLMs with Reinforcement Learning and Smart Data Mixing",
+      "source": "Hub",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Choice is the Remedy",
+      "date": "2025-04-21",
+      "url": "https://www.perplexity.ai/hub/blog/choice-is-the-remedy",
+      "summary": "At Perplexity, we don’t see ourselves as a competitor to Google. We’re building something different. We're giving people a choice: search that answers…",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Lower Latency and Higher Throughput with Multi-node DeepSeek Deployment",
+      "date": "2025-04-18",
+      "url": "https://www.perplexity.ai/hub/blog/lower-latency-and-higher-throughput-with-multi-node-deepseek-deployment",
+      "summary": "Multi-GPU deployment boosts MoE model performance on both speed and scale fronts simultaneously",
+      "source": "Hub",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "How Perplexity Enterprise Pro Keeps Your Data Secure",
+      "date": "2025-04-17",
+      "url": "https://www.perplexity.ai/hub/blog/how-perplexity-enterprise-pro-keeps-your-data-secure",
+      "summary": "With advanced privacy protections, admin controls, and compliance-ready infrastructure, Enterprise Pro provides your team with a powerful answer engine…",
+      "source": "Hub",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Perplexity Sonar Dominates New Search Arena Evaluation",
+      "date": "2025-04-14",
+      "url": "https://www.perplexity.ai/hub/blog/perplexity-sonar-dominates-new-search-arena-evolution",
+      "summary": "Perplexity Sonar models claim top spots in search evaluation",
+      "source": "Hub",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
+      "title": "Efficient and Portable Mixture-of-Experts Communication",
+      "date": "2025-04-02",
+      "url": "https://www.perplexity.ai/hub/blog/efficient-and-portable-mixture-of-experts-communication",
+      "summary": "An overview of portable Mixture-of-Experts (MoE) communication, focusing on optimizing GPU parallelism and reducing latency in large-scale AI models",
+      "source": "Hub",
+      "topics": [
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Rebuilding TikTok in America",
+      "date": "2025-03-21",
+      "url": "https://www.perplexity.ai/hub/blog/rebuilding-tiktok-in-america",
+      "summary": "A Vision for Rebuilding TikTok in America",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Improved Sonar Models: Industry Leading Performance at Lower Costs",
+      "date": "2025-03-19",
+      "url": "https://www.perplexity.ai/hub/blog/new-sonar-search-modes-outperform-openai-in-cost-and-performance",
+      "summary": "New tiered search modes balance cost and performance, delivering superior results at the best price",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Introducing Perplexity Deep Research",
+      "date": "2025-02-14",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-deep-research",
+      "summary": "Deep Research accelerates question answering by completing in 2-4 minutes what would take a human expert many hours.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Meet New Sonar: A Blazing Fast Model Optimized for Perplexity Search",
+      "date": "2025-02-11",
+      "url": "https://www.perplexity.ai/hub/blog/meet-new-sonar",
+      "summary": "A Blazing Fast Model Optimized for Perplexity Search",
+      "source": "Hub",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "High-Performance GPU Memory Transfer on AWS Sagemaker Hyperpod",
+      "date": "2025-02-10",
+      "url": "https://www.perplexity.ai/hub/blog/high-performance-gpu-memory-transfer-on-aws-sagemaker-hyperpod",
+      "summary": "Journey to 3200 Gbps",
+      "source": "Hub",
+      "topics": [
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Introducing the Sonar Pro API by Perplexity",
+      "date": "2025-01-21",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-the-sonar-pro-api",
+      "summary": "Perplexity is a free AI-powered answer engine that provides accurate, trusted, and real-time answers to any question.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Perplexity’s Fall 2024 Campus Strategist Program",
+      "date": "2024-12-18",
+      "url": "https://www.perplexity.ai/hub/blog/perplexity-s-2024-campus-strategist-program",
+      "summary": "Here’s how our 2024 Campus Strategists brought AI search to life through hackathons, events, and innovative outreach.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Shop like a Pro: Perplexity’s new AI-powered shopping assistant",
+      "date": "2024-11-18",
+      "url": "https://www.perplexity.ai/hub/blog/shop-like-a-pro",
+      "summary": "Perplexity’s new AI-powered shopping assistant",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Why we’re experimenting with advertising",
+      "date": "2024-11-12",
+      "url": "https://www.perplexity.ai/hub/blog/why-we-re-experimenting-with-advertising",
+      "summary": "Users come to Perplexity for a more efficient, uncluttered, and unbiased search experience, and that isn’t changing.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Introducing Internal Knowledge Search and Spaces",
+      "date": "2024-10-17",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-internal-knowledge-search-and-spaces",
+      "summary": "Enhanced file analysis and collaboration features on Perplexity",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Getting started with Perplexity",
+      "date": "2024-10-01",
+      "url": "https://www.perplexity.ai/hub/blog/getting-started-with-perplexity",
+      "summary": "Perplexity is an AI search engine that delivers fast, clear answers with real-time insights. Get reliable information without sifting through endless…",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Redeem a free year of Perplexity Pro through Xfinity Rewards",
+      "date": "2024-08-29",
+      "url": "https://www.perplexity.ai/hub/blog/redeem-a-free-year-of-perplexity-pro-through-xfinity-rewards",
+      "summary": "Perplexity is thrilled to offer Perplexity Pro—our premium consumer subscription—to Xfinity customers through its customer loyalty program",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Perplexity makes gift to Northwestern Medill to research AI and journalism",
+      "date": "2024-08-08",
+      "url": "https://www.perplexity.ai/hub/blog/perplexity-makes-gift-to-northwestern-medill-to-research-ai-and-journalism",
+      "summary": "Our $250K gift to Northwestern Medill supports cutting-edge research on AI's role in journalism, exploring how our technology can enhance reporting…",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Eligible Uber One members can now unlock a complimentary full year of Perplexity Pro",
+      "date": "2024-08-01",
+      "url": "https://www.perplexity.ai/hub/blog/eligible-uber-one-members-can-now-unlock-a-complimentary-full-year-of-perplexity-pro",
+      "summary": "Uber One members can now save even more time with perks like Pro Search",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Introducing the Perplexity Publishers’ Program",
+      "date": "2024-07-30",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-the-perplexity-publishers-program",
+      "summary": "From day one, we’ve included citations in each answer, ensuring publishers receive proper credit and building user trust.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Perplexity collaborates with Amazon Web Services to launch Enterprise Pro",
+      "date": "2024-07-09",
+      "url": "https://www.perplexity.ai/hub/blog/perplexity-collaborates-with-amazon-web-services-to-launch-enterprise-pro",
+      "summary": "We’re taking another major step in giving organizations the ability to leverage AI-powered tools for greater efficiency and productivity.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Pro Search: Upgraded for more advanced problem-solving",
+      "date": "2024-07-02",
+      "url": "https://www.perplexity.ai/hub/blog/pro-search-upgraded-for-more-advanced-problem-solving",
+      "summary": "Research shapes our daily lives. We use it to make informed decisions and solve problems—to innovate, learn, and grow.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Introducing Perplexity Pages",
+      "date": "2024-05-30",
+      "url": "https://www.perplexity.ai/hub/blog/perplexity-pages",
+      "summary": "A new way to create and share knowledge on Perplexity",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Perplexity launches Enterprise Pro",
+      "date": "2024-04-23",
+      "url": "https://www.perplexity.ai/hub/blog/perplexity-launches-enterprise-pro",
+      "summary": "Announces $62.7M in funding and partnerships with SoftBank + Deutsche Telekom",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Perplexity Pro is coming to all SK Telecom users",
+      "date": "2024-02-26",
+      "url": "https://www.perplexity.ai/hub/blog/perplexity-pro-is-coming-to-all-sk-telecom-users",
+      "summary": "We’re teaming up with the global telecommunications company and largest mobile network in Korea to expand access to 32.5 million new users.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Arc x Perplexity",
+      "date": "2024-01-26",
+      "url": "https://www.perplexity.ai/hub/blog/arc-x-perplexity",
+      "summary": "A new internet deserves a new window.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Introducing PPLX Online LLMs",
+      "date": "2023-11-29",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-pplx-online-llms",
+      "summary": "The first-of-its-kind Online LLM API",
+      "source": "Hub",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Turbocharging Llama 2 70B with NVIDIA H100",
+      "date": "2023-11-17",
+      "url": "https://www.perplexity.ai/hub/blog/turbocharging-llama-2-70b-with-nvidia-h100",
+      "summary": "The journey of accelerated LLM inference",
+      "source": "Hub",
+      "topics": [
+        "推理工程",
+        "模型发布",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introducing pplx-api",
+      "date": "2023-10-04",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-pplx-api",
+      "summary": "Perplexity Lab's fast and efficient API for open-source LLMs",
+      "source": "Hub",
+      "topics": [
+        "大模型研究"
+      ]
+    }
+  ]
 }

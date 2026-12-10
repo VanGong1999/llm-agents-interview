@@ -72,5 +72,8 @@
     }
   ],
   "ignored": [],
-  "aliases": {}
+  "aliases": {},
+  "archives": [
+    "https://cognition.ai/sitemap.xml"
+  ]
 }

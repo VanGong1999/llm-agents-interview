@@ -1,0 +1,9 @@
+{
+  "excluded": [],
+  "ignored": [],
+  "aliases": {},
+  "archives": [
+    "https://magazine.sebastianraschka.com/feed",
+    "https://magazine.sebastianraschka.com/sitemap.xml"
+  ]
+}

@@ -58,5 +58,8 @@
     }
   ],
   "ignored": [],
-  "aliases": {}
+  "aliases": {},
+  "archives": [
+    "https://groq.com/sitemap.xml"
+  ]
 }

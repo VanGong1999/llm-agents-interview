@@ -3,6 +3,16 @@
   "fetchedAt": "2026-12-10",
   "posts": [
     {
+      "title": "如何让GDN2更稳定一些？（三）",
+      "date": "2026-12-10",
+      "url": "https://kexue.fm/archives/12045",
+      "summary": "继续GDN2稳定性的话题。在《如何让GDN2更稳定一些？（二）》中，我们推导了$\\Vert \\boldsymbol{D} \\boldsymbol{A}\\Vert_2\\leq 1$对应的$\\bol...",
+      "source": "科学空间",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
       "title": "最优截断阈值的Scaling Law",
       "date": "2026-12-07",
       "url": "https://kexue.fm/archives/12042",

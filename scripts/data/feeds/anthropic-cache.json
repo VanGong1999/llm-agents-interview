@@ -1,6 +1,13 @@
 {
   "excluded": [
     {
+      "title": "Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)",
+      "date": "2026-12-09",
+      "url": "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels",
+      "summary": "Apply the classification your company uses for files and email to how your employees use Claude.",
+      "source": "Claude 博客"
+    },
+    {
       "title": "Bringing QuickBooks Financial Platform into Claude",
       "date": "2026-12-08",
       "url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
@@ -2295,5 +2302,8 @@
     "https://www.anthropic.com/engineering/redesigning-source-control": "https://www.anthropic.com/research/redesigning-source-control",
     "https://www.anthropic.com/engineering/swe-bench-sonnet": "https://www.anthropic.com/research/swe-bench-sonnet",
     "https://www.anthropic.com/engineering/writing-tools-for-agents": "https://www.anthropic.com/research/writing-tools-for-agents"
-  }
+  },
+  "archives": [
+    "anthropic"
+  ]
 }

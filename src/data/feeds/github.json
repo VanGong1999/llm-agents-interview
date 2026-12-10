@@ -3,6 +3,16 @@
   "fetchedAt": "2026-12-10",
   "posts": [
     {
+      "title": "Creative coding from algoraves to quantum computing",
+      "date": "2026-12-09",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
+      "summary": "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
       "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
       "date": "2026-12-07",
       "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",

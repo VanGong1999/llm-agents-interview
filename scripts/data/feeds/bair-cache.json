@@ -22,6 +22,13 @@
       "source": "BAIR Blog"
     },
     {
+      "title": "Information-Driven Design of Imaging Systems",
+      "date": "2026-01-10",
+      "url": "https://bair.berkeley.edu/blog/2026/01/10/information-driven-imaging/",
+      "summary": "The BAIR Blog",
+      "source": "BAIR Blog"
+    },
+    {
       "title": "What exactly does word2vec learn?",
       "date": "2025-09-01",
       "url": "https://bair.berkeley.edu/blog/2025/09/01/qwem-word2vec-theory/",
@@ -357,28 +364,5 @@
     "https://bair.berkeley.edu/blog/",
     "https://bair.berkeley.edu/blog/feed.xml",
     "https://bair.berkeley.edu/blog/page{n}/"
-  ],
-  "retry": [
-    {
-      "url": "https://bair.berkeley.edu/blog/2025/11/01/rl-without-td-learning/",
-      "listed": {
-        "date": "2025/11/01"
-      },
-      "source": "BAIR Blog"
-    },
-    {
-      "url": "https://bair.berkeley.edu/blog/2026/01/10/information-driven-imaging/",
-      "listed": {
-        "date": "2026/01/10"
-      },
-      "source": "BAIR Blog"
-    },
-    {
-      "url": "https://bair.berkeley.edu/blog/2026/03/13/spex/",
-      "listed": {
-        "date": "2026/03/13"
-      },
-      "source": "BAIR Blog"
-    }
   ]
 }

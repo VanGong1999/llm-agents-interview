@@ -86,6 +86,26 @@
       ]
     },
     {
+      "title": "Identifying Interactions at Scale for LLMs",
+      "date": "2026-03-13",
+      "url": "https://bair.berkeley.edu/blog/2026/03/13/spex/",
+      "summary": "The BAIR Blog",
+      "source": "BAIR Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "RL without TD learning",
+      "date": "2025-11-01",
+      "url": "https://bair.berkeley.edu/blog/2025/11/01/rl-without-td-learning/",
+      "summary": "The BAIR Blog",
+      "source": "BAIR Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
       "title": "Defending against Prompt Injection with Structured Queries (StruQ) and Preference Optimization (SecAlign)",
       "date": "2025-04-11",
       "url": "https://bair.berkeley.edu/blog/2025/04/11/prompt-injection-defense/",

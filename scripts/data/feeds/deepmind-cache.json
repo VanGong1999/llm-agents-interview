@@ -1,6 +1,13 @@
 {
   "excluded": [
     {
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "date": "2026-12-10",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "summary": "AlphaFold Kinome is our new molecular biology model built on AlphaFold 3 that predicts how kinases switch proteins on and off to map cellular signaling.",
+      "source": "DeepMind Blog"
+    },
+    {
       "title": "Global models, local rivers: our flood forecasting pilot with the WMO",
       "date": "2026-12-08",
       "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
@@ -9858,5 +9865,9 @@
     }
   ],
   "ignored": [],
-  "aliases": {}
+  "aliases": {},
+  "archives": [
+    "https://deepmind.google/sitemap.xml",
+    "https://research.google/sitemap_main.xml"
+  ]
 }

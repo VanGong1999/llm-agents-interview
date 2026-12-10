@@ -16,5 +16,8 @@
     }
   ],
   "ignored": [],
-  "aliases": {}
+  "aliases": {},
+  "archives": [
+    "https://thinkingmachines.ai/sitemap.xml"
+  ]
 }

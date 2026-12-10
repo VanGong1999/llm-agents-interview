@@ -438,6 +438,16 @@
       ]
     },
     {
+      "title": "The distillation panic",
+      "date": "2026-05-04",
+      "url": "https://www.interconnects.ai/p/the-distillation-panic",
+      "summary": "‘Distillation attacks’ is a horrible term for what is happening right now.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
       "title": "Reading today's open-closed performance gap",
       "date": "2026-04-20",
       "url": "https://www.interconnects.ai/p/reading-todays-open-closed-performance",

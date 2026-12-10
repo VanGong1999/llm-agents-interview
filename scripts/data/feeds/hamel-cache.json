@@ -30,5 +30,8 @@
     }
   ],
   "ignored": [],
-  "aliases": {}
+  "aliases": {},
+  "archives": [
+    "https://hamel.dev/sitemap.xml"
+  ]
 }

@@ -128,5 +128,8 @@
     }
   ],
   "ignored": [],
-  "aliases": {}
+  "aliases": {},
+  "archives": [
+    "https://modal.com/sitemap.xml"
+  ]
 }

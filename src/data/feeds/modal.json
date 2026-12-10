@@ -3,6 +3,16 @@
   "fetchedAt": "2026-12-10",
   "posts": [
     {
+      "title": "Any Image, Any GPU, One Command",
+      "date": "2026-12-10",
+      "url": "https://modal.com/blog/any-image-any-gpu",
+      "summary": "Deploy any OCI container image as a Modal Server, on any GPU, with a single CLI command and no Modal SDK in the container.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
       "title": "Powering 800B tokens of synthetic data generation in just 14 days with Modal",
       "date": "2026-12-08",
       "url": "https://modal.com/blog/datology-synthetic-data-generation",

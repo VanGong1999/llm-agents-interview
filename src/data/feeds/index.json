@@ -16,25 +16,25 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "",
+      "checkedAt": "2026-12-10",
       "archive": true,
       "fetchedAt": "2026-12-10",
-      "count": 473,
+      "count": 476,
       "from": "2021-12-01",
-      "to": "2026-12-08",
+      "to": "2026-12-09",
       "sources": {
-        "Claude 博客": 203,
-        "Research": 135,
+        "Claude 博客": 205,
+        "Research": 136,
         "News": 105,
         "Engineering": 30
       },
       "topics": {
-        "Agent": 242,
+        "Agent": 245,
         "对齐与安全": 122,
         "模型发布": 76,
         "大模型研究": 72,
         "上下文与记忆": 47,
-        "AI Infra": 45,
+        "AI Infra": 46,
         "评测": 41,
         "可解释性": 35,
         "后训练与 RL": 15,
@@ -43,19 +43,19 @@
       },
       "latest": [
         {
-          "title": "Workload Authorization Grant: an open standard for secure agent access",
-          "url": "https://claude.com/resources/articles/workload-authorization-grant",
-          "date": "2026-12-08"
+          "title": "Find and build on artifacts your coworkers share",
+          "url": "https://claude.com/resources/articles/explore-artifacts",
+          "date": "2026-12-09"
         },
         {
-          "title": "Can coding agents accelerate social science?",
-          "url": "https://www.anthropic.com/research/social-science-rct",
-          "date": "2026-12-07"
+          "title": "Keep agents working while they wait for tools",
+          "url": "https://claude.com/resources/articles/async-tools",
+          "date": "2026-12-09"
         },
         {
-          "title": "How Anthropic's engineers turn ideas into AI agents",
-          "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
-          "date": "2026-12-07"
+          "title": "The political economy of multi-agent governance",
+          "url": "https://www.anthropic.com/research/multi-agent-governance",
+          "date": "2026-12-09"
         }
       ]
     },
@@ -72,15 +72,15 @@
       "checkedAt": "2026-12-10",
       "archive": false,
       "fetchedAt": "2026-12-10",
-      "count": 861,
+      "count": 862,
       "from": "2016-02-25",
-      "to": "2026-12-09",
+      "to": "2026-12-10",
       "sources": {
         "Research": 212,
         "Product": 118,
         "Safety & Alignment": 84,
         "News": 81,
-        "Company": 67,
+        "Company": 68,
         "Global Affairs": 58,
         "Publication": 35,
         "Security": 33,
@@ -105,7 +105,7 @@
         "对齐与安全": 243,
         "模型发布": 229,
         "大模型研究": 201,
-        "AI Infra": 82,
+        "AI Infra": 83,
         "评测": 72,
         "后训练与 RL": 56,
         "上下文与记忆": 43,
@@ -117,6 +117,11 @@
       },
       "latest": [
         {
+          "title": "Investing in San Francisco",
+          "url": "https://openai.com/index/investing-in-san-francisco-housing",
+          "date": "2026-12-10"
+        },
+        {
           "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
           "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
           "date": "2026-12-09"
@@ -124,11 +129,6 @@
         {
           "title": "Perplexity builds and secures AI search with Codex and Daybreak",
           "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "Scaling a coordinated response to critical vulnerabilities",
-          "url": "https://openai.com/index/vulnerability-response-with-ai",
           "date": "2026-12-08"
         }
       ]
@@ -143,7 +143,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "",
+      "checkedAt": "2026-12-10",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 865,
@@ -193,10 +193,10 @@
       "group": "model",
       "homepage": "https://ai.meta.com/blog/",
       "note": "",
-      "status": "ok",
+      "status": "partial",
       "failedSources": 0,
-      "failedPages": 0,
-      "checkedAt": "",
+      "failedPages": 15,
+      "checkedAt": "2026-12-10",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 517,
@@ -245,18 +245,49 @@
       "group": "model",
       "homepage": "https://www.microsoft.com/en-us/research/blog/",
       "note": "",
-      "status": "unavailable",
-      "failedSources": 1,
+      "status": "ok",
+      "failedSources": 0,
       "failedPages": 0,
       "checkedAt": "2026-12-10",
       "archive": true,
-      "fetchedAt": "2026-12-09",
-      "count": 0,
-      "from": "",
-      "to": "",
-      "sources": {},
-      "topics": {},
-      "latest": []
+      "fetchedAt": "2026-12-10",
+      "count": 393,
+      "from": "2006-05-09",
+      "to": "2026-11-30",
+      "sources": {
+        "Research Blog": 393
+      },
+      "topics": {
+        "大模型研究": 220,
+        "Agent": 89,
+        "AI Infra": 61,
+        "后训练与 RL": 51,
+        "评测": 41,
+        "对齐与安全": 37,
+        "上下文与记忆": 27,
+        "预训练与数据": 23,
+        "推理工程": 21,
+        "模型发布": 19,
+        "可解释性": 13,
+        "Agentic RL": 13
+      },
+      "latest": [
+        {
+          "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+          "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient",
+          "url": "https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/",
+          "date": "2026-11-16"
+        },
+        {
+          "title": "Microsoft Research Focus – Edition #98",
+          "url": "https://www.microsoft.com/en-us/research/podcast/microsoft-research-focus-edition-98/",
+          "date": "2026-11-12"
+        }
+      ]
     },
     {
       "id": "xai",
@@ -268,7 +299,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "",
+      "checkedAt": "2026-12-10",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 25,
@@ -314,7 +345,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "",
+      "checkedAt": "2026-12-10",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 51,
@@ -362,24 +393,24 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "",
+      "checkedAt": "2026-12-10",
       "archive": true,
       "fetchedAt": "2026-12-10",
-      "count": 114,
+      "count": 117,
       "from": "2023-08-18",
-      "to": "2026-12-02",
+      "to": "2026-12-08",
       "sources": {
-        "Blog": 114
+        "Blog": 117
       },
       "topics": {
-        "大模型研究": 66,
-        "评测": 29,
-        "模型发布": 28,
-        "预训练与数据": 19,
+        "大模型研究": 67,
+        "评测": 30,
+        "模型发布": 30,
+        "预训练与数据": 20,
         "Agent": 18,
         "AI Infra": 15,
+        "上下文与记忆": 10,
         "后训练与 RL": 9,
-        "上下文与记忆": 8,
         "对齐与安全": 6,
         "Agentic RL": 1,
         "可解释性": 1,
@@ -387,19 +418,19 @@
       },
       "latest": [
         {
-          "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-          "url": "https://allenai.org/blog/molmoweb2",
-          "date": "2026-12-02"
+          "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+          "url": "https://allenai.org/blog/specter3",
+          "date": "2026-12-08"
         },
         {
-          "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-          "url": "https://allenai.org/blog/dr-tulu2",
-          "date": "2026-12-01"
+          "title": "Introducing Vernier, our new model that learns how the land shapes surface weather at high resolutions",
+          "url": "https://allenai.org/blog/weather-downscaling",
+          "date": "2026-12-07"
         },
         {
-          "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-          "url": "https://allenai.org/blog/olmicro",
-          "date": "2026-11-30"
+          "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+          "url": "https://allenai.org/blog/molmo3",
+          "date": "2026-12-03"
         }
       ]
     },
@@ -413,20 +444,20 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "",
+      "checkedAt": "2026-12-10",
       "archive": true,
       "fetchedAt": "2026-12-10",
-      "count": 22,
+      "count": 23,
       "from": "2025-09-10",
-      "to": "2026-11-24",
+      "to": "2026-12-09",
       "sources": {
-        "News": 14,
+        "News": 15,
         "Connectionism": 8
       },
       "topics": {
         "大模型研究": 15,
+        "AI Infra": 8,
         "后训练与 RL": 8,
-        "AI Infra": 7,
         "模型发布": 5,
         "对齐与安全": 2,
         "推理工程": 2,
@@ -434,6 +465,11 @@
         "上下文与记忆": 1
       },
       "latest": [
+        {
+          "title": "Tinker Serving: Public Beta",
+          "url": "https://thinkingmachines.ai/news/tinker-serving/",
+          "date": "2026-12-09"
+        },
         {
           "title": "Training a Scalable Forecasting Agent (Guest Post with Mantic)",
           "url": "https://thinkingmachines.ai/news/training-a-scalable-forecasting-agent/",
@@ -443,11 +479,6 @@
           "title": "Introducing Inkling 2 Mini",
           "url": "https://thinkingmachines.ai/news/inkling-2-mini/",
           "date": "2026-11-20"
-        },
-        {
-          "title": "End‑to‑End 4‑Bit Training",
-          "url": "https://thinkingmachines.ai/blog/end-to-end-4-bit-training/",
-          "date": "2026-11-13"
         }
       ]
     },
@@ -461,7 +492,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "",
+      "checkedAt": "2026-12-10",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 101,
@@ -511,7 +542,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "",
+      "checkedAt": "2026-12-10",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 89,
@@ -559,18 +590,18 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "",
+      "checkedAt": "2026-12-10",
       "archive": true,
       "fetchedAt": "2026-12-10",
-      "count": 200,
+      "count": 201,
       "from": "2018-09-18",
-      "to": "2026-12-07",
+      "to": "2026-12-09",
       "sources": {
-        "AI & ML": 197,
+        "AI & ML": 198,
         "Engineering": 3
       },
       "topics": {
-        "Agent": 181,
+        "Agent": 182,
         "大模型研究": 26,
         "上下文与记忆": 23,
         "评测": 6,
@@ -582,6 +613,11 @@
       },
       "latest": [
         {
+          "title": "Creative coding from algoraves to quantum computing",
+          "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
+          "date": "2026-12-09"
+        },
+        {
           "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
           "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
           "date": "2026-12-07"
@@ -589,11 +625,6 @@
         {
           "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
           "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
-          "date": "2026-11-30"
-        },
-        {
-          "title": "The latest on GitHub Copilot",
-          "url": "https://blog.github.com/ai-and-ml/github-copilot/",
           "date": "2026-11-30"
         }
       ]
@@ -608,17 +639,17 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "",
+      "checkedAt": "2026-12-10",
       "archive": true,
       "fetchedAt": "2026-12-10",
-      "count": 513,
+      "count": 514,
       "from": "2023-01-16",
-      "to": "2026-12-08",
+      "to": "2026-12-10",
       "sources": {
-        "Blog": 513
+        "Blog": 514
       },
       "topics": {
-        "Agent": 385,
+        "Agent": 386,
         "上下文与记忆": 124,
         "大模型研究": 122,
         "评测": 71,
@@ -632,6 +663,11 @@
       },
       "latest": [
         {
+          "title": "Build persistent agents with LangSmith Managed Agents",
+          "url": "https://www.langchain.com/blog/langsmith-managed-agents",
+          "date": "2026-12-10"
+        },
+        {
           "title": "Building Persistent Agents",
           "url": "https://www.langchain.com/blog/building-persistent-agents",
           "date": "2026-12-08"
@@ -640,11 +676,6 @@
           "title": "How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith",
           "url": "https://www.langchain.com/blog/how-cogent-security-is-building-the-first-ai-native-cyber-defense-factory-with-langsmith",
           "date": "2026-12-08"
-        },
-        {
-          "title": "The unreasonable effectiveness of ticketing systems for agents",
-          "url": "https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents",
-          "date": "2026-12-06"
         }
       ]
     },
@@ -658,7 +689,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "",
+      "checkedAt": "2026-12-10",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 186,
@@ -708,7 +739,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "",
+      "checkedAt": "2026-12-10",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 37,
@@ -753,7 +784,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "",
+      "checkedAt": "2026-12-10",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 140,
@@ -799,18 +830,46 @@
       "group": "agent",
       "homepage": "https://www.perplexity.ai/hub",
       "note": "",
-      "status": "unavailable",
-      "failedSources": 1,
-      "failedPages": 0,
+      "status": "partial",
+      "failedSources": 0,
+      "failedPages": 40,
       "checkedAt": "2026-12-10",
       "archive": true,
       "fetchedAt": "2026-12-10",
-      "count": 0,
-      "from": "",
-      "to": "",
-      "sources": {},
-      "topics": {},
-      "latest": []
+      "count": 202,
+      "from": "2023-10-04",
+      "to": "2026-12-09",
+      "sources": {
+        "Hub": 202
+      },
+      "topics": {
+        "Agent": 131,
+        "大模型研究": 25,
+        "上下文与记忆": 24,
+        "对齐与安全": 20,
+        "AI Infra": 20,
+        "评测": 13,
+        "模型发布": 8,
+        "推理工程": 6,
+        "后训练与 RL": 4
+      },
+      "latest": [
+        {
+          "title": "Teammates now work together, and with your whole team",
+          "url": "https://www.perplexity.ai/hub/blog/multiplayer-teammates",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "What Is a Non-Human Identity (NHI)? How to Govern It",
+          "url": "https://www.perplexity.ai/hub/blog/non-human-identity",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "AI watermarking: how it works and what it proves",
+          "url": "https://www.perplexity.ai/hub/blog/ai-watermarking",
+          "date": "2026-12-08"
+        }
+      ]
     },
     {
       "id": "nvidia",
@@ -822,17 +881,17 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "",
+      "checkedAt": "2026-12-10",
       "archive": true,
       "fetchedAt": "2026-12-10",
-      "count": 3083,
+      "count": 3084,
       "from": "2012-03-12",
-      "to": "2026-12-08",
+      "to": "2026-12-09",
       "sources": {
-        "Technical Blog": 3083
+        "Technical Blog": 3084
       },
       "topics": {
-        "AI Infra": 1988,
+        "AI Infra": 1989,
         "大模型研究": 1401,
         "推理工程": 406,
         "Agent": 356,
@@ -848,6 +907,11 @@
       },
       "latest": [
         {
+          "title": "Solve NCCL Communication Issues Faster with Runtime Diagnostics",
+          "url": "https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/",
+          "date": "2026-12-09"
+        },
+        {
           "title": "Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation",
           "url": "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/",
           "date": "2026-12-08"
@@ -855,11 +919,6 @@
         {
           "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
           "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
-          "url": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/",
           "date": "2026-12-04"
         }
       ]
@@ -871,47 +930,47 @@
       "group": "infra",
       "homepage": "https://huggingface.co/blog",
       "note": "",
-      "status": "partial",
-      "failedSources": 1,
+      "status": "ok",
+      "failedSources": 0,
       "failedPages": 0,
       "checkedAt": "2026-12-10",
       "archive": true,
       "fetchedAt": "2026-12-10",
-      "count": 591,
+      "count": 658,
       "from": "2020-02-14",
-      "to": "2026-12-09",
+      "to": "2026-12-10",
       "sources": {
-        "Blog": 591
+        "Blog": 658
       },
       "topics": {
-        "大模型研究": 365,
-        "AI Infra": 199,
-        "后训练与 RL": 107,
-        "Agent": 101,
-        "推理工程": 101,
-        "评测": 89,
-        "上下文与记忆": 74,
-        "模型发布": 74,
+        "大模型研究": 396,
+        "AI Infra": 210,
+        "Agent": 119,
+        "后训练与 RL": 119,
+        "推理工程": 105,
+        "评测": 100,
+        "模型发布": 81,
+        "上下文与记忆": 78,
         "预训练与数据": 41,
-        "对齐与安全": 22,
-        "Agentic RL": 7,
+        "对齐与安全": 27,
+        "Agentic RL": 8,
         "可解释性": 7
       },
       "latest": [
         {
-          "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-          "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-          "date": "2026-12-09"
+          "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+          "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+          "date": "2026-12-10"
         },
         {
-          "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-          "url": "https://huggingface.co/blog/recall-eval",
-          "date": "2026-12-09"
+          "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+          "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+          "date": "2026-12-10"
         },
         {
-          "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-          "url": "https://huggingface.co/blog/allenai/specter3",
-          "date": "2026-12-08"
+          "title": "Training the next Olmo with Google Cloud TPUs",
+          "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+          "date": "2026-12-10"
         }
       ]
     },
@@ -925,7 +984,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "",
+      "checkedAt": "2026-12-10",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 241,
@@ -975,24 +1034,24 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "",
+      "checkedAt": "2026-12-10",
       "archive": true,
       "fetchedAt": "2026-12-10",
-      "count": 167,
+      "count": 168,
       "from": "2023-07-12",
-      "to": "2026-12-07",
+      "to": "2026-12-09",
       "sources": {
-        "Blog": 145,
+        "Blog": 146,
         "Research": 22
       },
       "topics": {
-        "AI Infra": 70,
+        "AI Infra": 71,
         "大模型研究": 58,
         "Agent": 53,
         "评测": 51,
         "模型发布": 50,
         "后训练与 RL": 42,
-        "推理工程": 32,
+        "推理工程": 33,
         "上下文与记忆": 29,
         "对齐与安全": 7,
         "Agentic RL": 6,
@@ -1002,6 +1061,11 @@
       },
       "latest": [
         {
+          "title": "No-GPU: Train and serve your own models, pay per token",
+          "url": "https://fireworks.ai/blog/no-gpu-train-and-serve-your-own-models",
+          "date": "2026-12-09"
+        },
+        {
           "title": "Train Inkling 2 Small and GLM-5.3-Flash for free: Personalize your LLM at scale",
           "url": "https://fireworks.ai/blog/train-inkling-2-small-and-glm-5.3-flash-for-free",
           "date": "2026-12-07"
@@ -1010,11 +1074,6 @@
           "title": "Practitioners show where open models are closing the performance gap on real work",
           "url": "https://fireworks.ai/blog/practitioners-show-where-open-models-are-closing-the-performance-gap-on-real-work",
           "date": "2026-12-03"
-        },
-        {
-          "title": "DeepSeek V4.1 Flash 1017 Ultra-fast is now generally available on Fireworks",
-          "url": "https://fireworks.ai/blog/ultra-fast-now-generally-available",
-          "date": "2026-12-02"
         }
       ]
     },
@@ -1028,17 +1087,17 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "",
+      "checkedAt": "2026-12-10",
       "archive": true,
       "fetchedAt": "2026-12-10",
-      "count": 145,
+      "count": 146,
       "from": "2023-06-15",
-      "to": "2026-12-08",
+      "to": "2026-12-10",
       "sources": {
-        "Blog": 145
+        "Blog": 146
       },
       "topics": {
-        "AI Infra": 95,
+        "AI Infra": 96,
         "Agent": 43,
         "大模型研究": 19,
         "推理工程": 18,
@@ -1052,6 +1111,11 @@
       },
       "latest": [
         {
+          "title": "Any Image, Any GPU, One Command",
+          "url": "https://modal.com/blog/any-image-any-gpu",
+          "date": "2026-12-10"
+        },
+        {
           "title": "Powering 800B tokens of synthetic data generation in just 14 days with Modal",
           "url": "https://modal.com/blog/datology-synthetic-data-generation",
           "date": "2026-12-08"
@@ -1060,11 +1124,6 @@
           "title": "Reprogramming kernels for Rubin",
           "url": "https://modal.com/blog/reprogramming-rubin",
           "date": "2026-12-08"
-        },
-        {
-          "title": "Introducing the Modal Cyber Defense Program",
-          "url": "https://modal.com/blog/introducing-cyber-defense-program",
-          "date": "2026-12-02"
         }
       ]
     },
@@ -1078,7 +1137,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "",
+      "checkedAt": "2026-12-10",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 269,
@@ -1129,7 +1188,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "",
+      "checkedAt": "2026-12-10",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 28,
@@ -1175,7 +1234,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "",
+      "checkedAt": "2026-12-10",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 187,
@@ -1225,18 +1284,18 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "",
+      "checkedAt": "2026-12-10",
       "archive": true,
       "fetchedAt": "2026-12-10",
-      "count": 186,
+      "count": 187,
       "from": "2023-06-20",
-      "to": "2026-12-07",
+      "to": "2026-12-09",
       "sources": {
-        "Blog": 186
+        "Blog": 187
       },
       "topics": {
-        "AI Infra": 185,
-        "推理工程": 178,
+        "AI Infra": 186,
+        "推理工程": 179,
         "大模型研究": 42,
         "Agent": 32,
         "模型发布": 31,
@@ -1249,6 +1308,11 @@
       },
       "latest": [
         {
+          "title": "How vLLM and NVIDIA NIM Accelerate Open Model Inference",
+          "url": "https://vllm.ai/blog/2026-12-09-vllm-nvidia-nim-open-model-inference",
+          "date": "2026-12-09"
+        },
+        {
           "title": "MixFusion in vLLM-Omni: Mixed-Resolution Batching for Diffusion Serving",
           "url": "https://vllm.ai/blog/2026-12-07-mixfusion",
           "date": "2026-12-07"
@@ -1257,11 +1321,6 @@
           "title": "vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB",
           "url": "https://vllm.ai/blog/2026-12-07-sleep-whole-gpu",
           "date": "2026-12-07"
-        },
-        {
-          "title": "Qwen4-35B-A3B on vLLM: Day-0 Support",
-          "url": "https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b",
-          "date": "2026-12-04"
         }
       ]
     },
@@ -1275,7 +1334,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "",
+      "checkedAt": "2026-12-10",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 156,
@@ -1326,7 +1385,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "",
+      "checkedAt": "2026-12-10",
       "archive": false,
       "fetchedAt": "2026-12-10",
       "count": 52,
@@ -1377,7 +1436,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "",
+      "checkedAt": "2026-12-10",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 23,
@@ -1426,7 +1485,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "",
+      "checkedAt": "2026-12-10",
       "archive": true,
       "fetchedAt": "2026-12-09",
       "count": 25,
@@ -1520,7 +1579,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "",
+      "checkedAt": "2026-12-10",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 80,
@@ -1569,17 +1628,17 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "",
+      "checkedAt": "2026-12-10",
       "archive": true,
       "fetchedAt": "2026-12-10",
-      "count": 389,
+      "count": 390,
       "from": "2020-06-12",
       "to": "2026-12-07",
       "sources": {
-        "Interconnects": 389
+        "Interconnects": 390
       },
       "topics": {
-        "后训练与 RL": 225,
+        "后训练与 RL": 226,
         "大模型研究": 141,
         "模型发布": 71,
         "Agent": 27,
@@ -1619,7 +1678,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "",
+      "checkedAt": "2026-12-10",
       "archive": false,
       "fetchedAt": "2026-12-10",
       "count": 61,
@@ -1668,7 +1727,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "",
+      "checkedAt": "2026-12-10",
       "archive": false,
       "fetchedAt": "2026-12-10",
       "count": 12,
@@ -1712,7 +1771,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "",
+      "checkedAt": "2026-12-10",
       "archive": true,
       "fetchedAt": "2026-12-09",
       "count": 13,
@@ -1754,7 +1813,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "",
+      "checkedAt": "2026-12-10",
       "archive": false,
       "fetchedAt": "2026-12-09",
       "count": 2,
@@ -1790,20 +1849,25 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "",
+      "checkedAt": "2026-12-10",
       "archive": false,
       "fetchedAt": "2026-12-10",
-      "count": 10,
+      "count": 11,
       "from": "2026-10-19",
-      "to": "2026-12-07",
+      "to": "2026-12-10",
       "sources": {
-        "科学空间": 10
+        "科学空间": 11
       },
       "topics": {
-        "大模型研究": 10,
+        "大模型研究": 11,
         "预训练与数据": 1
       },
       "latest": [
+        {
+          "title": "如何让GDN2更稳定一些？（三）",
+          "url": "https://kexue.fm/archives/12045",
+          "date": "2026-12-10"
+        },
         {
           "title": "最优截断阈值的Scaling Law",
           "url": "https://kexue.fm/archives/12042",
@@ -1813,11 +1877,6 @@
           "title": "从子串到词：无监督分词的边界校准",
           "url": "https://kexue.fm/archives/12036",
           "date": "2026-12-04"
-        },
-        {
-          "title": "如何让GDN2更稳定一些？（二）",
-          "url": "https://kexue.fm/archives/12029",
-          "date": "2026-12-02"
         }
       ]
     },
@@ -1831,7 +1890,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "",
+      "checkedAt": "2026-12-10",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 15,
@@ -1874,7 +1933,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "",
+      "checkedAt": "2026-12-10",
       "archive": true,
       "fetchedAt": "2026-12-09",
       "count": 37,
@@ -1921,7 +1980,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "",
+      "checkedAt": "2026-12-10",
       "archive": false,
       "fetchedAt": "2026-12-10",
       "count": 217,
@@ -2199,21 +2258,21 @@
       "group": "model",
       "homepage": "https://bair.berkeley.edu/blog/",
       "note": "",
-      "status": "partial",
+      "status": "ok",
       "failedSources": 0,
-      "failedPages": 3,
+      "failedPages": 0,
       "checkedAt": "2026-12-10",
       "archive": true,
       "fetchedAt": "2026-12-10",
-      "count": 61,
+      "count": 63,
       "from": "2017-06-20",
       "to": "2026-12-05",
       "sources": {
-        "BAIR Blog": 61
+        "BAIR Blog": 63
       },
       "topics": {
-        "后训练与 RL": 30,
-        "大模型研究": 28,
+        "后训练与 RL": 31,
+        "大模型研究": 29,
         "Agent": 9,
         "评测": 5,
         "对齐与安全": 4,
@@ -2354,14 +2413,14 @@
       "checkedAt": "2026-12-10",
       "archive": true,
       "fetchedAt": "2026-12-10",
-      "count": 464,
+      "count": 465,
       "from": "2017-05-11",
-      "to": "2026-12-04",
+      "to": "2026-12-10",
       "sources": {
-        "PyTorch Blog": 464
+        "PyTorch Blog": 465
       },
       "topics": {
-        "AI Infra": 398,
+        "AI Infra": 399,
         "大模型研究": 115,
         "推理工程": 84,
         "上下文与记忆": 33,
@@ -2376,6 +2435,11 @@
       },
       "latest": [
         {
+          "title": "PyTorch Profiler Integration with Spyre",
+          "url": "https://pytorch.org/blog/pytorch-profiler-integration-with-spyre/",
+          "date": "2026-12-10"
+        },
+        {
           "title": "Building the Open Intelligence Layer: Quarterly Progress Across PyTorch Foundation Projects",
           "url": "https://pytorch.org/blog/building-the-open-intelligence-layer-quarterly-progress-across-pytorch-foundation-projects/",
           "date": "2026-12-04"
@@ -2384,11 +2448,6 @@
           "title": "PyTorch Foundation Projects Featured in the Cloud Native AI Stack at KubeCon + CloudNativeCon North America 2026",
           "url": "https://pytorch.org/blog/pytorch-foundation-projects-featured-in-the-cloud-native-ai-stack-at-kubecon-cloudnativecon-north-america-2026/",
           "date": "2026-12-03"
-        },
-        {
-          "title": "TorchCodec 1.0: The Media Layer of PyTorch",
-          "url": "https://pytorch.org/blog/torchcodec-1-0-the-media-layer-of-pytorch/",
-          "date": "2026-12-02"
         }
       ]
     },

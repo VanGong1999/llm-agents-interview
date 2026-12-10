@@ -4,5 +4,8 @@
     "https://vllm.ai/blog/archive",
     "https://vllm.ai/blog/tags"
   ],
-  "aliases": {}
+  "aliases": {},
+  "archives": [
+    "https://vllm.ai/sitemap.xml"
+  ]
 }

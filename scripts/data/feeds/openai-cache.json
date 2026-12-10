@@ -1,6 +1,13 @@
 {
   "excluded": [
     {
+      "title": "Honoring human rights defenders",
+      "date": "2026-12-10",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "source": "Global Affairs"
+    },
+    {
       "title": "How much water and electricity does AI use?",
       "date": "2026-12-09",
       "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",

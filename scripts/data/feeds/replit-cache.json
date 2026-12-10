@@ -2445,5 +2445,8 @@
     }
   ],
   "ignored": [],
-  "aliases": {}
+  "aliases": {},
+  "archives": [
+    "https://replit.com/sitemap.xml"
+  ]
 }

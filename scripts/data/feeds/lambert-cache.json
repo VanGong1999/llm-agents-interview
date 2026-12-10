@@ -11,5 +11,9 @@
   "ignored": [],
   "aliases": {
     "https://www.interconnects.ai/p/introducing-trillium-labs": "https://blog.trilliumlabs.org/p/introducing-trillium-labs"
-  }
+  },
+  "archives": [
+    "https://www.interconnects.ai/feed",
+    "https://www.interconnects.ai/sitemap.xml"
+  ]
 }

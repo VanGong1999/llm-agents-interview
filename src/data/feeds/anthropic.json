@@ -3,6 +3,37 @@
   "fetchedAt": "2026-12-10",
   "posts": [
     {
+      "title": "Find and build on artifacts your coworkers share",
+      "date": "2026-12-09",
+      "url": "https://claude.com/resources/articles/explore-artifacts",
+      "summary": "Explore helps your team find artifacts coworkers share and make their own version. It’s in beta on web and desktop, with a public page for new ideas.",
+      "source": "Claude 博客",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Keep agents working while they wait for tools",
+      "date": "2026-12-09",
+      "url": "https://claude.com/resources/articles/async-tools",
+      "summary": "Async tools let Claude keep working while a tool runs. Generally available in the Messages API, and also available in Claude Managed Agents.",
+      "source": "Claude 博客",
+      "topics": [
+        "Agent",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "The political economy of multi-agent governance",
+      "date": "2026-12-09",
+      "url": "https://www.anthropic.com/research/multi-agent-governance",
+      "summary": "Groups of AI agents can fail together even when each one acts sensibly. We look at five classic failures of collective action, four of them observed in our own systems, and test potential mitigations drawn from the history of “multi-human systems.”",
+      "source": "Research",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
       "title": "Workload Authorization Grant: an open standard for secure agent access",
       "date": "2026-12-08",
       "url": "https://claude.com/resources/articles/workload-authorization-grant",

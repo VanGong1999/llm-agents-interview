@@ -3,6 +3,16 @@
   "fetchedAt": "2026-12-10",
   "posts": [
     {
+      "title": "Investing in San Francisco",
+      "date": "2026-12-10",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "source": "Company",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
       "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
       "date": "2026-12-09",
       "url": "https://openai.com/index/mazda-openai-automotive-design-astra",

@@ -3,6 +3,17 @@
   "fetchedAt": "2026-12-10",
   "posts": [
     {
+      "title": "No-GPU: Train and serve your own models, pay per token",
+      "date": "2026-12-09",
+      "url": "https://fireworks.ai/blog/no-gpu-train-and-serve-your-own-models",
+      "summary": "Get specialized models into production without thinking about GPUs. Specialized Model Inference lets you test and serve trained adapters on serverless inference, with per-token pricing and no idle serving charge.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
       "title": "Train Inkling 2 Small and GLM-5.3-Flash for free: Personalize your LLM at scale",
       "date": "2026-12-07",
       "url": "https://fireworks.ai/blog/train-inkling-2-small-and-glm-5.3-flash-for-free",

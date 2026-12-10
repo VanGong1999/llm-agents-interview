@@ -135,5 +135,8 @@
     }
   ],
   "ignored": [],
-  "aliases": {}
+  "aliases": {},
+  "archives": [
+    "https://factory.ai/sitemap.xml"
+  ]
 }

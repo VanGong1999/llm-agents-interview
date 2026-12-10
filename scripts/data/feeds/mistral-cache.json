@@ -327,5 +327,8 @@
     "https://mistral.ai/news/mistral-crash-dynamics/",
     "https://mistral.ai/news/mistral-makes-sovereign-open-weight-ai-to-frontier/"
   ],
-  "aliases": {}
+  "aliases": {},
+  "archives": [
+    "https://mistral.ai/sitemap-index.xml"
+  ]
 }

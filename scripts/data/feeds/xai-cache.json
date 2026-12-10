@@ -86,5 +86,8 @@
     }
   ],
   "ignored": [],
-  "aliases": {}
+  "aliases": {},
+  "archives": [
+    "https://spacexsi.com/sitemap.xml"
+  ]
 }

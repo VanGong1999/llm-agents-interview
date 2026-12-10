@@ -466,5 +466,8 @@
   "ignored": [
     "https://allenai.org/blog/rebrand"
   ],
-  "aliases": {}
+  "aliases": {},
+  "archives": [
+    "https://allenai.org/sitemap.xml"
+  ]
 }

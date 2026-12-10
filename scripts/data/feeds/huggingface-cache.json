@@ -18,28 +18,28 @@
       "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
       "date": "2026-12-02",
       "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-      "summary": "A Blog post by ServiceNow-AI on Hugging Face",
+      "summary": "",
       "source": "Blog"
     },
     {
       "title": "AutoFA: Towards Targeted AI Improvement",
       "date": "2026-11-30",
       "url": "https://huggingface.co/blog/nvidia/autofa",
-      "summary": "A Blog post by NVIDIA on Hugging Face",
+      "summary": "",
       "source": "Blog"
     },
     {
       "title": "Edge AI in wonderland",
       "date": "2026-11-30",
       "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-      "summary": "A Blog post by Arm on Hugging Face",
+      "summary": "",
       "source": "Blog"
     },
     {
       "title": "State of Open Source on Hugging Face: Fall 2026",
       "date": "2026-11-30",
       "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-      "summary": "A Blog post by Hugging Face on Hugging Face",
+      "summary": "",
       "source": "Blog"
     },
     {
@@ -67,7 +67,7 @@
       "title": "Your Experts Have Partners. There's HOPE for Keeping Them Together",
       "date": "2026-11-09",
       "url": "https://huggingface.co/blog/amazon/higher-order-pruning-experts",
-      "summary": "A Blog post by Amazon on Hugging Face",
+      "summary": "",
       "source": "Blog"
     },
     {
@@ -130,7 +130,7 @@
       "title": "Introducing Falcon ASR",
       "date": "2026-10-07",
       "url": "https://huggingface.co/blog/tiiuae/falcon-asr",
-      "summary": "A Blog post by Technology Innovation Institute on Hugging Face",
+      "summary": "",
       "source": "Blog"
     },
     {
@@ -169,10 +169,31 @@
       "source": "Blog"
     },
     {
+      "title": "NVIDIA Cosmos-H-Dreams: Bringing Real-Time Generative Simulation to Surgical Robotics",
+      "date": "2026-07-27",
+      "url": "https://huggingface.co/blog/nvidia/cosmos-h-dreams",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
       "date": "2026-07-21",
       "title": "Grabette: an open system to record robot-manipulation data. *And build a shared dataset, together.*",
       "url": "https://huggingface.co/blog/grabette",
       "summary": "*Record your own manipulation tasks in minutes with a handheld gripper, turn them into robot-ready datasets automatically, and help grow an open, collaborative dataset for robot learning.*",
+      "source": "Blog"
+    },
+    {
+      "title": "Newer Models, Same Advantage",
+      "date": "2026-07-16",
+      "url": "https://huggingface.co/blog/Dharma-AI/newer-models-same-advantages",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "Model Routing Is Simple. Until It Isn’t.",
+      "date": "2026-07-15",
+      "url": "https://huggingface.co/blog/ibm-research/model-routing-is-simple-until-it-isnt",
+      "summary": "",
       "source": "Blog"
     },
     {
@@ -190,10 +211,52 @@
       "source": "Blog"
     },
     {
+      "title": "From Hugging Face to Amazon SageMaker Studio in one click",
+      "date": "2026-07-07",
+      "url": "https://huggingface.co/blog/amazon/one-click-to-sagemaker-studio",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "PRX Part 4: Our Data Strategy",
+      "date": "2026-07-06",
+      "url": "https://huggingface.co/blog/Photoroom/prx-part4-data",
+      "summary": "A Blog post by Photoroom on Hugging Face",
+      "source": "Blog"
+    },
+    {
+      "title": "Why Specialization Is Inevitable",
+      "date": "2026-06-30",
+      "url": "https://huggingface.co/blog/Dharma-AI/why-specialization-is-inevitable",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "PP-OCRv6 on Hugging Face: 50-Language OCR from 1.5M to 34.5M Parameters",
+      "date": "2026-06-22",
+      "url": "https://huggingface.co/blog/PaddlePaddle/pp-ocrv6",
+      "summary": "A Blog post by PaddlePaddle on Hugging Face",
+      "source": "Blog"
+    },
+    {
+      "title": "GLM-5.2: Built for Long-Horizon Tasks",
+      "date": "2026-06-17",
+      "url": "https://huggingface.co/blog/zai-org/glm-52-blog",
+      "summary": "A Blog post by Z.ai on Hugging Face",
+      "source": "Blog"
+    },
+    {
       "date": "2026-06-11",
       "title": "Profiling in PyTorch (Part 2): From nn.Linear to a Fused MLP",
       "url": "https://huggingface.co/blog/torch-mlp-fusion",
       "summary": "This is the second post of Profiling in PyTorch , a series where we slowly build the skill of reading profiler traces and use it to drive optimization:",
+      "source": "Blog"
+    },
+    {
+      "title": "How an Agent Built a 3D Paris Gallery by Chaining Two Hugging Face Spaces",
+      "date": "2026-06-09",
+      "url": "https://huggingface.co/blog/mishig/spaces-agents-md",
+      "summary": "A Blog post by Mishig ᠮᠢᠰᠾᠢᠭ on Hugging Face",
       "source": "Blog"
     },
     {
@@ -218,10 +281,38 @@
       "source": "Blog"
     },
     {
+      "title": "OlmoEarth v1.1: A more efficient family of Earth observation models",
+      "date": "2026-05-19",
+      "url": "https://huggingface.co/blog/allenai/olmoearth-v1-1",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "Meet HoloTab by HCompany. Your AI browser companion.",
+      "date": "2026-04-15",
+      "url": "https://huggingface.co/blog/Hcompany/holotab",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "Falcon Perception",
+      "date": "2026-04-01",
+      "url": "https://huggingface.co/blog/tiiuae/falcon-perception",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
       "date": "2026-04-01",
       "title": "gradio.Server: Any Custom Frontend with Gradio's Backend",
       "url": "https://huggingface.co/blog/introducing-gradio-server",
       "summary": "A few weeks ago, we wrote about one-shotting full web apps with `gr.HTML`: building rich, interactive frontends entirely inside Gradio using custom HTML, CSS, and JavaScript. That unlocked a lot. But what if that's not enough?",
+      "source": "Blog"
+    },
+    {
+      "title": "State of Open Source on Hugging Face: Spring 2026",
+      "date": "2026-03-17",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-spring-2026",
+      "summary": "",
       "source": "Blog"
     },
     {
@@ -232,10 +323,24 @@
       "source": "Blog"
     },
     {
+      "title": "Bringing Robotics AI to Embedded Platforms: Dataset Recording, VLA Fine‑Tuning, and On‑Device Optimizations",
+      "date": "2026-03-05",
+      "url": "https://huggingface.co/blog/nxp/bringing-robotics-ai-to-embedded-platforms",
+      "summary": "A Blog post by NXP on Hugging Face",
+      "source": "Blog"
+    },
+    {
       "date": "2026-03-05",
       "title": "Introducing Modular Diffusers - Composable Building Blocks for Diffusion Pipelines",
       "url": "https://huggingface.co/blog/modular-diffusers",
       "summary": "Modular Diffusers introduces a new way to build diffusion pipelines by composing reusable blocks. Instead of writing entire pipelines from scratch, you can mix and match blocks to create workflows tailored to your needs! This complements the existing `DiffusionPipeline` class with a more flexible, composable…",
+      "source": "Blog"
+    },
+    {
+      "title": "PRX Part 3 — Training a Text-to-Image Model in 24h!",
+      "date": "2026-03-03",
+      "url": "https://huggingface.co/blog/Photoroom/prx-part3",
+      "summary": "A Blog post by Photoroom on Hugging Face",
       "source": "Blog"
     },
     {
@@ -246,10 +351,80 @@
       "source": "Blog"
     },
     {
+      "title": "Introducing SyGra Studio",
+      "date": "2026-02-05",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/sygra-studio",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "H Company's new Holo2 model takes the lead in UI Localization",
+      "date": "2026-02-03",
+      "url": "https://huggingface.co/blog/Hcompany/introducing-holo2-235b-a22b",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "The Future of the Global Open-Source AI Ecosystem: From DeepSeek to AI+",
+      "date": "2026-02-03",
+      "url": "https://huggingface.co/blog/huggingface/one-year-since-the-deepseek-moment-blog-3",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "Training Design for Text-to-Image Models: Lessons from Ablations",
+      "date": "2026-02-03",
+      "url": "https://huggingface.co/blog/Photoroom/prx-part2",
+      "summary": "A Blog post by Photoroom on Hugging Face",
+      "source": "Blog"
+    },
+    {
+      "title": "Architectural Choices in China's Open-Source AI Ecosystem: Building Beyond DeepSeek",
+      "date": "2026-01-27",
+      "url": "https://huggingface.co/blog/huggingface/one-year-since-the-deepseek-moment-blog-2",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "One Year Since the “DeepSeek Moment”",
+      "date": "2026-01-20",
+      "url": "https://huggingface.co/blog/huggingface/one-year-since-the-deepseek-moment",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "Introducing Falcon-H1-Arabic: Pushing the Boundaries of Arabic Language AI with Hybrid Architecture",
+      "date": "2026-01-05",
+      "url": "https://huggingface.co/blog/tiiuae/falcon-h1-arabic",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "NVIDIA Cosmos Reason 2 Brings Advanced Reasoning To Physical AI",
+      "date": "2026-01-05",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-cosmos-reason-2-brings-advanced-reasoning",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "New in llama.cpp: Model Management",
+      "date": "2025-12-11",
+      "url": "https://huggingface.co/blog/ggml-org/model-management-in-llamacpp",
+      "summary": "A Blog post by ggml-org on Hugging Face",
+      "source": "Blog"
+    },
+    {
       "date": "2025-11-25",
       "title": "Welcome FLUX.2 - BFL’s new open image generation model 🤗",
       "url": "https://huggingface.co/blog/flux-2",
       "summary": "FLUX.2 is the recent series of image generation models from Black Forest Labs, preceded by the Flux.1 series. It is an entirely new model with a **new architecture** and pre-training done from scratch! generation_teaser In this post, we discuss the key changes introduced in FLUX.2, performing inference with it under…",
+      "source": "Blog"
+    },
+    {
+      "title": "Building Deep Research: How we Achieved State of the Art",
+      "date": "2025-11-24",
+      "url": "https://huggingface.co/blog/Tavily/tavily-deep-research",
+      "summary": "A Blog post by Tavily on Hugging Face",
       "source": "Blog"
     },
     {
@@ -260,10 +435,31 @@
       "source": "Blog"
     },
     {
+      "title": "Join the AMD Open Robotics Hackathon",
+      "date": "2025-11-13",
+      "url": "https://huggingface.co/blog/amd/openroboticshackathon",
+      "summary": "A Blog post by AMD on Hugging Face",
+      "source": "Blog"
+    },
+    {
       "date": "2025-10-29",
       "title": "Building a Healthcare Robot from Simulation to Deployment with NVIDIA Isaac",
       "url": "https://huggingface.co/blog/lerobotxnvidia-healthcare",
       "summary": "Simulation has been a cornerstone in medical imaging to address the data gap. However, in healthcare robotics until now, it's often been too slow, siloed, or difficult to translate into real-world systems.",
+      "source": "Blog"
+    },
+    {
+      "title": "Granite 4.0 Nano: Just how small can you go?",
+      "date": "2025-10-28",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-4-nano",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "How to Build a Healthcare Robot from Simulation to Deployment with NVIDIA Isaac for Healthcare",
+      "date": "2025-10-28",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-isaac-for-healthcare",
+      "summary": "",
       "source": "Blog"
     },
     {
@@ -295,6 +491,20 @@
       "source": "Blog"
     },
     {
+      "title": "AI for Food Allergies",
+      "date": "2025-10-16",
+      "url": "https://huggingface.co/blog/hugging-science/ai-for-food-allergies",
+      "summary": "A Blog post by Hugging Science on Hugging Face",
+      "source": "Blog"
+    },
+    {
+      "title": "Arm will be @ PyTorch Conference, Join Us!",
+      "date": "2025-10-10",
+      "url": "https://huggingface.co/blog/Arm/arm-at-pytorch-conference",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
       "date": "2025-09-16",
       "title": "LeRobotDataset:v3.0: Bringing large-scale datasets to lerobot",
       "url": "https://huggingface.co/blog/lerobot-datasets-v3",
@@ -302,10 +512,38 @@
       "source": "Blog"
     },
     {
+      "title": "Introducing the Palmyra-mini family: Powerful, lightweight, and ready to reason!",
+      "date": "2025-09-11",
+      "url": "https://huggingface.co/blog/Writer/announcing-palmyra-mini",
+      "summary": "A Blog post by Writer on Hugging Face",
+      "source": "Blog"
+    },
+    {
       "date": "2025-09-09",
       "title": "mmBERT: ModernBERT goes Multilingual",
       "url": "https://huggingface.co/blog/mmbert",
       "summary": "If you are interested in trying out the models yourself, some example boilerplate is available at the end of this blogpost!",
+      "source": "Blog"
+    },
+    {
+      "title": "NVIDIA Releases 6 Million Multi-Lingual Reasoning Dataset",
+      "date": "2025-08-20",
+      "url": "https://huggingface.co/blog/nvidia/multilingual-reasoning-v1",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "Arm & ExecuTorch 0.7: Bringing Generative AI to the masses",
+      "date": "2025-08-13",
+      "url": "https://huggingface.co/blog/Arm/executorch-0-dot-7",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
+      "title": "Neural Super Sampling is here!",
+      "date": "2025-08-12",
+      "url": "https://huggingface.co/blog/Arm/neural-super-sampling",
+      "summary": "",
       "source": "Blog"
     },
     {
@@ -358,6 +596,13 @@
       "source": "Blog"
     },
     {
+      "title": "PipelineRL",
+      "date": "2025-04-25",
+      "url": "https://huggingface.co/blog/ServiceNow/pipelinerl",
+      "summary": "A Blog post by ServiceNow on Hugging Face",
+      "source": "Blog"
+    },
+    {
       "date": "2025-04-16",
       "title": "17 Reasons Why Gradio Isn't Just Another UI Library",
       "url": "https://huggingface.co/blog/why-gradio-stands-out",
@@ -393,6 +638,13 @@
       "source": "Blog"
     },
     {
+      "title": "Open R1: Update #4",
+      "date": "2025-03-26",
+      "url": "https://huggingface.co/blog/open-r1/update-4",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
       "date": "2025-03-19",
       "title": "AI Policy @🤗: Response to the White House AI Action Plan RFI",
       "url": "https://huggingface.co/blog/ai-action-wh-2025",
@@ -404,6 +656,13 @@
       "title": "Xet is on the Hub",
       "url": "https://huggingface.co/blog/xet-on-the-hub",
       "summary": "Want to skip the details and get straight to faster uploads and downloads with bigger files than ever before?",
+      "source": "Blog"
+    },
+    {
+      "title": "Open R1: Update #3",
+      "date": "2025-03-11",
+      "url": "https://huggingface.co/blog/open-r1/update-3",
+      "summary": "",
       "source": "Blog"
     },
     {
@@ -435,10 +694,24 @@
       "source": "Blog"
     },
     {
+      "title": "Open R1: Update #2",
+      "date": "2025-02-10",
+      "url": "https://huggingface.co/blog/open-r1/update-2",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
       "date": "2025-02-04",
       "title": "Example of indexing the causal mask and using mask_mod",
       "url": "https://huggingface.co/blog/pi0",
       "summary": "causal_mask = generate_causal_mask(your_samples) # should be[batch, head, q_len, kv_len] # Now we need to wrap this mask def precomputed_mask_factory(precomputed_mask: torch.Tensor) -> _mask_mod_signature: def mask_mod(b, h, q_idx, kv_idx): return precomputed_mask[b][h][q_idx][kv_idx] return mask_mod…",
+      "source": "Blog"
+    },
+    {
+      "title": "Open-R1: Update #1",
+      "date": "2025-02-02",
+      "url": "https://huggingface.co/blog/open-r1/update-1",
+      "summary": "",
       "source": "Blog"
     },
     {
@@ -453,6 +726,13 @@
       "title": "State of open video generation models in Diffusers",
       "url": "https://huggingface.co/blog/video_gen",
       "summary": "OpenAI’s Sora demo marked a striking advance in AI-generated video last year and gave us a glimpse of the potential capabilities of video generation models. The impact was immediate and since that demo, the video generation space has become increasingly competitive with major players and startups producing their own…",
+      "source": "Blog"
+    },
+    {
+      "title": "Yay! Organizations can now publish blog Articles",
+      "date": "2025-01-20",
+      "url": "https://huggingface.co/blog/huggingface/blog-articles-for-orgs",
+      "summary": "",
       "source": "Blog"
     },
     {
@@ -1456,7 +1736,6 @@
     "https://huggingface.co/blog/fine-video",
     "https://huggingface.co/blog/fireworks-ai",
     "https://huggingface.co/blog/friendliai-partnership",
-    "https://huggingface.co/blog/grpo-with-trl-ifstruct",
     "https://huggingface.co/blog/helmet",
     "https://huggingface.co/blog/hf-hub-glam-guide",
     "https://huggingface.co/blog/huggy-lingo",
@@ -1479,6 +1758,7 @@
   ],
   "aliases": {},
   "archives": [
+    "https://huggingface.co/blog/feed.xml",
     "https://raw.githubusercontent.com/huggingface/blog/main/_blog.yml"
   ]
 }

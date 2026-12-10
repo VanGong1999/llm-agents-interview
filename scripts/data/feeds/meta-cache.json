@@ -4759,5 +4759,86 @@
   "aliases": {
     "https://ai.meta.com/blog/recent-advances-in-low-resource-machine-translation/": "https://ai.meta.com/",
     "https://ai.meta.com/blog/teaching-ai-to-translate-100s-of-spoken-and-written-languages-in-real-time/": "https://ai.meta.com/"
-  }
+  },
+  "archives": [
+    "https://ai.meta.com/blog/?page={n}",
+    "https://engineering.fb.com/wp-json/wp/v2/posts"
+  ],
+  "retry": [
+    {
+      "url": "https://ai.meta.com/blog/advancing-state-of-the-art-image-recognition-with-deep-learning-on-hashtags/",
+      "source": "Meta AI Blog",
+      "listed": {}
+    },
+    {
+      "url": "https://ai.meta.com/blog/efficient-tuning-of-online-systems-using-bayesian-optimization-/",
+      "source": "Meta AI Blog",
+      "listed": {}
+    },
+    {
+      "url": "https://ai.meta.com/blog/expanding-automatic-machine-translation-to-more-languages/",
+      "source": "Meta AI Blog",
+      "listed": {}
+    },
+    {
+      "url": "https://ai.meta.com/blog/horizon-the-first-open-source-reinforcement-learning-platform-for-large-scale-products-and-services/",
+      "source": "Meta AI Blog",
+      "listed": {}
+    },
+    {
+      "url": "https://ai.meta.com/blog/making-floating-point-math-highly-efficient-for-ai-hardware/",
+      "source": "Meta AI Blog",
+      "listed": {}
+    },
+    {
+      "url": "https://ai.meta.com/blog/new-fastmri-open-source-ai-research-tools-from-facebook-and-nyu-school-of-medicine/",
+      "source": "Meta AI Blog",
+      "listed": {}
+    },
+    {
+      "url": "https://ai.meta.com/blog/open-sourcing-fbgemm-for-state-of-the-art-server-side-inference/",
+      "source": "Meta AI Blog",
+      "listed": {}
+    },
+    {
+      "url": "https://ai.meta.com/blog/qnnpack-open-source-library-for-optimized-mobile-deep-learning/",
+      "source": "Meta AI Blog",
+      "listed": {}
+    },
+    {
+      "url": "https://ai.meta.com/blog/rosetta-understanding-text-in-images-and-videos-with-machine-learning/",
+      "source": "Meta AI Blog",
+      "listed": {}
+    },
+    {
+      "url": "https://ai.meta.com/blog/scaling-neural-machine-translation-to-bigger-data-sets-with-faster-training-and-inference/",
+      "source": "Meta AI Blog",
+      "listed": {}
+    },
+    {
+      "url": "https://ai.meta.com/blog/the-next-step-in-facebooks-ai-hardware-infrastructure/",
+      "source": "Meta AI Blog",
+      "listed": {}
+    },
+    {
+      "url": "https://ai.meta.com/blog/under-the-hood-facebook-marketplace-powered-by-artificial-intelligence/",
+      "source": "Meta AI Blog",
+      "listed": {}
+    },
+    {
+      "url": "https://ai.meta.com/blog/under-the-hood-multilingual-embeddings/",
+      "source": "Meta AI Blog",
+      "listed": {}
+    },
+    {
+      "url": "https://ai.meta.com/blog/unsupervised-machine-translation-a-novel-approach-to-provide-fast-accurate-translations-for-more-languages/",
+      "source": "Meta AI Blog",
+      "listed": {}
+    },
+    {
+      "url": "https://ai.meta.com/blog/using-ai-to-help-people-with-visual-impairments-share-images-on-facebook/",
+      "source": "Meta AI Blog",
+      "listed": {}
+    }
+  ]
 }

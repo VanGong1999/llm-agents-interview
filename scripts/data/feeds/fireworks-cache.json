@@ -44,5 +44,8 @@
     }
   ],
   "ignored": [],
-  "aliases": {}
+  "aliases": {},
+  "archives": [
+    "https://fireworks.ai/sitemap.xml"
+  ]
 }

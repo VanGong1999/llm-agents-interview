@@ -1,0 +1,9 @@
+{
+  "excluded": [],
+  "ignored": [],
+  "aliases": {},
+  "archives": [
+    "https://jalammar.github.io/sitemap.xml",
+    "https://newsletter.languagemodels.co/sitemap.xml"
+  ]
+}

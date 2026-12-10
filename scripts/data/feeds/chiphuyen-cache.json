@@ -93,5 +93,8 @@
     }
   ],
   "ignored": [],
-  "aliases": {}
+  "aliases": {},
+  "archives": [
+    "https://huyenchip.com/sitemap.xml"
+  ]
 }

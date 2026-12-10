@@ -144,5 +144,8 @@
   "ignored": [
     "https://www.baseten.co/blog/category/"
   ],
-  "aliases": {}
+  "aliases": {},
+  "archives": [
+    "https://www.baseten.co/sitemap.xml"
+  ]
 }

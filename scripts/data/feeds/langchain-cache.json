@@ -429,5 +429,8 @@
     }
   ],
   "ignored": [],
-  "aliases": {}
+  "aliases": {},
+  "archives": [
+    "https://www.langchain.com/sitemap.xml"
+  ]
 }
