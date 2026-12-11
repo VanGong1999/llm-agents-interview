@@ -1,7 +1,17 @@
 {
   "id": "deepmind",
-  "fetchedAt": "2026-12-10",
+  "fetchedAt": "2026-12-12",
   "posts": [
+    {
+      "title": "Easing Power Grid Congestion with CANOS-PST & CANOS-Switch",
+      "date": "2026-12-11",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "summary": "CANOS-PST and CANOS-Switch are physics-constrained machine learning models that help grid operators relieve power grid congestion in milliseconds.",
+      "source": "DeepMind Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
     {
       "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
       "date": "2026-12-03",

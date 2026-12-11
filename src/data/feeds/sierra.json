@@ -1,7 +1,27 @@
 {
   "id": "sierra",
-  "fetchedAt": "2026-12-10",
+  "fetchedAt": "2026-12-12",
   "posts": [
+    {
+      "title": "Unity: Bring your own harness",
+      "date": "2026-12-11",
+      "url": "https://sierra.ai/blog/unity",
+      "summary": "Unity lets people, software, and agents work with the same Sierra agent, each in the way that best suits them.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Ship the experience, not the org chart: The challenge with multi-agent systems",
+      "date": "2026-12-10",
+      "url": "https://sierra.ai/blog/ship-the-experience-not-the-org-chart",
+      "summary": "How do you create one experience for the customer when the work and knowledge are split across teams?",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
     {
       "title": "Full-stack AI: Why the whole system matters",
       "date": "2026-12-09",

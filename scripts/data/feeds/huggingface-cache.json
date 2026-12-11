@@ -1,6 +1,34 @@
 {
   "excluded": [
     {
+      "date": "2026-12-11",
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "summary": "Today we introduce hf-s3ream, a tool that copies data from an AWS S3 bucket into a Hugging Face Storage Bucket. You can start it from a terminal or from a web page. The copy itself runs on HF Jobs, billed by the minute. Many jobs share the work, so the data moves fast from cloud to cloud, and none of it goes through…",
+      "source": "Blog"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Accelerating Color’s beta development with open models",
+      "url": "https://huggingface.co/blog/color-speech",
+      "summary": "It's Wednesday and your mom's birthday is coming up on Saturday. Imagine someone close to you bringing it up with enough time to spare, and booking her favorite table by the window at that one restaurant she really likes – it’s done before you even ask. That’s what Color does. Then, she shares her initiative with you…",
+      "source": "Blog"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Phonon TTS now speaks 15 languages",
+      "url": "https://huggingface.co/blog/phonon-15-languages",
+      "summary": "In October earlier this year, we released Phonon, a small text-to-speech (TTS) model that runs on your own device. Since then the Phonon models have passed one million downloads on Hugging Face.",
+      "source": "Blog"
+    },
+    {
+      "title": "The Open Data Behind Nemotron Models",
+      "date": "2026-12-10",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
       "title": "Post-quantum SSH on the Hub",
       "date": "2026-12-08",
       "url": "https://huggingface.co/blog/ssh-post-quantum",

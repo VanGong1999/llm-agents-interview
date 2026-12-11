@@ -1,6 +1,20 @@
 {
   "excluded": [
     {
+      "title": "pg_pinecone now deploys on Dokploy and CapRover in one click",
+      "date": "2026-12-10",
+      "url": "https://www.pinecone.io/blog/pg-pinecone-dokploy-caprover/",
+      "summary": "New pg_pinecone templates for Dokploy and CapRover deploy Postgres with Pinecone's vector search built in, using less memory than pgvector.",
+      "source": "Blog"
+    },
+    {
+      "title": "pg_pinecone now deploys on Render in one click",
+      "date": "2026-12-08",
+      "url": "https://www.pinecone.io/blog/pg-pinecone-render/",
+      "summary": "The new pg_pinecone Render template deploys Postgres with Pinecone's vector search built in. Compared with pgvector, it uses less memory and costs less to run.",
+      "source": "Blog"
+    },
+    {
       "title": "Our data plane doesn't run on Postgres anymore",
       "date": "2026-11-30",
       "url": "https://www.pinecone.io/blog/postgres-to-foundationdb/",

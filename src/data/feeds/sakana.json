@@ -1,7 +1,17 @@
 {
   "id": "sakana",
-  "fetchedAt": "2026-12-10",
+  "fetchedAt": "2026-12-12",
   "posts": [
+    {
+      "title": "日立製作所と、サイバーセキュリティとソブリンAIの分野で戦略的アライアンスを締結",
+      "date": "2026-12-11",
+      "url": "https://sakana.ai/hitachi-sakanaai/",
+      "summary": "日立製作所と、サイバーセキュリティとソブリンAIの分野で戦略的アライアンスを締結",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
     {
       "title": "Sakana AIアプリをリリースしました",
       "date": "2026-12-02",

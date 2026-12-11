@@ -1,7 +1,29 @@
 {
   "id": "vllm",
-  "fetchedAt": "2026-12-10",
+  "fetchedAt": "2026-12-12",
   "posts": [
+    {
+      "title": "Optimizing Kimi K3.1 Pro on NVIDIA Vera Rubin: Up to 8× the Throughput of GB300",
+      "date": "2026-12-10",
+      "url": "https://vllm.ai/blog/2026-12-10-kimi-k31-pro-vera-rubin",
+      "summary": "vLLM with Dynamo on NVIDIA Vera Rubin NVL72 serves Kimi K3.1 Pro at up to 8x the per-GPU throughput of GB300 NVL72, using per-phase parallelism with DWDP, data-",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "ZAYA1.5-8B-Diffusion on vLLM: Drafting and Verifying in One Forward Pass",
+      "date": "2026-12-10",
+      "url": "https://vllm.ai/blog/2026-12-10-zaya1.5-8b-diffusion",
+      "summary": "vLLM supports Zyphra's ZAYA1.5-8B-Diffusion on day 0 with single-forward self-speculative decoding: each forward pass verifies the current draft and drafts the",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
     {
       "title": "How vLLM and NVIDIA NIM Accelerate Open Model Inference",
       "date": "2026-12-09",

@@ -1,7 +1,49 @@
 {
   "id": "awsml",
-  "fetchedAt": "2026-12-10",
+  "fetchedAt": "2026-12-12",
   "posts": [
+    {
+      "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+      "date": "2026-12-11",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+      "summary": "Claude Managed Agents for Amazon Bedrock is now in preview. Anthropic's managed agent loop runs as an AWS service: model calls run under an IAM role in your account, tools run in an environment you control, and private systems are reached through AgentCore Gateway. We explain how it works and walk through building your…",
+      "source": "ML Blog",
+      "topics": [
+        "Agent",
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Accelerate data preparation with the Amazon SageMaker AI optimizer",
+      "date": "2026-12-10",
+      "url": "https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/",
+      "summary": "Amazon SageMaker AI optimizer is an agent-guided experience that takes you from a task description to training-ready data. This post walks through the data preparation stage: generating synthetic labeled data, scoring its quality, labeling with confidence, deduplicating and formatting, then fine-tuning a small model to…",
+      "source": "ML Blog",
+      "topics": [
+        "Agent",
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "Amazon SageMaker AI now announces integration with AWS Glue Data Catalog and AWS Context",
+      "date": "2026-12-10",
+      "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context/",
+      "summary": "Amazon SageMaker AI now integrates with AWS Glue Data Catalog and AWS Context. Teams can discover, govern, and reuse models, feature groups, evaluators, and datasets alongside their data assets, using the same catalog, permissions, and lineage they already use for analytics.",
+      "source": "ML Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "From approval to enforcement: How Hyland and AWS built AI agent governance with AgentCore",
+      "date": "2026-12-10",
+      "url": "https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/",
+      "summary": "Hyland and AWS built and tested a prototype on Amazon Bedrock AgentCore that gives each AI agent version a signed, committee-approved passport and checks it on every call. See what a passport is, how a call passes two governance checkpoints, and how to pause or revoke one agent version without stopping the others.",
+      "source": "ML Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
     {
       "title": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay",
       "date": "2026-12-09",

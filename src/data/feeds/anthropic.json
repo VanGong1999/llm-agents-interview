@@ -1,7 +1,28 @@
 {
   "id": "anthropic",
-  "fetchedAt": "2026-12-10",
+  "fetchedAt": "2026-12-12",
   "posts": [
+    {
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "date": "2026-12-10",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "summary": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
+      "source": "News",
+      "topics": [
+        "RSI 与自改进",
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Work has a new rhythm with Claude Duet",
+      "date": "2026-12-10",
+      "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+      "summary": "Claude Duet, a proactive agent for work, is out of research preview with no waitlist. It's available in 150+ countries on Pro, Max, Ultra, and Team plans.",
+      "source": "Claude 博客",
+      "topics": [
+        "Agent"
+      ]
+    },
     {
       "title": "Find and build on artifacts your coworkers share",
       "date": "2026-12-09",

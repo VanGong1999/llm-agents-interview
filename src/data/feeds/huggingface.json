@@ -1,7 +1,17 @@
 {
   "id": "huggingface",
-  "fetchedAt": "2026-12-10",
+  "fetchedAt": "2026-12-12",
   "posts": [
+    {
+      "date": "2026-12-11",
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "summary": "*Part 2 of a blog series on how to build Agent Swarms from scratch. Read part 1.*",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
     {
       "date": "2026-12-10",
       "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",

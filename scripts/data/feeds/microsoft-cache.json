@@ -1,6 +1,13 @@
 {
   "excluded": [
     {
+      "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
+      "date": "2026-12-10",
+      "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+      "summary": "Each December, NeurIPS brings the machine learning community together to share the ideas that will carry the field forward. Microsoft’s AI is at work across businesses, governments, and communities around the world. Research is happening across the company on nearly every area of AI, where new ideas have a real path to…",
+      "source": "Research Blog"
+    },
+    {
       "title": "Can AI help build a healthier future?",
       "date": "2026-11-17",
       "url": "https://www.microsoft.com/en-us/research/podcast/can-ai-help-build-a-healthier-future/",
@@ -3032,7 +3039,7 @@
       "source": "Research Blog"
     },
     {
-      "title": "Launching a new round of projects in the Swiss JRC – Research with impact",
+      "title": "Launching a new round of projects in the Swiss JRC",
       "date": "2019-02-05",
       "url": "https://www.microsoft.com/en-us/research/blog/launching-a-new-round-of-projects-in-the-swiss-jrc-research-with-impact/",
       "summary": "January 31, 2019 marked the start of the sixth workshop for the Swiss Joint Research Center (Swiss JRC), an innovative and successful collaborative research engagement between Microsoft Research and the two universities that make up the Swiss Federal Institutes of Technology—ETH Zurich (ETH) and EPFL. The Swiss JRC is…",
@@ -5345,7 +5352,7 @@
       "title": "Sora high performance software radio is now open source",
       "date": "2015-07-20",
       "url": "https://www.microsoft.com/en-us/research/blog/sora-high-performance-software-radio-is-now-open-source/",
-      "summary": "Posted by Jane Ma Microsoft researchers today announced that their high-performance software radio project is now open sourced through GitHub. The goal for Microsoft Research Software Radio (Sora) is to develop the most advanced software radio possible, capable of implementing the latest wireless communication…",
+      "summary": "Hub. The goal for Microsoft Research Software Radio (Sora) is to develop the most advanced software radio possible, capable of implementing the latest wireless communication…",
       "source": "Research Blog"
     },
     {
@@ -5737,7 +5744,7 @@
       "title": "2015 Oscars Prediction Model Navigates Backlash, Outrage, Shifting Sentiment",
       "date": "2015-02-18",
       "url": "https://www.microsoft.com/en-us/research/blog/2015-oscars-prediction-model-navigates-backlash-outrage-shifting-sentiment/",
-      "summary": "Posted by George Thomas Jr. “Selma” director Ava DuVernay wasn’t nominated, but she still could affect who wins the Oscar.(Photo by Atsushi-Nishijima. &copy;2014 Paramount Pictures) (Editor’s Note: Researcher David Rothschild is receiving significant press coverage the day after the Oscars as he correctly predicted 20…",
+      "summary": "Vernay wasn’t nominated, but she still could affect who wins the Oscar.(Photo by Atsushi-Nishijima. &copy;2014 Paramount Pictures) (Editor’s Note: Researcher David Rothschild is receiving significant press coverage the day after the Oscars as he correctly predicted 20…",
       "source": "Research Blog"
     },
     {
@@ -6122,7 +6129,7 @@
       "title": "WindUp: Researching Patterns of Content Creation and Exchange",
       "date": "2014-08-15",
       "url": "https://www.microsoft.com/en-us/research/blog/windup-researching-patterns-of-content-creation-and-exchange/",
-      "summary": "Posted by Richard Harper Given erroneous press reports about our research, as the lead for a Microsoft Research project called WindUp, I want to clarify our project’s objectives. We released WindUp into the Windows Phone Store last week as part of our ongoing research. Our goal is to learn how people create, share and…",
+      "summary": "Up, I want to clarify our project’s objectives. We released WindUp into the Windows Phone Store last week as part of our ongoing research. Our goal is to learn how people create, share and…",
       "source": "Research Blog"
     },
     {
@@ -6556,7 +6563,7 @@
       "title": "Naiad: Big-Data Analysts Welcome",
       "date": "2014-04-17",
       "url": "https://www.microsoft.com/en-us/research/blog/naiad-big-data-analysts-welcome/",
-      "summary": "Posted by Rob Knies Earlier today, during Microsoft Research’s Silicon Valley TechFair, we learned about visualization of big-data collections using Holograph. Another aspect of the big-data movement, though, is enabling data analysts to develop an application and then deploy it seamlessly to the cloud. Such processing…",
+      "summary": "Fair, we learned about visualization of big-data collections using Holograph. Another aspect of the big-data movement, though, is enabling data analysts to develop an application and then deploy it seamlessly to the cloud. Such processing…",
       "source": "Research Blog"
     },
     {
@@ -7081,7 +7088,7 @@
       "title": "Advance Your Presentation with Your Phone",
       "date": "2013-11-18",
       "url": "https://www.microsoft.com/en-us/research/blog/advance-your-presentation-with-your-phone/",
-      "summary": "Posted by Rob Knies Making a business presentation can be daunting. Interaction with the audience might require you to change the flow of your presentation by jumping to a different section in your PowerPoint presentation. Or you might want to show supporting evidence in an Excel or Word document. Either you’ve faced…",
+      "summary": "Point presentation. Or you might want to show supporting evidence in an Excel or Word document. Either you’ve faced…",
       "source": "Research Blog"
     },
     {
@@ -7739,7 +7746,7 @@
       "title": "Sharing a Glimpse of the Future of Technology",
       "date": "2013-05-21",
       "url": "https://www.microsoft.com/en-us/research/blog/sharing-a-glimpse-of-the-future-of-technology/",
-      "summary": "Posted by Rob Knies It’s not often that people get a chance to peek into the future, but that will be the case May 21 in Washington, D.C., when Microsoft Research hosts its biennial D.C. TechFair. During an afternoon open house held at the Microsoft Innovation & Policy Center in downtown Washington, customers,…",
+      "summary": "Fair. During an afternoon open house held at the Microsoft Innovation & Policy Center in downtown Washington, customers,…",
       "source": "Research Blog"
     },
     {
@@ -8005,35 +8012,35 @@
       "title": "PhD Fellow Revels in TechFest Experience",
       "date": "2013-03-06",
       "url": "https://www.microsoft.com/en-us/research/blog/ph-d-fellow-revels-in-techfest-experience/",
-      "summary": "Posted by Rob Knies Among the most engrossed attendees of the first day of TechFest 2013 had to be this year’s class of Microsoft Research PhD fellows, who received an invitation to the event by virtue of their selection to the program. The fellows are recipients of a two-year fellowship for outstanding PhD students,…",
+      "summary": "Fest 2013 had to be this year’s class of Microsoft Research PhD fellows, who received an invitation to the event by virtue of their selection to the program. The fellows are recipients of a two-year fellowship for outstanding PhD students,…",
       "source": "Research Blog"
     },
     {
       "title": "TechFest 2013: The Home Version",
       "date": "2013-03-06",
       "url": "https://www.microsoft.com/en-us/research/blog/techfest-2013-the-home-version/",
-      "summary": "Posted by Rob Knies Perhaps you’re engrossed in the ongoing enthusiasm and enlightenment that is TechFest 2013, but, for whatever reason, you aren’t able to participate in person. Never fear—we are delighted to offer you the next best thing to being here. Presenting the TechFest 2013 Video Portal. On this page, you can…",
+      "summary": "Fest 2013, but, for whatever reason, you aren’t able to participate in person. Never fear—we are delighted to offer you the next best thing to being here. Presenting the TechFest 2013 Video Portal. On this page, you can…",
       "source": "Research Blog"
     },
     {
       "title": "A New, Addictive Way to Search",
       "date": "2013-03-05",
       "url": "https://www.microsoft.com/en-us/research/blog/a-new-addictive-way-to-search/",
-      "summary": "Posted by Rob Knies For those who have upgraded to Windows 8, here’s a beguiling project featured during TechFest 2013. Called Making Smooth Topical Connections on Touch Devices, it offers an alternate, graphical way to mine, browse, and search through a database. The documents within the database are represented as a…",
+      "summary": "Fest 2013. Called Making Smooth Topical Connections on Touch Devices, it offers an alternate, graphical way to mine, browse, and search through a database. The documents within the database are represented as a…",
       "source": "Research Blog"
     },
     {
       "title": "Machine Learning + Real-Time Data: Food for Thought",
       "date": "2013-03-05",
       "url": "https://www.microsoft.com/en-us/research/blog/machine-learning-real-time-data-food-for-thought/",
-      "summary": "Posted by Rob Knies Welcome to TechFest 2013, Microsoft Research’s annual tech showcase featuring many new, fascinating projects that point toward the future of computing. Over the next couple of days, we’ll be shining a light on some of the high-profile projects being shown during the event, held at the Microsoft…",
+      "summary": "Fest 2013, Microsoft Research’s annual tech showcase featuring many new, fascinating projects that point toward the future of computing. Over the next couple of days, we’ll be shining a light on some of the high-profile projects being shown during the event, held at the Microsoft…",
       "source": "Research Blog"
     },
     {
       "title": "Rashid: an Era of Data, Devices, and Services",
       "date": "2013-03-05",
       "url": "https://www.microsoft.com/en-us/research/blog/rashid-an-era-of-data-devices-and-services/",
-      "summary": "Posted by Rob Knies TechFest 2013 began promptly at 9 a.m. March 5 in the Kodiak Room of the Microsoft Conference Center with a keynote address by Rick Rashid, Microsoft chief research officer and head of Microsoft Research. Rashid discussed the present-day shift toward more intelligent technology, enabled by a wealth…",
+      "summary": "Fest 2013 began promptly at 9 a.m. March 5 in the Kodiak Room of the Microsoft Conference Center with a keynote address by Rick Rashid, Microsoft chief research officer and head of Microsoft Research. Rashid discussed the present-day shift toward more intelligent technology, enabled by a wealth…",
       "source": "Research Blog"
     },
     {
@@ -8138,7 +8145,7 @@
       "title": "eXtreme Computing Group: 2012 in Review",
       "date": "2012-12-31",
       "url": "https://www.microsoft.com/en-us/research/blog/extreme-computing-group-2012-in-review/",
-      "summary": "Posted by Surajit Chaudhuri, managing director of the eXtreme Computing Group 2012 has been a year of significant developments for the eXtreme Computing Group (XCG), from changes in its organizational structure to project milestones we reached. One year ago, XCG had several teams with specific technical focus and…",
+      "summary": "Xtreme Computing Group 2012 has been a year of significant developments for the eXtreme Computing Group (XCG), from changes in its organizational structure to project milestones we reached. One year ago, XCG had several teams with specific technical focus and…",
       "source": "Research Blog"
     },
     {
@@ -8222,7 +8229,7 @@
       "title": "Microsoft Research India: 2012 in Review",
       "date": "2012-12-21",
       "url": "https://www.microsoft.com/en-us/research/blog/microsoft-research-india-2012-in-review/",
-      "summary": "Posted by P. Anandan, managing director of Microsoft Research India At Microsoft Research India, 2012 began the same way all years do—with our annual Technical Advisory Board meeting and TechVista, which this time was in the lovely city of Kolkata at the Science City, a perfect place for a symposium on research and…",
+      "summary": "Vista, which this time was in the lovely city of Kolkata at the Science City, a perfect place for a symposium on research and…",
       "source": "Research Blog"
     },
     {
@@ -8397,7 +8404,7 @@
       "title": "TouchDevelop Now Available as Web App",
       "date": "2012-11-01",
       "url": "https://www.microsoft.com/en-us/research/blog/touchdevelop-now-available-as-web-app/",
-      "summary": "Posted by Rob Knies If you’re a software developer—or if you follow the work of software developers—you’ve probably heard of TouchDevelop, a Microsoft Research app that enables you to write code for your phone using scripts on your phone. Its ability to bring the excitement of programming to Windows Phone 7 has reaped…",
+      "summary": "Develop, a Microsoft Research app that enables you to write code for your phone using scripts on your phone. Its ability to bring the excitement of programming to Windows Phone 7 has reaped…",
       "source": "Research Blog"
     },
     {
@@ -8649,7 +8656,7 @@
       "title": "KinÊtre: Animation + Whimsy",
       "date": "2012-08-07",
       "url": "https://www.microsoft.com/en-us/research/blog/kintre-animation-whimsy/",
-      "summary": "Posted by Rob Knies First, there was Kinect. You’ve probably heard of that one. Next, it was KinectFusion, which uses live data from Kinect for Windows to create high-quality, 3-D models of a room and its contents. KinectFusion made a splash in 2011 during the 38th International Conference and Exhibition on Computer…",
+      "summary": "Fusion, which uses live data from Kinect for Windows to create high-quality, 3-D models of a room and its contents. KinectFusion made a splash in 2011 during the 38th International Conference and Exhibition on Computer…",
       "source": "Research Blog"
     },
     {
@@ -8901,7 +8908,7 @@
       "title": "Naiad: Incremental, Iterative Computation for Big Data",
       "date": "2012-05-10",
       "url": "https://www.microsoft.com/en-us/research/blog/naiad-incremental-iterative-computation-for-big-data/",
-      "summary": "Posted by Frank McSherry, senior researcher at Microsoft Research Silicon Valley Big data is pretty popular at the moment. Systems such as MapReduce, Hadoop, Dryad, and DryadLINQ have made writing and executing ad hoc big-data analyses easy. Still, there are several programming patterns such systems don’t support…",
+      "summary": "Sherry, senior researcher at Microsoft Research Silicon Valley Big data is pretty popular at the moment. Systems such as MapReduce, Hadoop, Dryad, and DryadLINQ have made writing and executing ad hoc big-data analyses easy. Still, there are several programming patterns such systems don’t support…",
       "source": "Research Blog"
     },
     {
@@ -9069,7 +9076,7 @@
       "title": "FetchClimate! Using Big Data to build a climate information service",
       "date": "2012-03-07",
       "url": "https://www.microsoft.com/en-us/research/blog/fetchclimate-using-big-data-to-build-a-climate-information-service/",
-      "summary": "Posted by Steve Clayton There are a lot of really cool projects at TechFest this year – if you pushed me to pick a personal favorite, I’d choose FetchClimate!. With amazing demonstrations such as Holoflector and Illumishare, this is one that you may notexpect…allow me to explain why I’m so excited about FetchClimate!…",
+      "summary": "Fest this year – if you pushed me to pick a personal favorite, I’d choose FetchClimate!. With amazing demonstrations such as Holoflector and Illumishare, this is one that you may notexpect…allow me to explain why I’m so excited about FetchClimate!…",
       "source": "Research Blog"
     },
     {
@@ -9104,7 +9111,7 @@
       "title": "Wearable Multitouch Projector from Microsoft Research",
       "date": "2012-03-06",
       "url": "https://www.microsoft.com/en-us/research/blog/wearable-multitouch-projector-from-microsoft-research/",
-      "summary": "Posted by Steve Clayton I’ve learned to track the work of Hrvoje Benko from Microsoft Research quite closely. He’s been involved in projects such as MirageTable, LightSpace, Pinch-the-Sky Dome and products such as the Microsoft Touch Mouse. This week at TechFest, he’s been showing his latest project. The Wearable…",
+      "summary": "Table, LightSpace, Pinch-the-Sky Dome and products such as the Microsoft Touch Mouse. This week at TechFest, he’s been showing his latest project. The Wearable…",
       "source": "Research Blog"
     },
     {
@@ -9237,7 +9244,7 @@
       "title": "eXtreme Computing Group: Year in Review",
       "date": "2011-12-30",
       "url": "https://www.microsoft.com/en-us/research/blog/extreme-computing-group-year-in-review/",
-      "summary": "Posted by Surajit Chaudhuri, managing director of the eXtreme Computing Group The latest in a series of posts from the directors of Microsoft Research’s labs worldwide, this one from Surajit Chaudhuri of the eXtreme Computing Group (XCG). It has been just more than six months since I joined XCG as its lab director. XCG…",
+      "summary": "Xtreme Computing Group The latest in a series of posts from the directors of Microsoft Research’s labs worldwide, this one from Surajit Chaudhuri of the eXtreme Computing Group (XCG). It has been just more than six months since I joined XCG as its lab director. XCG…",
       "source": "Research Blog"
     },
     {
@@ -9426,7 +9433,7 @@
       "title": "Peeking Behind the HoloDesk",
       "date": "2011-11-10",
       "url": "https://www.microsoft.com/en-us/research/blog/peeking-behind-the-holodesk/",
-      "summary": "Posted by Rob Knies If you’re reading this, there’s a good chance you’re already familiar with HoloDesk, research from the Sensors and Devices team at Microsoft Research Cambridge that my colleague Steve Clayton posted on the Next at Microsoft blog a few weeks ago. The work took the tech community by storm, with the…",
+      "summary": "Desk, research from the Sensors and Devices team at Microsoft Research Cambridge that my colleague Steve Clayton posted on the Next at Microsoft blog a few weeks ago. The work took the tech community by storm, with the…",
       "source": "Research Blog"
     },
     {

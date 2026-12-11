@@ -1,7 +1,29 @@
 {
   "id": "fireworks",
-  "fetchedAt": "2026-12-10",
+  "fetchedAt": "2026-12-12",
   "posts": [
+    {
+      "title": "Forge-cyber-1: a specialized model for vulnerability repair",
+      "date": "2026-12-10",
+      "url": "https://fireworks.ai/research/hardening-our-codebase-with-forge-cyber-1-a-specialized-model-for-vulnerability-repair",
+      "summary": "We trained an open model to patch real vulnerabilities. It scores 70.1% on CWE-bench v2's public tasks at 1/25th of Claude Opus 5.5's cost per attempt.",
+      "source": "Research",
+      "topics": [
+        "模型发布",
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Inkling 2 Small: what to target in post-training",
+      "date": "2026-12-10",
+      "url": "https://fireworks.ai/blog/inkling-2-small-what-to-target-in-post-training",
+      "summary": "Explore Inkling 2 Small’s strengths and potential post-training targets through practitioner-built evaluations. Train it for free on Fireworks through January 7.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "评测"
+      ]
+    },
     {
       "title": "No-GPU: Train and serve your own models, pay per token",
       "date": "2026-12-09",

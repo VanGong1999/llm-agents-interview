@@ -36,6 +36,13 @@
       "source": "Hub"
     },
     {
+      "title": "Announcing our Partnership with the United States Government",
+      "date": "2025-11-19",
+      "url": "https://www.perplexity.ai/hub/blog/announcing-our-partnership-with-the-united-states-government",
+      "summary": "Perplexity and the GSA sign the first direct government-wide AI contract, open to all federal agencies.",
+      "source": "Hub"
+    },
+    {
       "title": "Announcing Comet Plus Launch Partners",
       "date": "2025-10-01",
       "url": "https://www.perplexity.ai/hub/blog/announcing-comet-plus-launch-partners",
@@ -113,6 +120,13 @@
       "source": "Hub"
     },
     {
+      "title": "Bringing Perplexity to education and not-for-profits",
+      "date": "2024-06-27",
+      "url": "https://www.perplexity.ai/hub/blog/bringing-perplexity-to-education-and-not-for-profits",
+      "summary": "Perplexity Enterprise Pro, with special rates for philanthropic organizations, public servants, and schools",
+      "source": "Hub"
+    },
+    {
       "title": "Perplexity Partners with ElevenLabs to launch 'Discover Daily' Podcast",
       "date": "2024-02-23",
       "url": "https://www.perplexity.ai/hub/blog/perplexity-partners-with-elevenlabs-to-launch-discover-daily-podcast",
@@ -138,207 +152,5 @@
   "aliases": {},
   "archives": [
     "https://www.perplexity.ai/sitemap.xml"
-  ],
-  "retry": [
-    {
-      "url": "https://www.perplexity.ai/hub/blog/a-local-first-agent-for-private-and-cost-effective-knowledge-work",
-      "source": "Hub",
-      "listed": {}
-    },
-    {
-      "url": "https://www.perplexity.ai/hub/blog/a-student-s-guide-to-using-perplexity-spaces",
-      "source": "Hub",
-      "listed": {}
-    },
-    {
-      "url": "https://www.perplexity.ai/hub/blog/about-the-dow-jones-lawsuit",
-      "source": "Hub",
-      "listed": {}
-    },
-    {
-      "url": "https://www.perplexity.ai/hub/blog/accelerating-sonar-through-speculation",
-      "source": "Hub",
-      "listed": {}
-    },
-    {
-      "url": "https://www.perplexity.ai/hub/blog/advancing-search-augmented-language-models",
-      "source": "Hub",
-      "listed": {}
-    },
-    {
-      "url": "https://www.perplexity.ai/hub/blog/agent-api-now-supports-reusable-agents",
-      "source": "Hub",
-      "listed": {}
-    },
-    {
-      "url": "https://www.perplexity.ai/hub/blog/agent-api-one-place-to-build-with-llms-the-web-and-agents",
-      "source": "Hub",
-      "listed": {}
-    },
-    {
-      "url": "https://www.perplexity.ai/hub/blog/agent-vs-mcp",
-      "source": "Hub",
-      "listed": {}
-    },
-    {
-      "url": "https://www.perplexity.ai/hub/blog/agents-or-bots-making-sense-of-ai-on-the-open-web",
-      "source": "Hub",
-      "listed": {}
-    },
-    {
-      "url": "https://www.perplexity.ai/hub/blog/ai-agent-memory",
-      "source": "Hub",
-      "listed": {}
-    },
-    {
-      "url": "https://www.perplexity.ai/hub/blog/ai-alignment",
-      "source": "Hub",
-      "listed": {}
-    },
-    {
-      "url": "https://www.perplexity.ai/hub/blog/ai-compliance",
-      "source": "Hub",
-      "listed": {}
-    },
-    {
-      "url": "https://www.perplexity.ai/hub/blog/ai-costs",
-      "source": "Hub",
-      "listed": {}
-    },
-    {
-      "url": "https://www.perplexity.ai/hub/blog/ai-data-enrichment",
-      "source": "Hub",
-      "listed": {}
-    },
-    {
-      "url": "https://www.perplexity.ai/hub/blog/ai-for-market-research",
-      "source": "Hub",
-      "listed": {}
-    },
-    {
-      "url": "https://www.perplexity.ai/hub/blog/ai-gateway",
-      "source": "Hub",
-      "listed": {}
-    },
-    {
-      "url": "https://www.perplexity.ai/hub/blog/ai-hallucination",
-      "source": "Hub",
-      "listed": {}
-    },
-    {
-      "url": "https://www.perplexity.ai/hub/blog/ai-in-the-workplace",
-      "source": "Hub",
-      "listed": {}
-    },
-    {
-      "url": "https://www.perplexity.ai/hub/blog/ai-integration",
-      "source": "Hub",
-      "listed": {}
-    },
-    {
-      "url": "https://www.perplexity.ai/hub/blog/ai-memory",
-      "source": "Hub",
-      "listed": {}
-    },
-    {
-      "url": "https://www.perplexity.ai/hub/blog/ai-personal-assistants",
-      "source": "Hub",
-      "listed": {}
-    },
-    {
-      "url": "https://www.perplexity.ai/hub/blog/ai-research",
-      "source": "Hub",
-      "listed": {}
-    },
-    {
-      "url": "https://www.perplexity.ai/hub/blog/ai-sycophancy",
-      "source": "Hub",
-      "listed": {}
-    },
-    {
-      "url": "https://www.perplexity.ai/hub/blog/ai-tools-for-consultants",
-      "source": "Hub",
-      "listed": {}
-    },
-    {
-      "url": "https://www.perplexity.ai/hub/blog/announcing-our-partnership-with-the-united-states-government",
-      "source": "Hub",
-      "listed": {}
-    },
-    {
-      "url": "https://www.perplexity.ai/hub/blog/announcing-premium-health-sources",
-      "source": "Hub",
-      "listed": {}
-    },
-    {
-      "url": "https://www.perplexity.ai/hub/blog/answers-for-every-investor",
-      "source": "Hub",
-      "listed": {}
-    },
-    {
-      "url": "https://www.perplexity.ai/hub/blog/architecting-and-evaluating-an-ai-first-search-api",
-      "source": "Hub",
-      "listed": {}
-    },
-    {
-      "url": "https://www.perplexity.ai/hub/blog/autonomous-agent",
-      "source": "Hub",
-      "listed": {}
-    },
-    {
-      "url": "https://www.perplexity.ai/hub/blog/book-a-table-with-perplexity-and-opentable",
-      "source": "Hub",
-      "listed": {}
-    },
-    {
-      "url": "https://www.perplexity.ai/hub/blog/brain-agentic-memory-as-a-knowledge-wiki",
-      "source": "Hub",
-      "listed": {}
-    },
-    {
-      "url": "https://www.perplexity.ai/hub/blog/bringing-perplexity-to-education-and-not-for-profits",
-      "source": "Hub",
-      "listed": {}
-    },
-    {
-      "url": "https://www.perplexity.ai/hub/blog/bullying-is-not-innovation",
-      "source": "Hub",
-      "listed": {}
-    },
-    {
-      "url": "https://www.perplexity.ai/hub/blog/cobbledb",
-      "source": "Hub",
-      "listed": {}
-    },
-    {
-      "url": "https://www.perplexity.ai/hub/blog/comet-for-android-is-here",
-      "source": "Hub",
-      "listed": {}
-    },
-    {
-      "url": "https://www.perplexity.ai/hub/blog/comet-is-now-available-to-everyone-worldwide",
-      "source": "Hub",
-      "listed": {}
-    },
-    {
-      "url": "https://www.perplexity.ai/hub/blog/computer-adds-automations-for-ongoing-work",
-      "source": "Hub",
-      "listed": {}
-    },
-    {
-      "url": "https://www.perplexity.ai/hub/blog/computer-adds-effort-mode-for-model-selection",
-      "source": "Hub",
-      "listed": {}
-    },
-    {
-      "url": "https://www.perplexity.ai/hub/blog/computer-in-slack-from-shared-context-to-finished-work",
-      "source": "Hub",
-      "listed": {}
-    },
-    {
-      "url": "https://www.perplexity.ai/hub/blog/contextual-embedding-beyond-the-gold-passage",
-      "source": "Hub",
-      "listed": {}
-    }
   ]
 }

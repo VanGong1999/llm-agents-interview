@@ -1,7 +1,17 @@
 {
   "id": "llamaindex",
-  "fetchedAt": "2026-12-10",
+  "fetchedAt": "2026-12-12",
   "posts": [
+    {
+      "title": "OCRia-nano-1.5: Open CPU OCR for LiteParse at 26 Pages/Sec",
+      "date": "2026-12-10",
+      "url": "https://www.llamaindex.ai/blog/introducing-ocria-nano-1-5",
+      "summary": "OCRia-nano-1.5 adds up to 8 points on text and 6 on ParseBench-2 tables over Nano-1.0, parses 26 pages per second on a 16-core CPU, and is open source.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆"
+      ]
+    },
     {
       "title": "Evaluate in LlamaParse: Run Your Own Document AI Evals",
       "date": "2026-12-09",

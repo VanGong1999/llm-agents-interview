@@ -1,7 +1,18 @@
 {
   "id": "nvidia",
-  "fetchedAt": "2026-12-10",
+  "fetchedAt": "2026-12-12",
   "posts": [
+    {
+      "title": "Develop NVIDIA OptiX Applications Faster with MockOptix",
+      "date": "2026-12-10",
+      "url": "https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix/",
+      "summary": "AI coding agents can quickly refactor your NVIDIA OptiX application or add a new feature. A change to an API call or the contents of a complex structure can stay hidden until GPU work begins. The NVIDIA OptiX Toolkit provides MockOptix, strict Google Mock-based tests, and readable matchers that turn an application’s…",
+      "source": "Technical Blog",
+      "topics": [
+        "Agent",
+        "AI Infra"
+      ]
+    },
     {
       "title": "Solve NCCL Communication Issues Faster with Runtime Diagnostics",
       "date": "2026-12-09",

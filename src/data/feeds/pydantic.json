@@ -1,7 +1,18 @@
 {
   "id": "pydantic",
-  "fetchedAt": "2026-12-10",
+  "fetchedAt": "2026-12-12",
   "posts": [
+    {
+      "title": "From Claude Code skills to domain-specific agents with Pax",
+      "date": "2026-12-10",
+      "url": "https://pydantic.dev/articles/domain-specific-agents-pax-claude-skills",
+      "summary": "Reuse a Claude Code skill in a Pydantic AI agent on Gemini or open-weights models. Pax gives it a terminal, and Monty compares records in a sandbox.",
+      "source": "Engineering",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
     {
       "title": "Durable Pydantic AI agents with Hatchet",
       "date": "2026-12-08",

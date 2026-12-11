@@ -1,7 +1,17 @@
 {
   "id": "openai",
-  "fetchedAt": "2026-12-10",
+  "fetchedAt": "2026-12-12",
   "posts": [
+    {
+      "title": "Additional privacy information for Australian users",
+      "date": "2026-12-10",
+      "url": "https://openai.com/policies/au-privacy-information",
+      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+      "source": "News",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
     {
       "title": "Investing in San Francisco",
       "date": "2026-12-10",
@@ -10,6 +20,16 @@
       "source": "Company",
       "topics": [
         "AI Infra"
+      ]
+    },
+    {
+      "title": "Reconstructing molecular structures with AI",
+      "date": "2026-12-10",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+      "source": "Research",
+      "topics": [
+        "模型发布"
       ]
     },
     {

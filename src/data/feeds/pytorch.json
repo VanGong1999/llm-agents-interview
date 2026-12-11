@@ -1,7 +1,19 @@
 {
   "id": "pytorch",
-  "fetchedAt": "2026-12-10",
+  "fetchedAt": "2026-12-12",
   "posts": [
+    {
+      "title": "Meta and NVIDIA Accelerate a Muse Spark Open Pretraining Workload 4× on Vera Rubin NVL72 with TorchTitan",
+      "date": "2026-12-10",
+      "url": "https://pytorch.org/blog/meta-and-nvidia-accelerate-a-muse-spark-open-pretraining-workload-4x-on-vera-rubin-nvl72-with-torchtitan/",
+      "summary": "Meta’s PyTorch team and NVIDIA sped up a workload modeled on Muse Spark Open pretraining by 4x on NVIDIA Vera Rubin NVL72 versus an initial NVIDIA GB300 NVL72 baseline, with... The post Meta and NVIDIA Accelerate a Muse Spark Open Pretraining Workload 4× on Vera Rubin NVL72 with TorchTitan appeared first on PyTorch .",
+      "source": "PyTorch Blog",
+      "topics": [
+        "预训练与数据",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
     {
       "title": "PyTorch Profiler Integration with Spyre",
       "date": "2026-12-10",

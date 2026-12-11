@@ -1,6 +1,13 @@
 {
   "excluded": [
     {
+      "title": "How to Evaluate Autonomous Vehicle Behavior and Safety Performance with NVIDIA Halos SAFE",
+      "date": "2026-12-10",
+      "url": "https://developer.nvidia.com/blog/how-to-evaluate-autonomous-vehicle-behavior-and-safety-performance-with-nvidia-halos-safe/",
+      "summary": "Safety validation of autonomous vehicles (AVs) requires coverage of a wide range of driving scenarios, including rare, high-risk interactions. The volume of testing needed to obtain precise risk estimates for a vehicle’s intended operating conditions can become a bottleneck for validation. Simulation offers a means to…",
+      "source": "Technical Blog"
+    },
+    {
       "title": "Reduce Reference Bias and Improve Splice Junction Detection with NVIDIA Parabricks and DeepSAP",
       "date": "2026-12-08",
       "url": "https://developer.nvidia.com/blog/reduce-reference-bias-and-improve-splice-junction-detection-with-nvidia-parabricks-and-deepsap/",

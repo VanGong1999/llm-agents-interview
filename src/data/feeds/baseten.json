@@ -1,7 +1,38 @@
 {
   "id": "baseten",
-  "fetchedAt": "2026-12-10",
+  "fetchedAt": "2026-12-12",
   "posts": [
+    {
+      "title": "API key best practices in the age of LLMjacking",
+      "date": "2026-12-10",
+      "url": "https://www.baseten.co/blog/api-key-best-practices-in-the-age-of-llmjacking/",
+      "summary": "Stolen API keys can give attackers paid access to your models. Limit the risk with scoped, rotated keys, or remove it entirely with workload identity.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Audited zero data retention for inference",
+      "date": "2026-12-10",
+      "url": "https://www.baseten.co/blog/audited-zero-data-retention-for-inference/",
+      "summary": "Baseten's inference products are ZDR by default.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Let go of long-lived API keys with workload identity federation",
+      "date": "2026-12-10",
+      "url": "https://www.baseten.co/blog/let-go-of-long-lived-api-keys-with-workload-identity-federation/",
+      "summary": "Call Baseten models without a static API key.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
     {
       "title": "Run Kimi K3.1 Pro with inline safety monitoring",
       "date": "2026-12-07",

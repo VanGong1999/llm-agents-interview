@@ -1,7 +1,17 @@
 {
   "id": "lambert",
-  "fetchedAt": "2026-12-10",
+  "fetchedAt": "2026-12-12",
   "posts": [
+    {
+      "title": "Advice for new people in ML",
+      "date": "2026-12-11",
+      "url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
+      "summary": "I was invited to give a talk at the New in ML workshop at NeurIPS 2026.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
     {
       "title": "RSI's human factors",
       "date": "2026-12-07",
