@@ -3,6 +3,16 @@
   "fetchedAt": "2026-12-12",
   "posts": [
     {
+      "title": "Save the Dates for PyTorch Conferences in 2027",
+      "date": "2026-12-11",
+      "url": "https://pytorch.org/blog/save-the-dates-for-pytorch-conferences-in-2027/",
+      "summary": "Expanding our footprint, PyTorch Conference will bring the global open source AI community together across Europe, China, India, and North America in 2027 to accelerate open intelligence and explore the... The post Save the Dates for PyTorch Conferences in 2027 appeared first on PyTorch .",
+      "source": "PyTorch Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
       "title": "Meta and NVIDIA Accelerate a Muse Spark Open Pretraining Workload 4× on Vera Rubin NVL72 with TorchTitan",
       "date": "2026-12-10",
       "url": "https://pytorch.org/blog/meta-and-nvidia-accelerate-a-muse-spark-open-pretraining-workload-4x-on-vera-rubin-nvl72-with-torchtitan/",

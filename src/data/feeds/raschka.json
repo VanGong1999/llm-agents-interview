@@ -1,7 +1,17 @@
 {
   "id": "raschka",
-  "fetchedAt": "2026-12-10",
+  "fetchedAt": "2026-12-12",
   "posts": [
+    {
+      "title": "How US and Chinese LLMs Build on Each Other",
+      "date": "2026-12-12",
+      "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+      "summary": "Where Components in Modern LLM Architectures Came From and How These Ideas Traveled Between Research Labs",
+      "source": "Ahead of AI",
+      "topics": [
+        "大模型研究"
+      ]
+    },
     {
       "title": "Understanding Positional Embeddings in Modern LLMs",
       "date": "2026-11-15",

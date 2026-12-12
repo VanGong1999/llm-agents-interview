@@ -3,6 +3,16 @@
   "fetchedAt": "2026-12-12",
   "posts": [
     {
+      "title": "What Is Tokenmaxxing, and Does It Have Business Value?",
+      "date": "2026-12-11",
+      "url": "https://www.perplexity.ai/hub/blog/tokenmaxxing",
+      "summary": "Learn what tokenmaxxing is, why companies abandoned AI usage leaderboards, and how value-oriented AI delivers real ROI.",
+      "source": "Hub",
+      "topics": [
+        "评测"
+      ]
+    },
+    {
       "title": "Introducing the browser in the Agent API",
       "date": "2026-12-10",
       "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",

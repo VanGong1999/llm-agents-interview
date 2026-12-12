@@ -1,7 +1,19 @@
 {
   "id": "lmsys",
-  "fetchedAt": "2026-12-10",
+  "fetchedAt": "2026-12-12",
   "posts": [
+    {
+      "title": "Generative Retrieval in SGLang: Production-Scale Constrained Beam Search",
+      "date": "2026-12-11",
+      "url": "https://www.lmsys.org/blog/2026-12-11-sglang-generative-retrieval",
+      "summary": "With SGLang v1.0.0, developers can now serve generative retrieval (GR) models for search and recommendation directly in SGLang, using the same inference engine they already use for chat and scoring.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
     {
       "title": "Announcing SGLang v1.0",
       "date": "2026-12-04",

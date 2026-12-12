@@ -3,6 +3,16 @@
   "fetchedAt": "2026-12-12",
   "posts": [
     {
+      "title": "10 years: From a landmark paper to one million AI eye screenings",
+      "date": "2026-12-11",
+      "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+      "summary": "Ten years since our 2016 landmark JAMA paper on using machine learning to detect diabetic retinopathy. Reflecting on how the research evolved to a licensed AI model adapted by third party partners in clinics, with more than one million screenings across India, Thailand, and Australia.",
+      "source": "Google Research",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
       "title": "Easing Power Grid Congestion with CANOS-PST & CANOS-Switch",
       "date": "2026-12-11",
       "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",

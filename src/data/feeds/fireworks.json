@@ -3,6 +3,17 @@
   "fetchedAt": "2026-12-12",
   "posts": [
     {
+      "title": "What Zero Data Retention means at Fireworks",
+      "date": "2026-12-11",
+      "url": "https://fireworks.ai/blog/what-zero-data-retention-means-at-fireworks",
+      "summary": "Zero Data Retention is the default for Fireworks inference, Nexus, and Training API requests. What we keep, what we don't, and for how long.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
       "title": "Forge-cyber-1: a specialized model for vulnerability repair",
       "date": "2026-12-10",
       "url": "https://fireworks.ai/research/hardening-our-codebase-with-forge-cyber-1-a-specialized-model-for-vulnerability-repair",
@@ -11,6 +22,16 @@
       "topics": [
         "模型发布",
         "对齐与安全"
+      ]
+    },
+    {
+      "title": "Hy4 flash keeps pace with closed models at a fraction of the cost",
+      "date": "2026-12-10",
+      "url": "https://fireworks.ai/blog/hy4-flash-keeps-pace-with-closed-models",
+      "summary": "Practitioner-built benchmarks show Tencent's Hy4 flash scoring within a few points of leading closed models on 16 boards, at a small fraction of the cost per task.",
+      "source": "Blog",
+      "topics": [
+        "评测"
       ]
     },
     {

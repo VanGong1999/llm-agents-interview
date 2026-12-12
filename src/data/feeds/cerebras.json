@@ -1,7 +1,18 @@
 {
   "id": "cerebras",
-  "fetchedAt": "2026-12-10",
+  "fetchedAt": "2026-12-12",
   "posts": [
+    {
+      "title": "Inkling 2 Small launches on Cerebras at up to 2,000 tokens per second",
+      "date": "2026-12-11",
+      "url": "https://www.cerebras.ai/blog/inkling-2",
+      "summary": "A top American open-weight model and one of the first from Thinking Machines Lab, now 6x faster on Cerebras than the fastest GPU provider.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
     {
       "title": "Cerebras Launches Disaggregated Inference",
       "date": "2026-11-17",

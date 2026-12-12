@@ -3,6 +3,17 @@
   "fetchedAt": "2026-12-12",
   "posts": [
     {
+      "title": "Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron",
+      "date": "2026-12-11",
+      "url": "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/",
+      "summary": "Third-party AI agents have opened a new channel for retailers to reach shoppers. But because those agents sit between the retailer and the shopper, a retailer-owned AI assistant continues to be a strategic asset. It keeps first-party data and the customer relationship, and runs on the retailer’s own catalog, procedures…",
+      "source": "Technical Blog",
+      "topics": [
+        "Agent",
+        "AI Infra"
+      ]
+    },
+    {
       "title": "Develop NVIDIA OptiX Applications Faster with MockOptix",
       "date": "2026-12-10",
       "url": "https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix/",

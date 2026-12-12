@@ -1,7 +1,18 @@
 {
   "id": "ai2",
-  "fetchedAt": "2026-12-10",
+  "fetchedAt": "2026-12-12",
   "posts": [
+    {
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "date": "2026-12-10",
+      "url": "https://allenai.org/blog/google-cloud-neurips",
+      "summary": "At NeurIPS, we’re sharing early results from our research collaboration with Google Cloud and fresh insights from training our next fully open language model.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
     {
       "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
       "date": "2026-12-08",

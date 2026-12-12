@@ -24,6 +24,17 @@
       ]
     },
     {
+      "title": "LLM cost tracking and latency in one trace",
+      "date": "2026-12-08",
+      "url": "https://pydantic.dev/articles/llm-cost-tracking-latency-one-trace",
+      "summary": "Put LLM tokens, cost, and latency on the same spans with Pydantic Logfire, then query cost per ticket, cost per customer, and time to first token with SQL.",
+      "source": "Engineering",
+      "topics": [
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
       "title": "Pax: the Pydantic AI coding agent for your terminal",
       "date": "2026-11-25",
       "url": "https://pydantic.dev/articles/pax-harness-beta",

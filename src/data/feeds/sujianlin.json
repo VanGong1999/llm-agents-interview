@@ -1,7 +1,17 @@
 {
   "id": "sujianlin",
-  "fetchedAt": "2026-12-10",
+  "fetchedAt": "2026-12-12",
   "posts": [
+    {
+      "title": "Any-Gram：迈向任意阶的统计语言模型",
+      "date": "2026-12-12",
+      "url": "https://kexue.fm/archives/12048",
+      "summary": "这篇文章分享一下这几天捣鼓出来的一个小工具——any-gram。顾名思义，这是用来训练任意阶统计语言模型的工具：只需训练一次，就能随时当作$1$-gram、$6$-gram乃至 $\\infty$...",
+      "source": "科学空间",
+      "topics": [
+        "大模型研究"
+      ]
+    },
     {
       "title": "如何让GDN2更稳定一些？（三）",
       "date": "2026-12-10",

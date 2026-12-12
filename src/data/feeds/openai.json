@@ -3,6 +3,16 @@
   "fetchedAt": "2026-12-12",
   "posts": [
     {
+      "title": "Introducing GPT‑6.3 Astra",
+      "date": "2026-12-11",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "source": "Product",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
       "title": "Additional privacy information for Australian users",
       "date": "2026-12-10",
       "url": "https://openai.com/policies/au-privacy-information",

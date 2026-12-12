@@ -3,6 +3,16 @@
   "fetchedAt": "2026-12-12",
   "posts": [
     {
+      "title": "Giving defenders the advantage in the AI transition",
+      "date": "2026-12-11",
+      "url": "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition",
+      "summary": "Anthropic Cybersecurity Lead Michael Moore shares steps security teams can take now to defend against AI-enabled attacks, and why he thinks AI will favor defenders in the long run.",
+      "source": "Claude 博客",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
       "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
       "date": "2026-12-10",
       "url": "https://www.anthropic.com/news/risk-report-updates",

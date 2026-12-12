@@ -1,7 +1,29 @@
 {
   "id": "together",
-  "fetchedAt": "2026-12-10",
+  "fetchedAt": "2026-12-12",
   "posts": [
+    {
+      "title": "What is GRPO? How it works and how to run it on Together AI",
+      "date": "2026-12-09",
+      "url": "https://www.together.ai/blog/what-is-grpo",
+      "summary": "GRPO (group relative policy optimization) is a reinforcement learning method that trains a language model on rewards. How it works, GRPO vs PPO, and how to run it in Together Post-Training on Together AI.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Moonshot Kimi K3.1 Pro API: pricing, fine-tuning and code",
+      "date": "2026-12-07",
+      "url": "https://www.together.ai/blog/kimi-k3-1-pro-api",
+      "summary": "Kimi K3.1 Pro API on Together AI: $2.00 per 1M input tokens, $10.00 per 1M output, 1M-token context. Job costs, tested API code and fine-tuning options.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "上下文与记忆"
+      ]
+    },
     {
       "title": "StepFun Step 5 API: pricing, context window and code",
       "date": "2026-12-05",
