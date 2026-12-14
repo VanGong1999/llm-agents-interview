@@ -1,7 +1,19 @@
 {
   "id": "anthropic",
-  "fetchedAt": "2026-12-12",
+  "fetchedAt": "2026-12-14",
   "posts": [
+    {
+      "title": "Don't let infrastructure slow down your agent build",
+      "date": "2026-12-14",
+      "url": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
+      "summary": "What to request before you build an enterprise AI agent: backend access, test data, an MCP gateway, an agent runtime, observability, and an evaluation harness.",
+      "source": "Claude 博客",
+      "topics": [
+        "Agent",
+        "评测",
+        "AI Infra"
+      ]
+    },
     {
       "title": "Giving defenders the advantage in the AI transition",
       "date": "2026-12-11",

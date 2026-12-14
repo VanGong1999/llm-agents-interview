@@ -1,7 +1,17 @@
 {
   "id": "llamaindex",
-  "fetchedAt": "2026-12-12",
+  "fetchedAt": "2026-12-14",
   "posts": [
+    {
+      "title": "Training Data for Document Parsing: Labels at Scale",
+      "date": "2026-12-14",
+      "url": "https://www.llamaindex.ai/blog/training-data-high-quality-labels-at-scale",
+      "summary": "How OCRia-1 was trained: real pages labeled by a verified teacher pipeline, synthetic pages for the hardest cases, and people only where no model gets it right.",
+      "source": "Blog",
+      "topics": [
+        "预训练与数据"
+      ]
+    },
     {
       "title": "OCRia-nano-1.5: Open CPU OCR for LiteParse at 26 Pages/Sec",
       "date": "2026-12-10",

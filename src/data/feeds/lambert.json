@@ -1,7 +1,17 @@
 {
   "id": "lambert",
-  "fetchedAt": "2026-12-12",
+  "fetchedAt": "2026-12-14",
   "posts": [
+    {
+      "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
+      "date": "2026-12-14",
+      "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+      "summary": "The (American) frontier also moves with the release of Kimi K3.1 Pro, Inkling-Small and Amazon Ergo",
+      "source": "Interconnects",
+      "topics": [
+        "模型发布"
+      ]
+    },
     {
       "title": "Advice for new people in ML",
       "date": "2026-12-11",

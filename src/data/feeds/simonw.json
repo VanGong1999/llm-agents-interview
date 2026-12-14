@@ -1,7 +1,17 @@
 {
   "id": "simonw",
-  "fetchedAt": "2026-12-10",
+  "fetchedAt": "2026-12-14",
   "posts": [
+    {
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "date": "2026-12-13",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. 2D animated AI…",
+      "source": "Weblog",
+      "topics": [
+        "模型发布"
+      ]
+    },
     {
       "title": "A web app for running live transcription through Cohere Transcribe 2",
       "date": "2026-12-07",

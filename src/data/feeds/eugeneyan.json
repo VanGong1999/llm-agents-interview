@@ -1,7 +1,17 @@
 {
   "id": "eugeneyan",
-  "fetchedAt": "2026-12-10",
+  "fetchedAt": "2026-12-14",
   "posts": [
+    {
+      "title": "NeurIPS 2026 Keynote - Evals: The Rest of the Iceberg and Horizons to Explore",
+      "date": "2026-12-12",
+      "url": "https://eugeneyan.com/speaking/neurips-2026",
+      "summary": "The nuance behind an aggregated eval score, and where evals go next.",
+      "source": "Blog",
+      "topics": [
+        "评测"
+      ]
+    },
     {
       "title": "Lessons from 12 Evals: Where They Break and What to Measure Instead",
       "date": "2026-11-22",
