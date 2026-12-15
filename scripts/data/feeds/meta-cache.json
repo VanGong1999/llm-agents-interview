@@ -1,6 +1,13 @@
 {
   "excluded": [
     {
+      "title": "From Batch to Streaming: Reusing a Migration Methodology at Meta Scale",
+      "date": "2026-12-14",
+      "url": "https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/",
+      "summary": "We’re sharing how we applied the methodology we recently used to migrate Meta’s data ingestion system to the migration of our ads ranking data pipelines. This post covers what we reused, what we had to build from scratch, and where we see opportunities to make the next migration easier still. In our previous post, we…",
+      "source": "Engineering at Meta"
+    },
+    {
       "title": "Battery Life Engineering for AI Glasses",
       "date": "2026-12-09",
       "url": "https://engineering.fb.com/2026/12/09/production-engineering/battery-life-engineering-for-ai-glasses/",

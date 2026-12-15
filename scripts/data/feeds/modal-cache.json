@@ -1,6 +1,13 @@
 {
   "excluded": [
     {
+      "title": "Introducing the Modal for Life Sciences Grant Program",
+      "date": "2026-12-15",
+      "url": "https://modal.com/blog/modal-for-life-sciences-grant-program",
+      "summary": "Frontier science deserves frontier infrastructure.",
+      "source": "Blog"
+    },
+    {
       "title": "How Kepler built a model factory on Modal to read every number in a firm's documents",
       "date": "2026-12-03",
       "url": "https://modal.com/blog/kepler-case-study",

@@ -1,7 +1,19 @@
 {
   "id": "github",
-  "fetchedAt": "2026-12-10",
+  "fetchedAt": "2026-12-16",
   "posts": [
+    {
+      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+      "date": "2026-12-15",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+      "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent",
+        "评测",
+        "AI Infra"
+      ]
+    },
     {
       "title": "Creative coding from algoraves to quantum computing",
       "date": "2026-12-09",

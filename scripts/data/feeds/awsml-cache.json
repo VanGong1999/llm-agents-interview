@@ -1,6 +1,34 @@
 {
   "excluded": [
     {
+      "title": "Build human-in-the-loop multi-agent workflows with Amazon Bedrock AgentCore",
+      "date": "2026-12-15",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/",
+      "summary": "Amazon Finance Technology built a human-in-the-loop, multi-agent workflow on Amazon Bedrock AgentCore to manage the lifecycle of Amazon's corporate bank accounts. This post covers the architecture, the event-driven reconciliation loop that coordinates five specialized agents, and the design decisions that keep Treasury…",
+      "source": "ML Blog"
+    },
+    {
+      "title": "Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring",
+      "date": "2026-12-15",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/",
+      "summary": "Amazon Bedrock Guardrails now supports four new effects in AgentCore Policy: redactInput, redactOutput, suppressOutput, and interruptOutput. Learn how to express these controls in natural language and translate them into Dogwood policies that act on tool outputs and model inputs and outputs.",
+      "source": "ML Blog"
+    },
+    {
+      "title": "When answering isn’t enough: Moving from Q&A to chat agents in AWS Quick",
+      "date": "2026-12-15",
+      "url": "https://aws.amazon.com/blogs/machine-learning/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick/",
+      "summary": "Most teams start with a Q&A box wired to a knowledge base, until users stop asking and start demanding action. This post is an honest look at moving from knowledge-base Q&A to AWS Quick chat agents: what changes, what carries over, where the engineering effort goes, and how the economics shift.",
+      "source": "ML Blog"
+    },
+    {
+      "title": "From pilot to production: What it takes to deploy AWS Quick at enterprise scale",
+      "date": "2026-12-14",
+      "url": "https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale/",
+      "summary": "After a successful AWS Quick pilot, taking it to production is a different challenge: more people, more data, and higher expectations for security and real results. This post organizes the lessons into four dimensions you revisit for every new team or use case: Govern, Integrate, Enable, and Measure.",
+      "source": "ML Blog"
+    },
+    {
       "title": "Build conversational voice agents on WebRTC with Amazon IVS",
       "date": "2026-12-10",
       "url": "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/",

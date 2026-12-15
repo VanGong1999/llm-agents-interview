@@ -1,7 +1,38 @@
 {
   "id": "awsml",
-  "fetchedAt": "2026-12-12",
+  "fetchedAt": "2026-12-16",
   "posts": [
+    {
+      "title": "Harness engineering in practice: moving Deep Insight from development to production",
+      "date": "2026-12-15",
+      "url": "https://aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production/",
+      "summary": "Moving an AI agent from prototype to production raises hard questions: where to run the code it generates, how to keep session state across components, and how to keep sensitive data off the internet. This post shares how Deep Insight answers them with code execution on AWS Fargate, Amazon S3 as a shared data hub, and…",
+      "source": "ML Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer",
+      "date": "2026-12-15",
+      "url": "https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/",
+      "summary": "Amazon SageMaker AI online model monitoring scores your model's live answers against a quality bar every few minutes, with no ground-truth labels. We set it up end to end through SageMaker AI optimizer to catch a retrieval regression, shadow-test a cheaper model, and fine-tune it to match production quality.",
+      "source": "ML Blog",
+      "topics": [
+        "后训练与 RL",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands",
+      "date": "2026-12-14",
+      "url": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/",
+      "summary": "At re:Invent 2026, agents were at the center of the conversation. Learn how new launches across Amazon Bedrock, Amazon Bedrock AgentCore and Strands Agents help you control AI costs, govern agent fleets, let agents act in your business systems, and choose where to build and run agents.",
+      "source": "ML Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
     {
       "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
       "date": "2026-12-11",

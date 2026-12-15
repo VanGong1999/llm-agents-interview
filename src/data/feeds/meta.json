@@ -1,7 +1,17 @@
 {
   "id": "meta",
-  "fetchedAt": "2026-12-10",
+  "fetchedAt": "2026-12-16",
   "posts": [
+    {
+      "title": "Exploring AI-Assisted Privacy Vulnerability Discovery",
+      "date": "2026-12-14",
+      "url": "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/",
+      "summary": "Part of privacy compliance is continuously testing for privacy vulnerabilities — checking whether implementations meet the privacy requirements they are built against. We’re experimenting with an AI-assisted pipeline that takes our large library of privacy requirements as input, makes them specific enough to test, and…",
+      "source": "Engineering at Meta",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
     {
       "title": "From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta",
       "date": "2026-12-07",

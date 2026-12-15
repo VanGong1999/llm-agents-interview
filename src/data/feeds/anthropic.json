@@ -1,7 +1,17 @@
 {
   "id": "anthropic",
-  "fetchedAt": "2026-12-14",
+  "fetchedAt": "2026-12-16",
   "posts": [
+    {
+      "title": "Disrupting a deceptive recruitment operation",
+      "date": "2026-12-15",
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "summary": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.",
+      "source": "News",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
     {
       "title": "Don't let infrastructure slow down your agent build",
       "date": "2026-12-14",
@@ -12,6 +22,16 @@
         "Agent",
         "评测",
         "AI Infra"
+      ]
+    },
+    {
+      "title": "Introducing a model router for Claude Enterprise",
+      "date": "2026-12-14",
+      "url": "https://claude.com/resources/articles/auto-model-router",
+      "summary": "A model router for the unified Claude experience, which brings chat and Cowork together, is available today in beta for Claude Enterprise.",
+      "source": "Claude 博客",
+      "topics": [
+        "模型发布"
       ]
     },
     {
@@ -947,6 +967,16 @@
       "topics": [
         "对齐与安全",
         "评测"
+      ]
+    },
+    {
+      "title": "Physical AI",
+      "date": "2026-08-27",
+      "url": "https://www.anthropic.com/news/physical-ai",
+      "summary": "Title Description Date Previewing the Model Hardware Standard We’re opening a research preview of the Model Hardware Standard (MHS), a shared specification for AI agents to safely operate physical devices, to a first group of scientific research labs and advanced manufacturers.",
+      "source": "News",
+      "topics": [
+        "Agent"
       ]
     },
     {

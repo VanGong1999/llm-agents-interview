@@ -1,6 +1,41 @@
 {
   "excluded": [
     {
+      "title": "Anthropic Economic Index data release: December 2026",
+      "date": "2026-12-15",
+      "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+      "summary": "We’re now publishing Anthropic Economic Index data monthly, so researchers, policymakers, and the public can track how AI use changes over time. This release covers data through October 2026.",
+      "source": "Research"
+    },
+    {
+      "title": "Anthropic Economic Index report: Undercurrents",
+      "date": "2026-12-15",
+      "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+      "summary": "Labor productivity is growing faster in US industries that are more exposed to AI, although AI is likely not the only cause. So far, AI hasn’t visibly affected unemployment or wages, but career plans and job tasks are changing.",
+      "source": "Research"
+    },
+    {
+      "title": "Making Claude Science easier to use and share",
+      "date": "2026-12-15",
+      "url": "https://claude.com/resources/articles/claude-science-easier-to-use-and-share",
+      "summary": "Researchers can now use Claude Science alongside their other projects and tools in Claude.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Introducing the reseller program for the Claude Partner Network",
+      "date": "2026-12-14",
+      "url": "https://claude.com/resources/articles/introducing-reseller-program",
+      "summary": "Anthropic's dedicated reseller program helps businesses work with authorized partners in their local languages and currencies.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Make your own phone widgets with Claude",
+      "date": "2026-12-14",
+      "url": "https://claude.com/resources/articles/make-widgets",
+      "summary": "You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Available in beta on Pro, Max, and Ultra plans.",
+      "source": "Claude 博客"
+    },
+    {
       "title": "Understanding the acceleration in AI capabilities",
       "date": "2026-12-10",
       "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",

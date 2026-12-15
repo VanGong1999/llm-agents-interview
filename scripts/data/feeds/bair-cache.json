@@ -1,6 +1,13 @@
 {
   "excluded": [
     {
+      "title": "BAIR at CDC 2026",
+      "date": "2026-12-14",
+      "url": "https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/",
+      "summary": "The 65th IEEE Conference on Decision and Control (CDC) takes place December 15–18, 2026, at the Hilton Hawaiian Village in Honolulu, Hawaiʻi, preceded by workshops on December 14. Berkeley researchers are presenting 30 papers on topics including safe learning, predictive control, robotics, and multi-agent systems.…",
+      "source": "BAIR Blog"
+    },
+    {
       "title": "How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference",
       "date": "2026-12-02",
       "url": "https://bair.berkeley.edu/blog/2026/12/02/peel/",

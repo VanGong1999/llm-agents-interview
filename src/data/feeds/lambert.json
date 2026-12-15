@@ -1,7 +1,17 @@
 {
   "id": "lambert",
-  "fetchedAt": "2026-12-14",
+  "fetchedAt": "2026-12-16",
   "posts": [
+    {
+      "title": "Can you trust Hugging Face downloads as a metric of success?",
+      "date": "2026-12-15",
+      "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+      "summary": "+ a constant acceleration in local model adoption across 2026.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
     {
       "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
       "date": "2026-12-14",

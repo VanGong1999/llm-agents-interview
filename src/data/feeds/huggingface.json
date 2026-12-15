@@ -1,7 +1,50 @@
 {
   "id": "huggingface",
-  "fetchedAt": "2026-12-12",
+  "fetchedAt": "2026-12-16",
   "posts": [
+    {
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "date": "2026-12-15",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "date": "2026-12-15",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "summary": "Today we're releasing **Diffusers.js**, a JavaScript library that runs state-of-the-art diffusion models locally, in your browser. You can generate, edit, and upscale images, make short videos and even compose songs, all on your own GPU powered by custom WebGPU kernels. There's no server and no API key, meaning none of…",
+      "source": "Blog",
+      "topics": [
+        "模型发布",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "date": "2026-12-15",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "summary": "",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
     {
       "date": "2026-12-11",
       "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",

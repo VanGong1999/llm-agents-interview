@@ -1,7 +1,18 @@
 {
   "id": "langfuse",
-  "fetchedAt": "2026-12-10",
+  "fetchedAt": "2026-12-16",
   "posts": [
+    {
+      "title": "What can a self-evolving agent learn from Langfuse traces?",
+      "date": "2026-12-15",
+      "url": "https://langfuse.com/blog/2026-12-15-self-evolving-agent-langfuse-traces",
+      "summary": "A browser agent filled a grid and left without saving. We used Langfuse traces to find what went wrong and tested the revised instructions across layouts.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "RSI 与自改进"
+      ]
+    },
     {
       "title": "How to evaluate agent traces",
       "date": "2026-12-08",

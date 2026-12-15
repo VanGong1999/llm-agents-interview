@@ -1,7 +1,29 @@
 {
   "id": "bair",
-  "fetchedAt": "2026-12-10",
+  "fetchedAt": "2026-12-16",
   "posts": [
+    {
+      "title": "Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization",
+      "date": "2026-12-14",
+      "url": "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/",
+      "summary": "Figure 1. A neuron-level scaling law. We study how neuron populations scale using Rosetta Neurons ( Dravid*, Gandelsman* et al., 2023 ): “universal” MLP neurons that recur across different models. We identify these neurons separately within language and vision models, and observe that their population follows a…",
+      "source": "BAIR Blog",
+      "topics": [
+        "预训练与数据",
+        "可解释性",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators",
+      "date": "2026-12-13",
+      "url": "https://bair.berkeley.edu/blog/2026/12/13/fdfo/",
+      "summary": "/* Figures of this post. Captions use the blog's caption format. */ .fdfo-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 8px 0 0; } .fdfo-pairs { display: grid; gap: 20px; margin: 18px 0 0; } .fdfo-frame { position: relative; } .fdfo-frame img, .fdfo-grid4 img { display: block; width: 100%;…",
+      "source": "BAIR Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
     {
       "title": "Fantastic ML Discoveries and Where to Find Them",
       "date": "2026-12-05",

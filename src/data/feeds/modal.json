@@ -1,7 +1,17 @@
 {
   "id": "modal",
-  "fetchedAt": "2026-12-10",
+  "fetchedAt": "2026-12-16",
   "posts": [
+    {
+      "title": "Windows Sandboxes: a window into the software that powers the world",
+      "date": "2026-12-14",
+      "url": "https://modal.com/blog/windows-sandboxes-available-beta",
+      "summary": "Windows Sandboxes are isolated, fully licensed Windows Server 2025 microVMs with the same Sandbox API you already use for Linux. They’re now available to anyone in public Beta.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
     {
       "title": "Any Image, Any GPU, One Command",
       "date": "2026-12-10",

@@ -1,6 +1,34 @@
 {
   "excluded": [
     {
+      "title": "The judgement bubble",
+      "date": "2026-12-15",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "source": "Intelligence Age"
+    },
+    {
+      "title": "How teams across MIXI build software with Codex",
+      "date": "2026-12-14",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+      "source": "News"
+    },
+    {
+      "title": "Meet Skydive",
+      "date": "2026-12-14",
+      "url": "https://openai.com/index/meet-skydive",
+      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "source": "Product"
+    },
+    {
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "date": "2026-12-14",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "source": "News"
+    },
+    {
       "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
       "date": "2026-12-11",
       "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",

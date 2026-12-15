@@ -1,12 +1,54 @@
 {
   "id": "langchain",
-  "fetchedAt": "2026-12-10",
+  "fetchedAt": "2026-12-16",
   "posts": [
+    {
+      "title": "How we rebuilt LangSmith Chat into a persistent agent",
+      "date": "2026-12-14",
+      "url": "https://www.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent",
+      "summary": "We rebuilt LangSmith Chat as a persistent agent. Here's how we handled ongoing work, identity, tool access, and evals, with patterns you can reuse.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "评测"
+      ]
+    },
+    {
+      "title": "What It Actually Takes to Build on the Second Frontier of Intelligence",
+      "date": "2026-12-12",
+      "url": "https://www.langchain.com/blog/second-frontier-of-intelligence",
+      "summary": "How we used LangSmith to cut our agent’s costs by 42% without sacrificing quality.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Evaluation of Agentic Products Powered by LangSmith at Expedia Group",
+      "date": "2026-12-11",
+      "url": "https://www.langchain.com/blog/evaluation-of-agentic-products-powered-by-langsmith-at-expedia-group",
+      "summary": "Go back to blog Create agents Create agents Share Key Takeaways Every agent at Expedia Group is evaluated the same way. We run one lifecycle from product requirements to production monitoring, with LangSmith holding the datasets, experiments and feedback. Evaluators are written once, as plain functions, and run…",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "评测"
+      ]
+    },
     {
       "title": "Build persistent agents with LangSmith Managed Agents",
       "date": "2026-12-10",
       "url": "https://www.langchain.com/blog/langsmith-managed-agents",
       "summary": "LangSmith Managed Agents gives teams a simple path to build, deploy and improve persistent agents on any model provider, in LangSmith Cloud, BYOC or self-hosted.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "December 2026 LangChain Newsletter: State of Agent Engineering findings and new releases",
+      "date": "2026-12-10",
+      "url": "https://www.langchain.com/blog/december-2026-langchain-newsletter",
+      "summary": "Top findings from our 2027 State of Agent Engineering report, from 1,100+ agent engineers and executives, plus LangSmith Managed Agents and Engine Goals.",
       "source": "Blog",
       "topics": [
         "Agent"

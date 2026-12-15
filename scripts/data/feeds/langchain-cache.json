@@ -8,6 +8,13 @@
       "source": "Blog"
     },
     {
+      "title": "November 2026 LangChain Newsletter: Our $300M Series C and what's next for agents",
+      "date": "2026-11-13",
+      "url": "https://www.langchain.com/blog/november-2026-langchain-newsletter",
+      "summary": "LangChain raised a $300M Series C led by CapitalG. This month: a live session with Harrison on the future of agents and a new LangChain Academy course on Managed Agents.",
+      "source": "Blog"
+    },
+    {
       "title": "How Workday Built an Enterprise-Scale AI Agent Platform with LangGraph and LangSmith",
       "date": "2026-11-10",
       "url": "https://www.langchain.com/blog/how-workday-built-an-enterprise-scale-ai-agent-platform-with-langgraph-and-langsmith",

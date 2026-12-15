@@ -1,7 +1,17 @@
 {
   "id": "deepseek",
-  "fetchedAt": "2026-12-10",
+  "fetchedAt": "2026-12-16",
   "posts": [
+    {
+      "title": "DeepSeek-V4.1-Flash-1214: More Autonomy, Less Effort",
+      "date": "2026-12-14",
+      "url": "https://api-docs.deepseek.com/news/news261214/",
+      "summary": "🚀 DeepSeek-V4.1-Flash-1214 is here!",
+      "source": "官方技术公告",
+      "topics": [
+        "大模型研究"
+      ]
+    },
     {
       "title": "The full DeepSeek App experience, now via API",
       "date": "2026-11-13",

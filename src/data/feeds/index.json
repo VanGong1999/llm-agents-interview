@@ -16,22 +16,22 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": true,
-      "fetchedAt": "2026-12-14",
-      "count": 480,
+      "fetchedAt": "2026-12-16",
+      "count": 483,
       "from": "2021-12-01",
-      "to": "2026-12-14",
+      "to": "2026-12-15",
       "sources": {
-        "Claude 博客": 208,
+        "Claude 博客": 209,
         "Research": 136,
-        "News": 106,
+        "News": 108,
         "Engineering": 30
       },
       "topics": {
-        "Agent": 247,
-        "对齐与安全": 124,
-        "模型发布": 76,
+        "Agent": 248,
+        "对齐与安全": 125,
+        "模型发布": 77,
         "大模型研究": 72,
         "AI Infra": 47,
         "上下文与记忆": 47,
@@ -44,19 +44,19 @@
       },
       "latest": [
         {
+          "title": "Disrupting a deceptive recruitment operation",
+          "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+          "date": "2026-12-15"
+        },
+        {
           "title": "Don't let infrastructure slow down your agent build",
           "url": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
           "date": "2026-12-14"
         },
         {
-          "title": "Giving defenders the advantage in the AI transition",
-          "url": "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition",
-          "date": "2026-12-11"
-        },
-        {
-          "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-          "url": "https://www.anthropic.com/news/risk-report-updates",
-          "date": "2026-12-10"
+          "title": "Introducing a model router for Claude Enterprise",
+          "url": "https://claude.com/resources/articles/auto-model-router",
+          "date": "2026-12-14"
         }
       ]
     },
@@ -70,18 +70,18 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": false,
-      "fetchedAt": "2026-12-12",
-      "count": 865,
+      "fetchedAt": "2026-12-16",
+      "count": 872,
       "from": "2016-02-25",
-      "to": "2026-12-11",
+      "to": "2026-12-15",
       "sources": {
-        "Research": 213,
+        "Research": 214,
         "Product": 119,
+        "News": 85,
         "Safety & Alignment": 84,
-        "News": 82,
-        "Company": 68,
+        "Company": 70,
         "Global Affairs": 58,
         "Publication": 35,
         "Security": 33,
@@ -99,12 +99,13 @@
         "Applied AI": 4,
         "ChatGPT": 4,
         "Science": 3,
+        "Intelligence Age": 1,
         "OpenAI on OpenAI": 1
       },
       "topics": {
-        "Agent": 282,
-        "对齐与安全": 244,
-        "模型发布": 231,
+        "Agent": 287,
+        "对齐与安全": 245,
+        "模型发布": 232,
         "大模型研究": 201,
         "AI Infra": 83,
         "评测": 72,
@@ -114,23 +115,23 @@
         "预训练与数据": 8,
         "Agentic RL": 7,
         "推理工程": 5,
-        "RSI 与自改进": 2
+        "RSI 与自改进": 3
       },
       "latest": [
         {
-          "title": "Introducing GPT‑6.3 Astra",
-          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-          "date": "2026-12-11"
+          "title": "AI use is accelerating. So is the gap between companies.",
+          "url": "https://openai.com/index/enterprise-ai-in-2027",
+          "date": "2026-12-15"
         },
         {
-          "title": "Additional privacy information for Australian users",
-          "url": "https://openai.com/policies/au-privacy-information",
-          "date": "2026-12-10"
+          "title": "Dynamic Weird Machine Programming",
+          "url": "https://openai.com/index/dynamic-weird-machine-programming",
+          "date": "2026-12-15"
         },
         {
-          "title": "Investing in San Francisco",
-          "url": "https://openai.com/index/investing-in-san-francisco-housing",
-          "date": "2026-12-10"
+          "title": "How Meesho lets AI clear low-risk pull requests",
+          "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+          "date": "2026-12-15"
         }
       ]
     },
@@ -144,7 +145,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": true,
       "fetchedAt": "2026-12-12",
       "count": 867,
@@ -197,15 +198,15 @@
       "status": "partial",
       "failedSources": 0,
       "failedPages": 15,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": true,
-      "fetchedAt": "2026-12-10",
-      "count": 517,
+      "fetchedAt": "2026-12-16",
+      "count": 518,
       "from": "2014-11-10",
-      "to": "2026-12-07",
+      "to": "2026-12-14",
       "sources": {
         "Meta AI Blog": 388,
-        "Engineering at Meta": 129
+        "Engineering at Meta": 130
       },
       "topics": {
         "大模型研究": 335,
@@ -213,7 +214,7 @@
         "Agent": 48,
         "模型发布": 43,
         "上下文与记忆": 37,
-        "对齐与安全": 33,
+        "对齐与安全": 34,
         "评测": 25,
         "推理工程": 23,
         "后训练与 RL": 22,
@@ -223,6 +224,11 @@
       },
       "latest": [
         {
+          "title": "Exploring AI-Assisted Privacy Vulnerability Discovery",
+          "url": "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/",
+          "date": "2026-12-14"
+        },
+        {
           "title": "From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta",
           "url": "https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/",
           "date": "2026-12-07"
@@ -231,11 +237,6 @@
           "title": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
           "url": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/",
           "date": "2026-12-04"
-        },
-        {
-          "title": "How Meta Uses AI Agents to Scale ML Innovations Across Ads Ranking Models",
-          "url": "https://engineering.fb.com/2026/11/18/ml-applications/ai-agents-to-scale-ml-innovations-across-ads-ranking-models/",
-          "date": "2026-11-18"
         }
       ]
     },
@@ -249,7 +250,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 393,
@@ -300,7 +301,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 25,
@@ -346,7 +347,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 51,
@@ -394,7 +395,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": true,
       "fetchedAt": "2026-12-12",
       "count": 118,
@@ -445,27 +446,32 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": true,
-      "fetchedAt": "2026-12-12",
-      "count": 24,
+      "fetchedAt": "2026-12-16",
+      "count": 25,
       "from": "2025-09-10",
-      "to": "2026-12-11",
+      "to": "2026-12-14",
       "sources": {
-        "News": 16,
+        "News": 17,
         "Connectionism": 8
       },
       "topics": {
         "大模型研究": 15,
-        "后训练与 RL": 9,
-        "AI Infra": 8,
+        "后训练与 RL": 10,
+        "AI Infra": 9,
         "模型发布": 5,
+        "推理工程": 3,
         "对齐与安全": 3,
-        "推理工程": 2,
         "Agent": 1,
         "上下文与记忆": 1
       },
       "latest": [
+        {
+          "title": "Zero Train-Inference Mismatch on Tinker",
+          "url": "https://thinkingmachines.ai/news/zero-train-inference-mismatch/",
+          "date": "2026-12-14"
+        },
         {
           "title": "Inkling 2 Mini Base",
           "url": "https://thinkingmachines.ai/news/inkling-2-mini-base/",
@@ -475,11 +481,6 @@
           "title": "Tinker Serving: Public Beta",
           "url": "https://thinkingmachines.ai/news/tinker-serving/",
           "date": "2026-12-09"
-        },
-        {
-          "title": "Training a Scalable Forecasting Agent (Guest Post with Mantic)",
-          "url": "https://thinkingmachines.ai/news/training-a-scalable-forecasting-agent/",
-          "date": "2026-11-24"
         }
       ]
     },
@@ -493,7 +494,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 101,
@@ -543,7 +544,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 89,
@@ -591,28 +592,33 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": true,
-      "fetchedAt": "2026-12-10",
-      "count": 201,
+      "fetchedAt": "2026-12-16",
+      "count": 202,
       "from": "2018-09-18",
-      "to": "2026-12-09",
+      "to": "2026-12-15",
       "sources": {
-        "AI & ML": 198,
+        "AI & ML": 199,
         "Engineering": 3
       },
       "topics": {
-        "Agent": 182,
+        "Agent": 183,
         "大模型研究": 26,
         "上下文与记忆": 23,
-        "评测": 6,
-        "AI Infra": 5,
+        "评测": 7,
+        "AI Infra": 6,
         "对齐与安全": 5,
         "后训练与 RL": 3,
         "推理工程": 2,
         "模型发布": 2
       },
       "latest": [
+        {
+          "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+          "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+          "date": "2026-12-15"
+        },
         {
           "title": "Creative coding from algoraves to quantum computing",
           "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
@@ -622,11 +628,6 @@
           "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
           "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
           "date": "2026-12-07"
-        },
-        {
-          "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
-          "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
-          "date": "2026-11-30"
         }
       ]
     },
@@ -640,20 +641,20 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": true,
-      "fetchedAt": "2026-12-10",
-      "count": 514,
+      "fetchedAt": "2026-12-16",
+      "count": 518,
       "from": "2023-01-16",
-      "to": "2026-12-10",
+      "to": "2026-12-14",
       "sources": {
-        "Blog": 514
+        "Blog": 518
       },
       "topics": {
-        "Agent": 386,
+        "Agent": 390,
         "上下文与记忆": 124,
         "大模型研究": 122,
-        "评测": 71,
+        "评测": 73,
         "AI Infra": 36,
         "模型发布": 21,
         "后训练与 RL": 18,
@@ -664,19 +665,19 @@
       },
       "latest": [
         {
-          "title": "Build persistent agents with LangSmith Managed Agents",
-          "url": "https://www.langchain.com/blog/langsmith-managed-agents",
-          "date": "2026-12-10"
+          "title": "How we rebuilt LangSmith Chat into a persistent agent",
+          "url": "https://www.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent",
+          "date": "2026-12-14"
         },
         {
-          "title": "Building Persistent Agents",
-          "url": "https://www.langchain.com/blog/building-persistent-agents",
-          "date": "2026-12-08"
+          "title": "What It Actually Takes to Build on the Second Frontier of Intelligence",
+          "url": "https://www.langchain.com/blog/second-frontier-of-intelligence",
+          "date": "2026-12-12"
         },
         {
-          "title": "How Cogent Security Is Building the First AI-Native Cyber Defense Factory with LangSmith",
-          "url": "https://www.langchain.com/blog/how-cogent-security-is-building-the-first-ai-native-cyber-defense-factory-with-langsmith",
-          "date": "2026-12-08"
+          "title": "Evaluation of Agentic Products Powered by LangSmith at Expedia Group",
+          "url": "https://www.langchain.com/blog/evaluation-of-agentic-products-powered-by-langsmith-at-expedia-group",
+          "date": "2026-12-11"
         }
       ]
     },
@@ -690,7 +691,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 186,
@@ -740,7 +741,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 37,
@@ -785,18 +786,18 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": true,
-      "fetchedAt": "2026-12-12",
-      "count": 142,
+      "fetchedAt": "2026-12-16",
+      "count": 143,
       "from": "2024-02-13",
-      "to": "2026-12-11",
+      "to": "2026-12-15",
       "sources": {
-        "Blog": 138,
+        "Blog": 139,
         "Research": 4
       },
       "topics": {
-        "Agent": 134,
+        "Agent": 135,
         "评测": 18,
         "对齐与安全": 13,
         "上下文与记忆": 10,
@@ -808,6 +809,11 @@
       },
       "latest": [
         {
+          "title": "Browser Tasks: Your agent can now finish the job in the systems your team logs into",
+          "url": "https://sierra.ai/blog/browser-tasks",
+          "date": "2026-12-15"
+        },
+        {
           "title": "Unity: Bring your own harness",
           "url": "https://sierra.ai/blog/unity",
           "date": "2026-12-11"
@@ -816,11 +822,6 @@
           "title": "Ship the experience, not the org chart: The challenge with multi-agent systems",
           "url": "https://sierra.ai/blog/ship-the-experience-not-the-org-chart",
           "date": "2026-12-10"
-        },
-        {
-          "title": "Full-stack AI: Why the whole system matters",
-          "url": "https://sierra.ai/blog/full-stack-ai",
-          "date": "2026-12-09"
         }
       ]
     },
@@ -834,17 +835,17 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": true,
-      "fetchedAt": "2026-12-12",
-      "count": 243,
+      "fetchedAt": "2026-12-16",
+      "count": 246,
       "from": "2023-10-04",
-      "to": "2026-12-11",
+      "to": "2026-12-15",
       "sources": {
-        "Hub": 243
+        "Hub": 246
       },
       "topics": {
-        "Agent": 161,
+        "Agent": 164,
         "上下文与记忆": 32,
         "大模型研究": 29,
         "对齐与安全": 24,
@@ -856,19 +857,19 @@
       },
       "latest": [
         {
-          "title": "What Is Tokenmaxxing, and Does It Have Business Value?",
-          "url": "https://www.perplexity.ai/hub/blog/tokenmaxxing",
-          "date": "2026-12-11"
+          "title": "9 Best No-Code AI Agent Builders and How to Pick One",
+          "url": "https://www.perplexity.ai/hub/blog/no-code-ai-agent-builder",
+          "date": "2026-12-15"
         },
         {
-          "title": "Introducing the browser in the Agent API",
-          "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
-          "date": "2026-12-10"
+          "title": "Collaboration beats routing",
+          "url": "https://www.perplexity.ai/hub/blog/collaboration-beats-routing",
+          "date": "2026-12-14"
         },
         {
-          "title": "What Are MCP Resources? Components, Types & Methods",
-          "url": "https://www.perplexity.ai/hub/blog/mcp-resources",
-          "date": "2026-12-10"
+          "title": "MCP Elicitation: Definition, How It Works, and Examples",
+          "url": "https://www.perplexity.ai/hub/blog/mcp-elicitation",
+          "date": "2026-12-14"
         }
       ]
     },
@@ -882,45 +883,45 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": true,
-      "fetchedAt": "2026-12-12",
-      "count": 3086,
+      "fetchedAt": "2026-12-16",
+      "count": 3089,
       "from": "2012-03-12",
-      "to": "2026-12-11",
+      "to": "2026-12-15",
       "sources": {
-        "Technical Blog": 3086
+        "Technical Blog": 3089
       },
       "topics": {
-        "AI Infra": 1991,
-        "大模型研究": 1401,
-        "推理工程": 406,
-        "Agent": 358,
+        "AI Infra": 1993,
+        "大模型研究": 1403,
+        "推理工程": 407,
+        "Agent": 359,
         "上下文与记忆": 280,
         "对齐与安全": 147,
         "预训练与数据": 135,
-        "后训练与 RL": 103,
-        "评测": 98,
-        "模型发布": 88,
+        "后训练与 RL": 104,
+        "评测": 99,
+        "模型发布": 89,
         "可解释性": 20,
         "Agentic RL": 10,
         "RSI 与自改进": 4
       },
       "latest": [
         {
-          "title": "Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron",
-          "url": "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/",
-          "date": "2026-12-11"
+          "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
+          "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+          "date": "2026-12-15"
         },
         {
-          "title": "Develop NVIDIA OptiX Applications Faster with MockOptix",
-          "url": "https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix/",
-          "date": "2026-12-10"
+          "title": "What’s New for Game Developers: DirectX Shader Model 6.10 and RTX Mega Geometry",
+          "url": "https://developer.nvidia.com/blog/whats-new-for-game-developers-directx-shader-model-6-10-and-rtx-mega-geometry/",
+          "date": "2026-12-15"
         },
         {
-          "title": "Solve NCCL Communication Issues Faster with Runtime Diagnostics",
-          "url": "https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/",
-          "date": "2026-12-09"
+          "title": "NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin",
+          "url": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/",
+          "date": "2026-12-14"
         }
       ]
     },
@@ -934,24 +935,24 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": true,
-      "fetchedAt": "2026-12-12",
-      "count": 659,
+      "fetchedAt": "2026-12-16",
+      "count": 663,
       "from": "2020-02-14",
-      "to": "2026-12-11",
+      "to": "2026-12-15",
       "sources": {
-        "Blog": 659
+        "Blog": 663
       },
       "topics": {
-        "大模型研究": 396,
-        "AI Infra": 210,
-        "Agent": 120,
+        "大模型研究": 399,
+        "AI Infra": 211,
+        "Agent": 121,
         "后训练与 RL": 119,
         "推理工程": 105,
         "评测": 100,
-        "模型发布": 81,
-        "上下文与记忆": 78,
+        "模型发布": 82,
+        "上下文与记忆": 79,
         "预训练与数据": 41,
         "对齐与安全": 27,
         "Agentic RL": 8,
@@ -959,19 +960,19 @@
       },
       "latest": [
         {
-          "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-          "url": "https://huggingface.co/blog/training-swarms-part-2",
-          "date": "2026-12-11"
+          "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+          "date": "2026-12-15"
         },
         {
-          "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-          "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
-          "date": "2026-12-10"
+          "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+          "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+          "date": "2026-12-15"
         },
         {
-          "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-          "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-          "date": "2026-12-10"
+          "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+          "url": "https://huggingface.co/blog/diffusersjs",
+          "date": "2026-12-15"
         }
       ]
     },
@@ -985,7 +986,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": true,
       "fetchedAt": "2026-12-12",
       "count": 243,
@@ -1035,7 +1036,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": true,
       "fetchedAt": "2026-12-12",
       "count": 172,
@@ -1088,18 +1089,18 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": true,
-      "fetchedAt": "2026-12-10",
-      "count": 146,
+      "fetchedAt": "2026-12-16",
+      "count": 147,
       "from": "2023-06-15",
-      "to": "2026-12-10",
+      "to": "2026-12-14",
       "sources": {
-        "Blog": 146
+        "Blog": 147
       },
       "topics": {
         "AI Infra": 96,
-        "Agent": 43,
+        "Agent": 44,
         "大模型研究": 19,
         "推理工程": 18,
         "后训练与 RL": 12,
@@ -1112,6 +1113,11 @@
       },
       "latest": [
         {
+          "title": "Windows Sandboxes: a window into the software that powers the world",
+          "url": "https://modal.com/blog/windows-sandboxes-available-beta",
+          "date": "2026-12-14"
+        },
+        {
           "title": "Any Image, Any GPU, One Command",
           "url": "https://modal.com/blog/any-image-any-gpu",
           "date": "2026-12-10"
@@ -1119,11 +1125,6 @@
         {
           "title": "Powering 800B tokens of synthetic data generation in just 14 days with Modal",
           "url": "https://modal.com/blog/datology-synthetic-data-generation",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "Reprogramming kernels for Rubin",
-          "url": "https://modal.com/blog/reprogramming-rubin",
           "date": "2026-12-08"
         }
       ]
@@ -1138,7 +1139,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": true,
       "fetchedAt": "2026-12-12",
       "count": 272,
@@ -1189,7 +1190,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 28,
@@ -1235,7 +1236,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": true,
       "fetchedAt": "2026-12-12",
       "count": 188,
@@ -1285,43 +1286,43 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": true,
-      "fetchedAt": "2026-12-14",
-      "count": 190,
+      "fetchedAt": "2026-12-16",
+      "count": 194,
       "from": "2023-06-20",
-      "to": "2026-12-14",
+      "to": "2026-12-15",
       "sources": {
-        "Blog": 190
+        "Blog": 194
       },
       "topics": {
-        "AI Infra": 189,
-        "推理工程": 182,
+        "AI Infra": 193,
+        "推理工程": 186,
         "大模型研究": 42,
         "Agent": 32,
+        "上下文与记忆": 31,
         "模型发布": 31,
-        "上下文与记忆": 30,
         "后训练与 RL": 17,
-        "评测": 14,
+        "评测": 15,
         "对齐与安全": 5,
         "Agentic RL": 2,
         "预训练与数据": 1
       },
       "latest": [
         {
+          "title": "When the Trace Blamed All-Reduce: Checking a Profiler Against Physical Bounds in vLLM",
+          "url": "https://vllm.ai/blog/2026-12-15-when-the-trace-blamed-all-reduce",
+          "date": "2026-12-15"
+        },
+        {
           "title": "Serving DeepSeek-V4.1-Flash on Atlas 950 SuperPoD with vLLM Ascend",
           "url": "https://vllm.ai/blog/2026-12-14-atlas-950-superpod-deepseek-v41-flash",
           "date": "2026-12-14"
         },
         {
-          "title": "Optimizing Kimi K3.1 Pro on NVIDIA Vera Rubin: Up to 8× the Throughput of GB300",
-          "url": "https://vllm.ai/blog/2026-12-10-kimi-k31-pro-vera-rubin",
-          "date": "2026-12-10"
-        },
-        {
-          "title": "ZAYA1.5-8B-Diffusion on vLLM: Drafting and Verifying in One Forward Pass",
-          "url": "https://vllm.ai/blog/2026-12-10-zaya1.5-8b-diffusion",
-          "date": "2026-12-10"
+          "title": "Split, Share, Compress: How vLLM Attention Backends Read the KV Cache on AMD Radeon",
+          "url": "https://vllm.ai/blog/2026-12-14-radeon-attention",
+          "date": "2026-12-14"
         }
       ]
     },
@@ -1335,23 +1336,23 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": true,
-      "fetchedAt": "2026-12-12",
-      "count": 157,
+      "fetchedAt": "2026-12-16",
+      "count": 158,
       "from": "2023-03-30",
       "to": "2026-12-11",
       "sources": {
-        "Blog": 157
+        "Blog": 158
       },
       "topics": {
-        "AI Infra": 132,
-        "推理工程": 118,
+        "AI Infra": 133,
+        "推理工程": 119,
         "大模型研究": 50,
-        "Agent": 26,
+        "Agent": 27,
         "后训练与 RL": 25,
         "评测": 23,
-        "模型发布": 21,
+        "模型发布": 22,
         "上下文与记忆": 15,
         "Agentic RL": 3,
         "对齐与安全": 2,
@@ -1365,14 +1366,14 @@
           "date": "2026-12-11"
         },
         {
+          "title": "Qwen3.8-Flash-Next on AMD Instinct™ MI355X: Fast Serving and Optimization with SGLang",
+          "url": "https://www.lmsys.org/blog/2026-12-08-qwen38-flash-next-mi355x",
+          "date": "2026-12-08"
+        },
+        {
           "title": "Announcing SGLang v1.0",
           "url": "https://www.lmsys.org/blog/2026-12-04-sglang-v1",
           "date": "2026-12-04"
-        },
-        {
-          "title": "Paged Experts: Serving MoE Models Larger Than Your GPU in SGLang",
-          "url": "https://www.lmsys.org/blog/2026-12-02-paged-experts",
-          "date": "2026-12-02"
         }
       ]
     },
@@ -1386,7 +1387,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": false,
       "fetchedAt": "2026-12-10",
       "count": 52,
@@ -1437,7 +1438,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 23,
@@ -1486,7 +1487,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": true,
       "fetchedAt": "2026-12-09",
       "count": 25,
@@ -1531,7 +1532,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": true,
       "fetchedAt": "2026-12-14",
       "count": 262,
@@ -1580,7 +1581,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": true,
       "fetchedAt": "2026-12-12",
       "count": 81,
@@ -1629,17 +1630,17 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": true,
-      "fetchedAt": "2026-12-14",
-      "count": 392,
+      "fetchedAt": "2026-12-16",
+      "count": 393,
       "from": "2020-06-12",
-      "to": "2026-12-14",
+      "to": "2026-12-15",
       "sources": {
-        "Interconnects": 392
+        "Interconnects": 393
       },
       "topics": {
-        "后训练与 RL": 227,
+        "后训练与 RL": 228,
         "大模型研究": 141,
         "模型发布": 72,
         "Agent": 27,
@@ -1653,6 +1654,11 @@
       },
       "latest": [
         {
+          "title": "Can you trust Hugging Face downloads as a metric of success?",
+          "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+          "date": "2026-12-15"
+        },
+        {
           "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
           "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
           "date": "2026-12-14"
@@ -1661,11 +1667,6 @@
           "title": "Advice for new people in ML",
           "url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
           "date": "2026-12-11"
-        },
-        {
-          "title": "RSI's human factors",
-          "url": "https://www.interconnects.ai/p/rsis-human-factors",
-          "date": "2026-12-07"
         }
       ]
     },
@@ -1679,7 +1680,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": false,
       "fetchedAt": "2026-12-14",
       "count": 62,
@@ -1728,7 +1729,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": false,
       "fetchedAt": "2026-12-10",
       "count": 12,
@@ -1772,7 +1773,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": true,
       "fetchedAt": "2026-12-09",
       "count": 13,
@@ -1814,7 +1815,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": false,
       "fetchedAt": "2026-12-09",
       "count": 2,
@@ -1850,7 +1851,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": false,
       "fetchedAt": "2026-12-12",
       "count": 12,
@@ -1891,7 +1892,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 15,
@@ -1934,7 +1935,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": true,
       "fetchedAt": "2026-12-09",
       "count": 37,
@@ -1981,7 +1982,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": false,
       "fetchedAt": "2026-12-10",
       "count": 217,
@@ -2033,17 +2034,17 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": true,
-      "fetchedAt": "2026-12-10",
-      "count": 20,
+      "fetchedAt": "2026-12-16",
+      "count": 21,
       "from": "2024-07-25",
-      "to": "2026-11-13",
+      "to": "2026-12-14",
       "sources": {
-        "官方技术公告": 20
+        "官方技术公告": 21
       },
       "topics": {
-        "大模型研究": 12,
+        "大模型研究": 13,
         "Agent": 4,
         "上下文与记忆": 2,
         "对齐与安全": 1,
@@ -2051,6 +2052,11 @@
         "评测": 1
       },
       "latest": [
+        {
+          "title": "DeepSeek-V4.1-Flash-1214: More Autonomy, Less Effort",
+          "url": "https://api-docs.deepseek.com/news/news261214/",
+          "date": "2026-12-14"
+        },
         {
           "title": "The full DeepSeek App experience, now via API",
           "url": "https://api-docs.deepseek.com/news/news261113/",
@@ -2060,11 +2066,6 @@
           "title": "DeepSeek-V4.1-Flash-1017: Wish-Driven Programming Made Real",
           "url": "https://api-docs.deepseek.com/news/news261017/",
           "date": "2026-10-31"
-        },
-        {
-          "title": "DeepSeek-V4.1-Flash: Smarter, Faster, More Efficient",
-          "url": "https://api-docs.deepseek.com/news/news260910/",
-          "date": "2026-09-14"
         }
       ]
     },
@@ -2078,7 +2079,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 44,
@@ -2127,7 +2128,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 2,
@@ -2164,7 +2165,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 21,
@@ -2213,7 +2214,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 318,
@@ -2262,43 +2263,44 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": true,
-      "fetchedAt": "2026-12-10",
-      "count": 63,
+      "fetchedAt": "2026-12-16",
+      "count": 65,
       "from": "2017-06-20",
-      "to": "2026-12-05",
+      "to": "2026-12-14",
       "sources": {
-        "BAIR Blog": 63
+        "BAIR Blog": 65
       },
       "topics": {
-        "后训练与 RL": 31,
-        "大模型研究": 29,
+        "后训练与 RL": 32,
+        "大模型研究": 30,
         "Agent": 9,
         "评测": 5,
         "对齐与安全": 4,
         "AI Infra": 3,
         "Agentic RL": 3,
+        "可解释性": 2,
         "模型发布": 2,
+        "预训练与数据": 1,
         "推理工程": 1,
-        "上下文与记忆": 1,
-        "可解释性": 1
+        "上下文与记忆": 1
       },
       "latest": [
+        {
+          "title": "Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization",
+          "url": "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators",
+          "url": "https://bair.berkeley.edu/blog/2026/12/13/fdfo/",
+          "date": "2026-12-13"
+        },
         {
           "title": "Fantastic ML Discoveries and Where to Find Them",
           "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
           "date": "2026-12-05"
-        },
-        {
-          "title": "BAIR at NeurIPS 2026",
-          "url": "https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
-          "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
-          "date": "2026-12-03"
         }
       ]
     },
@@ -2312,7 +2314,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 57,
@@ -2360,7 +2362,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 85,
@@ -2411,7 +2413,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": true,
       "fetchedAt": "2026-12-12",
       "count": 467,
@@ -2462,7 +2464,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 2,
@@ -2499,7 +2501,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 64,
@@ -2546,41 +2548,41 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": false,
-      "fetchedAt": "2026-12-12",
-      "count": 17,
+      "fetchedAt": "2026-12-16",
+      "count": 20,
       "from": "2026-12-07",
-      "to": "2026-12-11",
+      "to": "2026-12-15",
       "sources": {
-        "ML Blog": 17
+        "ML Blog": 20
       },
       "topics": {
-        "Agent": 12,
-        "上下文与记忆": 4,
+        "Agent": 14,
+        "上下文与记忆": 5,
         "AI Infra": 4,
+        "后训练与 RL": 3,
         "推理工程": 3,
         "大模型研究": 3,
         "模型发布": 2,
-        "后训练与 RL": 2,
         "评测": 1,
         "Agentic RL": 1
       },
       "latest": [
         {
-          "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
-          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
-          "date": "2026-12-11"
+          "title": "Harness engineering in practice: moving Deep Insight from development to production",
+          "url": "https://aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production/",
+          "date": "2026-12-15"
         },
         {
-          "title": "Accelerate data preparation with the Amazon SageMaker AI optimizer",
-          "url": "https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/",
-          "date": "2026-12-10"
+          "title": "Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer",
+          "url": "https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/",
+          "date": "2026-12-15"
         },
         {
-          "title": "Amazon SageMaker AI now announces integration with AWS Glue Data Catalog and AWS Context",
-          "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context/",
-          "date": "2026-12-10"
+          "title": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands",
+          "url": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/",
+          "date": "2026-12-14"
         }
       ]
     },
@@ -2594,23 +2596,29 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": true,
-      "fetchedAt": "2026-12-10",
-      "count": 80,
+      "fetchedAt": "2026-12-16",
+      "count": 81,
       "from": "2023-07-15",
-      "to": "2026-12-08",
+      "to": "2026-12-15",
       "sources": {
-        "Blog": 80
+        "Blog": 81
       },
       "topics": {
         "评测": 42,
-        "Agent": 34,
+        "Agent": 35,
         "大模型研究": 22,
         "AI Infra": 3,
-        "上下文与记忆": 3
+        "上下文与记忆": 3,
+        "RSI 与自改进": 1
       },
       "latest": [
+        {
+          "title": "What can a self-evolving agent learn from Langfuse traces?",
+          "url": "https://langfuse.com/blog/2026-12-15-self-evolving-agent-langfuse-traces",
+          "date": "2026-12-15"
+        },
         {
           "title": "How to evaluate agent traces",
           "url": "https://langfuse.com/blog/2026-12-08-how-to-evaluate-agent-traces",
@@ -2620,11 +2628,6 @@
           "title": "When agents write the code, component APIs matter more",
           "url": "https://langfuse.com/blog/2026-11-20-design-system",
           "date": "2026-12-07"
-        },
-        {
-          "title": "Our setup for observing, testing, and shipping the Langfuse skill",
-          "url": "https://langfuse.com/blog/2026-12-03-engineering-the-langfuse-skill",
-          "date": "2026-12-03"
         }
       ]
     },
@@ -2638,20 +2641,20 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": true,
-      "fetchedAt": "2026-12-14",
-      "count": 301,
+      "fetchedAt": "2026-12-16",
+      "count": 302,
       "from": "2023-05-07",
       "to": "2026-12-14",
       "sources": {
-        "Blog": 301
+        "Blog": 302
       },
       "topics": {
         "上下文与记忆": 176,
-        "Agent": 107,
+        "Agent": 108,
         "大模型研究": 70,
-        "评测": 28,
+        "评测": 29,
         "模型发布": 20,
         "AI Infra": 10,
         "后训练与 RL": 6,
@@ -2661,6 +2664,11 @@
       },
       "latest": [
         {
+          "title": "BackOfficeBench: Can AI Agents Run a Back Office?",
+          "url": "https://www.llamaindex.ai/blog/introducing-backofficebench",
+          "date": "2026-12-14"
+        },
+        {
           "title": "Training Data for Document Parsing: Labels at Scale",
           "url": "https://www.llamaindex.ai/blog/training-data-high-quality-labels-at-scale",
           "date": "2026-12-14"
@@ -2669,11 +2677,6 @@
           "title": "OCRia-nano-1.5: Open CPU OCR for LiteParse at 26 Pages/Sec",
           "url": "https://www.llamaindex.ai/blog/introducing-ocria-nano-1-5",
           "date": "2026-12-10"
-        },
-        {
-          "title": "Evaluate in LlamaParse: Run Your Own Document AI Evals",
-          "url": "https://www.llamaindex.ai/blog/introducing-evaluate-run-your-own-document-ai-evals",
-          "date": "2026-12-09"
         }
       ]
     },
@@ -2687,7 +2690,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 75,
@@ -2734,7 +2737,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 19,
@@ -2779,7 +2782,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 16,
@@ -2824,7 +2827,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 34,
@@ -2872,7 +2875,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 77,
@@ -2918,7 +2921,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 19,
@@ -2964,7 +2967,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 48,
@@ -3012,7 +3015,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": false,
       "fetchedAt": "2026-12-10",
       "count": 19,
@@ -3056,7 +3059,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 79,
@@ -3104,7 +3107,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": false,
       "fetchedAt": "2026-12-10",
       "count": 52,
@@ -3148,7 +3151,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": true,
       "fetchedAt": "2026-12-12",
       "count": 105,
@@ -3196,7 +3199,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 3,
@@ -3236,7 +3239,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 33,
@@ -3284,7 +3287,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": true,
       "fetchedAt": "2026-12-12",
       "count": 87,
@@ -3331,19 +3334,19 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": true,
-      "fetchedAt": "2026-12-10",
-      "count": 64,
+      "fetchedAt": "2026-12-16",
+      "count": 65,
       "from": "2023-03-17",
-      "to": "2026-11-24",
+      "to": "2026-12-15",
       "sources": {
-        "Research & Evaluations": 64
+        "Research & Evaluations": 65
       },
       "topics": {
         "评测": 41,
+        "Agent": 20,
         "模型发布": 20,
-        "Agent": 19,
         "对齐与安全": 14,
         "大模型研究": 13,
         "后训练与 RL": 5,
@@ -3353,6 +3356,11 @@
       },
       "latest": [
         {
+          "title": "Measuring AI Abilities to Conceal and Detect Off Task Actions",
+          "url": "https://metr.org/blog/2026-12-15-monitorability/",
+          "date": "2026-12-15"
+        },
+        {
           "title": "Interpreting a recent acceleration in pretraining loss",
           "url": "https://metr.org/blog/2026-11-24-interpreting-a-recent-acceleration-in-pretraining-loss/",
           "date": "2026-11-24"
@@ -3361,11 +3369,6 @@
           "title": "AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure",
           "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
           "date": "2026-11-20"
-        },
-        {
-          "title": "Summary of METR's predeployment evaluation of Claude Mythos 5.2",
-          "url": "https://metr.org/blog/2026-11-09-claude-mythos-5-2/",
-          "date": "2026-11-09"
         }
       ]
     },
@@ -3376,10 +3379,10 @@
       "group": "model",
       "homepage": "https://seed.bytedance.com/en/blog_list/foundation",
       "note": "",
-      "status": "ok",
-      "failedSources": 0,
+      "status": "partial",
+      "failedSources": 1,
       "failedPages": 0,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-16",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 21,

@@ -1,7 +1,17 @@
 {
   "id": "sierra",
-  "fetchedAt": "2026-12-12",
+  "fetchedAt": "2026-12-16",
   "posts": [
+    {
+      "title": "Browser Tasks: Your agent can now finish the job in the systems your team logs into",
+      "date": "2026-12-15",
+      "url": "https://sierra.ai/blog/browser-tasks",
+      "summary": "The best agents finish the job themselves. But much of that job is done in software built only for people. With Browser Tasks, agents built on Sierra can log in and do the work the way your team does.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
     {
       "title": "Unity: Bring your own harness",
       "date": "2026-12-11",

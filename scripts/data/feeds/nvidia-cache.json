@@ -1,6 +1,13 @@
 {
   "excluded": [
     {
+      "title": "Discover Reusable MIP Algorithms with Coding Agents and NVIDIA cuOpt",
+      "date": "2026-12-14",
+      "url": "https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt/",
+      "summary": "Finding a better way to solve a mixed-integer programming (MIP) problem can involve testing different formulations, tuning solver parameters, and developing custom heuristics. Long-running coding agents can now carry out those experiments, using the results to decide what to try next. In this post, we introduce the…",
+      "source": "Technical Blog"
+    },
+    {
       "title": "How to Evaluate Autonomous Vehicle Behavior and Safety Performance with NVIDIA Halos SAFE",
       "date": "2026-12-10",
       "url": "https://developer.nvidia.com/blog/how-to-evaluate-autonomous-vehicle-behavior-and-safety-performance-with-nvidia-halos-safe/",

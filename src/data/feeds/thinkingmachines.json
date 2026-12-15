@@ -1,7 +1,19 @@
 {
   "id": "thinkingmachines",
-  "fetchedAt": "2026-12-12",
+  "fetchedAt": "2026-12-16",
   "posts": [
+    {
+      "title": "Zero Train-Inference Mismatch on Tinker",
+      "date": "2026-12-14",
+      "url": "https://thinkingmachines.ai/news/zero-train-inference-mismatch/",
+      "summary": "Train-inference numerical mismatch is now eliminated by default (KL0) across major models on Tinker, improving RL stability and catching subtle correctness bugs.",
+      "source": "News",
+      "topics": [
+        "后训练与 RL",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
     {
       "title": "Inkling 2 Mini Base",
       "date": "2026-12-11",

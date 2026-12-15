@@ -1,7 +1,78 @@
 {
   "id": "openai",
-  "fetchedAt": "2026-12-12",
+  "fetchedAt": "2026-12-16",
   "posts": [
+    {
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "date": "2026-12-15",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "source": "Company",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Dynamic Weird Machine Programming",
+      "date": "2026-12-15",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "source": "Research",
+      "topics": [
+        "模型发布",
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "date": "2026-12-15",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "source": "News",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "date": "2026-12-14",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "source": "News",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Is insurance the answer?",
+      "date": "2026-12-14",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "source": "Intelligence Age",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "date": "2026-12-14",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "source": "News",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Preserving human understanding in the age of superintelligence",
+      "date": "2026-12-14",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "source": "Company",
+      "topics": [
+        "RSI 与自改进"
+      ]
+    },
     {
       "title": "Introducing GPT‑6.3 Astra",
       "date": "2026-12-11",

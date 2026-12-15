@@ -1,7 +1,17 @@
 {
   "id": "metr",
-  "fetchedAt": "2026-12-10",
+  "fetchedAt": "2026-12-16",
   "posts": [
+    {
+      "title": "Measuring AI Abilities to Conceal and Detect Off Task Actions",
+      "date": "2026-12-15",
+      "url": "https://metr.org/blog/2026-12-15-monitorability/",
+      "summary": "We investigate scaling trends in how well agents conceal prompted side tasks and how well monitors detect them, from August 2024 to July 2026.",
+      "source": "Research & Evaluations",
+      "topics": [
+        "Agent"
+      ]
+    },
     {
       "title": "Interpreting a recent acceleration in pretraining loss",
       "date": "2026-11-24",

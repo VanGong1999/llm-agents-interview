@@ -1,7 +1,18 @@
 {
   "id": "vllm",
-  "fetchedAt": "2026-12-14",
+  "fetchedAt": "2026-12-16",
   "posts": [
+    {
+      "title": "When the Trace Blamed All-Reduce: Checking a Profiler Against Physical Bounds in vLLM",
+      "date": "2026-12-15",
+      "url": "https://vllm.ai/blog/2026-12-15-when-the-trace-blamed-all-reduce",
+      "summary": "A trace blamed all-reduce in tensor-parallel vLLM. A transfer bound showed that the bytes could not explain the delay. The real causes were graph capture and th",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
     {
       "title": "Serving DeepSeek-V4.1-Flash on Atlas 950 SuperPoD with vLLM Ascend",
       "date": "2026-12-14",
@@ -11,6 +22,30 @@
       "topics": [
         "推理工程",
         "评测",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Split, Share, Compress: How vLLM Attention Backends Read the KV Cache on AMD Radeon",
+      "date": "2026-12-14",
+      "url": "https://vllm.ai/blog/2026-12-14-radeon-attention",
+      "summary": "How vLLM attention backends split context, share KV loads and compress the cache on AMD Radeon GPUs, with benchmarks on RDNA 3, RDNA 3.5 and RDNA 4.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "评测",
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Cov-EPLB: Covariance-Aware Expert Load Balancing for MoE Serving in vLLM",
+      "date": "2026-12-12",
+      "url": "https://vllm.ai/blog/2026-12-12-cov-eplb-expert-load-balancing",
+      "summary": "Cov-EPLB uses expert co-activation to balance MoE workloads, improving prefill throughput by up to 5.04% and decode throughput by up to 2.29%.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
         "AI Infra"
       ]
     },
@@ -123,6 +158,17 @@
       "date": "2026-11-30",
       "url": "https://vllm.ai/blog/2026-11-30-suffix-decoding-mrv2",
       "summary": "vLLM v0.34.0 runs suffix decoding on the GPU in Model Runner V2: a hash-indexed corpus of past responses, frequency voting, no host sync and adaptive verificati",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Full-Duplex Conversations with vLLM-Omni",
+      "date": "2026-11-26",
+      "url": "https://vllm.ai/blog/2026-11-26-vllm-omni-unified-duplex",
+      "summary": "How vLLM-Omni serves live voice and video conversations, handles interruptions, and speeds up audio encoding and speech generation for MiniCPM-o 4.5.",
       "source": "Blog",
       "topics": [
         "推理工程",

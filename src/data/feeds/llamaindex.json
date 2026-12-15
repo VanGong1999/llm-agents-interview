@@ -1,7 +1,18 @@
 {
   "id": "llamaindex",
-  "fetchedAt": "2026-12-14",
+  "fetchedAt": "2026-12-16",
   "posts": [
+    {
+      "title": "BackOfficeBench: Can AI Agents Run a Back Office?",
+      "date": "2026-12-14",
+      "url": "https://www.llamaindex.ai/blog/introducing-backofficebench",
+      "summary": "The most comprehensive benchmark to date for long-horizon, document-intensive back-office work.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "评测"
+      ]
+    },
     {
       "title": "Training Data for Document Parsing: Labels at Scale",
       "date": "2026-12-14",

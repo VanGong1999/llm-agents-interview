@@ -1,7 +1,37 @@
 {
   "id": "perplexity",
-  "fetchedAt": "2026-12-12",
+  "fetchedAt": "2026-12-16",
   "posts": [
+    {
+      "title": "9 Best No-Code AI Agent Builders and How to Pick One",
+      "date": "2026-12-15",
+      "url": "https://www.perplexity.ai/hub/blog/no-code-ai-agent-builder",
+      "summary": "Compare the 9 best no-code AI agent builders by features, pricing, and setup, plus an 8-question checklist to pick one.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Collaboration beats routing",
+      "date": "2026-12-14",
+      "url": "https://www.perplexity.ai/hub/blog/collaboration-beats-routing",
+      "summary": "On agentic tasks, a strong model that delegates to an efficient partner can score higher at lower cost than a router choosing between the same two models.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "MCP Elicitation: Definition, How It Works, and Examples",
+      "date": "2026-12-14",
+      "url": "https://www.perplexity.ai/hub/blog/mcp-elicitation",
+      "summary": "Learn what MCP elicitation is, how form and URL modes work, key use cases, and mandatory rules for servers and clients.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
     {
       "title": "What Is Tokenmaxxing, and Does It Have Business Value?",
       "date": "2026-12-11",

@@ -1,6 +1,6 @@
 {
   "id": "lmsys",
-  "fetchedAt": "2026-12-12",
+  "fetchedAt": "2026-12-16",
   "posts": [
     {
       "title": "Generative Retrieval in SGLang: Production-Scale Constrained Beam Search",
@@ -11,6 +11,19 @@
       "topics": [
         "推理工程",
         "上下文与记忆",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Qwen3.8-Flash-Next on AMD Instinct™ MI355X: Fast Serving and Optimization with SGLang",
+      "date": "2026-12-08",
+      "url": "https://www.lmsys.org/blog/2026-12-08-qwen38-flash-next-mi355x",
+      "summary": "On a single AMD Instinct™ MI355X GPU, we served Qwen3.8-Flash-Next with SGLang at a total throughput of 232,600 tokens/s across 80 concurrent coding agents. With one agent, P90 interactivity reached 391 tokens/s per user.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "模型发布",
         "AI Infra"
       ]
     },
