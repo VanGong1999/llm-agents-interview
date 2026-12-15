@@ -81,5 +81,87 @@
     "date": "2026-12-09",
     "reason": "Messages API 正式支持异步工具：慢工具调用先返回 running 状态，Claude 可以继续做别的工作，适合构建、测试这类耗时几分钟的工具。",
     "tags": ["Agent", "API"]
+  },
+  "https://x.com/ClaudeDevs/status/2132513194094846332": {
+    "title": "Claude Code 本地会话的自动压缩改为后台提前进行",
+    "source": "Claude Devs",
+    "date": "2026-12-15",
+    "reason": "Claude Code 在上下文填满前就在后台写好摘要，减少等待自动压缩的时间；可在 /config 关闭，代价是可能略多消耗套餐用量。",
+    "tags": ["Agent", "Harness", "上下文与记忆"]
+  },
+  "https://x.com/vllm_project/status/2132527226063389031": {
+    "title": "vLLM-Omni Day-0 支持 Fish Audio Realtime1-Mini 全双工语音",
+    "source": "vLLM",
+    "date": "2026-12-15",
+    "reason": "介绍全双工语音如何把轮次控制和语音生成分开：4.86B ATD 模型每 320 ms 判断打断与接话，Thinker 用 KV + GDN 状态回滚修正进行中的回复。",
+    "tags": ["Infra", "Serving"]
+  },
+  "https://x.com/jamesyyyji/status/2132554232389874034": {
+    "title": "Is Inference a Solved Game? How We Scaled Speech at Decagon with Autoresearch",
+    "source": "Decagon（James Ji）",
+    "date": "2026-12-15",
+    "reason": "用 Agent 自动研究循环优化语音推理服务，95 次调查后单张 B200 从 2 提升到 31 contexts/s，是所测最强公开方案的 2.6 倍，并给出五个里程碑与基准门槛。",
+    "tags": ["Infra", "Serving", "Agent"],
+    "practice": true
+  },
+  "https://openai.com/index/meet-skydive": {
+    "title": "Meet Skydive",
+    "source": "OpenAI",
+    "date": "2026-12-15",
+    "reason": "Skydive 把 computer use 改成持续视频流加流式音频输入，响应时间比原有 ChatGPT computer use 快 17 倍（Fastest 档 26 倍），OSWorld 2.1 上每任务约 2 分钟对 11 分钟。",
+    "tags": ["Agent", "Infra"]
+  },
+  "https://modal.com/blog/windows-sandboxes-available-beta": {
+    "title": "Windows Sandboxes: a window into the software that powers the world",
+    "source": "Modal",
+    "date": "2026-12-14",
+    "reason": "Modal 开放 Windows Server 2025 microVM 沙箱公测，带预配置桌面可直接做 Computer Use，支持 Memory Snapshot 扇出与按秒计费，适合 computer-use RL 与并行评测。",
+    "tags": ["Infra", "Agent"]
+  },
+  "https://www.perplexity.ai/hub/blog/collaboration-beats-routing": {
+    "title": "Collaboration beats routing",
+    "source": "Perplexity",
+    "date": "2026-12-14",
+    "reason": "158 个 Agent 任务上，强模型主导并把子任务交给便宜模型，得分与强模型单独运行相当而成本约为一半，比同两模型的托管路由器高约 12 分；并指出单次 look-ahead oracle 会高估路由收益。",
+    "tags": ["Agent", "Harness", "评测"],
+    "featured": true
+  },
+  "https://www.braintrust.dev/blog/the-bitter-lesson-of-trace-storage": {
+    "title": "The bitter lesson of trace storage",
+    "source": "Braintrust",
+    "date": "2026-12-14",
+    "reason": "不按消息去重，而是保留原始 span 做 trace packing：内部 coding agent trace 从近 3 GB 压到 13.52 MB，约为消息去重方案的 1/21，trace 查询的中位读取次数减半。",
+    "tags": ["Infra", "Agent"],
+    "featured": true
+  },
+  "https://www.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent": {
+    "title": "How we rebuilt LangSmith Chat into a persistent agent",
+    "source": "LangChain",
+    "date": "2026-12-15",
+    "reason": "把应用内助手改造成持久 Agent 的工程复盘：61 个来自真实使用的评测任务、约 100 个 MCP 工具的延迟加载、Slack 中按发言人身份执行与每人独立会话。",
+    "tags": ["Agent", "Harness", "评测"],
+    "practice": true,
+    "featured": true
+  },
+  "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build": {
+    "title": "Don't let infrastructure slow down your agent build",
+    "source": "Anthropic",
+    "date": "2026-12-14",
+    "reason": "Anthropic 前线工程师总结企业 Agent 上线所需的基础设施：后端接入与容量、测试用例 schema、MCP gateway、运行时、可观测性和评测 harness，15 位工程师中 14 位表示开工时基础设施尚未就绪。",
+    "tags": ["Agent", "评测", "Harness"]
+  },
+  "https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/": {
+    "title": "Tuning evaluation metrics to your agent's domain",
+    "source": "Google Developers",
+    "date": "2026-12-14",
+    "reason": "用 24 段模拟订票会话说明内置 AutoRater 会漏掉领域规则且多次运行结论会变，并给出按领域定制代码检查与分步 LLM 评分器、再用人标注校准的方法。",
+    "tags": ["Agent", "评测"]
+  },
+  "https://vllm.ai/blog/2026-12-14-atlas-950-superpod-deepseek-v41-flash": {
+    "title": "Serving DeepSeek-V4.1-Flash on Atlas 950 SuperPoD with vLLM Ascend",
+    "source": "vLLM",
+    "date": "2026-12-14",
+    "reason": "在 64 卡 Atlas 950 上测 vLLM-Ascend 的 decode：Wide EP 从 DEP8 扩到 DEP64 每卡吞吐提升 93.7%，并讲清 attention metadata、CPU 绑核、细粒度 TP 与 W4A4 MegaMoE 优化。",
+    "tags": ["Infra", "Serving"]
   }
 }

@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-15",
+    "hotPosts": [
+      "https://x.com/ClaudeDevs/status/2132513194094846332",
+      "https://x.com/vllm_project/status/2132527226063389031",
+      "https://x.com/jamesyyyji/status/2132554232389874034"
+    ],
+    "aiNews": [
+      "https://openai.com/index/meet-skydive",
+      "https://modal.com/blog/windows-sandboxes-available-beta"
+    ],
+    "engineeringArticles": [
+      "https://www.perplexity.ai/hub/blog/collaboration-beats-routing",
+      "https://www.braintrust.dev/blog/the-bitter-lesson-of-trace-storage",
+      "https://www.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent",
+      "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
+      "https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/",
+      "https://vllm.ai/blog/2026-12-14-atlas-950-superpod-deepseek-v41-flash"
+    ]
+  },
+  {
     "date": "2026-12-10",
     "hotPosts": [
       "https://x.com/_philschmid/status/2130539342699667668",
