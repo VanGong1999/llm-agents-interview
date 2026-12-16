@@ -12,7 +12,7 @@
 
 **[打开在线知识库](https://vangong1999.github.io/llm-agents-interview/) · [浏览资料库](https://vangong1999.github.io/llm-agents-interview/library/) · [官方博客与研究员](https://vangong1999.github.io/llm-agents-interview/feeds/) · [grokbot 操作台](https://vangong1999.github.io/llm-agents-interview/grokbot/) · [提交补充](CONTRIBUTING.md)**
 
-关注 [**X @huahua11022**](https://x.com/huahua11022)，和我一起读 AI Infra & AI Agent 最新实践和解读信息、拆解 Agent 工作流、复现模型实验。
+关注 [**X @huahua11022**](https://x.com/huahua11022)，和我一起追踪 AI 前沿资讯、拆解 AI Agent 工作流、交流 AI Infra 实践、复现大模型实验。
 
 </div>
 
