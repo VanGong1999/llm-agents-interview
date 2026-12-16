@@ -1,6 +1,13 @@
 {
   "excluded": [
     {
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "date": "2026-12-16",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "source": "News"
+    },
+    {
       "title": "The judgement bubble",
       "date": "2026-12-15",
       "url": "https://openai.com/index/the-judgement-bubble",

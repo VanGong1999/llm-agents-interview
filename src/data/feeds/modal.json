@@ -3,6 +3,18 @@
   "fetchedAt": "2026-12-16",
   "posts": [
     {
+      "title": "How agent harnesses reduce political censorship in open-weight models",
+      "date": "2026-12-16",
+      "url": "https://modal.com/blog/what-happens-to-political-censorship-inside-an-agent-harness",
+      "summary": "We tested how agent harnesses and post-training change the way open-weight models answer politically sensitive questions.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
       "title": "Windows Sandboxes: a window into the software that powers the world",
       "date": "2026-12-14",
       "url": "https://modal.com/blog/windows-sandboxes-available-beta",

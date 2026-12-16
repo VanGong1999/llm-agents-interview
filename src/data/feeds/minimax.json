@@ -1,7 +1,19 @@
 {
   "id": "minimax",
-  "fetchedAt": "2026-12-10",
+  "fetchedAt": "2026-12-16",
   "posts": [
+    {
+      "title": "Behind MiniMax M4’s RL and MOPD: Simple but Effective Algorithms at 3T Scale",
+      "date": "2026-12-16",
+      "url": "https://www.minimax.io/blog/m4-rl-mopd",
+      "summary": "In our previous post on Forge, we covered the systems side of M4’s post-training: rollout scheduling, co-located training and inference, and fault tolerance across tens of thousands of chips.",
+      "source": "技术博客",
+      "topics": [
+        "后训练与 RL",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
     {
       "title": "MiniMax Open-Sources MFlashKV: Chinese-Made SSDs Cut KV Cache Costs by About 99%",
       "date": "2026-12-07",

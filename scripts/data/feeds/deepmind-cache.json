@@ -1,6 +1,13 @@
 {
   "excluded": [
     {
+      "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
+      "date": "2026-12-15",
+      "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
+      "summary": "Yossi Matias, VP Google & GM Google Research, on behalf of the Google Research team",
+      "source": "Google Research"
+    },
+    {
       "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
       "date": "2026-12-10",
       "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",

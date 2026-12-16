@@ -19,13 +19,13 @@
       "checkedAt": "2026-12-16",
       "archive": true,
       "fetchedAt": "2026-12-16",
-      "count": 483,
+      "count": 484,
       "from": "2021-12-01",
       "to": "2026-12-15",
       "sources": {
         "Claude 博客": 209,
         "Research": 136,
-        "News": 108,
+        "News": 109,
         "Engineering": 30
       },
       "topics": {
@@ -33,8 +33,8 @@
         "对齐与安全": 125,
         "模型发布": 77,
         "大模型研究": 72,
+        "上下文与记忆": 48,
         "AI Infra": 47,
-        "上下文与记忆": 47,
         "评测": 42,
         "可解释性": 35,
         "后训练与 RL": 15,
@@ -49,13 +49,13 @@
           "date": "2026-12-15"
         },
         {
-          "title": "Don't let infrastructure slow down your agent build",
-          "url": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
-          "date": "2026-12-14"
+          "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+          "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+          "date": "2026-12-15"
         },
         {
-          "title": "Introducing a model router for Claude Enterprise",
-          "url": "https://claude.com/resources/articles/auto-model-router",
+          "title": "Don't let infrastructure slow down your agent build",
+          "url": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
           "date": "2026-12-14"
         }
       ]
@@ -789,17 +789,17 @@
       "checkedAt": "2026-12-16",
       "archive": true,
       "fetchedAt": "2026-12-16",
-      "count": 143,
+      "count": 144,
       "from": "2024-02-13",
       "to": "2026-12-15",
       "sources": {
-        "Blog": 139,
+        "Blog": 140,
         "Research": 4
       },
       "topics": {
-        "Agent": 135,
+        "Agent": 136,
         "评测": 18,
-        "对齐与安全": 13,
+        "对齐与安全": 14,
         "上下文与记忆": 10,
         "AI Infra": 8,
         "大模型研究": 8,
@@ -814,14 +814,14 @@
           "date": "2026-12-15"
         },
         {
+          "title": "Pickle, Korea's #1 personal AI agent, adopts Poppy",
+          "url": "https://sierra.ai/blog/pickle-joins-poppy",
+          "date": "2026-12-15"
+        },
+        {
           "title": "Unity: Bring your own harness",
           "url": "https://sierra.ai/blog/unity",
           "date": "2026-12-11"
-        },
-        {
-          "title": "Ship the experience, not the org chart: The challenge with multi-agent systems",
-          "url": "https://sierra.ai/blog/ship-the-experience-not-the-org-chart",
-          "date": "2026-12-10"
         }
       ]
     },
@@ -1092,18 +1092,18 @@
       "checkedAt": "2026-12-16",
       "archive": true,
       "fetchedAt": "2026-12-16",
-      "count": 147,
+      "count": 148,
       "from": "2023-06-15",
-      "to": "2026-12-14",
+      "to": "2026-12-16",
       "sources": {
-        "Blog": 147
+        "Blog": 148
       },
       "topics": {
         "AI Infra": 96,
-        "Agent": 44,
-        "大模型研究": 19,
+        "Agent": 45,
+        "大模型研究": 20,
         "推理工程": 18,
-        "后训练与 RL": 12,
+        "后训练与 RL": 13,
         "上下文与记忆": 9,
         "模型发布": 8,
         "评测": 5,
@@ -1113,6 +1113,11 @@
       },
       "latest": [
         {
+          "title": "How agent harnesses reduce political censorship in open-weight models",
+          "url": "https://modal.com/blog/what-happens-to-political-censorship-inside-an-agent-harness",
+          "date": "2026-12-16"
+        },
+        {
           "title": "Windows Sandboxes: a window into the software that powers the world",
           "url": "https://modal.com/blog/windows-sandboxes-available-beta",
           "date": "2026-12-14"
@@ -1121,11 +1126,6 @@
           "title": "Any Image, Any GPU, One Command",
           "url": "https://modal.com/blog/any-image-any-gpu",
           "date": "2026-12-10"
-        },
-        {
-          "title": "Powering 800B tokens of synthetic data generation in just 14 days with Modal",
-          "url": "https://modal.com/blog/datology-synthetic-data-generation",
-          "date": "2026-12-08"
         }
       ]
     },
@@ -1289,20 +1289,20 @@
       "checkedAt": "2026-12-16",
       "archive": true,
       "fetchedAt": "2026-12-16",
-      "count": 194,
+      "count": 197,
       "from": "2023-06-20",
-      "to": "2026-12-15",
+      "to": "2026-12-16",
       "sources": {
-        "Blog": 194
+        "Blog": 197
       },
       "topics": {
-        "AI Infra": 193,
-        "推理工程": 186,
+        "AI Infra": 196,
+        "推理工程": 189,
         "大模型研究": 42,
+        "上下文与记忆": 32,
         "Agent": 32,
-        "上下文与记忆": 31,
         "模型发布": 31,
-        "后训练与 RL": 17,
+        "后训练与 RL": 18,
         "评测": 15,
         "对齐与安全": 5,
         "Agentic RL": 2,
@@ -1310,19 +1310,19 @@
       },
       "latest": [
         {
+          "title": "Scaling Kimi K3.1 Pro on AMD Instinct MI355X with Multi-Node Disaggregated Inference in vLLM",
+          "url": "https://vllm.ai/blog/2026-12-16-kimi-k31-pro-di-mi355x",
+          "date": "2026-12-16"
+        },
+        {
           "title": "When the Trace Blamed All-Reduce: Checking a Profiler Against Physical Bounds in vLLM",
           "url": "https://vllm.ai/blog/2026-12-15-when-the-trace-blamed-all-reduce",
           "date": "2026-12-15"
         },
         {
-          "title": "Serving DeepSeek-V4.1-Flash on Atlas 950 SuperPoD with vLLM Ascend",
-          "url": "https://vllm.ai/blog/2026-12-14-atlas-950-superpod-deepseek-v41-flash",
-          "date": "2026-12-14"
-        },
-        {
-          "title": "Split, Share, Compress: How vLLM Attention Backends Read the KV Cache on AMD Radeon",
-          "url": "https://vllm.ai/blog/2026-12-14-radeon-attention",
-          "date": "2026-12-14"
+          "title": "Zero Mismatch Across NVIDIA GPUs and Atlas 950 on DeepSeek-V4.1-Flash",
+          "url": "https://vllm.ai/blog/2026-12-15-zero-mismatch-gpu-atlas950-deepseek-v41",
+          "date": "2026-12-15"
         }
       ]
     },
@@ -2167,19 +2167,19 @@
       "failedPages": 0,
       "checkedAt": "2026-12-16",
       "archive": true,
-      "fetchedAt": "2026-12-10",
-      "count": 21,
+      "fetchedAt": "2026-12-16",
+      "count": 22,
       "from": "2025-10-27",
-      "to": "2026-12-07",
+      "to": "2026-12-16",
       "sources": {
-        "技术博客": 21
+        "技术博客": 22
       },
       "topics": {
         "大模型研究": 11,
         "Agent": 10,
-        "AI Infra": 6,
-        "后训练与 RL": 3,
-        "推理工程": 2,
+        "AI Infra": 7,
+        "后训练与 RL": 4,
+        "推理工程": 3,
         "Agentic RL": 2,
         "上下文与记忆": 2,
         "对齐与安全": 1,
@@ -2187,6 +2187,11 @@
         "模型发布": 1
       },
       "latest": [
+        {
+          "title": "Behind MiniMax M4’s RL and MOPD: Simple but Effective Algorithms at 3T Scale",
+          "url": "https://www.minimax.io/blog/m4-rl-mopd",
+          "date": "2026-12-16"
+        },
         {
           "title": "MiniMax Open-Sources MFlashKV: Chinese-Made SSDs Cut KV Cache Costs by About 99%",
           "url": "https://www.minimax.io/blog/mflashkv-open",
@@ -2196,11 +2201,6 @@
           "title": "MiniMax Research: Finance Last Exam — Can Frontier AI Survive an MD’s Final Sign-Off?",
           "url": "https://www.minimax.io/blog/finance-last-exam",
           "date": "2026-12-05"
-        },
-        {
-          "title": "Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4",
-          "url": "https://www.minimax.io/blog/forge-v2",
-          "date": "2026-12-04"
         }
       ]
     },

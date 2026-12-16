@@ -3,12 +3,35 @@
   "fetchedAt": "2026-12-16",
   "posts": [
     {
+      "title": "Scaling Kimi K3.1 Pro on AMD Instinct MI355X with Multi-Node Disaggregated Inference in vLLM",
+      "date": "2026-12-16",
+      "url": "https://vllm.ai/blog/2026-12-16-kimi-k31-pro-di-mi355x",
+      "summary": "Multi-node vLLM Disaggregated Inference scales Kimi K3.1 Pro on AMD Instinct MI355X to 63.1M tok/$ (+21.9%–48.4% vs. Single-Node) and 335 tok/s/user.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
       "title": "When the Trace Blamed All-Reduce: Checking a Profiler Against Physical Bounds in vLLM",
       "date": "2026-12-15",
       "url": "https://vllm.ai/blog/2026-12-15-when-the-trace-blamed-all-reduce",
       "summary": "A trace blamed all-reduce in tensor-parallel vLLM. A transfer bound showed that the bytes could not explain the delay. The real causes were graph capture and th",
       "source": "Blog",
       "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Zero Mismatch Across NVIDIA GPUs and Atlas 950 on DeepSeek-V4.1-Flash",
+      "date": "2026-12-15",
+      "url": "https://vllm.ai/blog/2026-12-15-zero-mismatch-gpu-atlas950-deepseek-v41",
+      "summary": "Bitwise-identical FP32 log-probabilities (logp diff = 0, ratio = 1.0) between NVIDIA GPU vLLM rollout and standalone pure-PyTorch Atlas 950 40-layer GRPO LoRA t",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
         "推理工程",
         "AI Infra"
       ]
@@ -46,6 +69,18 @@
       "source": "Blog",
       "topics": [
         "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "vLLM-GR in Production: Serving OneTrans at TikTok",
+      "date": "2026-12-11",
+      "url": "https://vllm.ai/blog/2026-12-11-vllm-gr-onetrans-production-serving",
+      "summary": "Design choices behind serving OneTrans with vLLM-GR for real-time product retrieval at TikTok.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "上下文与记忆",
         "AI Infra"
       ]
     },

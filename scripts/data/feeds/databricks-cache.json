@@ -1,6 +1,13 @@
 {
   "excluded": [
     {
+      "title": "Building Databricks’ cross-cloud billing and rating engine",
+      "date": "2026-12-15",
+      "url": "https://www.databricks.com/blog/building-databricks-cross-cloud-billing-and-rating-engine",
+      "summary": "How Databricks built an in-house billing and rating engine that turns billions of daily usage events into one bill across AWS, Azure, and GCP.",
+      "source": "Engineering"
+    },
+    {
       "title": "Running real-time analytics directly on Postgres storage",
       "date": "2026-12-09",
       "url": "https://www.databricks.com/blog/running-real-time-analytics-directly-postgres-storage",
