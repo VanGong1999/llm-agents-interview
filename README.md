@@ -12,6 +12,8 @@
 
 **[打开在线知识库](https://vangong1999.github.io/llm-agents-interview/) · [浏览资料库](https://vangong1999.github.io/llm-agents-interview/library/) · [官方博客与研究员](https://vangong1999.github.io/llm-agents-interview/feeds/) · [grokbot 操作台](https://vangong1999.github.io/llm-agents-interview/grokbot/) · [提交补充](CONTRIBUTING.md)**
 
+关注 [**X @huahua11022**](https://x.com/huahua11022)，和我一起读 CMU AI Agents、拆解 Agent 工作流、复现模型实验。
+
 </div>
 
 ## 首页预览
