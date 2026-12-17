@@ -1,6 +1,13 @@
 {
   "excluded": [
     {
+      "title": "Just-in-time audiences with Iterable and CustomerLake: Reach customers while their intent is fresh",
+      "date": "2026-12-16",
+      "url": "https://www.databricks.com/blog/just-in-time-audiences-iterable-databricks-customerlake",
+      "summary": "Trigger Iterable campaigns 3½ minutes after a click with CustomerLake, Databricks' Agentic CDP. Stream events with Zerobus Ingest, no Kafka needed. Benchmarks inside.",
+      "source": "Engineering"
+    },
+    {
       "title": "Building Databricks’ cross-cloud billing and rating engine",
       "date": "2026-12-15",
       "url": "https://www.databricks.com/blog/building-databricks-cross-cloud-billing-and-rating-engine",

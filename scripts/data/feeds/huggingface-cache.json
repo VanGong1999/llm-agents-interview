@@ -1,6 +1,13 @@
 {
   "excluded": [
     {
+      "title": "Hugging Face Memo Series",
+      "date": "2026-12-16",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "summary": "",
+      "source": "Blog"
+    },
+    {
       "date": "2026-12-15",
       "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
       "url": "https://huggingface.co/blog/phonon-small",

@@ -1,7 +1,19 @@
 {
   "id": "cerebras",
-  "fetchedAt": "2026-12-12",
+  "fetchedAt": "2026-12-17",
   "posts": [
+    {
+      "title": "Gimlet Labs Deploys Ultrafast Inference Cluster Powered by NVIDIA and Cerebras into Production",
+      "date": "2026-12-16",
+      "url": "https://www.cerebras.ai/blog/gimlet-labs-deploys-ultrafast-inference-cluster-powered-by-nvidia-and-cerebras-into-production",
+      "summary": "See original announcement: Gimlet Labs Adds Cerebras to Deliver Ultrafast AI Inference through Gimlet Cloud Deployment Gimlet Labs is now running disaggregated AI inference in production on Gimlet Cloud, using NVIDIA GB300 NVL72 and Cerebras clusters in a joint lab environment. Companies building AI agents and…",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
     {
       "title": "Inkling 2 Small launches on Cerebras at up to 2,000 tokens per second",
       "date": "2026-12-11",

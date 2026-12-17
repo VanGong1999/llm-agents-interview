@@ -1,6 +1,13 @@
 {
   "excluded": [
     {
+      "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
+      "date": "2026-12-16",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/",
+      "summary": "Sevii built an Autonomous Defense and Remediation (ADR) platform on AWS, using Amazon Bedrock to power autonomous Cyber Warrior agents that hunt, investigate, and remediate threats at machine speed. This post explores Sevii's AWS architecture, a customer deployment, and the security controls to consider when evaluating…",
+      "source": "ML Blog"
+    },
+    {
       "title": "Build human-in-the-loop multi-agent workflows with Amazon Bedrock AgentCore",
       "date": "2026-12-15",
       "url": "https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/",

@@ -1,6 +1,13 @@
 {
   "excluded": [
     {
+      "title": "Frontend Observability and RUM",
+      "date": "2026-12-16",
+      "url": "https://pydantic.dev/articles/frontend-observability-launch",
+      "summary": "See Core Web Vitals, slow interactions and slow requests from real sessions in Pydantic Logfire, in the same trace as your backend. Available on every plan.",
+      "source": "Engineering"
+    },
+    {
       "title": "Testing OpAMP clients against the spec",
       "date": "2026-11-11",
       "url": "https://pydantic.dev/articles/fleet-opamp-core",

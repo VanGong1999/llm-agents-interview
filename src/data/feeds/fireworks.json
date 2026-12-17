@@ -1,7 +1,28 @@
 {
   "id": "fireworks",
-  "fetchedAt": "2026-12-12",
+  "fetchedAt": "2026-12-17",
   "posts": [
+    {
+      "title": "MiniMax M4 on Fireworks: price-performance for professional work",
+      "date": "2026-12-16",
+      "url": "https://fireworks.ai/blog/minimax-m4-fireworks",
+      "summary": "MiniMax’s flagship multimodal model pairs a 1M-token context window with strong results in legal drafting, customer support, and enterprise knowledge work.",
+      "source": "Blog",
+      "topics": [
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "IP Allowlists and Workload Identity Federation for API keys",
+      "date": "2026-12-15",
+      "url": "https://fireworks.ai/blog/stronger-protection-for-api-access-ip-allowlist-and-workload-identity-federation",
+      "summary": "Restrict where your Fireworks API keys work with IP Allowlists, or replace stored keys with 5-minute tokens through Workload Identity Federation.",
+      "source": "Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
     {
       "title": "What Zero Data Retention means at Fireworks",
       "date": "2026-12-11",

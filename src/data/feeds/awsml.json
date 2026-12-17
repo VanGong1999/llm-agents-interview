@@ -1,7 +1,27 @@
 {
   "id": "awsml",
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-17",
   "posts": [
+    {
+      "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
+      "date": "2026-12-16",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/",
+      "summary": "Connect the Listen Labs MCP server to AWS Quick to run customer research from goal to findings in one conversation. This post walks through designing and launching an AI-moderated concept test with a human approval step, turning finished interviews into a findings brief, and saving the process as a reusable Skill.",
+      "source": "ML Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Trust in Depth at work: Let agents do more, on your terms",
+      "date": "2026-12-16",
+      "url": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/",
+      "summary": "AI agents can now act on a company's behalf, and their value grows with the responsibility you can safely give them. Following one airline-rebooking rule through the four questions of Trust in Depth, this post shows how AWS Greenlight, AWS IAM for agents, and enforcement outside the agent let you delegate work that's…",
+      "source": "ML Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
     {
       "title": "Harness engineering in practice: moving Deep Insight from development to production",
       "date": "2026-12-15",

@@ -1,6 +1,13 @@
 {
   "excluded": [
     {
+      "title": "How Inductive runs fast, isolated FEP simulations at scale on Modal",
+      "date": "2026-12-16",
+      "url": "https://modal.com/blog/inductive-fep-simulations-modal",
+      "summary": "Free-energy perturbation simulations run on Modal, scaling across mixed hardware with highly variable demand.",
+      "source": "Blog"
+    },
+    {
       "title": "Introducing the Modal for Life Sciences Grant Program",
       "date": "2026-12-15",
       "url": "https://modal.com/blog/modal-for-life-sciences-grant-program",

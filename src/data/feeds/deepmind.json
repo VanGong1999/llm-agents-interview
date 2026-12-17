@@ -1,6 +1,6 @@
 {
   "id": "deepmind",
-  "fetchedAt": "2026-12-12",
+  "fetchedAt": "2026-12-17",
   "posts": [
     {
       "title": "10 years: From a landmark paper to one million AI eye screenings",
@@ -19,6 +19,17 @@
       "summary": "CANOS-PST and CANOS-Switch are physics-constrained machine learning models that help grid operators relieve power grid congestion in milliseconds.",
       "source": "DeepMind Blog",
       "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "CreativeTrace: Benchmarking the Provenance of Ideas in Long Multi-Party Deliberation",
+      "date": "2026-12-04",
+      "url": "https://deepmind.google/research/publications/275202/",
+      "summary": "As Large Language Models (LLMs) take part in human co-creation and group decision-making, they must be able to trace where an idea came from and what became of it. However, current evaluations of LLM…",
+      "source": "论文",
+      "topics": [
+        "评测",
         "大模型研究"
       ]
     },

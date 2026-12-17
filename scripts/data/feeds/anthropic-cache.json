@@ -1,6 +1,20 @@
 {
   "excluded": [
     {
+      "title": "Advancing Claude for Microsoft 365",
+      "date": "2026-12-16",
+      "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
+      "summary": "Claude for Outlook is now generally available on all paid plans, joining Claude for Excel, PowerPoint, and Word.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "How the Claude Code team uses Artifacts",
+      "date": "2026-12-16",
+      "url": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts",
+      "summary": "How the Claude Code team uses short-term, or ephemeral artifacts, and living artifacts that provide lasting value and are maintained or connected to live data.",
+      "source": "Claude 博客"
+    },
+    {
       "title": "Anthropic Economic Index data release: December 2026",
       "date": "2026-12-15",
       "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",

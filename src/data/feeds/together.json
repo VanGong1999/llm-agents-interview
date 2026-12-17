@@ -1,7 +1,19 @@
 {
   "id": "together",
-  "fetchedAt": "2026-12-12",
+  "fetchedAt": "2026-12-17",
   "posts": [
+    {
+      "title": "Multi-teacher on-policy distillation (MOPD)",
+      "date": "2026-12-16",
+      "url": "https://www.together.ai/blog/multi-teacher-on-policy-distillation",
+      "summary": "We implement multi-teacher on-policy distillation on Qwen3.8-27B with one Together AI post-training resource: three GRPO experts fused into one student that scores within 1.5 points of each expert, for about $122 of GPU time.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "模型发布",
+        "AI Infra"
+      ]
+    },
     {
       "title": "What is GRPO? How it works and how to run it on Together AI",
       "date": "2026-12-09",

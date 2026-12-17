@@ -1,6 +1,20 @@
 {
   "excluded": [
     {
+      "title": "OpenAI Daybreak Trusted Access on Replit",
+      "date": "2026-12-17",
+      "url": "https://replit.com/blog/openai-daybreak-early-access",
+      "summary": "Replit uses OpenAI models through OpenAI Daybreak Trusted Access for security scanning in Replit Cloud Agents. Your team gets findings backed by evidence.",
+      "source": "Blog"
+    },
+    {
+      "title": "Replit Cloud Agents can now review pull requests",
+      "date": "2026-12-16",
+      "url": "https://replit.com/blog/cloud-agents-code-review",
+      "summary": "Replit Cloud Agents can now review GitHub pull requests, including those written outside Replit. Your engineers decide what ships.",
+      "source": "Blog"
+    },
+    {
       "title": "Encryption just had its Y2K moment. And Replit is ready.",
       "date": "2026-12-05",
       "url": "https://replit.com/blog/encryption-y2k-moment",

@@ -1,7 +1,28 @@
 {
   "id": "sierra",
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-17",
   "posts": [
+    {
+      "title": "Every peak is different",
+      "date": "2026-12-16",
+      "url": "https://sierra.ai/blog/every-peak-is-different",
+      "summary": "Every peak is different: we tend to think of the holidays as peak season for retailers, but it's more nuanced than that.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Over 20 Korean companies join Poppy alongside Pickle",
+      "date": "2026-12-16",
+      "url": "https://sierra.ai/blog/poppy-in-korea",
+      "summary": "Poppy is gaining momentum in Korea, with Korean Air, LG U+, Kakao Bank, and more joining Pickle to shape the future of personal AI agents.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "对齐与安全"
+      ]
+    },
     {
       "title": "Browser Tasks: Your agent can now finish the job in the systems your team logs into",
       "date": "2026-12-15",

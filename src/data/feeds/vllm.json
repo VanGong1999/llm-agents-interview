@@ -1,6 +1,6 @@
 {
   "id": "vllm",
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-17",
   "posts": [
     {
       "title": "Scaling Kimi K3.1 Pro on AMD Instinct MI355X with Multi-Node Disaggregated Inference in vLLM",
@@ -10,6 +10,18 @@
       "source": "Blog",
       "topics": [
         "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "vLLM-GR in Production: Serving OneTrans at TikTok",
+      "date": "2026-12-16",
+      "url": "https://vllm.ai/blog/2026-12-16-vllm-gr-onetrans-production-serving",
+      "summary": "Design choices behind serving OneTrans with vLLM-GR for real-time product retrieval at TikTok.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "上下文与记忆",
         "AI Infra"
       ]
     },

@@ -1,7 +1,18 @@
 {
   "id": "github",
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-17",
   "posts": [
+    {
+      "title": "How to use evals to make GitHub Copilot more effective",
+      "date": "2026-12-16",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+      "summary": "This step-by-step guide will help you make and improve the skills you use every day.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent",
+        "评测"
+      ]
+    },
     {
       "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
       "date": "2026-12-15",

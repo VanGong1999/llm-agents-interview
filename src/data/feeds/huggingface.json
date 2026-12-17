@@ -1,7 +1,17 @@
 {
   "id": "huggingface",
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-17",
   "posts": [
+    {
+      "date": "2026-12-16",
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "summary": "Three months after the first release candidate, we're excited to announce we have released version `1.0.0` of the tokenizers library: **up to 50× faster than 0.23**, with the same token ids in 99.99% of encodes.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
     {
       "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
       "date": "2026-12-15",

@@ -1,7 +1,27 @@
 {
   "id": "anthropic",
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-17",
   "posts": [
+    {
+      "title": "Advancing the Model Hardware Standard with Arm",
+      "date": "2026-12-16",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "summary": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
+      "source": "News",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Let users sign up and connect to your plugin with their Claude account",
+      "date": "2026-12-16",
+      "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
+      "summary": "Developers can now add Claude as a sign in option for their plugin. Available today in beta.",
+      "source": "Claude 博客",
+      "topics": [
+        "Agent"
+      ]
+    },
     {
       "title": "Disrupting a deceptive recruitment operation",
       "date": "2026-12-15",

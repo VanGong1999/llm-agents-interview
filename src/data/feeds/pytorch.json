@@ -1,7 +1,19 @@
 {
   "id": "pytorch",
-  "fetchedAt": "2026-12-12",
+  "fetchedAt": "2026-12-17",
   "posts": [
+    {
+      "title": "Performant Profiling: Mapping CUDA Graph Kernels to Fully Qualified PyTorch Layer Names",
+      "date": "2026-12-16",
+      "url": "https://pytorch.org/blog/performant-profiling-mapping-cuda-graph-kernels-to-fully-qualified-pytorch-layer-names/",
+      "summary": "If you tune performance in SGLang, TensorRT-LLM, or vLLM, you’ve probably seen a profiler trace full of kernels with no hint of which PyTorch layer each one came from. This... The post Performant Profiling: Mapping CUDA Graph Kernels to Fully Qualified PyTorch Layer Names appeared first on PyTorch .",
+      "source": "PyTorch Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
     {
       "title": "Save the Dates for PyTorch Conferences in 2027",
       "date": "2026-12-11",

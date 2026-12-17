@@ -1,6 +1,13 @@
 {
   "excluded": [
     {
+      "title": "A Framework for Anonymizing Unstructured Data",
+      "date": "2026-12-16",
+      "url": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/",
+      "summary": "Anonymization of unstructured data is a hard problem for the industry to solve. At Meta, we’ve developed a set of data transformation techniques that reduce identifiability rates of unstructured text so that the possibility of re-identification, whether by an external intruder or through internal attempts to reverse…",
+      "source": "Engineering at Meta"
+    },
+    {
       "title": "From Batch to Streaming: Reusing a Migration Methodology at Meta Scale",
       "date": "2026-12-14",
       "url": "https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/",

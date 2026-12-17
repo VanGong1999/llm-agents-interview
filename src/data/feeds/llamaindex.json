@@ -1,7 +1,17 @@
 {
   "id": "llamaindex",
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-17",
   "posts": [
+    {
+      "title": "OCRia-1.7: LlamaParse Agentic Crosses 90 on ParseBench-2",
+      "date": "2026-12-17",
+      "url": "https://www.llamaindex.ai/blog/introducing-ocria-1-7",
+      "summary": "OCRia-1.7 adds 6.3 to 7.3 points on ParseBench-2 charts, reads complex tables and handwriting more accurately, and lifts LlamaParse Agentic past 90.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
     {
       "title": "BackOfficeBench: Can AI Agents Run a Back Office?",
       "date": "2026-12-14",

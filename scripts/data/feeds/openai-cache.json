@@ -1,6 +1,13 @@
 {
   "excluded": [
     {
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "date": "2026-12-16",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "source": "News"
+    },
+    {
       "title": "How Deutsche Telekom turns conversation into connection",
       "date": "2026-12-16",
       "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",

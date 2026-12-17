@@ -1,6 +1,20 @@
 {
   "excluded": [
     {
+      "title": "Build Your Next AI Project Using Open Models on NVIDIA Jetson",
+      "date": "2026-12-16",
+      "url": "https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/",
+      "summary": "Turn a camera into an assistant that understands your workspace, give a robot a conversational interface, or build a video monitor that detects events and explains what happened. Open models provide the perception, reasoning, and action capabilities behind these applications. And NVIDIA Jetson brings together…",
+      "source": "Technical Blog"
+    },
+    {
+      "title": "Streaming Market Data at Scale with NVIDIA Holoscan Finance",
+      "date": "2026-12-16",
+      "url": "https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/",
+      "summary": "Market data arrives continuously, but rolling analytics need a consistent history of observations. If a calculation falls behind, processing every queued window can keep a dashboard from showing the latest data. A missing packet or stale quote can leave the next return without a valid starting or ending midpoint. You…",
+      "source": "Technical Blog"
+    },
+    {
       "title": "Discover Reusable MIP Algorithms with Coding Agents and NVIDIA cuOpt",
       "date": "2026-12-14",
       "url": "https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt/",

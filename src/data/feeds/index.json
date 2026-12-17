@@ -16,20 +16,20 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": true,
-      "fetchedAt": "2026-12-16",
-      "count": 484,
+      "fetchedAt": "2026-12-17",
+      "count": 486,
       "from": "2021-12-01",
-      "to": "2026-12-15",
+      "to": "2026-12-16",
       "sources": {
-        "Claude 博客": 209,
+        "Claude 博客": 210,
         "Research": 136,
-        "News": 109,
+        "News": 110,
         "Engineering": 30
       },
       "topics": {
-        "Agent": 248,
+        "Agent": 250,
         "对齐与安全": 125,
         "模型发布": 77,
         "大模型研究": 72,
@@ -44,19 +44,19 @@
       },
       "latest": [
         {
+          "title": "Advancing the Model Hardware Standard with Arm",
+          "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "Let users sign up and connect to your plugin with their Claude account",
+          "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
+          "date": "2026-12-16"
+        },
+        {
           "title": "Disrupting a deceptive recruitment operation",
           "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
           "date": "2026-12-15"
-        },
-        {
-          "title": "Policy principles for embedding independent evaluators in frontier AI companies",
-          "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
-          "date": "2026-12-15"
-        },
-        {
-          "title": "Don't let infrastructure slow down your agent build",
-          "url": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
-          "date": "2026-12-14"
         }
       ]
     },
@@ -70,7 +70,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": false,
       "fetchedAt": "2026-12-16",
       "count": 872,
@@ -145,25 +145,25 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": true,
-      "fetchedAt": "2026-12-12",
-      "count": 867,
+      "fetchedAt": "2026-12-17",
+      "count": 868,
       "from": "2011-03-10",
       "to": "2026-12-11",
       "sources": {
         "Google Research": 386,
-        "论文": 272,
+        "论文": 273,
         "DeepMind Blog": 209
       },
       "topics": {
-        "大模型研究": 570,
+        "大模型研究": 571,
         "Agent": 116,
         "后训练与 RL": 112,
         "上下文与记忆": 66,
         "AI Infra": 61,
         "对齐与安全": 58,
-        "评测": 56,
+        "评测": 57,
         "预训练与数据": 47,
         "Agentic RL": 29,
         "模型发布": 28,
@@ -182,9 +182,9 @@
           "date": "2026-12-11"
         },
         {
-          "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
-          "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
-          "date": "2026-12-03"
+          "title": "CreativeTrace: Benchmarking the Provenance of Ideas in Long Multi-Party Deliberation",
+          "url": "https://deepmind.google/research/publications/275202/",
+          "date": "2026-12-04"
         }
       ]
     },
@@ -198,7 +198,7 @@
       "status": "partial",
       "failedSources": 0,
       "failedPages": 15,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": true,
       "fetchedAt": "2026-12-16",
       "count": 518,
@@ -250,7 +250,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 393,
@@ -301,7 +301,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 25,
@@ -347,7 +347,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 51,
@@ -395,7 +395,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": true,
       "fetchedAt": "2026-12-12",
       "count": 118,
@@ -446,7 +446,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": true,
       "fetchedAt": "2026-12-16",
       "count": 25,
@@ -494,7 +494,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 101,
@@ -544,27 +544,32 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": true,
-      "fetchedAt": "2026-12-10",
-      "count": 89,
+      "fetchedAt": "2026-12-17",
+      "count": 90,
       "from": "2024-03-12",
-      "to": "2026-12-03",
+      "to": "2026-12-16",
       "sources": {
-        "Blog": 89
+        "Blog": 90
       },
       "topics": {
-        "Agent": 79,
+        "Agent": 80,
         "模型发布": 18,
         "评测": 8,
         "AI Infra": 7,
+        "对齐与安全": 5,
         "后训练与 RL": 4,
-        "对齐与安全": 4,
         "上下文与记忆": 4,
         "Agentic RL": 1,
         "大模型研究": 1
       },
       "latest": [
+        {
+          "title": "Cognition is acquiring Zellic and V12",
+          "url": "https://cognition.com/blog/zellic-joining-cognition",
+          "date": "2026-12-16"
+        },
         {
           "title": "Cognition at $78B: Building and Securing the World’s Software",
           "url": "https://cognition.com/blog/cognition-at-78b",
@@ -574,11 +579,6 @@
           "title": "Introducing SWE-2.1",
           "url": "https://cognition.com/blog/swe-2-1",
           "date": "2026-11-24"
-        },
-        {
-          "title": "Introducing SWE-2 Flash",
-          "url": "https://cognition.com/blog/swe-2-flash",
-          "date": "2026-11-04"
         }
       ]
     },
@@ -592,21 +592,21 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": true,
-      "fetchedAt": "2026-12-16",
-      "count": 202,
+      "fetchedAt": "2026-12-17",
+      "count": 203,
       "from": "2018-09-18",
-      "to": "2026-12-15",
+      "to": "2026-12-16",
       "sources": {
-        "AI & ML": 199,
+        "AI & ML": 200,
         "Engineering": 3
       },
       "topics": {
-        "Agent": 183,
+        "Agent": 184,
         "大模型研究": 26,
         "上下文与记忆": 23,
-        "评测": 7,
+        "评测": 8,
         "AI Infra": 6,
         "对齐与安全": 5,
         "后训练与 RL": 3,
@@ -614,6 +614,11 @@
         "模型发布": 2
       },
       "latest": [
+        {
+          "title": "How to use evals to make GitHub Copilot more effective",
+          "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+          "date": "2026-12-16"
+        },
         {
           "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
           "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
@@ -623,11 +628,6 @@
           "title": "Creative coding from algoraves to quantum computing",
           "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
           "date": "2026-12-09"
-        },
-        {
-          "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-          "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-          "date": "2026-12-07"
         }
       ]
     },
@@ -641,19 +641,19 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": true,
-      "fetchedAt": "2026-12-16",
-      "count": 518,
+      "fetchedAt": "2026-12-17",
+      "count": 519,
       "from": "2023-01-16",
-      "to": "2026-12-14",
+      "to": "2026-12-15",
       "sources": {
-        "Blog": 518
+        "Blog": 519
       },
       "topics": {
-        "Agent": 390,
+        "Agent": 391,
         "上下文与记忆": 124,
-        "大模型研究": 122,
+        "大模型研究": 123,
         "评测": 73,
         "AI Infra": 36,
         "模型发布": 21,
@@ -665,6 +665,11 @@
       },
       "latest": [
         {
+          "title": "Protein binder design with Deep Agents and open-weight models",
+          "url": "https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models",
+          "date": "2026-12-15"
+        },
+        {
           "title": "How we rebuilt LangSmith Chat into a persistent agent",
           "url": "https://www.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent",
           "date": "2026-12-14"
@@ -673,11 +678,6 @@
           "title": "What It Actually Takes to Build on the Second Frontier of Intelligence",
           "url": "https://www.langchain.com/blog/second-frontier-of-intelligence",
           "date": "2026-12-12"
-        },
-        {
-          "title": "Evaluation of Agentic Products Powered by LangSmith at Expedia Group",
-          "url": "https://www.langchain.com/blog/evaluation-of-agentic-products-powered-by-langsmith-at-expedia-group",
-          "date": "2026-12-11"
         }
       ]
     },
@@ -691,7 +691,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 186,
@@ -741,7 +741,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 37,
@@ -786,20 +786,20 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": true,
-      "fetchedAt": "2026-12-16",
-      "count": 144,
+      "fetchedAt": "2026-12-17",
+      "count": 146,
       "from": "2024-02-13",
-      "to": "2026-12-15",
+      "to": "2026-12-16",
       "sources": {
-        "Blog": 140,
+        "Blog": 142,
         "Research": 4
       },
       "topics": {
-        "Agent": 136,
+        "Agent": 138,
         "评测": 18,
-        "对齐与安全": 14,
+        "对齐与安全": 15,
         "上下文与记忆": 10,
         "AI Infra": 8,
         "大模型研究": 8,
@@ -809,19 +809,19 @@
       },
       "latest": [
         {
+          "title": "Every peak is different",
+          "url": "https://sierra.ai/blog/every-peak-is-different",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "Over 20 Korean companies join Poppy alongside Pickle",
+          "url": "https://sierra.ai/blog/poppy-in-korea",
+          "date": "2026-12-16"
+        },
+        {
           "title": "Browser Tasks: Your agent can now finish the job in the systems your team logs into",
           "url": "https://sierra.ai/blog/browser-tasks",
           "date": "2026-12-15"
-        },
-        {
-          "title": "Pickle, Korea's #1 personal AI agent, adopts Poppy",
-          "url": "https://sierra.ai/blog/pickle-joins-poppy",
-          "date": "2026-12-15"
-        },
-        {
-          "title": "Unity: Bring your own harness",
-          "url": "https://sierra.ai/blog/unity",
-          "date": "2026-12-11"
         }
       ]
     },
@@ -832,10 +832,10 @@
       "group": "agent",
       "homepage": "https://www.perplexity.ai/hub",
       "note": "",
-      "status": "ok",
-      "failedSources": 0,
+      "status": "partial",
+      "failedSources": 1,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": true,
       "fetchedAt": "2026-12-16",
       "count": 246,
@@ -883,20 +883,20 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": true,
-      "fetchedAt": "2026-12-16",
-      "count": 3089,
+      "fetchedAt": "2026-12-17",
+      "count": 3090,
       "from": "2012-03-12",
-      "to": "2026-12-15",
+      "to": "2026-12-16",
       "sources": {
-        "Technical Blog": 3089
+        "Technical Blog": 3090
       },
       "topics": {
         "AI Infra": 1993,
         "大模型研究": 1403,
         "推理工程": 407,
-        "Agent": 359,
+        "Agent": 360,
         "上下文与记忆": 280,
         "对齐与安全": 147,
         "预训练与数据": 135,
@@ -909,6 +909,11 @@
       },
       "latest": [
         {
+          "title": "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills",
+          "url": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/",
+          "date": "2026-12-16"
+        },
+        {
           "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
           "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
           "date": "2026-12-15"
@@ -917,11 +922,6 @@
           "title": "What’s New for Game Developers: DirectX Shader Model 6.10 and RTX Mega Geometry",
           "url": "https://developer.nvidia.com/blog/whats-new-for-game-developers-directx-shader-model-6-10-and-rtx-mega-geometry/",
           "date": "2026-12-15"
-        },
-        {
-          "title": "NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin",
-          "url": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/",
-          "date": "2026-12-14"
         }
       ]
     },
@@ -935,17 +935,17 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": true,
-      "fetchedAt": "2026-12-16",
-      "count": 663,
+      "fetchedAt": "2026-12-17",
+      "count": 664,
       "from": "2020-02-14",
-      "to": "2026-12-15",
+      "to": "2026-12-16",
       "sources": {
-        "Blog": 663
+        "Blog": 664
       },
       "topics": {
-        "大模型研究": 399,
+        "大模型研究": 400,
         "AI Infra": 211,
         "Agent": 121,
         "后训练与 RL": 119,
@@ -960,6 +960,11 @@
       },
       "latest": [
         {
+          "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+          "url": "https://huggingface.co/blog/tokenizers-v1-release",
+          "date": "2026-12-16"
+        },
+        {
           "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
           "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
           "date": "2026-12-15"
@@ -967,11 +972,6 @@
         {
           "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
           "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-          "date": "2026-12-15"
-        },
-        {
-          "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
-          "url": "https://huggingface.co/blog/diffusersjs",
           "date": "2026-12-15"
         }
       ]
@@ -986,21 +986,21 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": true,
-      "fetchedAt": "2026-12-12",
-      "count": 243,
+      "fetchedAt": "2026-12-17",
+      "count": 244,
       "from": "2022-11-17",
-      "to": "2026-12-09",
+      "to": "2026-12-16",
       "sources": {
-        "Blog": 243
+        "Blog": 244
       },
       "topics": {
-        "AI Infra": 149,
+        "AI Infra": 150,
         "大模型研究": 90,
         "推理工程": 72,
-        "模型发布": 55,
-        "后训练与 RL": 46,
+        "模型发布": 56,
+        "后训练与 RL": 47,
         "Agent": 44,
         "上下文与记忆": 32,
         "评测": 25,
@@ -1010,6 +1010,11 @@
       },
       "latest": [
         {
+          "title": "Multi-teacher on-policy distillation (MOPD)",
+          "url": "https://www.together.ai/blog/multi-teacher-on-policy-distillation",
+          "date": "2026-12-16"
+        },
+        {
           "title": "What is GRPO? How it works and how to run it on Together AI",
           "url": "https://www.together.ai/blog/what-is-grpo",
           "date": "2026-12-09"
@@ -1018,11 +1023,6 @@
           "title": "Moonshot Kimi K3.1 Pro API: pricing, fine-tuning and code",
           "url": "https://www.together.ai/blog/kimi-k3-1-pro-api",
           "date": "2026-12-07"
-        },
-        {
-          "title": "StepFun Step 5 API: pricing, context window and code",
-          "url": "https://www.together.ai/blog/step-5-api",
-          "date": "2026-12-05"
         }
       ]
     },
@@ -1036,25 +1036,25 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": true,
-      "fetchedAt": "2026-12-12",
-      "count": 172,
+      "fetchedAt": "2026-12-17",
+      "count": 174,
       "from": "2023-07-12",
-      "to": "2026-12-11",
+      "to": "2026-12-16",
       "sources": {
-        "Blog": 149,
+        "Blog": 151,
         "Research": 23
       },
       "topics": {
-        "AI Infra": 72,
-        "大模型研究": 58,
+        "AI Infra": 73,
+        "大模型研究": 59,
         "评测": 53,
         "Agent": 53,
         "模型发布": 51,
         "后训练与 RL": 43,
         "推理工程": 34,
-        "上下文与记忆": 29,
+        "上下文与记忆": 30,
         "对齐与安全": 8,
         "Agentic RL": 6,
         "预训练与数据": 3,
@@ -1063,19 +1063,19 @@
       },
       "latest": [
         {
+          "title": "MiniMax M4 on Fireworks: price-performance for professional work",
+          "url": "https://fireworks.ai/blog/minimax-m4-fireworks",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "IP Allowlists and Workload Identity Federation for API keys",
+          "url": "https://fireworks.ai/blog/stronger-protection-for-api-access-ip-allowlist-and-workload-identity-federation",
+          "date": "2026-12-15"
+        },
+        {
           "title": "What Zero Data Retention means at Fireworks",
           "url": "https://fireworks.ai/blog/what-zero-data-retention-means-at-fireworks",
           "date": "2026-12-11"
-        },
-        {
-          "title": "Forge-cyber-1: a specialized model for vulnerability repair",
-          "url": "https://fireworks.ai/research/hardening-our-codebase-with-forge-cyber-1-a-specialized-model-for-vulnerability-repair",
-          "date": "2026-12-10"
-        },
-        {
-          "title": "Hy4 flash keeps pace with closed models at a fraction of the cost",
-          "url": "https://fireworks.ai/blog/hy4-flash-keeps-pace-with-closed-models",
-          "date": "2026-12-10"
         }
       ]
     },
@@ -1089,7 +1089,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": true,
       "fetchedAt": "2026-12-16",
       "count": 148,
@@ -1139,14 +1139,14 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": true,
-      "fetchedAt": "2026-12-12",
-      "count": 272,
+      "fetchedAt": "2026-12-17",
+      "count": 273,
       "from": "2021-05-20",
-      "to": "2026-12-10",
+      "to": "2026-12-15",
       "sources": {
-        "Blog": 272
+        "Blog": 273
       },
       "topics": {
         "AI Infra": 198,
@@ -1154,15 +1154,20 @@
         "大模型研究": 66,
         "模型发布": 53,
         "Agent": 44,
-        "后训练与 RL": 30,
+        "后训练与 RL": 31,
         "上下文与记忆": 23,
         "评测": 12,
         "对齐与安全": 6,
-        "预训练与数据": 2,
+        "预训练与数据": 3,
         "Agentic RL": 1,
         "可解释性": 1
       },
       "latest": [
+        {
+          "title": "Nibbling: Open-source post-training of Inkling 2 Small",
+          "url": "https://www.baseten.co/blog/nibbling-open-source-post-training-of-inkling-2-small/",
+          "date": "2026-12-15"
+        },
         {
           "title": "API key best practices in the age of LLMjacking",
           "url": "https://www.baseten.co/blog/api-key-best-practices-in-the-age-of-llmjacking/",
@@ -1171,11 +1176,6 @@
         {
           "title": "Audited zero data retention for inference",
           "url": "https://www.baseten.co/blog/audited-zero-data-retention-for-inference/",
-          "date": "2026-12-10"
-        },
-        {
-          "title": "Let go of long-lived API keys with workload identity federation",
-          "url": "https://www.baseten.co/blog/let-go-of-long-lived-api-keys-with-workload-identity-federation/",
           "date": "2026-12-10"
         }
       ]
@@ -1190,7 +1190,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 28,
@@ -1236,20 +1236,20 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": true,
-      "fetchedAt": "2026-12-12",
-      "count": 188,
+      "fetchedAt": "2026-12-17",
+      "count": 189,
       "from": "2020-11-17",
-      "to": "2026-12-11",
+      "to": "2026-12-16",
       "sources": {
-        "Blog": 188
+        "Blog": 189
       },
       "topics": {
-        "AI Infra": 132,
+        "AI Infra": 133,
         "大模型研究": 60,
-        "推理工程": 52,
-        "Agent": 34,
+        "推理工程": 53,
+        "Agent": 35,
         "模型发布": 28,
         "上下文与记忆": 14,
         "后训练与 RL": 11,
@@ -1260,6 +1260,11 @@
       },
       "latest": [
         {
+          "title": "Gimlet Labs Deploys Ultrafast Inference Cluster Powered by NVIDIA and Cerebras into Production",
+          "url": "https://www.cerebras.ai/blog/gimlet-labs-deploys-ultrafast-inference-cluster-powered-by-nvidia-and-cerebras-into-production",
+          "date": "2026-12-16"
+        },
+        {
           "title": "Inkling 2 Small launches on Cerebras at up to 2,000 tokens per second",
           "url": "https://www.cerebras.ai/blog/inkling-2",
           "date": "2026-12-11"
@@ -1268,11 +1273,6 @@
           "title": "Cerebras Launches Disaggregated Inference",
           "url": "https://www.cerebras.ai/blog/cerebras-launches-disaggregated-inference",
           "date": "2026-11-17"
-        },
-        {
-          "title": "High-level code, wafer-scale performance",
-          "url": "https://www.cerebras.ai/blog/high-level-code-wafer-scale-performance",
-          "date": "2026-11-16"
         }
       ]
     },
@@ -1286,20 +1286,20 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": true,
-      "fetchedAt": "2026-12-16",
-      "count": 197,
+      "fetchedAt": "2026-12-17",
+      "count": 198,
       "from": "2023-06-20",
       "to": "2026-12-16",
       "sources": {
-        "Blog": 197
+        "Blog": 198
       },
       "topics": {
-        "AI Infra": 196,
-        "推理工程": 189,
+        "AI Infra": 197,
+        "推理工程": 190,
         "大模型研究": 42,
-        "上下文与记忆": 32,
+        "上下文与记忆": 33,
         "Agent": 32,
         "模型发布": 31,
         "后训练与 RL": 18,
@@ -1315,13 +1315,13 @@
           "date": "2026-12-16"
         },
         {
-          "title": "When the Trace Blamed All-Reduce: Checking a Profiler Against Physical Bounds in vLLM",
-          "url": "https://vllm.ai/blog/2026-12-15-when-the-trace-blamed-all-reduce",
-          "date": "2026-12-15"
+          "title": "vLLM-GR in Production: Serving OneTrans at TikTok",
+          "url": "https://vllm.ai/blog/2026-12-16-vllm-gr-onetrans-production-serving",
+          "date": "2026-12-16"
         },
         {
-          "title": "Zero Mismatch Across NVIDIA GPUs and Atlas 950 on DeepSeek-V4.1-Flash",
-          "url": "https://vllm.ai/blog/2026-12-15-zero-mismatch-gpu-atlas950-deepseek-v41",
+          "title": "When the Trace Blamed All-Reduce: Checking a Profiler Against Physical Bounds in vLLM",
+          "url": "https://vllm.ai/blog/2026-12-15-when-the-trace-blamed-all-reduce",
           "date": "2026-12-15"
         }
       ]
@@ -1336,30 +1336,35 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": true,
-      "fetchedAt": "2026-12-16",
-      "count": 158,
+      "fetchedAt": "2026-12-17",
+      "count": 159,
       "from": "2023-03-30",
-      "to": "2026-12-11",
+      "to": "2026-12-16",
       "sources": {
-        "Blog": 158
+        "Blog": 159
       },
       "topics": {
-        "AI Infra": 133,
-        "推理工程": 119,
+        "AI Infra": 134,
+        "推理工程": 120,
         "大模型研究": 50,
         "Agent": 27,
         "后训练与 RL": 25,
         "评测": 23,
         "模型发布": 22,
-        "上下文与记忆": 15,
+        "上下文与记忆": 16,
         "Agentic RL": 3,
         "对齐与安全": 2,
         "可解释性": 2,
         "预训练与数据": 1
       },
       "latest": [
+        {
+          "title": "Efficient GLM-5.3-Flash-MXFP4 Serving on H200: Turning Memory Savings into Throughput",
+          "url": "https://www.lmsys.org/blog/2026-12-16-glm53-mxfp4-h200",
+          "date": "2026-12-16"
+        },
         {
           "title": "Generative Retrieval in SGLang: Production-Scale Constrained Beam Search",
           "url": "https://www.lmsys.org/blog/2026-12-11-sglang-generative-retrieval",
@@ -1369,11 +1374,6 @@
           "title": "Qwen3.8-Flash-Next on AMD Instinct™ MI355X: Fast Serving and Optimization with SGLang",
           "url": "https://www.lmsys.org/blog/2026-12-08-qwen38-flash-next-mi355x",
           "date": "2026-12-08"
-        },
-        {
-          "title": "Announcing SGLang v1.0",
-          "url": "https://www.lmsys.org/blog/2026-12-04-sglang-v1",
-          "date": "2026-12-04"
         }
       ]
     },
@@ -1387,7 +1387,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": false,
       "fetchedAt": "2026-12-10",
       "count": 52,
@@ -1438,7 +1438,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 23,
@@ -1487,7 +1487,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": true,
       "fetchedAt": "2026-12-09",
       "count": 25,
@@ -1532,7 +1532,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": true,
       "fetchedAt": "2026-12-14",
       "count": 262,
@@ -1581,7 +1581,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": true,
       "fetchedAt": "2026-12-12",
       "count": 81,
@@ -1630,7 +1630,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": true,
       "fetchedAt": "2026-12-16",
       "count": 393,
@@ -1680,7 +1680,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": false,
       "fetchedAt": "2026-12-14",
       "count": 62,
@@ -1729,7 +1729,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": false,
       "fetchedAt": "2026-12-10",
       "count": 12,
@@ -1773,7 +1773,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": true,
       "fetchedAt": "2026-12-09",
       "count": 13,
@@ -1815,7 +1815,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": false,
       "fetchedAt": "2026-12-09",
       "count": 2,
@@ -1851,20 +1851,25 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": false,
-      "fetchedAt": "2026-12-12",
-      "count": 12,
+      "fetchedAt": "2026-12-17",
+      "count": 13,
       "from": "2026-10-19",
-      "to": "2026-12-12",
+      "to": "2026-12-17",
       "sources": {
-        "科学空间": 12
+        "科学空间": 13
       },
       "topics": {
-        "大模型研究": 12,
+        "大模型研究": 13,
         "预训练与数据": 1
       },
       "latest": [
+        {
+          "title": "BytePiece 1.0.0：通往高阶分词之路",
+          "url": "https://kexue.fm/archives/12052",
+          "date": "2026-12-17"
+        },
         {
           "title": "Any-Gram：迈向任意阶的统计语言模型",
           "url": "https://kexue.fm/archives/12048",
@@ -1874,11 +1879,6 @@
           "title": "如何让GDN2更稳定一些？（三）",
           "url": "https://kexue.fm/archives/12045",
           "date": "2026-12-10"
-        },
-        {
-          "title": "最优截断阈值的Scaling Law",
-          "url": "https://kexue.fm/archives/12042",
-          "date": "2026-12-07"
         }
       ]
     },
@@ -1892,7 +1892,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 15,
@@ -1935,7 +1935,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": true,
       "fetchedAt": "2026-12-09",
       "count": 37,
@@ -1982,7 +1982,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": false,
       "fetchedAt": "2026-12-10",
       "count": 217,
@@ -2034,7 +2034,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": true,
       "fetchedAt": "2026-12-16",
       "count": 21,
@@ -2079,7 +2079,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 44,
@@ -2128,7 +2128,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 2,
@@ -2165,7 +2165,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": true,
       "fetchedAt": "2026-12-16",
       "count": 22,
@@ -2214,7 +2214,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 318,
@@ -2263,7 +2263,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": true,
       "fetchedAt": "2026-12-16",
       "count": 65,
@@ -2314,7 +2314,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 57,
@@ -2362,7 +2362,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 85,
@@ -2413,19 +2413,19 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": true,
-      "fetchedAt": "2026-12-12",
-      "count": 467,
+      "fetchedAt": "2026-12-17",
+      "count": 468,
       "from": "2017-05-11",
-      "to": "2026-12-11",
+      "to": "2026-12-16",
       "sources": {
-        "PyTorch Blog": 467
+        "PyTorch Blog": 468
       },
       "topics": {
-        "AI Infra": 401,
-        "大模型研究": 116,
-        "推理工程": 84,
+        "AI Infra": 402,
+        "大模型研究": 117,
+        "推理工程": 85,
         "上下文与记忆": 33,
         "模型发布": 32,
         "Agent": 21,
@@ -2438,6 +2438,11 @@
       },
       "latest": [
         {
+          "title": "Performant Profiling: Mapping CUDA Graph Kernels to Fully Qualified PyTorch Layer Names",
+          "url": "https://pytorch.org/blog/performant-profiling-mapping-cuda-graph-kernels-to-fully-qualified-pytorch-layer-names/",
+          "date": "2026-12-16"
+        },
+        {
           "title": "Save the Dates for PyTorch Conferences in 2027",
           "url": "https://pytorch.org/blog/save-the-dates-for-pytorch-conferences-in-2027/",
           "date": "2026-12-11"
@@ -2445,11 +2450,6 @@
         {
           "title": "Meta and NVIDIA Accelerate a Muse Spark Open Pretraining Workload 4× on Vera Rubin NVL72 with TorchTitan",
           "url": "https://pytorch.org/blog/meta-and-nvidia-accelerate-a-muse-spark-open-pretraining-workload-4x-on-vera-rubin-nvl72-with-torchtitan/",
-          "date": "2026-12-10"
-        },
-        {
-          "title": "PyTorch Profiler Integration with Spyre",
-          "url": "https://pytorch.org/blog/pytorch-profiler-integration-with-spyre/",
           "date": "2026-12-10"
         }
       ]
@@ -2464,7 +2464,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 2,
@@ -2501,7 +2501,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 64,
@@ -2548,17 +2548,17 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": false,
-      "fetchedAt": "2026-12-16",
-      "count": 20,
+      "fetchedAt": "2026-12-17",
+      "count": 22,
       "from": "2026-12-07",
-      "to": "2026-12-15",
+      "to": "2026-12-16",
       "sources": {
-        "ML Blog": 20
+        "ML Blog": 22
       },
       "topics": {
-        "Agent": 14,
+        "Agent": 16,
         "上下文与记忆": 5,
         "AI Infra": 4,
         "后训练与 RL": 3,
@@ -2570,19 +2570,19 @@
       },
       "latest": [
         {
+          "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
+          "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "Trust in Depth at work: Let agents do more, on your terms",
+          "url": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/",
+          "date": "2026-12-16"
+        },
+        {
           "title": "Harness engineering in practice: moving Deep Insight from development to production",
           "url": "https://aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production/",
           "date": "2026-12-15"
-        },
-        {
-          "title": "Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer",
-          "url": "https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/",
-          "date": "2026-12-15"
-        },
-        {
-          "title": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands",
-          "url": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/",
-          "date": "2026-12-14"
         }
       ]
     },
@@ -2596,7 +2596,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": true,
       "fetchedAt": "2026-12-16",
       "count": 81,
@@ -2641,18 +2641,18 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": true,
-      "fetchedAt": "2026-12-16",
-      "count": 302,
+      "fetchedAt": "2026-12-17",
+      "count": 303,
       "from": "2023-05-07",
-      "to": "2026-12-14",
+      "to": "2026-12-17",
       "sources": {
-        "Blog": 302
+        "Blog": 303
       },
       "topics": {
         "上下文与记忆": 176,
-        "Agent": 108,
+        "Agent": 109,
         "大模型研究": 70,
         "评测": 29,
         "模型发布": 20,
@@ -2664,6 +2664,11 @@
       },
       "latest": [
         {
+          "title": "OCRia-1.7: LlamaParse Agentic Crosses 90 on ParseBench-2",
+          "url": "https://www.llamaindex.ai/blog/introducing-ocria-1-7",
+          "date": "2026-12-17"
+        },
+        {
           "title": "BackOfficeBench: Can AI Agents Run a Back Office?",
           "url": "https://www.llamaindex.ai/blog/introducing-backofficebench",
           "date": "2026-12-14"
@@ -2672,11 +2677,6 @@
           "title": "Training Data for Document Parsing: Labels at Scale",
           "url": "https://www.llamaindex.ai/blog/training-data-high-quality-labels-at-scale",
           "date": "2026-12-14"
-        },
-        {
-          "title": "OCRia-nano-1.5: Open CPU OCR for LiteParse at 26 Pages/Sec",
-          "url": "https://www.llamaindex.ai/blog/introducing-ocria-nano-1-5",
-          "date": "2026-12-10"
         }
       ]
     },
@@ -2690,7 +2690,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 75,
@@ -2737,7 +2737,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 19,
@@ -2782,7 +2782,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 16,
@@ -2827,7 +2827,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 34,
@@ -2875,7 +2875,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 77,
@@ -2921,7 +2921,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 19,
@@ -2967,7 +2967,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 48,
@@ -3015,7 +3015,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": false,
       "fetchedAt": "2026-12-10",
       "count": 19,
@@ -3059,7 +3059,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 79,
@@ -3107,7 +3107,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": false,
       "fetchedAt": "2026-12-10",
       "count": 52,
@@ -3151,7 +3151,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": true,
       "fetchedAt": "2026-12-12",
       "count": 105,
@@ -3199,7 +3199,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 3,
@@ -3239,7 +3239,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 33,
@@ -3287,7 +3287,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": true,
       "fetchedAt": "2026-12-12",
       "count": 87,
@@ -3334,7 +3334,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": true,
       "fetchedAt": "2026-12-16",
       "count": 65,
@@ -3382,7 +3382,7 @@
       "status": "partial",
       "failedSources": 1,
       "failedPages": 0,
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 21,

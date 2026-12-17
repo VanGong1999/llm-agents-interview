@@ -1,7 +1,18 @@
 {
   "id": "cognition",
-  "fetchedAt": "2026-12-10",
+  "fetchedAt": "2026-12-17",
   "posts": [
+    {
+      "title": "Cognition is acquiring Zellic and V12",
+      "date": "2026-12-16",
+      "url": "https://cognition.com/blog/zellic-joining-cognition",
+      "summary": "Cognition is acquiring Zellic and V12, bringing the world’s best competitive hackers and autonomous vulnerability research to Devin Security.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "对齐与安全"
+      ]
+    },
     {
       "title": "Cognition at $78B: Building and Securing the World’s Software",
       "date": "2026-12-03",
