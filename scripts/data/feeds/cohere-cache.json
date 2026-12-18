@@ -1,6 +1,20 @@
 {
   "excluded": [
     {
+      "title": "AMD and Cohere Partnership",
+      "date": "2026-12-17",
+      "url": "https://cohere.com/blog/video-interview-amd-cohere",
+      "summary": "AMD delivers accelerated computing and open software that powers Cohere Compass's search and retrieval. Watch our video with Chris Smith (AMD) to learn more.",
+      "source": "Blog"
+    },
+    {
+      "title": "Parse 5.1 Accurate Document Parsing for Enterprise",
+      "date": "2026-12-16",
+      "url": "https://cohere.com/blog/parse-5-1",
+      "summary": "Cohere Parse 5.1 delivers leading document parsing accuracy, support for 80 languages, and higher throughput for $1.00 per 1,000 pages.",
+      "source": "Blog"
+    },
+    {
       "title": "Cohere Blog",
       "date": "2026-12-07",
       "url": "https://cohere.com/blog/tag/research",

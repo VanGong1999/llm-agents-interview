@@ -1,6 +1,27 @@
 {
   "excluded": [
     {
+      "title": "Beyond retrieval: Improving document reasoning with Databricks and NVIDIA",
+      "date": "2026-12-17",
+      "url": "https://www.databricks.com/blog/beyond-retrieval-improving-document-reasoning-databricks-and-nvidia",
+      "summary": "Explore collaboration with the development of OfficeQA, NVIDIA’s agent architecture and the accuracy gains Databricks reported when evaluating selected techniques in Genie.",
+      "source": "Engineering"
+    },
+    {
+      "title": "How we swap the Paxos quorum behind every Lakebase Postgres commit",
+      "date": "2026-12-17",
+      "url": "https://www.databricks.com/blog/how-we-swap-paxos-quorum-behind-every-lakebase-postgres-commit",
+      "summary": "Every commit in Lakebase Postgres is confirmed by a Paxos quorum of safekeepers spread across three availability zones. Losing one node doesn't lose committed data, but the lost node still has to be replaced so the database doesn't stay one failure away from being unable to accept writes.",
+      "source": "Engineering"
+    },
+    {
+      "title": "How we upgraded thousands of databases to MySQL 8.4 at Databricks",
+      "date": "2026-12-17",
+      "url": "https://www.databricks.com/blog/how-we-upgraded-thousands-databases-mysql-84-databricks",
+      "summary": "How Databricks upgraded its multi-cloud MySQL fleet to 8.4 with durable workflows, AI-assisted fixes, and validated reverse-replication failback.",
+      "source": "Engineering"
+    },
+    {
       "title": "Just-in-time audiences with Iterable and CustomerLake: Reach customers while their intent is fresh",
       "date": "2026-12-16",
       "url": "https://www.databricks.com/blog/just-in-time-audiences-iterable-databricks-customerlake",

@@ -1,7 +1,18 @@
 {
   "id": "github",
-  "fetchedAt": "2026-12-17",
+  "fetchedAt": "2026-12-18",
   "posts": [
+    {
+      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "date": "2026-12-17",
+      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+      "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent",
+        "后训练与 RL"
+      ]
+    },
     {
       "title": "How to use evals to make GitHub Copilot more effective",
       "date": "2026-12-16",

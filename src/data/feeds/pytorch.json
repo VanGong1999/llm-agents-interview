@@ -1,7 +1,17 @@
 {
   "id": "pytorch",
-  "fetchedAt": "2026-12-17",
+  "fetchedAt": "2026-12-18",
   "posts": [
+    {
+      "title": "PyTorch 2.16 Release Blog",
+      "date": "2026-12-17",
+      "url": "https://pytorch.org/blog/pytorch-2-16-release-blog/",
+      "summary": "We are excited to announce the release of PyTorch® 2.16 (release notes)! The PyTorch 2.16 release features the following changes: Mooncake support in torch.distributed._transport, the new Mooncake backend can connect... The post PyTorch 2.16 Release Blog appeared first on PyTorch .",
+      "source": "PyTorch Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
     {
       "title": "Performant Profiling: Mapping CUDA Graph Kernels to Fully Qualified PyTorch Layer Names",
       "date": "2026-12-16",

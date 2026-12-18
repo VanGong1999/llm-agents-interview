@@ -1,7 +1,48 @@
 {
   "id": "cohere",
-  "fetchedAt": "2026-12-10",
+  "fetchedAt": "2026-12-18",
   "posts": [
+    {
+      "title": "How AI Amplifies Human Creativity",
+      "date": "2026-12-17",
+      "url": "https://cohere.com/blog/how-ai-amplifies-what-makes-us-unique",
+      "summary": "Learn why human uniqueness—curiosity, adaptability, and wonder—remains irreplaceable in the age of artificial intelligence.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Introducing North Code: The sovereign AI coding platform, built for enterprise control",
+      "date": "2026-12-17",
+      "url": "https://cohere.com/blog/introducing-north-code",
+      "summary": "North Code: our sovereign AI coding platform for enterprises. Build and maintain code under a central governance layer and deploy on infrastructure you control.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Air-Gapped AI",
+      "date": "2026-12-16",
+      "url": "https://cohere.com/blog/air-gapped-ai",
+      "summary": "Air-gapped AI runs on systems physically isolated from external networks. See which workloads justify that isolation and what it takes to run them.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Finding Time Savings in AI Workflow Exceptions",
+      "date": "2026-12-16",
+      "url": "https://cohere.com/blog/ai-workflow-exceptions",
+      "summary": "Even with AI, some cases still need human involvement. Focusing on these exceptions helps you identify new ways to free up time for your team.",
+      "source": "Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
     {
       "title": "How Cohere’s open models help Lemy support frontline workers",
       "date": "2026-12-07",

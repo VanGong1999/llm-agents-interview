@@ -1,7 +1,17 @@
 {
   "id": "factory",
-  "fetchedAt": "2026-12-10",
+  "fetchedAt": "2026-12-18",
   "posts": [
+    {
+      "title": "Introducing Autoresearch in Factory Workstreams",
+      "date": "2026-12-17",
+      "url": "https://factory.com/news/autoresearch",
+      "summary": "With Factory Workstreams, fleets of agents are now beating bounds on decades-old math problems, accelerating scientific ...",
+      "source": "News",
+      "topics": [
+        "Agent"
+      ]
+    },
     {
       "title": "Building the Factory Enterprise Intelligence Index",
       "date": "2026-12-08",

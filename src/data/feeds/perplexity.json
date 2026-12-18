@@ -1,7 +1,84 @@
 {
   "id": "perplexity",
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-18",
   "posts": [
+    {
+      "title": "A software factory explained: costs, components, examples",
+      "date": "2026-12-17",
+      "url": "https://www.perplexity.ai/hub/blog/software-factory",
+      "summary": "Learn what a software factory is, its six core components, real costs, and how Shopify, Stripe, and Spotify run them.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Introducing Perplexity for Engineering",
+      "date": "2026-12-17",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+      "summary": "A coding agent that switches frontier models mid-task, runs on any machine, and keeps working after the laptop closes.",
+      "source": "Hub",
+      "topics": [
+        "Agent",
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "The emerging computer architecture of intelligence",
+      "date": "2026-12-17",
+      "url": "https://www.perplexity.ai/hub/blog/intelligence-architecture",
+      "summary": "How we rearchitected the Perplexity Harness with RISC toolsets, Code Mode, and hierarchical memory for agents.",
+      "source": "Hub",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Context poisoning: why AI chats go wrong and how to recover",
+      "date": "2026-12-16",
+      "url": "https://www.perplexity.ai/hub/blog/context-poisoning",
+      "summary": "Learn what context poisoning is, how wrong details spread in AI chats, and how to spot, fix, and prevent it.",
+      "source": "Hub",
+      "topics": [
+        "对齐与安全",
+        "上下文与记忆"
+      ]
+    },
+    {
+      "title": "Hydra: Multi-agent reinforcement learning for research",
+      "date": "2026-12-16",
+      "url": "https://www.perplexity.ai/hub/blog/hydra-multi-agent-rl-for-research",
+      "summary": "Training multi-agent systems for open-ended research on the live web.",
+      "source": "Hub",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "Agentic RL"
+      ]
+    },
+    {
+      "title": "Perplexity Guardian 1 Decider for cybersecurity",
+      "date": "2026-12-16",
+      "url": "https://www.perplexity.ai/hub/blog/perplexity-guardian-1-decider-for-cybersecurity",
+      "summary": "How we train, evaluate, and use a specialized decision model for security detection and agent monitoring.",
+      "source": "Hub",
+      "topics": [
+        "Agent",
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Perplexity integrates with CrowdStrike Falcon for added sandbox visibility",
+      "date": "2026-12-16",
+      "url": "https://www.perplexity.ai/hub/blog/crowdstrike-falcon-adds-sandbox-visibility",
+      "summary": "Run a CrowdStrike Falcon sensor in Perplexity Computer sandboxes and review agent sessions in your Falcon console.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
     {
       "title": "9 Best No-Code AI Agent Builders and How to Pick One",
       "date": "2026-12-15",

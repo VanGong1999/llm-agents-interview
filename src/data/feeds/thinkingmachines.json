@@ -1,7 +1,17 @@
 {
   "id": "thinkingmachines",
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-18",
   "posts": [
+    {
+      "title": "Introducing Inkling Interaction",
+      "date": "2026-12-17",
+      "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+      "summary": "Inkling Interaction is a full-duplex model for real-time voice, video, and screen.",
+      "source": "News",
+      "topics": [
+        "模型发布"
+      ]
+    },
     {
       "title": "Zero Train-Inference Mismatch on Tinker",
       "date": "2026-12-14",

@@ -1,6 +1,13 @@
 {
   "excluded": [
     {
+      "title": "PyTorch Foundation Ambassador Community Highlights December 2026",
+      "date": "2026-12-17",
+      "url": "https://pytorch.org/blog/pytorch-foundation-ambassador-community-highlights-december-2026/",
+      "summary": "PyTorch Foundation Ambassadors continue to bring communities together around the world, creating opportunities to learn, share knowledge and contribute to the open source AI ecosystem. Building on our November Community... The post PyTorch Foundation Ambassador Community Highlights December 2026 appeared first on…",
+      "source": "PyTorch Blog"
+    },
+    {
       "title": "From Models to Moments: What Developers Built During ExecuTorch Hackathon",
       "date": "2026-12-03",
       "url": "https://pytorch.org/blog/from-models-to-moments-what-developers-built-during-executorch-hackathon/",

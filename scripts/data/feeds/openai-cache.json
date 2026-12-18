@@ -1,6 +1,13 @@
 {
   "excluded": [
     {
+      "title": "Global post-election report",
+      "date": "2026-12-17",
+      "url": "https://openai.com/index/global-post-election-report",
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "source": "Global Affairs"
+    },
+    {
       "title": "How Brex is testing Daybreak to speed up security reviews",
       "date": "2026-12-16",
       "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",

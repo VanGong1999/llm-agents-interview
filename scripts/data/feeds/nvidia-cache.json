@@ -1,6 +1,13 @@
 {
   "excluded": [
     {
+      "title": "Ground Agents in Business Context with NVIDIA Auto-Ontology",
+      "date": "2026-12-17",
+      "url": "https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/",
+      "summary": "An analytics agent can combine data from finance, sales, and operations and still misjudge whether your business is on track to meet its goals. It needs the same definitions your teams use to measure progress. For example, sales and finance may use different rules for counting customers or calculating revenue. With the…",
+      "source": "Technical Blog"
+    },
+    {
       "title": "Build Your Next AI Project Using Open Models on NVIDIA Jetson",
       "date": "2026-12-16",
       "url": "https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/",

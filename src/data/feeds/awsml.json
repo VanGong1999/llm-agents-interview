@@ -1,7 +1,50 @@
 {
   "id": "awsml",
-  "fetchedAt": "2026-12-17",
+  "fetchedAt": "2026-12-18",
   "posts": [
+    {
+      "title": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
+      "date": "2026-12-17",
+      "url": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/",
+      "summary": "GS Caltex and GS Neotek moved their existing machine learning models onto one standard template and a single Jenkins pipeline, and built an agent on Claude Code and Amazon Bedrock to run many ML projects at once. Onboarding a new model dropped from a week of work to a median of 4.3 hours.",
+      "source": "ML Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "From baseline to best model: Customizing and hosting models with SageMaker AI optimizer",
+      "date": "2026-12-17",
+      "url": "https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer/",
+      "summary": "Amazon SageMaker AI optimizer is a new agentic experience in Amazon SageMaker AI. You describe your task and quality bar, and an AI agent proposes a plan, tests off-the-shelf models, and runs experiments from prompt optimization to fine-tuning. This post walks through its fine-tuning, leaderboard, and model hosting…",
+      "source": "ML Blog",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "评测"
+      ]
+    },
+    {
+      "title": "Where to split large models across GPU nodes, Part 1: Training",
+      "date": "2026-12-17",
+      "url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training/",
+      "summary": "When a multi-node training job splits a model across GPUs the wrong way, it can lose nearly half its throughput to the network. In this first of two posts, you build a placement-aware workflow for multi-node training on Amazon EKS and SageMaker HyperPod: verify your EFA transport, read the network topology, choose the…",
+      "source": "ML Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Where to split large models across GPU nodes, Part 2: Inference",
+      "date": "2026-12-17",
+      "url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference/",
+      "summary": "Serving a large model across GPU nodes exposes the network on every token. This second of two posts turns the part 1 workflow to inference on Amazon EKS and SageMaker HyperPod: replicate a model that fits, put pipeline parallelism across nodes when it doesn't, go wide on experts with DeepEP on EFA, disaggregate prefill…",
+      "source": "ML Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
     {
       "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
       "date": "2026-12-16",

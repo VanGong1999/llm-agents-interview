@@ -1,7 +1,17 @@
 {
   "id": "openai",
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-18",
   "posts": [
+    {
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "date": "2026-12-17",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "source": "News",
+      "topics": [
+        "Agent"
+      ]
+    },
     {
       "title": "AI use is accelerating. So is the gap between companies.",
       "date": "2026-12-15",

@@ -1,7 +1,38 @@
 {
   "id": "anthropic",
-  "fetchedAt": "2026-12-17",
+  "fetchedAt": "2026-12-18",
   "posts": [
+    {
+      "title": "How six teams evaluate new models",
+      "date": "2026-12-17",
+      "url": "https://claude.com/resources/articles/how-teams-evaluate-new-models",
+      "summary": "Real teams share best practices on building evals from real work and finding the right balance between quality and cost.",
+      "source": "Claude 博客",
+      "topics": [
+        "模型发布",
+        "评测"
+      ]
+    },
+    {
+      "title": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
+      "date": "2026-12-17",
+      "url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
+      "summary": "Companies building products on Claude can now offer eligible customers zero data retention with Enterprise Frontier Safeguards, in public beta.",
+      "source": "Claude 博客",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "The path to an AI-native SDLC: where and how to start",
+      "date": "2026-12-17",
+      "url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
+      "summary": "How to start building an AI-native SDLC with Claude Code: the prerequisites, then three steps to set targets, find your longest wait, and fix one bottleneck.",
+      "source": "Claude 博客",
+      "topics": [
+        "Agent"
+      ]
+    },
     {
       "title": "Advancing the Model Hardware Standard with Arm",
       "date": "2026-12-16",

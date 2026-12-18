@@ -1,7 +1,20 @@
 {
   "id": "mistral",
-  "fetchedAt": "2026-12-10",
+  "fetchedAt": "2026-12-18",
   "posts": [
+    {
+      "title": "Mistral 5. Nano and Flash",
+      "date": "2026-12-17",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "summary": "The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.",
+      "source": "News",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "模型发布",
+        "大模型研究"
+      ]
+    },
     {
       "title": "Content authenticity and detection tools for generative AI transparency",
       "date": "2026-12-02",

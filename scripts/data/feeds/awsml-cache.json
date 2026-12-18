@@ -1,6 +1,20 @@
 {
   "excluded": [
     {
+      "title": "Build and refine dashboards through conversation in AWS Quick",
+      "date": "2026-12-17",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick/",
+      "summary": "AWS Quick now lets authors build and refine a complete multi-sheet analysis through conversation, then publish it as a dashboard. This post follows one category review from the first prompt to a finished analysis in AWS Quick chat and the docked analysis editor, and the checks that stay with you as the author.",
+      "source": "ML Blog"
+    },
+    {
+      "title": "How operations teams use AWS Quick to achieve operational excellence",
+      "date": "2026-12-17",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-operations-teams-use-aws-quick-to-achieve-operational-excellence/",
+      "summary": "Operations teams manage data across disconnected systems, so simple questions from leadership take days to answer. Learn how AWS Quick helps operations teams achieve operational excellence by automating cross-system workflows, delivering scheduled reports, and answering questions from your team's collective knowledge…",
+      "source": "ML Blog"
+    },
+    {
       "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
       "date": "2026-12-16",
       "url": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/",

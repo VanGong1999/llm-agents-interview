@@ -1,6 +1,20 @@
 {
   "excluded": [
     {
+      "title": "Naughty, Nice, and Next: 2026 recap and 2027 predictions",
+      "date": "2026-12-17",
+      "url": "https://www.pinecone.io/blog/naughty-nice-next-2026/",
+      "summary": "What worked, what went wrong, and what comes next for AI in 2026, plus Pinecone's predictions for 2027 and why company knowledge is the durable advantage.",
+      "source": "Blog"
+    },
+    {
+      "title": "pg_pinecone v0.15.0: Speed Up, Memory Down!",
+      "date": "2026-12-17",
+      "url": "https://www.pinecone.io/blog/pg-pinecone-v0-15/",
+      "summary": "pg_pinecone v0.15.0 builds vector indexes on large Postgres tables with 1/20th the memory, plus faster filtered search and support for coding agents.",
+      "source": "Blog"
+    },
+    {
       "title": "Always Warm: Disk Caching that Eliminates Cold Starts",
       "date": "2026-12-15",
       "url": "https://www.pinecone.io/blog/disk-caching-cold-starts/",

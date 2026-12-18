@@ -1,7 +1,51 @@
 {
   "id": "nvidia",
-  "fetchedAt": "2026-12-17",
+  "fetchedAt": "2026-12-18",
   "posts": [
+    {
+      "title": "Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay",
+      "date": "2026-12-17",
+      "url": "https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/",
+      "summary": "Physical AI and simulation agents can run for hours or days. Consider an agent building a simulated warehouse packing cell. It writes code to arrange equipment, then tries to consult an asset catalog that its sandbox policy doesn’t allow. The request is denied, and the agent must wait for human approval. A reviewer may…",
+      "source": "Technical Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX",
+      "date": "2026-12-17",
+      "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/",
+      "summary": "Diffusion models power many generative visual AI applications, including text-to-image, image editing, and video restoration. When a diffusion workload runs on an RTX machine, every generated image means dozens of sequential forward passes through a multi-billion-parameter transformer, making inference latency the key…",
+      "source": "Technical Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch",
+      "date": "2026-12-17",
+      "url": "https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/",
+      "summary": "Domain-specific workflows need decisions that reflect their own categories and criteria. Financial news, for example, can describe an earnings surprise, a guidance revision, or a cybersecurity incident. To organize those headlines for research, you need labels that match your event taxonomy. NVIDIA Nemotron 3.5…",
+      "source": "Technical Blog",
+      "topics": [
+        "后训练与 RL",
+        "模型发布",
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Flexible Floating Point Precision and Analysis in CCCL",
+      "date": "2026-12-17",
+      "url": "https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl/",
+      "summary": "Choosing floating-point precision means balancing numerical accuracy and performance. But what if float isn’t precise enough, native double limits performance, or your calculation needs more precision than either provides? CUDA Core Compute Libraries (CCCL) now provides float-float, double-double, and integer-based…",
+      "source": "Technical Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
     {
       "title": "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills",
       "date": "2026-12-16",

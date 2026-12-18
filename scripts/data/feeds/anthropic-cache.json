@@ -1,6 +1,20 @@
 {
   "excluded": [
     {
+      "title": "How T-Mobile uses Claude to reimagine the customer experience",
+      "date": "2026-12-17",
+      "url": "https://claude.com/resources/articles/how-t-mobile-uses-claude",
+      "summary": "T-Mobile's engineers use Claude to bring new features to T-Life faster, launch T-Mix in a few months, and find the root cause of software issues sooner.",
+      "source": "Claude 博客"
+    },
+    {
+      "title": "Talk instead of type with Claude in more apps and languages",
+      "date": "2026-12-17",
+      "url": "https://claude.com/resources/articles/talk-instead-of-type",
+      "summary": "Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.",
+      "source": "Claude 博客"
+    },
+    {
       "title": "Advancing Claude for Microsoft 365",
       "date": "2026-12-16",
       "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
