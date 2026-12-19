@@ -1,7 +1,19 @@
 {
   "id": "nvidia",
-  "fetchedAt": "2026-12-18",
+  "fetchedAt": "2026-12-19",
   "posts": [
+    {
+      "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+      "date": "2026-12-18",
+      "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
+      "summary": "An optimization in vLLM, SGLang, or NVIDIA TensorRT-LLM can help the same GPUs generate more tokens per second. How much of that gain reaches users depends on how the engine integrates with the software that routes requests and delivers responses. For teams running inference, that raises two practical questions. Once…",
+      "source": "Technical Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
     {
       "title": "Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay",
       "date": "2026-12-17",

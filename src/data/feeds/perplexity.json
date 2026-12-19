@@ -1,7 +1,17 @@
 {
   "id": "perplexity",
-  "fetchedAt": "2026-12-18",
+  "fetchedAt": "2026-12-19",
   "posts": [
+    {
+      "title": "11 Best Search APIs For AI Agents: Features and Pricing",
+      "date": "2026-12-18",
+      "url": "https://www.perplexity.ai/hub/blog/best-search-api",
+      "summary": "Compare the 11 best search APIs for AI agents by features, return formats, MCP support, and pricing.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
     {
       "title": "A software factory explained: costs, components, examples",
       "date": "2026-12-17",

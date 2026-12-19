@@ -8,6 +8,13 @@
       "source": "Claude 博客"
     },
     {
+      "title": "Progress on FlashProve: New features and improved efficiency",
+      "date": "2026-12-17",
+      "url": "https://www.anthropic.com/research/progress-on-flashprove",
+      "summary": "FlashProve is our open-source research prototype for proving that an AI provider's replies are consistent with the model it committed to. This release adds a faster prover, longer contexts, architecture hiding, and steps toward floating-point proofs.",
+      "source": "Research"
+    },
+    {
       "title": "Talk instead of type with Claude in more apps and languages",
       "date": "2026-12-17",
       "url": "https://claude.com/resources/articles/talk-instead-of-type",

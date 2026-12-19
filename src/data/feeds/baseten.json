@@ -1,7 +1,19 @@
 {
   "id": "baseten",
-  "fetchedAt": "2026-12-18",
+  "fetchedAt": "2026-12-19",
   "posts": [
+    {
+      "title": "How we use agent swarms to find vulnerabilities",
+      "date": "2026-12-18",
+      "url": "https://www.baseten.co/blog/how-we-use-agent-swarms-to-find-vulnerabilities/",
+      "summary": "We built an agent swarm that red-teams our code 24/7. We call it Cartographer, and it cuts cost per verified vulnerability 100x vs frontier models.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "对齐与安全",
+        "大模型研究"
+      ]
+    },
     {
       "title": "How we built security observability across 100+ clusters",
       "date": "2026-12-16",

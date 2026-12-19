@@ -1,22 +1,35 @@
 {
   "id": "huggingface",
-  "fetchedAt": "2026-12-18",
+  "fetchedAt": "2026-12-19",
   "posts": [
     {
       "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
       "date": "2026-12-18",
       "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "summary": "",
+      "summary": "A Blog post by NVIDIA on Hugging Face",
       "source": "Blog",
       "topics": [
         "模型发布"
       ]
     },
     {
+      "date": "2026-12-18",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "summary": "Think like `high`, spend like `low`. On SWE-bench Pro Hard, our Qwen4-35B-A3B harness adapter at `high` reasoning effort uses **21% fewer output tokens per solved attempt** than the base model at `low`. At `high`, both models achieve a solve rate of **69.3%** (avg@3, the mean solve rate over three attempts per task).",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "模型发布",
+        "评测"
+      ]
+    },
+    {
       "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
       "date": "2026-12-17",
       "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-      "summary": "",
+      "summary": "A Blog post by Ai2 on Hugging Face",
       "source": "Blog",
       "topics": [
         "推理工程",
@@ -71,7 +84,7 @@
       "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
       "date": "2026-12-15",
       "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-      "summary": "",
+      "summary": "A Blog post by Multiverse Computing on Hugging Face",
       "source": "Blog",
       "topics": [
         "Agent"
@@ -81,7 +94,7 @@
       "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
       "date": "2026-12-15",
       "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-      "summary": "",
+      "summary": "A Blog post by IBM Research on Hugging Face",
       "source": "Blog",
       "topics": [
         "大模型研究"
@@ -512,7 +525,7 @@
       "title": "Turning Database Grading into RL Rewards: Post-Training Agents with ThinkingBox",
       "date": "2026-10-22",
       "url": "https://huggingface.co/blog/microsoft/thinkingbox-training",
-      "summary": "",
+      "summary": "A Blog post by Microsoft on Hugging Face",
       "source": "Blog",
       "topics": [
         "Agent",
@@ -524,7 +537,7 @@
       "title": "Profiling TorchNeuron (Part 1): System-level profiling on AWS Trainium.",
       "date": "2026-10-21",
       "url": "https://huggingface.co/blog/amazon/profiling-torchneuron-part-1",
-      "summary": "",
+      "summary": "A Blog post by Amazon on Hugging Face",
       "source": "Blog",
       "topics": [
         "可解释性",
@@ -611,7 +624,7 @@
       "title": "The Agent Said It Was Done. The Database Disagreed.",
       "date": "2026-10-03",
       "url": "https://huggingface.co/blog/microsoft/thinkingbox",
-      "summary": "",
+      "summary": "A Blog post by Microsoft on Hugging Face",
       "source": "Blog",
       "topics": [
         "Agent"
@@ -621,7 +634,7 @@
       "title": "AutoSynthData: Generating Training Data for Enterprise Agents",
       "date": "2026-10-02",
       "url": "https://huggingface.co/blog/ServiceNow-AI/autosynthdata",
-      "summary": "",
+      "summary": "A Blog post by ServiceNow-AI on Hugging Face",
       "source": "Blog",
       "topics": [
         "Agent",
@@ -642,7 +655,7 @@
       "title": "Getting the Source Right, Not Just the Fact: Source-Aware Verification for MCP Agents",
       "date": "2026-09-29",
       "url": "https://huggingface.co/blog/MultiverseComputingCAI/getting-the-source-right-not-just-the-fact-source",
-      "summary": "",
+      "summary": "A Blog post by Multiverse Computing on Hugging Face",
       "source": "Blog",
       "topics": [
         "Agent"
@@ -652,7 +665,7 @@
       "title": "Holo4: powering generalist computer-use agents",
       "date": "2026-09-28",
       "url": "https://huggingface.co/blog/Hcompany/holo4",
-      "summary": "",
+      "summary": "A Blog post by H company on Hugging Face",
       "source": "Blog",
       "topics": [
         "Agent"
@@ -708,7 +721,7 @@
       "title": "Your Agent Aced the Task. Will It Do It Again?",
       "date": "2026-09-15",
       "url": "https://huggingface.co/blog/ibm-research/altk-evolve-consistency",
-      "summary": "",
+      "summary": "A Blog post by IBM Research on Hugging Face",
       "source": "Blog",
       "topics": [
         "Agent"
@@ -752,7 +765,7 @@
       "title": "NeoMME: an efficient Multimodal-native and Multilingual Encoder",
       "date": "2026-09-03",
       "url": "https://huggingface.co/blog/Hcompany/neomme",
-      "summary": "",
+      "summary": "A Blog post by H company on Hugging Face",
       "source": "Blog",
       "topics": [
         "大模型研究"
@@ -773,7 +786,7 @@
       "title": "BenchMIRT: What are LLM benchmarks actually measuring?",
       "date": "2026-09-01",
       "url": "https://huggingface.co/blog/allenai/benchmirt",
-      "summary": "",
+      "summary": "A Blog post by Ai2 on Hugging Face",
       "source": "Blog",
       "topics": [
         "评测",
@@ -828,7 +841,7 @@
       "title": "Quantization-Aware Healing: a compressed, 4-bit model that outperforms its full-precision original",
       "date": "2026-08-25",
       "url": "https://huggingface.co/blog/MultiverseComputingCAI/quantization-aware-healing",
-      "summary": "",
+      "summary": "A Blog post by Multiverse Computing on Hugging Face",
       "source": "Blog",
       "topics": [
         "AI Infra"

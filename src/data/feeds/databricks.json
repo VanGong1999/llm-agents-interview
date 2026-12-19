@@ -1,7 +1,17 @@
 {
   "id": "databricks",
-  "fetchedAt": "2026-12-10",
+  "fetchedAt": "2026-12-19",
   "posts": [
+    {
+      "title": "Using Lakebase to make Lakebase more reliable",
+      "date": "2026-12-18",
+      "url": "https://www.databricks.com/blog/using-lakebase-make-lakebase-more-reliable",
+      "summary": "We built an AI software factory that investigates Lakebase availability issues and proposes fixes. Every hour, it finds availability dips in production telemetry, and agents automatically investigate their root causes.",
+      "source": "Engineering",
+      "topics": [
+        "Agent"
+      ]
+    },
     {
       "title": "Integrating NVIDIA TensorRT-LLM with the Databricks Inference Stack",
       "date": "2023-12-21",

@@ -1,7 +1,20 @@
 {
   "id": "metr",
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-19",
   "posts": [
+    {
+      "title": "Open-Source Agent Evaluation Platform",
+      "date": "2026-12-17",
+      "url": "https://metr.org/blog/2026-12-17-hawk/",
+      "summary": "METR maintains Hawk, an open-source AI evaluation platform: infrastructure for running large-scale and long-duration agentic evaluations, in which an AI model uses tools over many steps to complete a task.",
+      "source": "Research & Evaluations",
+      "topics": [
+        "Agent",
+        "评测",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
     {
       "title": "Measuring AI Abilities to Conceal and Detect Off Task Actions",
       "date": "2026-12-15",

@@ -1,6 +1,6 @@
 {
   "id": "modal",
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-19",
   "posts": [
     {
       "title": "How agent harnesses reduce political censorship in open-weight models",
@@ -22,6 +22,17 @@
       "source": "Blog",
       "topics": [
         "Agent"
+      ]
+    },
+    {
+      "title": "The Best Defense is a Good Offense: Red Teaming Modal with AI Agents",
+      "date": "2026-12-11",
+      "url": "https://modal.com/blog/the-best-defense-is-a-good-offense-red-teaming-modal-with-ai-agents",
+      "summary": "We built an internal AI red-teaming harness to stress-test Modal. More than 1,000 runs in, here’s what we've found and what we've learned.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "对齐与安全"
       ]
     },
     {

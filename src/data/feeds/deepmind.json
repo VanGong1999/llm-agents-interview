@@ -1,7 +1,19 @@
 {
   "id": "deepmind",
-  "fetchedAt": "2026-12-17",
+  "fetchedAt": "2026-12-19",
   "posts": [
+    {
+      "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+      "date": "2026-12-18",
+      "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+      "summary": "We introduce Model Specializer, an experimental autonomous agent research system that enables domain experts to adapt LLMs on their own data through automated data checks, prompt optimization, and fine-tuning.",
+      "source": "Google Research",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
     {
       "title": "10 years: From a landmark paper to one million AI eye screenings",
       "date": "2026-12-11",

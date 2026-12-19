@@ -1,6 +1,27 @@
 {
   "excluded": [
     {
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "date": "2026-12-18",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "source": "News"
+    },
+    {
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "date": "2026-12-18",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "source": "Release"
+    },
+    {
+      "title": "Market beyond your means",
+      "date": "2026-12-18",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "source": "Product"
+    },
+    {
       "title": "Global post-election report",
       "date": "2026-12-17",
       "url": "https://openai.com/index/global-post-election-report",

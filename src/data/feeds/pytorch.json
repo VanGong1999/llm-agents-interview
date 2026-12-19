@@ -1,7 +1,29 @@
 {
   "id": "pytorch",
-  "fetchedAt": "2026-12-18",
+  "fetchedAt": "2026-12-19",
   "posts": [
+    {
+      "title": "Capturing a Diffusion Trajectory in a CUDA Graph Inside a Running Speech Service",
+      "date": "2026-12-18",
+      "url": "https://pytorch.org/blog/capturing-a-diffusion-trajectory-in-a-cuda-graph-inside-a-running-speech-service/",
+      "summary": "TL;DR torch.cuda.graph is simple to use in an isolated benchmark. Our harder lesson came when we moved a captured graph into a service where other work runs on other threads.... The post Capturing a Diffusion Trajectory in a CUDA Graph Inside a Running Speech Service appeared first on PyTorch .",
+      "source": "PyTorch Blog",
+      "topics": [
+        "评测",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "PyTorch and vLLM partner with Hugging Face on Xet-optimized container images",
+      "date": "2026-12-18",
+      "url": "https://pytorch.org/blog/pytorch-and-vllm-partner-with-hugging-face-on-xet-optimized-container-images/",
+      "summary": "TL;DR PyTorch and vLLM are partnering with Hugging Face on the release of the Hugging Face Xet-optimized container registry, cr.hf.co, which is now available to all. PyTorch’s nightly, CI and... The post PyTorch and vLLM partner with Hugging Face on Xet-optimized container images appeared first on PyTorch .",
+      "source": "PyTorch Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
     {
       "title": "PyTorch 2.16 Release Blog",
       "date": "2026-12-17",

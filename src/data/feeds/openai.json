@@ -1,7 +1,48 @@
 {
   "id": "openai",
-  "fetchedAt": "2026-12-18",
+  "fetchedAt": "2026-12-19",
   "posts": [
+    {
+      "title": "From better models to faster inference with Etched",
+      "date": "2026-12-18",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "source": "News",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "How we built Intelligent UI in ChatGPT",
+      "date": "2026-12-18",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "source": "Engineering",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "date": "2026-12-18",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "source": "Startup",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "date": "2026-12-18",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "source": "Research",
+      "topics": [
+        "Agent"
+      ]
+    },
     {
       "title": "PerfectTed is making AI everyone’s advantage",
       "date": "2026-12-17",

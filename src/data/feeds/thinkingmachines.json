@@ -1,7 +1,19 @@
 {
   "id": "thinkingmachines",
-  "fetchedAt": "2026-12-18",
+  "fetchedAt": "2026-12-19",
   "posts": [
+    {
+      "title": "TinkerBench: Measuring Agent Performance on Fine-Tuning Tasks",
+      "date": "2026-12-18",
+      "url": "https://thinkingmachines.ai/news/tinkerbench/",
+      "summary": "A benchmark that measures how well AI agents can post-train a small model for a custom task using Tinker.",
+      "source": "News",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "评测"
+      ]
+    },
     {
       "title": "Introducing Inkling Interaction",
       "date": "2026-12-17",

@@ -1,6 +1,20 @@
 {
   "excluded": [
     {
+      "title": "Mathematical proof discovery with Gemini",
+      "date": "2026-12-18",
+      "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+      "summary": "As AI plays a growing role in mathematical research—increasingly contributing to open problems across the field—we share several recent milestones across number theory, algorithmic economics, game theory, learning theory, combinatorics, and complexity.",
+      "source": "Google Research"
+    },
+    {
+      "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+      "date": "2026-12-18",
+      "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+      "summary": "Alessandro Epasto, Principal Research Scientist, and Kareem Amin, Senior Staff Research Scientist, Google Research",
+      "source": "Google Research"
+    },
+    {
       "title": "Building planetary resilience against disease outbreaks",
       "date": "2026-12-16",
       "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",

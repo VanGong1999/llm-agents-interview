@@ -1,6 +1,6 @@
 {
   "id": "vllm",
-  "fetchedAt": "2026-12-18",
+  "fetchedAt": "2026-12-19",
   "posts": [
     {
       "title": "Don't Let One NPU Stall Your MoE Cluster: Inside vLLM Ascend's Async EPLB",
@@ -11,6 +11,17 @@
       "topics": [
         "推理工程",
         "评测",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Toward Zero-Mismatch RL on Any Mix of NVIDIA GPUs",
+      "date": "2026-12-18",
+      "url": "https://vllm.ai/blog/2026-12-18-zero-mismatch-gb200-h200-deepseek-v41",
+      "summary": "We map Tensor Core (8 GPUs, 7 SM archs) and SFU (8 SM archs) bitwise parity, evaluate GB200 ↔ H200 and H20-3e ↔ H200 on 552B DeepSeek-V4.1-Flash, and test 6.33×",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
         "AI Infra"
       ]
     },

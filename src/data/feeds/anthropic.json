@@ -1,7 +1,50 @@
 {
   "id": "anthropic",
-  "fetchedAt": "2026-12-18",
+  "fetchedAt": "2026-12-19",
   "posts": [
+    {
+      "title": "Expanding our safeguards on AI research",
+      "date": "2026-12-18",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "summary": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
+      "source": "News",
+      "topics": [
+        "预训练与数据",
+        "对齐与安全",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Morgan Stanley works with Claude to investigate financial differences and help fund administration",
+      "date": "2026-12-18",
+      "url": "https://claude.com/resources/articles/morgan-stanley-works-with-claude",
+      "summary": "Morgan Stanley worked with Anthropic to create agents that trace information and investigate exceptions, giving finance and fund specialists more time for work that requires their judgment.",
+      "source": "Claude 博客",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Salesforce’s Meir Amiel on why safeguards belong in architecture",
+      "date": "2026-12-18",
+      "url": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture",
+      "summary": "Salesforce's Chief Trust and Infrastructure Officer on the questions security leaders should ask before running frontier AI.",
+      "source": "Claude 博客",
+      "topics": [
+        "对齐与安全",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Seven security projects for defenders to start now",
+      "date": "2026-12-18",
+      "url": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now",
+      "summary": "Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks.",
+      "source": "Claude 博客",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
     {
       "title": "How six teams evaluate new models",
       "date": "2026-12-17",

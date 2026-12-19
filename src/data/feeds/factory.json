@@ -1,7 +1,18 @@
 {
   "id": "factory",
-  "fetchedAt": "2026-12-18",
+  "fetchedAt": "2026-12-19",
   "posts": [
+    {
+      "title": "Building an autonomous cyber defense factory for vulnerability remediation",
+      "date": "2026-12-18",
+      "url": "https://factory.com/news/cve-remediation-workstream",
+      "summary": "At Factory, we use a model-agnostic harness combining Anthropic's Mythos, OpenAI's Daybreak Red, and conventional securi...",
+      "source": "News",
+      "topics": [
+        "Agent",
+        "对齐与安全"
+      ]
+    },
     {
       "title": "Introducing Autoresearch in Factory Workstreams",
       "date": "2026-12-17",
