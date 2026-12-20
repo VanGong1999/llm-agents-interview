@@ -152,12 +152,5 @@
   "aliases": {},
   "archives": [
     "https://www.perplexity.ai/sitemap.xml"
-  ],
-  "retry": [
-    {
-      "url": "https://www.perplexity.ai/hub/blog/engineering-teammates-take-on-everyday-work",
-      "source": "Hub",
-      "listed": {}
-    }
   ]
 }

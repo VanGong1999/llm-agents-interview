@@ -1,7 +1,18 @@
 {
   "id": "raschka",
-  "fetchedAt": "2026-12-12",
+  "fetchedAt": "2026-12-20",
   "posts": [
+    {
+      "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+      "date": "2026-12-19",
+      "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+      "summary": "December 2026 LLM Research Roundup",
+      "source": "Ahead of AI",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
     {
       "title": "How US and Chinese LLMs Build on Each Other",
       "date": "2026-12-12",

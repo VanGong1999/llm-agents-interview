@@ -1,12 +1,22 @@
 {
   "id": "perplexity",
-  "fetchedAt": "2026-12-19",
+  "fetchedAt": "2026-12-20",
   "posts": [
     {
       "title": "11 Best Search APIs For AI Agents: Features and Pricing",
       "date": "2026-12-18",
       "url": "https://www.perplexity.ai/hub/blog/best-search-api",
       "summary": "Compare the 11 best search APIs for AI agents by features, return formats, MCP support, and pricing.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Engineering Teammates take on everyday work",
+      "date": "2026-12-18",
+      "url": "https://www.perplexity.ai/hub/blog/engineering-teammates-take-on-everyday-work",
+      "summary": "Pre-built Teammates review pull requests, watch production, and prepare tested fixes in a team's existing tools.",
       "source": "Hub",
       "topics": [
         "Agent"
