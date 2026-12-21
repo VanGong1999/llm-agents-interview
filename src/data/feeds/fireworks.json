@@ -1,7 +1,18 @@
 {
   "id": "fireworks",
-  "fetchedAt": "2026-12-17",
+  "fetchedAt": "2026-12-21",
   "posts": [
+    {
+      "title": "Data Retention Controls and US-only processing on Fireworks",
+      "date": "2026-12-18",
+      "url": "https://fireworks.ai/blog/data-retention-controls-and-inference-and-dedicated-training-location",
+      "summary": "Admins can now block features that store data and keep inference and dedicated training in the US, across every API key on a Fireworks account.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
     {
       "title": "MiniMax M4 on Fireworks: price-performance for professional work",
       "date": "2026-12-16",
