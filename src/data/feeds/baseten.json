@@ -1,7 +1,17 @@
 {
   "id": "baseten",
-  "fetchedAt": "2026-12-19",
+  "fetchedAt": "2026-12-22",
   "posts": [
+    {
+      "title": "How we secure sandbox network traffic",
+      "date": "2026-12-21",
+      "url": "https://www.baseten.co/blog/how-we-secure-sandbox-network-traffic/",
+      "summary": "Learn how we secure sandbox networking with microVMs, firewall rules, and Prism, our traffic monitoring tool.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
     {
       "title": "How we use agent swarms to find vulnerabilities",
       "date": "2026-12-18",

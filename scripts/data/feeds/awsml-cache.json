@@ -1,6 +1,20 @@
 {
   "excluded": [
     {
+      "title": "Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift",
+      "date": "2026-12-21",
+      "url": "https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift/",
+      "summary": "To defend every financial transaction during an audit, businesses must link documents that share no common identifier. This post shows a pattern that uses generative AI once to discover linkage rules from sample document bundles, then runs them as deterministic SQL in Amazon Redshift, keeping each linkage decision…",
+      "source": "ML Blog"
+    },
+    {
+      "title": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
+      "date": "2026-12-21",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
+      "summary": "EFAv5 is the fifth generation of the AWS Elastic Fabric Adapter, built on the AWS Nitro System and available on Amazon EC2 P7n UltraServers along with Trn3SR, Trn4, and C9gn instances. It delivers up to a 10x message rate improvement, 4x more throughput, and a step change in latency over EFAv4. We look back at the…",
+      "source": "ML Blog"
+    },
+    {
       "title": "Build and refine dashboards through conversation in AWS Quick",
       "date": "2026-12-17",
       "url": "https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick/",

@@ -1,7 +1,17 @@
 {
   "id": "simonw",
-  "fetchedAt": "2026-12-14",
+  "fetchedAt": "2026-12-22",
   "posts": [
+    {
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "date": "2026-12-21",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "summary": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use…",
+      "source": "Weblog",
+      "topics": [
+        "模型发布"
+      ]
+    },
     {
       "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
       "date": "2026-12-13",

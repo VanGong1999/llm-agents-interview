@@ -1,7 +1,18 @@
 {
   "id": "minimax",
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-22",
   "posts": [
+    {
+      "title": "MiniMax Forms Strategic Partnerships with Four Leading EDA Companies to Advance AI-Powered Chip Design",
+      "date": "2026-12-22",
+      "url": "https://www.minimax.io/blog/eda-chip-design",
+      "summary": "Since the beginning of the year, agents have been making steady inroads into specialized industrial applications. Chip design is among the most technically complex and knowledge-intensive engineering disciplines.",
+      "source": "技术博客",
+      "topics": [
+        "Agent",
+        "AI Infra"
+      ]
+    },
     {
       "title": "Behind MiniMax M4’s RL and MOPD: Simple but Effective Algorithms at 3T Scale",
       "date": "2026-12-16",

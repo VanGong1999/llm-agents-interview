@@ -1,7 +1,38 @@
 {
   "id": "openai",
-  "fetchedAt": "2026-12-19",
+  "fetchedAt": "2026-12-22",
   "posts": [
+    {
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "date": "2026-12-21",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "source": "Startup",
+      "topics": [
+        "模型发布"
+      ]
+    },
+    {
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "date": "2026-12-21",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "source": "Product",
+      "topics": [
+        "模型发布",
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "The next generation of game development",
+      "date": "2026-12-21",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "source": "Publication",
+      "topics": [
+        "大模型研究"
+      ]
+    },
     {
       "title": "From better models to faster inference with Etched",
       "date": "2026-12-18",
@@ -141,6 +172,17 @@
       "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
       "source": "News",
       "topics": [
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Firmware Vulnerability Research With Codex",
+      "date": "2026-12-10",
+      "url": "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
+      "summary": "Learn how security teams use Codex to inspect firmware binaries, trace reachable attack paths, and validate findings on devices they’re authorized to test.",
+      "source": "Guides",
+      "topics": [
+        "Agent",
         "对齐与安全"
       ]
     },

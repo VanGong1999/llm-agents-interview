@@ -1,7 +1,49 @@
 {
   "id": "anthropic",
-  "fetchedAt": "2026-12-19",
+  "fetchedAt": "2026-12-22",
   "posts": [
+    {
+      "title": "How AI is changing AI research",
+      "date": "2026-12-21",
+      "url": "https://www.anthropic.com/research/ai-changing-ai-research",
+      "summary": "We share new data on how research work is changing at Anthropic. Humans increasingly act as managers of AI agents, and no area of our research is fully automated.",
+      "source": "Research",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Piloting a speed limit on AI self-improvement",
+      "date": "2026-12-21",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "summary": "What we learned from holding a new frontier model back from capabilities research for 14 days.",
+      "source": "News",
+      "topics": [
+        "RSI 与自改进",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Sharing our current approach to aligning Claude",
+      "date": "2026-12-21",
+      "url": "https://www.anthropic.com/research/aligning-claude",
+      "summary": "We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.",
+      "source": "Research",
+      "topics": [
+        "对齐与安全",
+        "评测"
+      ]
+    },
+    {
+      "title": "Turn ideas into physical objects with Claude 3D Builds",
+      "date": "2026-12-21",
+      "url": "https://claude.com/resources/articles/claude-3d-builds",
+      "summary": "Go from idea to 3D model with Claude 3D Builds, now in beta.",
+      "source": "Claude 博客",
+      "topics": [
+        "模型发布"
+      ]
+    },
     {
       "title": "Expanding our safeguards on AI research",
       "date": "2026-12-18",

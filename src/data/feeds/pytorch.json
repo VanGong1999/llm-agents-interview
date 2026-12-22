@@ -1,7 +1,17 @@
 {
   "id": "pytorch",
-  "fetchedAt": "2026-12-19",
+  "fetchedAt": "2026-12-22",
   "posts": [
+    {
+      "title": "Customizing PyTorch Linux Wheels for Managed Software Stacks",
+      "date": "2026-12-21",
+      "url": "https://pytorch.org/blog/customizing-pytorch-linux-wheels-for-managed-software-stacks/",
+      "summary": "TL;DR PyTorch now supports customizing runtime dependency packaging for downstream Linux wheels through a user-provided hook. For deployments with independently managed accelerator software stacks, distributors can bundle selected libraries and... The post Customizing PyTorch Linux Wheels for Managed Software Stacks…",
+      "source": "PyTorch Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
     {
       "title": "Capturing a Diffusion Trajectory in a CUDA Graph Inside a Running Speech Service",
       "date": "2026-12-18",

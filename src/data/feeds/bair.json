@@ -1,7 +1,29 @@
 {
   "id": "bair",
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-22",
   "posts": [
+    {
+      "title": "Hardening Neural Networks for Space",
+      "date": "2026-12-21",
+      "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+      "summary": "With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardware itself is hard to protect, like spacecraft, particle detectors, and reactors. A model’s weights, stored in memory,…",
+      "source": "BAIR Blog",
+      "topics": [
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Learning Continually from Inference Compute",
+      "date": "2026-12-21",
+      "url": "https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
+      "summary": "Figure 1. Population serving. Left: today, every user is served the exact same model, and the compute spent serving it is not reused. Right: we propose population serving, where (1) we add a small amount of Gaussian noise to a common source model \\(\\theta_t\\) to create a population of \\(N\\) perturbations and serve…",
+      "source": "BAIR Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
     {
       "title": "Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization",
       "date": "2026-12-14",

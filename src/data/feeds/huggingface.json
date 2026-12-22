@@ -1,7 +1,17 @@
 {
   "id": "huggingface",
-  "fetchedAt": "2026-12-19",
+  "fetchedAt": "2026-12-22",
   "posts": [
+    {
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "date": "2026-12-21",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "summary": "A Blog post by NVIDIA on Hugging Face",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
     {
       "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
       "date": "2026-12-18",
@@ -503,7 +513,7 @@
       "title": "Build specialized multimodal models with LFM3",
       "date": "2026-10-27",
       "url": "https://huggingface.co/blog/LiquidAI/lfm3",
-      "summary": "A Blog post by Liquid AI on Hugging Face",
+      "summary": "",
       "source": "Blog",
       "topics": [
         "大模型研究"
@@ -604,7 +614,7 @@
       "title": "Run fast, private agents on-device with LFM2.5-24B-A2B",
       "date": "2026-10-13",
       "url": "https://huggingface.co/blog/LiquidAI/lfm25-24b-a2b",
-      "summary": "A Blog post by Liquid AI on Hugging Face",
+      "summary": "",
       "source": "Blog",
       "topics": [
         "Agent"
@@ -872,7 +882,7 @@
       "title": "Up to 3.2x Faster Inference with LFM2.5-DSpark",
       "date": "2026-08-20",
       "url": "https://huggingface.co/blog/LiquidAI/lfm25-dspark",
-      "summary": "A Blog post by Liquid AI on Hugging Face",
+      "summary": "",
       "source": "Blog",
       "topics": [
         "推理工程",

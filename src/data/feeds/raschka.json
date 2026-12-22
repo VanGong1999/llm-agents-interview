@@ -1,7 +1,28 @@
 {
   "id": "raschka",
-  "fetchedAt": "2026-12-20",
+  "fetchedAt": "2026-12-22",
   "posts": [
+    {
+      "title": "Is It Still Worth Learning to Code in the Age of AI?",
+      "date": "2026-12-21",
+      "url": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
+      "summary": "I was recently a guest at a book club that was reading my book Build a Reasoning Model (From Scratch). One of the readers asked me, “Is it still worth learning to code?”",
+      "source": "Ahead of AI",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+      "date": "2026-12-21",
+      "url": "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3",
+      "summary": "Hi, I’m Sebastian Raschka.",
+      "source": "Ahead of AI",
+      "topics": [
+        "模型发布",
+        "大模型研究"
+      ]
+    },
     {
       "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
       "date": "2026-12-19",

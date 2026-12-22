@@ -1,7 +1,18 @@
 {
   "id": "together",
-  "fetchedAt": "2026-12-19",
+  "fetchedAt": "2026-12-22",
   "posts": [
+    {
+      "title": "How we manage the lifecycle of ZDR prompts",
+      "date": "2026-12-21",
+      "url": "https://www.together.ai/blog/zero-data-retention",
+      "summary": "We believe an inference platform should offer control over the data that is sent to and from the models. For this reason, we offer Zero Data Retention support with our inference endpoints.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
     {
       "title": "Multi-cluster is where you start, not where you end up",
       "date": "2026-12-18",

@@ -1,7 +1,49 @@
 {
   "id": "langchain",
-  "fetchedAt": "2026-12-17",
+  "fetchedAt": "2026-12-22",
   "posts": [
+    {
+      "title": "Patterns for building persistent agents",
+      "date": "2026-12-19",
+      "url": "https://www.langchain.com/blog/patterns-for-building-persistent-agents",
+      "summary": "Six patterns for building persistent agents with LangSmith Managed Agents, each with the code to set it up.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "Building a CLI for coding agents",
+      "date": "2026-12-18",
+      "url": "https://www.langchain.com/blog/building-a-cli-for-coding-agents",
+      "summary": "Coding agents now send most of the LangSmith CLI's traffic. We rebuilt it around what an agent needs, and on debugging tasks it now uses 30–78% fewer tokens than the raw API.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
+    {
+      "title": "How we built raven-1 to evaluate million-token agent trajectories",
+      "date": "2026-12-16",
+      "url": "https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories",
+      "summary": "How raven-1 pairs a 70M-parameter projection model with a pruned mixture-of-experts decision model to evaluate trajectories of up to 5M tokens at low cost.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "raven-1: a model for evaluating agent trajectories",
+      "date": "2026-12-16",
+      "url": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories",
+      "summary": "raven-1 evaluates agent trajectories spanning millions of tokens at 90% of Opus 5.5's accuracy for 450x less, and points to the evidence behind each answer.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "评测"
+      ]
+    },
     {
       "title": "Protein binder design with Deep Agents and open-weight models",
       "date": "2026-12-15",

@@ -1,7 +1,18 @@
 {
   "id": "moonshot",
-  "fetchedAt": "2026-12-10",
+  "fetchedAt": "2026-12-22",
   "posts": [
+    {
+      "title": "Kimi K3.2 Flash Tech Blog: Cost-Efficient and Fast AI",
+      "date": "2026-12-22",
+      "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+      "summary": "Meet Kimi K3.2 Flash, our first Flash model for everyday work. 1M context, native image and video input support. Excels at coding, reasoning, and agentic tasks.",
+      "source": "技术博客",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
+      ]
+    },
     {
       "title": "Kimi K3.1 Pro Tech Blog: Advancing Open Intelligence",
       "date": "2026-11-04",

@@ -1,7 +1,19 @@
 {
   "id": "fireworks",
-  "fetchedAt": "2026-12-21",
+  "fetchedAt": "2026-12-22",
   "posts": [
+    {
+      "title": "Reusing document KV caches through selective recomputation",
+      "date": "2026-12-21",
+      "url": "https://fireworks.ai/research/reusing-document-kv-caches",
+      "summary": "How much accuracy can we retain when an agent reuses documents across questions? We tested selective recomputation on 4,000 held-out questions.",
+      "source": "Research",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
     {
       "title": "Data Retention Controls and US-only processing on Fireworks",
       "date": "2026-12-18",

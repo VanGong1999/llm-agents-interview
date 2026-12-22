@@ -1,7 +1,17 @@
 {
   "id": "github",
-  "fetchedAt": "2026-12-18",
+  "fetchedAt": "2026-12-22",
   "posts": [
+    {
+      "title": "These are the Copilot skills GitHub employees use every day",
+      "date": "2026-12-21",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+      "summary": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
     {
       "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
       "date": "2026-12-17",

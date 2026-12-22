@@ -1,6 +1,13 @@
 {
   "excluded": [
     {
+      "title": "Updating Claude’s constitution",
+      "date": "2026-12-21",
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "summary": "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
+      "source": "News"
+    },
+    {
       "title": "How T-Mobile uses Claude to reimagine the customer experience",
       "date": "2026-12-17",
       "url": "https://claude.com/resources/articles/how-t-mobile-uses-claude",
