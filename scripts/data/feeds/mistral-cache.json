@@ -1,6 +1,13 @@
 {
   "excluded": [
     {
+      "title": "Mistral Discovery: Open Science Research Team",
+      "date": "2026-12-22",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "summary": "Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics.",
+      "source": "News"
+    },
+    {
       "title": "Mistral Opens Munich Hub to Advance Industrial AI in Germany",
       "date": "2026-09-28",
       "url": "https://mistral.ai/news/hallo-deutschland/",

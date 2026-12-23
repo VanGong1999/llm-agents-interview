@@ -1,7 +1,28 @@
 {
   "id": "baseten",
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "posts": [
+    {
+      "title": "How many GPUs does reinforcement learning take?",
+      "date": "2026-12-22",
+      "url": "https://www.baseten.co/blog/how-many-gpus-does-reinforcement-learning-take/",
+      "summary": "Learn how to estimate the GPU fleet size for a post-training run with napkin math to build intuition for order of magnitude costs and sizing.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "How we build (and build for) internal agents at Baseten",
+      "date": "2026-12-22",
+      "url": "https://www.baseten.co/blog/how-we-build-and-build-for-internal-agents-at-baseten/",
+      "summary": "How we build proactive, event-driven internal agents for operations, and lessons for building yours.",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
     {
       "title": "How we secure sandbox network traffic",
       "date": "2026-12-21",

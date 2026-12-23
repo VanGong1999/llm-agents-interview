@@ -1,6 +1,13 @@
 {
   "excluded": [
     {
+      "title": "Will Claude discover dark matter? No, but it can help (a lot)",
+      "date": "2026-12-22",
+      "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+      "summary": "In this guest post, Ben Safdi, a theoretical particle physics professor at UC Berkeley who focuses on understanding the microscopic nature of dark matter, shares how he and his collaborators are using Claude to accelerate the process of discovering dark matter by developing the Cal Axion LC (CAL) experiment.",
+      "source": "Research"
+    },
+    {
       "title": "Updating Claude’s constitution",
       "date": "2026-12-21",
       "url": "https://www.anthropic.com/news/updating-claudes-constitution",

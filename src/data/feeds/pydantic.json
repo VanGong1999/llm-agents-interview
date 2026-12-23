@@ -1,7 +1,17 @@
 {
   "id": "pydantic",
-  "fetchedAt": "2026-12-12",
+  "fetchedAt": "2026-12-23",
   "posts": [
+    {
+      "title": "Pax 1.0 and Pydantic AI Harness 1.0: 100+ capabilities",
+      "date": "2026-12-18",
+      "url": "https://pydantic.dev/articles/pax-harness-1-0",
+      "summary": "Pax 1.0 and Pydantic AI Harness 1.0 are here: 100+ agent capabilities, remote sandboxes via /workspace, the road from Code Puppy, Prism, and Paxie.",
+      "source": "Engineering",
+      "topics": [
+        "Agent"
+      ]
+    },
     {
       "title": "From Claude Code skills to domain-specific agents with Pax",
       "date": "2026-12-10",

@@ -1,7 +1,32 @@
 {
   "id": "fireworks",
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "posts": [
+    {
+      "title": "Cost-efficient inference for background agents with Flex and Spot",
+      "date": "2026-12-22",
+      "url": "https://fireworks.ai/blog/flex-spot-generally-available",
+      "summary": "Flex and Spot are generally available on Fireworks. Run background agents, evals and data generation for less, with free cached input on DeepSeek V4.1 Flash 1214 Flex.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "评测",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Getting better performance per dollar with MiniMax M4",
+      "date": "2026-12-21",
+      "url": "https://fireworks.ai/blog/minimax-m4-agent-performance-and-cost",
+      "summary": "Use state-of-the-art, open-source LLMs and image models at blazing fast speed, or fine-tune and deploy your own at no additional cost with Fireworks AI!",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
     {
       "title": "Reusing document KV caches through selective recomputation",
       "date": "2026-12-21",

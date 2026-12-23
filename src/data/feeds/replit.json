@@ -1,7 +1,17 @@
 {
   "id": "replit",
-  "fetchedAt": "2026-12-10",
+  "fetchedAt": "2026-12-23",
   "posts": [
+    {
+      "title": "Home-Field Advantage in Cyber Defense",
+      "date": "2026-12-23",
+      "url": "https://replit.com/blog/reclaiming-home-field-advantage-cyber-defense",
+      "summary": "AI can now find and fix flaws at machine speed. Digital-twin wargaming can give America’s water systems and community banks back their home-field advantage.",
+      "source": "Blog",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
     {
       "title": "The Rise of the Self-Driving Company",
       "date": "2026-10-26",

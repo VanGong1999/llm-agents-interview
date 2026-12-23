@@ -1,7 +1,20 @@
 {
   "id": "vllm",
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "posts": [
+    {
+      "title": "Exploiting Activation Sparsity in Amazon Ergo",
+      "date": "2026-12-22",
+      "url": "https://vllm.ai/blog/2026-12-22-ergo-activation-sparsity",
+      "summary": "Ergo’s ReLU² activations let specialized vLLM kernels skip unused expert weights, speeding up memory-bound decode by up to 16% on Hopper and Blackwell GPUs.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "对齐与安全",
+        "上下文与记忆",
+        "AI Infra"
+      ]
+    },
     {
       "title": "Introducing recipes.vllm-sr.ai: Ready-to-Run Routing for Your Agents, on Any Model and Any Hardware",
       "date": "2026-12-21",

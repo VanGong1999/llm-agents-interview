@@ -1,7 +1,17 @@
 {
   "id": "github",
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "posts": [
+    {
+      "title": "What if your data analytics agent can learn in between requests?",
+      "date": "2026-12-22",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+      "summary": "This is a first step toward a self-improving analytics agent.",
+      "source": "AI & ML",
+      "topics": [
+        "Agent"
+      ]
+    },
     {
       "title": "These are the Copilot skills GitHub employees use every day",
       "date": "2026-12-21",

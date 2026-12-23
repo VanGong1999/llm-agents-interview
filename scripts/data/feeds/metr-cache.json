@@ -1,6 +1,27 @@
 {
   "excluded": [
     {
+      "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+      "date": "2026-12-22",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "summary": "METR researchers embedded at Anthropic assessed whether Anthropic's internal agents could get away with serious harm without being stopped by its monitoring and control systems.",
+      "source": "Research & Evaluations"
+    },
+    {
+      "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
+      "date": "2026-12-22",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+      "summary": "METR researchers embedded at Anthropic investigated misalignment in Anthropic's models, looking for the most severe misaligned actions the models would plausibly take in realistic situations.",
+      "source": "Research & Evaluations"
+    },
+    {
+      "title": "Summary of METR's review of evidence regarding Amazon Ergo",
+      "date": "2026-12-22",
+      "url": "https://metr.org/blog/2026-12-22-amazon-ergo/",
+      "summary": "A summary of METR's review of Amazon's evidence on loss-of-control risks posed by Amazon Ergo",
+      "source": "Research & Evaluations"
+    },
+    {
       "title": "Review of the \"Risks from automated R&D\" section in Anthropic's Risk Report (August 2026)",
       "date": "2026-11-05",
       "url": "https://metr.org/blog/2026-11-05-rd-section-anthropic-risk-report-august-2026-review/",

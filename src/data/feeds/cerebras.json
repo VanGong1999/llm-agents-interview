@@ -1,6 +1,6 @@
 {
   "id": "cerebras",
-  "fetchedAt": "2026-12-17",
+  "fetchedAt": "2026-12-23",
   "posts": [
     {
       "title": "Gimlet Labs Deploys Ultrafast Inference Cluster Powered by NVIDIA and Cerebras into Production",
@@ -11,6 +11,16 @@
       "topics": [
         "Agent",
         "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Inkling 2 Small: Unique Attention, Optimized on Cerebras",
+      "date": "2026-12-14",
+      "url": "https://www.cerebras.ai/blog/inkling-2-small-unique-attention-optimized-on-cerebras",
+      "summary": "Last week, Cerebras released support for Thinking Machines’ Inkling 2 Small model , a top US model that excels at long-horizon autonomous work and creative tasks. You can test it out at up to 2,000 tokens per second interactivity. In this blog we’ll walk through technical details on the model’s unique architecture and…",
+      "source": "Blog",
+      "topics": [
         "AI Infra"
       ]
     },

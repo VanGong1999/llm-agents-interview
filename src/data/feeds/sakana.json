@@ -1,7 +1,17 @@
 {
   "id": "sakana",
-  "fetchedAt": "2026-12-12",
+  "fetchedAt": "2026-12-23",
   "posts": [
+    {
+      "title": "「AIオールイン」のDeNAは、なぜSakana Marlinを選んだのか",
+      "date": "2026-12-23",
+      "url": "https://sakana.ai/dena-marlin/",
+      "summary": "「AIオールイン」のDeNAは、なぜSakana Marlinを選んだのか",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
     {
       "title": "日立製作所と、サイバーセキュリティとソブリンAIの分野で戦略的アライアンスを締結",
       "date": "2026-12-11",

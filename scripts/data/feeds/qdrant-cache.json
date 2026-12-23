@@ -1,6 +1,13 @@
 {
   "excluded": [
     {
+      "title": "Sparse Search in Qdrant: What's Now and What's Next",
+      "date": "2026-12-03",
+      "url": "https://qdrant.tech/articles/sparse-search-now-and-next/",
+      "summary": "We go through the internals of sparse search in Qdrant, the optimizations we have in place to make inverted indexes faster, and a recent paper that claims exact sparse search can be up to 84x faster than ours.",
+      "source": "技术文章"
+    },
+    {
       "title": "Approximate Sparse Search in Qdrant: Speed Up Retrieval by Cutting Dimensions",
       "date": "2026-12-02",
       "url": "https://qdrant.tech/articles/sparse-query-cutting/",

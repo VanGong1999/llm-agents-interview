@@ -1,6 +1,13 @@
 {
   "excluded": [
     {
+      "title": "Opening an OpenAI Office in Canada",
+      "date": "2026-12-22",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "source": "Company"
+    },
+    {
       "title": "GPT-Ada helps physicists make progress on decades-old problems",
       "date": "2026-12-21",
       "url": "https://openai.com/index/gpt-ada-physics",
