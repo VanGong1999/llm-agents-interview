@@ -1,7 +1,21 @@
 {
   "id": "fireworks",
-  "fetchedAt": "2026-12-23",
+  "fetchedAt": "2026-12-24",
   "posts": [
+    {
+      "title": "Open models are changing the economics of AI agents",
+      "date": "2026-12-23",
+      "url": "https://fireworks.ai/blog/open-models-are-rapidly-changing-the-economics-of-building-ai-agents",
+      "summary": "DeepSeek V4.1 Flash rivals frontier models on some agentic tasks at 98% lower inference cost. We studied 13 SII benchmarks to see where the gap remains.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "评测",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
     {
       "title": "Cost-efficient inference for background agents with Flex and Spot",
       "date": "2026-12-22",
@@ -12,6 +26,18 @@
         "Agent",
         "推理工程",
         "评测",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Privacy by design: guarding against context corruption",
+      "date": "2026-12-22",
+      "url": "https://fireworks.ai/research/privacy-by-design-fireworks-approach-to-the-dangers-of-context-corruption",
+      "summary": "Context corruption can turn a KV cache bug into a privacy leak. See how Fireworks validates every KV entry on the GPU before attention reads it.",
+      "source": "Research",
+      "topics": [
+        "推理工程",
+        "上下文与记忆",
         "AI Infra"
       ]
     },

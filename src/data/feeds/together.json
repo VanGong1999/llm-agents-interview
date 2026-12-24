@@ -1,6 +1,6 @@
 {
   "id": "together",
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-24",
   "posts": [
     {
       "title": "How we manage the lifecycle of ZDR prompts",
@@ -9,6 +9,18 @@
       "summary": "We believe an inference platform should offer control over the data that is sent to and from the models. For this reason, we offer Zero Data Retention support with our inference endpoints.",
       "source": "Blog",
       "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Together AI adds native SkyPilot support for GPU Clusters",
+      "date": "2026-12-21",
+      "url": "https://www.together.ai/blog/skypilot-gpu-clusters",
+      "summary": "We're excited to announce native SkyPilot support on Together GPU Clusters. Frontier AI teams can now connect a Together cluster to SkyPilot with one command and run training, RL, batch inference, and serving on it in minutes.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL",
         "推理工程",
         "AI Infra"
       ]

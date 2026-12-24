@@ -1,7 +1,17 @@
 {
   "id": "anthropic",
-  "fetchedAt": "2026-12-23",
+  "fetchedAt": "2026-12-24",
   "posts": [
+    {
+      "title": "Tools for building a golden library for all of mathematics",
+      "date": "2026-12-23",
+      "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
+      "summary": "Our engineers have been working with mathematicians to formalize the current state of quantum topology in Lean. In a guest post, the quantum topologist David Jordan discusses building this library and how he hopes it might help mathematicians.",
+      "source": "Research",
+      "topics": [
+        "Agent"
+      ]
+    },
     {
       "title": "OSS Scanner: Early results and updates",
       "date": "2026-12-22",

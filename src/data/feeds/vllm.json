@@ -1,7 +1,19 @@
 {
   "id": "vllm",
-  "fetchedAt": "2026-12-23",
+  "fetchedAt": "2026-12-24",
   "posts": [
+    {
+      "title": "GLM-5.4 on vLLM: Day-0 Support for Large Looped Model",
+      "date": "2026-12-23",
+      "url": "https://vllm.ai/blog/2026-12-23-glm54-day0",
+      "summary": "vLLM supports GLM-5.4 on day 0: a 754B looped MoE that runs its middle 28 layers twice. 465 tok/s per user for one agentic session and 65.6K tok/s per GPU at hi",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
     {
       "title": "Exploiting Activation Sparsity in Amazon Ergo",
       "date": "2026-12-22",

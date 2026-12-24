@@ -1,7 +1,18 @@
 {
   "id": "baseten",
-  "fetchedAt": "2026-12-23",
+  "fetchedAt": "2026-12-24",
   "posts": [
+    {
+      "title": "Inference engineering for decision models",
+      "date": "2026-12-23",
+      "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
+      "summary": "This article details the inference engineering work required to serve decision models with extraordinarily low latency at scale in production.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
     {
       "title": "How many GPUs does reinforcement learning take?",
       "date": "2026-12-22",

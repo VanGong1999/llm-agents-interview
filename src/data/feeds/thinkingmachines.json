@@ -1,7 +1,17 @@
 {
   "id": "thinkingmachines",
-  "fetchedAt": "2026-12-19",
+  "fetchedAt": "2026-12-24",
   "posts": [
+    {
+      "title": "Taming Reward Seeking in Inkling 2 Small and Mini",
+      "date": "2026-12-23",
+      "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
+      "summary": "How we measured and mitigated reward-seeking misbehavior during training of Inkling 2 Small and Mini.",
+      "source": "Connectionism",
+      "topics": [
+        "大模型研究"
+      ]
+    },
     {
       "title": "TinkerBench: Measuring Agent Performance on Fine-Tuning Tasks",
       "date": "2026-12-18",

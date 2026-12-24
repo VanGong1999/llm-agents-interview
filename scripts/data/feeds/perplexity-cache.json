@@ -152,5 +152,12 @@
   "aliases": {},
   "archives": [
     "https://www.perplexity.ai/sitemap.xml"
+  ],
+  "retry": [
+    {
+      "url": "https://www.perplexity.ai/hub/blog/types-of-rag",
+      "source": "Hub",
+      "listed": {}
+    }
   ]
 }

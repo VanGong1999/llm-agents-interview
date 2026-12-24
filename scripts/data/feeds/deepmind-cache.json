@@ -1,6 +1,13 @@
 {
   "excluded": [
     {
+      "title": "Transforming raw NMR spectra into precise molecular structures",
+      "date": "2026-12-23",
+      "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+      "summary": "Hadi Tavassol, Visiting Faculty Researcher, and Eric First, Software Engineer, Google Research",
+      "source": "Google Research"
+    },
+    {
       "title": "Mathematical proof discovery with Gemini",
       "date": "2026-12-18",
       "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",

@@ -1,6 +1,13 @@
 {
   "excluded": [
     {
+      "title": "Expanding Availability of RBAC, Audit Logs, SSO, and SCIM for Modal Workspaces",
+      "date": "2026-12-23",
+      "url": "https://modal.com/blog/expanding-availability-of-rbac-audit-logs-sso-and-scim-for-modal-workspaces",
+      "summary": "We're making Role-Based Access Control (RBAC), Audit Logs, Single Sign-On (SSO), and System for Cross-Domain Identity Management (SCIM) available to Modal users.",
+      "source": "Blog"
+    },
+    {
       "title": "How Inductive runs fast, isolated FEP simulations at scale on Modal",
       "date": "2026-12-16",
       "url": "https://modal.com/blog/inductive-fep-simulations-modal",

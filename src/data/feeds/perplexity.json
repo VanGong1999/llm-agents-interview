@@ -1,7 +1,17 @@
 {
   "id": "perplexity",
-  "fetchedAt": "2026-12-23",
+  "fetchedAt": "2026-12-24",
   "posts": [
+    {
+      "title": "How Perplexity made sessions faster",
+      "date": "2026-12-23",
+      "url": "https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster",
+      "summary": "Perplexity engineers and Teammates cut in-app session loads on web with smarter data fetching and leaner rendering",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
     {
       "title": "How do AI detectors work? A 101 guide with sample tests",
       "date": "2026-12-22",

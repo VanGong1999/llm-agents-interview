@@ -1,7 +1,29 @@
 {
   "id": "pydantic",
-  "fetchedAt": "2026-12-23",
+  "fetchedAt": "2026-12-24",
   "posts": [
+    {
+      "title": "How to choose the right LLM for your AI agent",
+      "date": "2026-12-23",
+      "url": "https://pydantic.dev/articles/how-to-choose-an-llm-for-ai-agents",
+      "summary": "The best LLM for AI agents depends on cost per task, not price per token. We ran 57 models on six agent benchmarks with Pydantic Evals and Pydantic Logfire.",
+      "source": "Engineering",
+      "topics": [
+        "Agent",
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "LLM access for every team without sharing API keys",
+      "date": "2026-12-22",
+      "url": "https://pydantic.dev/articles/llm-access-without-shared-api-keys",
+      "summary": "Give each team its own Pydantic AI Gateway key with a spending limit, keep provider keys out of every repo, and charge LLM spend back per team with SQL.",
+      "source": "Engineering",
+      "topics": [
+        "大模型研究"
+      ]
+    },
     {
       "title": "Pax 1.0 and Pydantic AI Harness 1.0: 100+ capabilities",
       "date": "2026-12-18",

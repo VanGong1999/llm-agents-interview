@@ -1,7 +1,28 @@
 {
   "id": "openai",
-  "fetchedAt": "2026-12-23",
+  "fetchedAt": "2026-12-24",
   "posts": [
+    {
+      "title": "A Sonnet for Another Machine",
+      "date": "2026-12-23",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "source": "Safety & Alignment",
+      "topics": [
+        "Agent",
+        "对齐与安全"
+      ]
+    },
+    {
+      "title": "Animating worlds",
+      "date": "2026-12-23",
+      "url": "https://openai.com/index/animating-worlds",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "source": "Research",
+      "topics": [
+        "大模型研究"
+      ]
+    },
     {
       "title": "An update on OpenAI’s approach to safety cases",
       "date": "2026-12-22",
