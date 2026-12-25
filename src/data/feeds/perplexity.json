@@ -1,6 +1,6 @@
 {
   "id": "perplexity",
-  "fetchedAt": "2026-12-24",
+  "fetchedAt": "2026-12-25",
   "posts": [
     {
       "title": "How Perplexity made sessions faster",
@@ -10,6 +10,17 @@
       "source": "Hub",
       "topics": [
         "Agent"
+      ]
+    },
+    {
+      "title": "Types of RAG: Architectures, Use Cases, and Examples",
+      "date": "2026-12-23",
+      "url": "https://www.perplexity.ai/hub/blog/types-of-rag",
+      "summary": "Explore the main types of RAG—basic, advanced, modular, agentic, and hybrid—with architecture breakdowns and use cases.",
+      "source": "Hub",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
       ]
     },
     {

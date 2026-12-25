@@ -1,7 +1,29 @@
 {
   "id": "pydantic",
-  "fetchedAt": "2026-12-24",
+  "fetchedAt": "2026-12-25",
   "posts": [
+    {
+      "title": "Bitter Lesson-proof primitives for trustworthy AI agents",
+      "date": "2026-12-24",
+      "url": "https://pydantic.dev/articles/trustworthy-agent-primitives",
+      "summary": "Agent fleets are scaling past human oversight. A harness's main job is now keeping each model's world model accurate: who said what, when, with what authority.",
+      "source": "Engineering",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "AI agent quality gates: block releases when evals fail",
+      "date": "2026-12-23",
+      "url": "https://pydantic.dev/articles/ai-agent-quality-gates",
+      "summary": "Run Pydantic Evals in GitHub Actions, fail the build on a low pass rate or a single policy violation, and compare runs by branch in Pydantic Logfire.",
+      "source": "Engineering",
+      "topics": [
+        "Agent",
+        "评测"
+      ]
+    },
     {
       "title": "How to choose the right LLM for your AI agent",
       "date": "2026-12-23",

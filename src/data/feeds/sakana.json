@@ -1,7 +1,27 @@
 {
   "id": "sakana",
-  "fetchedAt": "2026-12-23",
+  "fetchedAt": "2026-12-25",
   "posts": [
+    {
+      "title": "Sakana AI、経済産業省・NEDOの研究開発事業に採択〜「Sakana Sawara」開発を加速〜",
+      "date": "2026-12-25",
+      "url": "https://sakana.ai/nedo-sawara/",
+      "summary": "Sakana AI、経済産業省・NEDOの研究開発事業に採択〜「Sakana Sawara」開発を加速〜",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "国立情報学研究所とSakana AIがAI開発に向けた協定書を締結",
+      "date": "2026-12-25",
+      "url": "https://sakana.ai/nii-press-release/",
+      "summary": "国立情報学研究所とSakana AIがAI開発に向けた協定書を締結",
+      "source": "Research Blog",
+      "topics": [
+        "大模型研究"
+      ]
+    },
     {
       "title": "「AIオールイン」のDeNAは、なぜSakana Marlinを選んだのか",
       "date": "2026-12-23",
