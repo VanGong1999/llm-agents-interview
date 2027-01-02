@@ -108,5 +108,15 @@
   "url": "https://mp.weixin.qq.com/s/idiOfYszukVKvLvSG1Zk9g",
   "chars": 15594,
   "images": 59
+ },
+ {
+  "n": 12,
+  "file": "12-第12讲LLM服务中的推测解码.md",
+  "title": "哈佛 Agent 系统课第 12 讲：LLM 服务中的推测解码",
+  "author": "橙研所",
+  "published": "2026-12-14",
+  "url": "https://mp.weixin.qq.com/s/nGovDIy8sCDTsxnYNCtbkw",
+  "chars": 27284,
+  "images": 78
  }
 ]

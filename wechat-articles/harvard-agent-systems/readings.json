@@ -97,6 +97,17 @@
     {"label": "课件：11_llm_serving_basics_3.pdf", "url": "https://cs2680.seas.harvard.edu/slides/11_llm_serving_basics_3.pdf"},
     {"label": "选读：Research Acceleration: View from inside OpenAI", "url": "https://openai.com/index/research-acceleration-view-inside-openai/"}
    ]
+  },
+  {
+   "title": "第 12 讲 · LLM 服务中的推测解码",
+   "items": [
+    {"label": "课件：12_llm_serving_spec_decoding.pdf", "url": "https://cs2680.seas.harvard.edu/slides/12_llm_serving_spec_decoding.pdf"},
+    {"label": "选读：Fast Inference from Transformers via Speculative Decoding", "url": "https://arxiv.org/abs/2211.17192"},
+    {"label": "选读：EAGLE", "url": "https://arxiv.org/abs/2401.15077"},
+    {"label": "选读：Medusa", "url": "https://arxiv.org/abs/2401.10774"},
+    {"label": "选读：DSpark", "url": "https://arxiv.org/abs/2607.05147"},
+    {"label": "课程 more reading 页", "url": "https://cs2680.seas.harvard.edu/readings/nov-11.html"}
+   ]
   }
  ]
 }

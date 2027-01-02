@@ -11,7 +11,9 @@
   "https://mp.weixin.qq.com/s/f--w8lLt9O_wSEuUS9_5Hw",
   "https://mp.weixin.qq.com/s/YCpZpurponoUm8wv3Gs9qg",
   "https://mp.weixin.qq.com/s/W2qMQTvX5LtiFf9_YxwICA",
-  "https://mp.weixin.qq.com/s/-8WjwACeOch6JEyBq2RAJw"
+  "https://mp.weixin.qq.com/s/-8WjwACeOch6JEyBq2RAJw",
+  "https://mp.weixin.qq.com/s/XWxytr4xiUc9uqKbXn4qZg",
+  "https://mp.weixin.qq.com/s/WYL1CCc1caQaqYxNzDyySA"
  ],
  "index": [
   {
@@ -133,6 +135,26 @@
    "url": "https://mp.weixin.qq.com/s/-8WjwACeOch6JEyBq2RAJw",
    "chars": 5136,
    "images": 17
+  },
+  {
+   "n": 13,
+   "file": "13-斯坦福AI编程课第14讲AI原生团队怎么管网关安全与token账单.md",
+   "title": "斯坦福 AI 编程课第 14 讲：AI 原生团队，怎么管网关、安全与 token 账单",
+   "author": "橙研所",
+   "pub": "2026-12-04",
+   "url": "https://mp.weixin.qq.com/s/XWxytr4xiUc9uqKbXn4qZg",
+   "chars": 7221,
+   "images": 20
+  },
+  {
+   "n": 14,
+   "file": "14-斯坦福AI编程课第15讲软件品味与工程的未来技能保质期还剩几年.md",
+   "title": "斯坦福 AI 编程课第 15 讲：软件品味与工程的未来，技能保质期还剩几年",
+   "author": "橙研所",
+   "pub": "2026-12-07",
+   "url": "https://mp.weixin.qq.com/s/WYL1CCc1caQaqYxNzDyySA",
+   "chars": 6411,
+   "images": 18
   }
  ]
 }

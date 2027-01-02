@@ -22,9 +22,9 @@ wechat-articles/
 | 专题 | 篇数 | 图片 | 对应的 docs/ 目录 |
 |------|------|------|------------------|
 | `agent-evaluation` | 4 | 83 | `docs/02-themes/10-evals-and-quality/meituan-agent-evals/` |
-| `stanford-agent-engineering` | 17 | 1208 | `docs/01-course-packs/斯坦福Agent工程课/` |
-| `stanford-ai-coding` | 12 | 237 | `docs/01-course-packs/斯坦福AI编程课/` |
-| `harvard-agent-systems` | 11 | 419 | `docs/01-course-packs/哈佛Agent系统课/` |
+| `stanford-agent-engineering` | 18 | 1292 | `docs/01-course-packs/斯坦福Agent工程课/` |
+| `stanford-ai-coding` | 14 | 275 | `docs/01-course-packs/斯坦福AI编程课/` |
+| `harvard-agent-systems` | 12 | 497 | `docs/01-course-packs/哈佛Agent系统课/` |
 | `orange-lab-essays` | 6 | 45 | `docs/02-themes/16-applications/agent-product-essays/` |
 | `cmu-ai-agents` | 14 | 142 | `docs/01-course-packs/卡内基梅隆AI-Agents课程/` |
 

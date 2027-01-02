@@ -1,6 +1,6 @@
 # 斯坦福 Agent 工程课 — 抓取索引
 
-来源：微信公众号「橙研所」，共 17 篇，正文与配图均已离线保存。
+来源：微信公众号「橙研所」，共 18 篇，正文与配图均已离线保存。
 
 - `articles/` — 抓取到的原始 Markdown（正文 + 本地图片引用）
 - `images/` — 全部配图（已按原始分辨率下载）
@@ -27,3 +27,4 @@
 | 15 | [斯坦福 agent 课第 1 讲必读：从模型到系统](articles/15-斯坦福agent课第1讲必读从模型到系统.md) | 橙研所 | 2026-09-25 | 6907 | 2 | [链接](https://mp.weixin.qq.com/s/LvxDO-NGuhFvwVlUi4oJyA) |
 | 16 | [agent 工作流：斯坦福 agent 课第 1 讲选读](articles/16-agent工作流斯坦福agent课第1讲选读.md) | 橙研所 | 2026-09-25 | 3630 | 1 | [链接](https://mp.weixin.qq.com/s/NNdjF2eyeGbWxlU6D_IcVA) |
 | 17 | [斯坦福 Agent 工程课第 1 讲选读：自动化 AI 研究能走多远](articles/17-斯坦福Agent工程课第1讲选读自动化AI研究能走多远.md) | 橙研所 | 2026-09-25 | 12656 | 11 | [链接](https://mp.weixin.qq.com/s?__biz=MzA4MTU0Nzc2MQ==&mid=2453074741&idx=4&sn=acef26751bdec236d1357245c547522b&chksm=8902455a267077848fa42920ba2af505295777a6b990662bbacfde4ec10f4ab24739aa2406ad#rd) |
+| 18 | [斯坦福 Agent 工程课第 18 讲：Coding Agent 进化史，评测与脚手架怎样互相推着走](articles/18-斯坦福Agent工程课第18讲CodingAgent进化史评测与脚手架怎样互相推.md) | 橙研所 | 2026-12-02 | 19902 | 84 | [链接](https://mp.weixin.qq.com/s/zqvmBVASau9mnR2acA_vKQ) |

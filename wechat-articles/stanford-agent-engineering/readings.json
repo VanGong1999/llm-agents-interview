@@ -120,6 +120,12 @@
    ]
   },
   {
+   "title": "第 18 讲 · Coding Agent 进化史，评测与脚手架怎样互相推着走",
+   "items": [
+    {"label": "课件：lecture18.pdf", "url": "https://web.stanford.edu/class/cs329z/slides/lecture18.pdf"}
+   ]
+  },
+  {
    "title": "第 1 讲必读 · 从模型到系统",
    "items": [
     {"label": "选读：The Shift from Models to Compound AI Systems", "url": "https://bair.berkeley.edu/blog/2024/02/18/compound-ai-systems/", "note": "Berkeley BAIR"},

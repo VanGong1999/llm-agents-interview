@@ -16,7 +16,8 @@
   "https://mp.weixin.qq.com/s/-Odf01ZDrllZbE5wJxENjA",
   "https://mp.weixin.qq.com/s/LvxDO-NGuhFvwVlUi4oJyA",
   "https://mp.weixin.qq.com/s/NNdjF2eyeGbWxlU6D_IcVA",
-  "https://mp.weixin.qq.com/s?__biz=MzA4MTU0Nzc2MQ==&mid=2453074741&idx=4&sn=acef26751bdec236d1357245c547522b&chksm=89c16e6de3f6f6b20c90fcc1fcfe82f6a5ccc4039e73d140ad0470120af3c3441c62c02f2f15&scene=126&sessionid=1796018343&subscene=91&clicktime=1796018409&enterid=1796018409"
+  "https://mp.weixin.qq.com/s?__biz=MzA4MTU0Nzc2MQ==&mid=2453074741&idx=4&sn=acef26751bdec236d1357245c547522b&chksm=89c16e6de3f6f6b20c90fcc1fcfe82f6a5ccc4039e73d140ad0470120af3c3441c62c02f2f15&scene=126&sessionid=1796018343&subscene=91&clicktime=1796018409&enterid=1796018409",
+  "https://mp.weixin.qq.com/s/zqvmBVASau9mnR2acA_vKQ"
  ],
  "index": [
   {
@@ -188,6 +189,16 @@
    "url": "https://mp.weixin.qq.com/s?__biz=MzA4MTU0Nzc2MQ==&mid=2453074741&idx=4&sn=acef26751bdec236d1357245c547522b&chksm=8902455a267077848fa42920ba2af505295777a6b990662bbacfde4ec10f4ab24739aa2406ad#rd",
    "chars": 12656,
    "images": 11
+  },
+  {
+   "n": 18,
+   "file": "18-斯坦福Agent工程课第18讲CodingAgent进化史评测与脚手架怎样互相推.md",
+   "title": "斯坦福 Agent 工程课第 18 讲：Coding Agent 进化史，评测与脚手架怎样互相推着走",
+   "author": "橙研所",
+   "pub": "2026-12-02",
+   "url": "https://mp.weixin.qq.com/s/zqvmBVASau9mnR2acA_vKQ",
+   "chars": 19902,
+   "images": 84
   }
  ]
 }

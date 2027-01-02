@@ -1,6 +1,6 @@
 # 斯坦福 AI 编程课 — 抓取索引
 
-来源：微信公众号「橙研所」，共 12 篇，正文与配图均已离线保存。
+来源：微信公众号「橙研所」，共 14 篇，正文与配图均已离线保存。
 
 - `articles/` — 抓取到的原始 Markdown（正文 + 本地图片引用）
 - `images/` — 全部配图（已按原始分辨率下载）
@@ -22,3 +22,5 @@
 | 10 | [斯坦福 AI 编程课第 11 讲：代码写快了，评审成了新瓶颈](articles/10-斯坦福AI编程课第11讲代码写快了评审成了新瓶颈.md) | 橙研所 | 2026-11-18 | 4775 | 16 | [链接](https://mp.weixin.qq.com/s/YCpZpurponoUm8wv3Gs9qg) |
 | 11 | [斯坦福 AI 编程课第 12 讲：后台 agent，把并行还给你](articles/11-斯坦福AI编程课第12讲后台agent把并行还给你.md) | 橙研所 | 2026-11-19 | 5043 | 16 | [链接](https://mp.weixin.qq.com/s/W2qMQTvX5LtiFf9_YxwICA) |
 | 12 | [斯坦福 AI 编程课第 13 讲：软件工厂，让系统自己跑、自己改](articles/12-斯坦福AI编程课第13讲软件工厂让系统自己跑自己改.md) | 橙研所 | 2026-11-20 | 5136 | 17 | [链接](https://mp.weixin.qq.com/s/-8WjwACeOch6JEyBq2RAJw) |
+| 13 | [斯坦福 AI 编程课第 14 讲：AI 原生团队，怎么管网关、安全与 token 账单](articles/13-斯坦福AI编程课第14讲AI原生团队怎么管网关安全与token账单.md) | 橙研所 | 2026-12-04 | 7221 | 20 | [链接](https://mp.weixin.qq.com/s/XWxytr4xiUc9uqKbXn4qZg) |
+| 14 | [斯坦福 AI 编程课第 15 讲：软件品味与工程的未来，技能保质期还剩几年](articles/14-斯坦福AI编程课第15讲软件品味与工程的未来技能保质期还剩几年.md) | 橙研所 | 2026-12-07 | 6411 | 18 | [链接](https://mp.weixin.qq.com/s/WYL1CCc1caQaqYxNzDyySA) |

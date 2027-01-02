@@ -1,6 +1,6 @@
 # 哈佛 Agent 系统课 — 抓取索引
 
-来源：微信公众号「橙研所」，共 11 篇，正文与配图均已离线保存。
+来源：微信公众号「橙研所」，共 12 篇，正文与配图均已离线保存。
 
 - `articles/` — 抓取到的原始 Markdown（正文 + 本地图片引用）
 - `images/` — 全部配图（已按原始分辨率下载）
@@ -21,3 +21,4 @@
 | 9 | [哈佛 Agent 系统课第 10 讲：GPU 入门，三个极限和 roofline](articles/09-哈佛Agent系统课第10讲GPU入门三个极限和roofline.md) | 橙研所 | 2026-10-31 | 13535 | 42 | [链接](https://mp.weixin.qq.com/s/lVHpps_BEV5D68EYz3iYaA) |
 | 10 | [哈佛 Agent 系统课第 10 讲（下）：GPU 编程，从 4096 个线程块到 megakernel](articles/10-哈佛Agent系统课第10讲下GPU编程从4096个线程块到megakernel.md) | 橙研所 | 2026-11-06 | 13218 | 44 | [链接](https://mp.weixin.qq.com/s/c6KSLaQwFTg5z20umGHBIw) |
 | 11 | [哈佛 Agent 系统课第 11 讲：从 TTFT 到 NVLink，serving 的调度与并行](articles/11-哈佛Agent系统课第11讲从TTFT到NVLinkserving的调度与并行.md) | 橙研所 | 2026-11-07 | 15594 | 59 | [链接](https://mp.weixin.qq.com/s/idiOfYszukVKvLvSG1Zk9g) |
+| 12 | [哈佛 Agent 系统课第 12 讲：LLM 服务中的推测解码](articles/12-哈佛Agent系统课第12讲LLM服务中的推测解码.md) | 橙研所 | 2026-12-14 | 27284 | 78 | [链接](https://mp.weixin.qq.com/s/nGovDIy8sCDTsxnYNCtbkw) |

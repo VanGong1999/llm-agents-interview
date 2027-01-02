@@ -1,6 +1,6 @@
 # 斯坦福 AI 编程课
 
-微信公众号「橙研所」系列，共 12 篇。正文与配图已离线保存，逐篇对照原文做过字符级校验。
+微信公众号「橙研所」系列，共 14 篇。正文与配图已离线保存，逐篇对照原文做过字符级校验。
 
 > 正文保留原文措辞，未经改写。
 
@@ -18,6 +18,8 @@
 | 10 | [斯坦福 AI 编程课第 11 讲：代码写快了，评审成了新瓶颈](./10-第11讲代码写快了评审成了新瓶颈.md) | 2026-11-18 | 4775 | 16 | [链接](https://mp.weixin.qq.com/s/YCpZpurponoUm8wv3Gs9qg) |
 | 11 | [斯坦福 AI 编程课第 12 讲：后台 agent，把并行还给你](./11-第12讲后台agent把并行还给你.md) | 2026-11-19 | 5043 | 16 | [链接](https://mp.weixin.qq.com/s/W2qMQTvX5LtiFf9_YxwICA) |
 | 12 | [斯坦福 AI 编程课第 13 讲：软件工厂，让系统自己跑、自己改](./12-第13讲软件工厂让系统自己跑自己改.md) | 2026-11-20 | 5136 | 17 | [链接](https://mp.weixin.qq.com/s/-8WjwACeOch6JEyBq2RAJw) |
+| 13 | [斯坦福 AI 编程课第 14 讲：AI 原生团队，怎么管网关、安全与 token 账单](./13-第14讲AI原生团队怎么管网关安全与token账单.md) | 2026-12-04 | 7221 | 20 | [链接](https://mp.weixin.qq.com/s/XWxytr4xiUc9uqKbXn4qZg) |
+| 14 | [斯坦福 AI 编程课第 15 讲：软件品味与工程的未来，技能保质期还剩几年](./14-第15讲软件品味与工程的未来技能保质期还剩几年.md) | 2026-12-07 | 6411 | 18 | [链接](https://mp.weixin.qq.com/s/WYL1CCc1caQaqYxNzDyySA) |
 
 ## 课程官网与推荐阅读
 
@@ -81,6 +83,14 @@
 ### 第 13 讲 · 软件工厂，让系统自己跑、自己改
 
 - [课件](https://docs.google.com/presentation/d/1hxlLspHQ2WOs2tZmCN3gdDi7dfbbRorxzPr65HyyE6Y/export/pdf)
+
+### 第 14 讲 · AI 原生团队，怎么管网关、安全与 token 账单
+
+- [课件](https://docs.google.com/presentation/d/1_IFHgkackR6CIrV-emKKN65FD-1GJxvT0fmifVgSf-8/export/pdf)
+
+### 第 15 讲 · 软件品味与工程的未来，技能保质期还剩几年
+
+- [课件](https://docs.google.com/presentation/d/1aNInh2nx8cvw5hy3qW6Nt3RfKoiw2oIMXml9min_H5I/export/pdf)
 
 
 ## 版权与来源

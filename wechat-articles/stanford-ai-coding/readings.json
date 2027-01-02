@@ -82,6 +82,18 @@
    "items": [
     {"label": "课件", "url": "https://docs.google.com/presentation/d/1hxlLspHQ2WOs2tZmCN3gdDi7dfbbRorxzPr65HyyE6Y/export/pdf"}
    ]
+  },
+  {
+   "title": "第 14 讲 · AI 原生团队，怎么管网关、安全与 token 账单",
+   "items": [
+    {"label": "课件", "url": "https://docs.google.com/presentation/d/1_IFHgkackR6CIrV-emKKN65FD-1GJxvT0fmifVgSf-8/export/pdf"}
+   ]
+  },
+  {
+   "title": "第 15 讲 · 软件品味与工程的未来，技能保质期还剩几年",
+   "items": [
+    {"label": "课件", "url": "https://docs.google.com/presentation/d/1aNInh2nx8cvw5hy3qW6Nt3RfKoiw2oIMXml9min_H5I/export/pdf"}
+   ]
   }
  ]
 }

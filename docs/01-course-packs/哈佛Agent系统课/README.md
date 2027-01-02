@@ -1,6 +1,6 @@
 # 哈佛 Agent 系统课
 
-微信公众号「橙研所」系列，共 11 篇。正文与配图已离线保存，逐篇对照原文做过字符级校验。
+微信公众号「橙研所」系列，共 12 篇。正文与配图已离线保存，逐篇对照原文做过字符级校验。
 
 > 正文保留原文措辞，未经改写。
 
@@ -17,6 +17,7 @@
 | 09 | [哈佛 Agent 系统课第 10 讲：GPU 入门，三个极限和 roofline](./09-第10讲GPU入门三个极限和roofline.md) | 2026-10-31 | 13535 | 42 | [链接](https://mp.weixin.qq.com/s/lVHpps_BEV5D68EYz3iYaA) |
 | 10 | [哈佛 Agent 系统课第 10 讲（下）：GPU 编程，从 4096 个线程块到 megakernel](./10-第10讲下GPU编程从4096个线程块到megakernel.md) | 2026-11-06 | 13218 | 44 | [链接](https://mp.weixin.qq.com/s/c6KSLaQwFTg5z20umGHBIw) |
 | 11 | [哈佛 Agent 系统课第 11 讲：从 TTFT 到 NVLink，serving 的调度与并行](./11-第11讲从TTFT到NVLinkserving的调度与并行.md) | 2026-11-07 | 15594 | 59 | [链接](https://mp.weixin.qq.com/s/idiOfYszukVKvLvSG1Zk9g) |
+| 12 | [哈佛 Agent 系统课第 12 讲：LLM 服务中的推测解码](./12-第12讲LLM服务中的推测解码.md) | 2026-12-14 | 27284 | 78 | [链接](https://mp.weixin.qq.com/s/nGovDIy8sCDTsxnYNCtbkw) |
 
 ## 课程官网与推荐阅读
 
@@ -97,6 +98,15 @@
 
 - [课件：11_llm_serving_basics_3.pdf](https://cs2680.seas.harvard.edu/slides/11_llm_serving_basics_3.pdf)
 - [选读：Research Acceleration: View from inside OpenAI](https://openai.com/index/research-acceleration-view-inside-openai/)
+
+### 第 12 讲 · LLM 服务中的推测解码
+
+- [课件：12_llm_serving_spec_decoding.pdf](https://cs2680.seas.harvard.edu/slides/12_llm_serving_spec_decoding.pdf)
+- [选读：Fast Inference from Transformers via Speculative Decoding](https://arxiv.org/abs/2211.17192)
+- [选读：EAGLE](https://arxiv.org/abs/2401.15077)
+- [选读：Medusa](https://arxiv.org/abs/2401.10774)
+- [选读：DSpark](https://arxiv.org/abs/2607.05147)
+- [课程 more reading 页](https://cs2680.seas.harvard.edu/readings/nov-11.html)
 
 
 ## 版权与来源
