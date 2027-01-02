@@ -16,7 +16,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": true,
       "fetchedAt": "2026-12-24",
       "count": 499,
@@ -70,7 +70,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": false,
       "fetchedAt": "2026-12-24",
       "count": 885,
@@ -145,16 +145,16 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": true,
-      "fetchedAt": "2026-12-23",
-      "count": 871,
+      "fetchedAt": "2027-01-02",
+      "count": 872,
       "from": "2011-03-10",
-      "to": "2026-12-22",
+      "to": "2026-12-27",
       "sources": {
         "Google Research": 388,
         "论文": 273,
-        "DeepMind Blog": 210
+        "DeepMind Blog": 211
       },
       "topics": {
         "大模型研究": 572,
@@ -162,7 +162,7 @@
         "后训练与 RL": 113,
         "上下文与记忆": 67,
         "AI Infra": 61,
-        "对齐与安全": 58,
+        "对齐与安全": 59,
         "评测": 57,
         "预训练与数据": 47,
         "Agentic RL": 29,
@@ -172,6 +172,11 @@
       },
       "latest": [
         {
+          "title": "Dedicated cryptanalysis safeguards for Gemini",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+          "date": "2026-12-27"
+        },
+        {
           "title": "Embedding-free topic discovery in Google Shopping",
           "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
           "date": "2026-12-22"
@@ -180,11 +185,6 @@
           "title": "Real-time security oversight for autonomous AI agents",
           "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
           "date": "2026-12-21"
-        },
-        {
-          "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
-          "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
-          "date": "2026-12-18"
         }
       ]
     },
@@ -198,7 +198,7 @@
       "status": "partial",
       "failedSources": 0,
       "failedPages": 15,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": true,
       "fetchedAt": "2026-12-16",
       "count": 518,
@@ -250,7 +250,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 393,
@@ -301,25 +301,30 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": true,
-      "fetchedAt": "2026-12-10",
-      "count": 25,
+      "fetchedAt": "2027-01-02",
+      "count": 26,
       "from": "2023-11-06",
-      "to": "2026-09-21",
+      "to": "2026-12-31",
       "sources": {
-        "News": 25
+        "News": 26
       },
       "topics": {
-        "模型发布": 20,
-        "Agent": 12,
-        "大模型研究": 4,
+        "模型发布": 21,
+        "Agent": 13,
+        "大模型研究": 5,
         "AI Infra": 2,
         "上下文与记忆": 2,
         "预训练与数据": 1,
         "可解释性": 1
       },
       "latest": [
+        {
+          "title": "Introducing Grok 5",
+          "url": "https://spacexsi.com/news/grok-5",
+          "date": "2026-12-31"
+        },
         {
           "title": "Introducing Grok 4.7",
           "url": "https://spacexsi.com/news/grok-4-7",
@@ -329,11 +334,6 @@
           "title": "Biosecurity at the frontier",
           "url": "https://spacexsi.com/news/biosafety-at-the-frontier",
           "date": "2026-09-01"
-        },
-        {
-          "title": "Grok 4.6 on Microsoft Foundry",
-          "url": "https://spacexsi.com/news/grok-4-6-microsoft-foundry",
-          "date": "2026-08-26"
         }
       ]
     },
@@ -347,7 +347,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": true,
       "fetchedAt": "2026-12-18",
       "count": 52,
@@ -395,7 +395,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": true,
       "fetchedAt": "2026-12-12",
       "count": 118,
@@ -446,7 +446,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": true,
       "fetchedAt": "2026-12-24",
       "count": 28,
@@ -495,7 +495,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 101,
@@ -545,7 +545,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": true,
       "fetchedAt": "2026-12-17",
       "count": 90,
@@ -593,18 +593,18 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": true,
-      "fetchedAt": "2026-12-23",
-      "count": 206,
+      "fetchedAt": "2027-01-02",
+      "count": 207,
       "from": "2018-09-18",
-      "to": "2026-12-22",
+      "to": "2026-12-30",
       "sources": {
-        "AI & ML": 203,
+        "AI & ML": 204,
         "Engineering": 3
       },
       "topics": {
-        "Agent": 187,
+        "Agent": 188,
         "大模型研究": 26,
         "上下文与记忆": 23,
         "评测": 8,
@@ -616,6 +616,11 @@
       },
       "latest": [
         {
+          "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+          "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+          "date": "2026-12-30"
+        },
+        {
           "title": "What if your data analytics agent can learn in between requests?",
           "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
           "date": "2026-12-22"
@@ -624,11 +629,6 @@
           "title": "These are the Copilot skills GitHub employees use every day",
           "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
           "date": "2026-12-21"
-        },
-        {
-          "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
-          "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
-          "date": "2026-12-17"
         }
       ]
     },
@@ -642,21 +642,21 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": true,
-      "fetchedAt": "2026-12-22",
-      "count": 523,
+      "fetchedAt": "2027-01-02",
+      "count": 528,
       "from": "2023-01-16",
-      "to": "2026-12-19",
+      "to": "2026-12-29",
       "sources": {
-        "Blog": 523
+        "Blog": 528
       },
       "topics": {
-        "Agent": 395,
+        "Agent": 400,
         "上下文与记忆": 124,
         "大模型研究": 123,
-        "评测": 74,
-        "AI Infra": 37,
+        "评测": 75,
+        "AI Infra": 38,
         "模型发布": 21,
         "后训练与 RL": 18,
         "对齐与安全": 17,
@@ -666,19 +666,19 @@
       },
       "latest": [
         {
-          "title": "Patterns for building persistent agents",
-          "url": "https://www.langchain.com/blog/patterns-for-building-persistent-agents",
-          "date": "2026-12-19"
+          "title": "5 Questions Engineering Leaders Should Ask to Drive ROI",
+          "url": "https://www.langchain.com/blog/engineering-leaders-roi",
+          "date": "2026-12-29"
         },
         {
-          "title": "Building a CLI for coding agents",
-          "url": "https://www.langchain.com/blog/building-a-cli-for-coding-agents",
-          "date": "2026-12-18"
+          "title": "Everything You Need to Take an Agent to Production",
+          "url": "https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production",
+          "date": "2026-12-23"
         },
         {
-          "title": "How we built raven-1 to evaluate million-token agent trajectories",
-          "url": "https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories",
-          "date": "2026-12-16"
+          "title": "How current models misbehave",
+          "url": "https://www.langchain.com/blog/how-current-models-misbehave",
+          "date": "2026-12-23"
         }
       ]
     },
@@ -692,18 +692,18 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": true,
-      "fetchedAt": "2026-12-19",
-      "count": 188,
+      "fetchedAt": "2027-01-02",
+      "count": 189,
       "from": "2023-11-02",
-      "to": "2026-12-18",
+      "to": "2026-12-29",
       "sources": {
         "Articles": 121,
-        "News": 67
+        "News": 68
       },
       "topics": {
-        "Agent": 166,
+        "Agent": 167,
         "上下文与记忆": 16,
         "对齐与安全": 14,
         "评测": 14,
@@ -716,6 +716,11 @@
       },
       "latest": [
         {
+          "title": "Inside Factory’s self-improving GTM engine",
+          "url": "https://factory.com/news/self-improving-gtm-engine",
+          "date": "2026-12-29"
+        },
+        {
           "title": "Building an autonomous cyber defense factory for vulnerability remediation",
           "url": "https://factory.com/news/cve-remediation-workstream",
           "date": "2026-12-18"
@@ -724,11 +729,6 @@
           "title": "Introducing Autoresearch in Factory Workstreams",
           "url": "https://factory.com/news/autoresearch",
           "date": "2026-12-17"
-        },
-        {
-          "title": "Building the Factory Enterprise Intelligence Index",
-          "url": "https://factory.com/news/factory-enterprise-intelligence-index",
-          "date": "2026-12-08"
         }
       ]
     },
@@ -742,7 +742,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": true,
       "fetchedAt": "2026-12-23",
       "count": 38,
@@ -787,7 +787,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": true,
       "fetchedAt": "2026-12-17",
       "count": 146,
@@ -833,21 +833,21 @@
       "group": "agent",
       "homepage": "https://www.perplexity.ai/hub",
       "note": "",
-      "status": "partial",
+      "status": "ok",
       "failedSources": 0,
-      "failedPages": 1,
-      "checkedAt": "2026-12-24",
+      "failedPages": 0,
+      "checkedAt": "2027-01-02",
       "archive": true,
-      "fetchedAt": "2026-12-24",
-      "count": 260,
+      "fetchedAt": "2027-01-02",
+      "count": 262,
       "from": "2023-10-04",
-      "to": "2026-12-23",
+      "to": "2026-12-28",
       "sources": {
-        "Hub": 260
+        "Hub": 262
       },
       "topics": {
-        "Agent": 176,
-        "上下文与记忆": 35,
+        "Agent": 178,
+        "上下文与记忆": 36,
         "大模型研究": 31,
         "对齐与安全": 27,
         "AI Infra": 23,
@@ -859,19 +859,19 @@
       },
       "latest": [
         {
+          "title": "Perplexity Academy: Practical AI skills in minutes",
+          "url": "https://www.perplexity.ai/hub/blog/perplexity-academy-practical-ai-skills-a-few-minutes-at-a-time",
+          "date": "2026-12-28"
+        },
+        {
           "title": "How Perplexity made sessions faster",
           "url": "https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster",
           "date": "2026-12-23"
         },
         {
-          "title": "How do AI detectors work? A 101 guide with sample tests",
-          "url": "https://www.perplexity.ai/hub/blog/how-do-ai-detectors-work",
-          "date": "2026-12-22"
-        },
-        {
-          "title": "Introducing the improved Perplexity Search API",
-          "url": "https://www.perplexity.ai/hub/blog/improving-perplexity-search-api",
-          "date": "2026-12-21"
+          "title": "Types of RAG: Architectures, Use Cases, and Examples",
+          "url": "https://www.perplexity.ai/hub/blog/types-of-rag",
+          "date": "2026-12-23"
         }
       ]
     },
@@ -885,7 +885,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": true,
       "fetchedAt": "2026-12-19",
       "count": 3095,
@@ -937,19 +937,19 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": true,
-      "fetchedAt": "2026-12-23",
-      "count": 671,
+      "fetchedAt": "2027-01-02",
+      "count": 672,
       "from": "2020-02-14",
-      "to": "2026-12-21",
+      "to": "2026-12-31",
       "sources": {
-        "Blog": 671
+        "Blog": 672
       },
       "topics": {
         "大模型研究": 402,
         "AI Infra": 212,
-        "Agent": 124,
+        "Agent": 125,
         "后训练与 RL": 121,
         "推理工程": 106,
         "评测": 102,
@@ -962,6 +962,11 @@
       },
       "latest": [
         {
+          "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+          "url": "https://huggingface.co/blog/agentic-resource-discovery",
+          "date": "2026-12-31"
+        },
+        {
           "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
           "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
           "date": "2026-12-21"
@@ -969,11 +974,6 @@
         {
           "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
           "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-          "url": "https://huggingface.co/blog/qwen4-harness-adapters",
           "date": "2026-12-18"
         }
       ]
@@ -988,7 +988,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": true,
       "fetchedAt": "2026-12-24",
       "count": 247,
@@ -1038,21 +1038,21 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": true,
-      "fetchedAt": "2026-12-24",
-      "count": 180,
+      "fetchedAt": "2027-01-02",
+      "count": 181,
       "from": "2023-07-12",
-      "to": "2026-12-23",
+      "to": "2026-12-30",
       "sources": {
-        "Blog": 155,
+        "Blog": 156,
         "Research": 25
       },
       "topics": {
         "AI Infra": 78,
         "大模型研究": 61,
         "Agent": 57,
-        "评测": 55,
+        "评测": 56,
         "模型发布": 51,
         "后训练与 RL": 44,
         "推理工程": 39,
@@ -1065,6 +1065,11 @@
       },
       "latest": [
         {
+          "title": "Kimi K3.2 Flash on Fireworks: Moonshot AI’s first Flash model for professional work",
+          "url": "https://fireworks.ai/blog/kimi-k3-2-flash-fireworks",
+          "date": "2026-12-30"
+        },
+        {
           "title": "Open models are changing the economics of AI agents",
           "url": "https://fireworks.ai/blog/open-models-are-rapidly-changing-the-economics-of-building-ai-agents",
           "date": "2026-12-23"
@@ -1072,11 +1077,6 @@
         {
           "title": "Cost-efficient inference for background agents with Flex and Spot",
           "url": "https://fireworks.ai/blog/flex-spot-generally-available",
-          "date": "2026-12-22"
-        },
-        {
-          "title": "Privacy by design: guarding against context corruption",
-          "url": "https://fireworks.ai/research/privacy-by-design-fireworks-approach-to-the-dangers-of-context-corruption",
           "date": "2026-12-22"
         }
       ]
@@ -1091,18 +1091,18 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": true,
-      "fetchedAt": "2026-12-22",
-      "count": 150,
+      "fetchedAt": "2027-01-02",
+      "count": 151,
       "from": "2023-06-15",
-      "to": "2026-12-21",
+      "to": "2026-12-30",
       "sources": {
-        "Blog": 150
+        "Blog": 151
       },
       "topics": {
         "AI Infra": 96,
-        "Agent": 47,
+        "Agent": 48,
         "大模型研究": 20,
         "推理工程": 18,
         "后训练与 RL": 13,
@@ -1115,6 +1115,11 @@
       },
       "latest": [
         {
+          "title": "Agent-Ready Audit Logs: Detecting Suspicious Activity on Modal",
+          "url": "https://modal.com/blog/agent-ready-audit-logs-detecting-suspicious-activity-on-modal",
+          "date": "2026-12-30"
+        },
+        {
           "title": "Modal-Bench: measuring coding agent performance on production cloud workloads",
           "url": "https://modal.com/blog/modal-bench-measuring-coding-agent-performance-on-production-cloud-workloads",
           "date": "2026-12-21"
@@ -1123,11 +1128,6 @@
           "title": "How agent harnesses reduce political censorship in open-weight models",
           "url": "https://modal.com/blog/what-happens-to-political-censorship-inside-an-agent-harness",
           "date": "2026-12-16"
-        },
-        {
-          "title": "Windows Sandboxes: a window into the software that powers the world",
-          "url": "https://modal.com/blog/windows-sandboxes-available-beta",
-          "date": "2026-12-14"
         }
       ]
     },
@@ -1141,7 +1141,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": true,
       "fetchedAt": "2026-12-24",
       "count": 279,
@@ -1192,7 +1192,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 28,
@@ -1238,7 +1238,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": true,
       "fetchedAt": "2026-12-23",
       "count": 190,
@@ -1288,23 +1288,23 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": true,
-      "fetchedAt": "2026-12-24",
-      "count": 204,
+      "fetchedAt": "2027-01-02",
+      "count": 210,
       "from": "2023-06-20",
-      "to": "2026-12-23",
+      "to": "2026-12-30",
       "sources": {
-        "Blog": 204
+        "Blog": 210
       },
       "topics": {
-        "AI Infra": 203,
-        "推理工程": 195,
-        "大模型研究": 42,
-        "Agent": 34,
-        "上下文与记忆": 34,
+        "AI Infra": 208,
+        "推理工程": 200,
+        "大模型研究": 43,
+        "Agent": 37,
+        "上下文与记忆": 35,
         "模型发布": 33,
-        "后训练与 RL": 19,
+        "后训练与 RL": 20,
         "评测": 16,
         "对齐与安全": 6,
         "Agentic RL": 2,
@@ -1312,19 +1312,19 @@
       },
       "latest": [
         {
-          "title": "GLM-5.4 on vLLM: Day-0 Support for Large Looped Model",
-          "url": "https://vllm.ai/blog/2026-12-23-glm54-day0",
-          "date": "2026-12-23"
+          "title": "Introducing the Cloud TPU Backend for vLLM-Omni: Image and Video Generation",
+          "url": "https://vllm.ai/blog/2026-12-30-vllm-omni-torchtpu",
+          "date": "2026-12-30"
         },
         {
-          "title": "Exploiting Activation Sparsity in Amazon Ergo",
-          "url": "https://vllm.ai/blog/2026-12-22-ergo-activation-sparsity",
-          "date": "2026-12-22"
+          "title": "Full-Duplex Tool Calling with MiniCPM-o 5.5 on vLLM-Omni",
+          "url": "https://vllm.ai/blog/2026-12-29-minicpm-o-5-5",
+          "date": "2026-12-29"
         },
         {
-          "title": "Introducing recipes.vllm-sr.ai: Ready-to-Run Routing for Your Agents, on Any Model and Any Hardware",
-          "url": "https://vllm.ai/blog/2026-12-21-vllm-sr-recipes",
-          "date": "2026-12-21"
+          "title": "MAGI-2 on vLLM-Omni: Day-0 Support for OpenSource Largest MoE Diffusion Model",
+          "url": "https://vllm.ai/blog/2026-12-29-magi2-day0",
+          "date": "2026-12-29"
         }
       ]
     },
@@ -1338,18 +1338,18 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": true,
-      "fetchedAt": "2026-12-24",
-      "count": 160,
+      "fetchedAt": "2027-01-02",
+      "count": 161,
       "from": "2023-03-30",
-      "to": "2026-12-23",
+      "to": "2026-12-29",
       "sources": {
-        "Blog": 160
+        "Blog": 161
       },
       "topics": {
-        "AI Infra": 135,
-        "推理工程": 121,
+        "AI Infra": 136,
+        "推理工程": 122,
         "大模型研究": 50,
         "Agent": 27,
         "后训练与 RL": 25,
@@ -1363,6 +1363,11 @@
       },
       "latest": [
         {
+          "title": "SGLang Diffusion and Miles Add Day-0 Support for MAGI-2",
+          "url": "https://www.lmsys.org/blog/2026-12-29-magi-2-day0-support",
+          "date": "2026-12-29"
+        },
+        {
           "title": "Optimizing DeepSeek-V4.1-Flash on H200 with SGLang PD Disaggregation — Part II",
           "url": "https://www.lmsys.org/blog/2026-12-23-deepseek-v41-flash-h200-1p1d",
           "date": "2026-12-23"
@@ -1371,11 +1376,6 @@
           "title": "Efficient GLM-5.3-Flash-MXFP4 Serving on H200: Turning Memory Savings into Throughput",
           "url": "https://www.lmsys.org/blog/2026-12-16-glm53-mxfp4-h200",
           "date": "2026-12-16"
-        },
-        {
-          "title": "Generative Retrieval in SGLang: Production-Scale Constrained Beam Search",
-          "url": "https://www.lmsys.org/blog/2026-12-11-sglang-generative-retrieval",
-          "date": "2026-12-11"
         }
       ]
     },
@@ -1389,7 +1389,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": false,
       "fetchedAt": "2026-12-10",
       "count": 52,
@@ -1440,7 +1440,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 23,
@@ -1489,7 +1489,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": true,
       "fetchedAt": "2026-12-09",
       "count": 25,
@@ -1534,19 +1534,19 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": true,
-      "fetchedAt": "2026-12-22",
-      "count": 263,
+      "fetchedAt": "2027-01-02",
+      "count": 264,
       "from": "2022-05-30",
-      "to": "2026-12-21",
+      "to": "2027-01-01",
       "sources": {
-        "Weblog": 263
+        "Weblog": 264
       },
       "topics": {
-        "大模型研究": 170,
+        "大模型研究": 171,
         "模型发布": 98,
-        "Agent": 67,
+        "Agent": 68,
         "评测": 15,
         "对齐与安全": 15,
         "上下文与记忆": 14,
@@ -1557,6 +1557,11 @@
       },
       "latest": [
         {
+          "title": "2026 in LLMs: The year of tools in a loop",
+          "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+          "date": "2027-01-01"
+        },
+        {
           "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
           "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
           "date": "2026-12-21"
@@ -1565,11 +1570,6 @@
           "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
           "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
           "date": "2026-12-13"
-        },
-        {
-          "title": "A web app for running live transcription through Cohere Transcribe 2",
-          "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
-          "date": "2026-12-07"
         }
       ]
     },
@@ -1583,17 +1583,17 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": true,
-      "fetchedAt": "2026-12-22",
-      "count": 84,
+      "fetchedAt": "2027-01-02",
+      "count": 86,
       "from": "2022-11-04",
-      "to": "2026-12-21",
+      "to": "2027-01-02",
       "sources": {
-        "Ahead of AI": 84
+        "Ahead of AI": 86
       },
       "topics": {
-        "大模型研究": 80,
+        "大模型研究": 82,
         "后训练与 RL": 27,
         "模型发布": 13,
         "AI Infra": 10,
@@ -1606,19 +1606,19 @@
       },
       "latest": [
         {
+          "title": "My AI Predictions for 2027",
+          "url": "https://magazine.sebastianraschka.com/p/my-ai-predictions-for-2027-283a4756",
+          "date": "2027-01-02"
+        },
+        {
+          "title": "The State of LLMs 2026: What Changed, What Worked, and What’s Next",
+          "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+          "date": "2026-12-31"
+        },
+        {
           "title": "Is It Still Worth Learning to Code in the Age of AI?",
           "url": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
           "date": "2026-12-21"
-        },
-        {
-          "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
-          "url": "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
-          "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
-          "date": "2026-12-19"
         }
       ]
     },
@@ -1632,17 +1632,17 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": true,
-      "fetchedAt": "2026-12-20",
-      "count": 394,
+      "fetchedAt": "2027-01-02",
+      "count": 395,
       "from": "2020-06-12",
-      "to": "2026-12-19",
+      "to": "2026-12-29",
       "sources": {
-        "Interconnects": 394
+        "Interconnects": 395
       },
       "topics": {
-        "后训练与 RL": 228,
+        "后训练与 RL": 229,
         "大模型研究": 141,
         "模型发布": 72,
         "对齐与安全": 27,
@@ -1656,6 +1656,11 @@
       },
       "latest": [
         {
+          "title": "2026 Interconnects year in review",
+          "url": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
+          "date": "2026-12-29"
+        },
+        {
           "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
           "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
           "date": "2026-12-19"
@@ -1664,11 +1669,6 @@
           "title": "Can you trust Hugging Face downloads as a metric of success?",
           "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
           "date": "2026-12-15"
-        },
-        {
-          "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
-          "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
-          "date": "2026-12-14"
         }
       ]
     },
@@ -1682,7 +1682,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": false,
       "fetchedAt": "2026-12-14",
       "count": 62,
@@ -1731,7 +1731,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": false,
       "fetchedAt": "2026-12-10",
       "count": 12,
@@ -1775,7 +1775,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": true,
       "fetchedAt": "2026-12-09",
       "count": 13,
@@ -1817,7 +1817,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": false,
       "fetchedAt": "2026-12-09",
       "count": 2,
@@ -1853,20 +1853,25 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": false,
-      "fetchedAt": "2026-12-17",
-      "count": 13,
+      "fetchedAt": "2027-01-02",
+      "count": 14,
       "from": "2026-10-19",
-      "to": "2026-12-17",
+      "to": "2026-12-31",
       "sources": {
-        "科学空间": 13
+        "科学空间": 14
       },
       "topics": {
-        "大模型研究": 13,
+        "大模型研究": 14,
         "预训练与数据": 1
       },
       "latest": [
+        {
+          "title": "谈谈Any-Gram的重构和拓展",
+          "url": "https://kexue.fm/archives/12054",
+          "date": "2026-12-31"
+        },
         {
           "title": "BytePiece 1.0.0：通往高阶分词之路",
           "url": "https://kexue.fm/archives/12052",
@@ -1876,11 +1881,6 @@
           "title": "Any-Gram：迈向任意阶的统计语言模型",
           "url": "https://kexue.fm/archives/12048",
           "date": "2026-12-12"
-        },
-        {
-          "title": "如何让GDN2更稳定一些？（三）",
-          "url": "https://kexue.fm/archives/12045",
-          "date": "2026-12-10"
         }
       ]
     },
@@ -1894,7 +1894,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 15,
@@ -1937,7 +1937,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": true,
       "fetchedAt": "2026-12-09",
       "count": 37,
@@ -1984,7 +1984,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": false,
       "fetchedAt": "2026-12-10",
       "count": 217,
@@ -2036,7 +2036,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": true,
       "fetchedAt": "2026-12-16",
       "count": 21,
@@ -2081,7 +2081,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 44,
@@ -2130,35 +2130,41 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": true,
-      "fetchedAt": "2026-12-22",
-      "count": 3,
+      "fetchedAt": "2027-01-02",
+      "count": 13,
       "from": "2026-07-27",
-      "to": "2026-12-22",
+      "to": "2026-12-30",
       "sources": {
-        "技术博客": 3
+        "技术博客": 13
       },
       "topics": {
-        "Agent": 3,
-        "上下文与记忆": 3,
-        "大模型研究": 2
+        "大模型研究": 11,
+        "Agent": 6,
+        "上下文与记忆": 5,
+        "AI Infra": 4,
+        "后训练与 RL": 3,
+        "模型发布": 2,
+        "评测": 2,
+        "Agentic RL": 1,
+        "推理工程": 1
       },
       "latest": [
         {
-          "title": "Kimi K3.2 Flash Tech Blog: Cost-Efficient and Fast AI",
-          "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
-          "date": "2026-12-22"
+          "title": "Introducing Kimi-Dev: A Strong and Open-source Coding LLM for Issue Resolution",
+          "url": "https://www.kimi.com/en/blog/kimi-dev",
+          "date": "2026-12-30"
         },
         {
-          "title": "Kimi K3.1 Pro Tech Blog: Advancing Open Intelligence",
-          "url": "https://www.kimi.com/en/blog/kimi-k3-1-pro",
-          "date": "2026-11-04"
+          "title": "Kimi k1.5: Scaling Reinforcement Learning with LLMs",
+          "url": "https://www.kimi.com/en/blog/kimi-k1-5",
+          "date": "2026-12-30"
         },
         {
-          "title": "Kimi K3 Tech Blog: Open Frontier Intelligence",
-          "url": "https://www.kimi.com/en/blog/kimi-k3",
-          "date": "2026-07-27"
+          "title": "Kimi K2-Instruct-0905",
+          "url": "https://www.kimi.com/en/blog/kimi-k2-instruct-0905",
+          "date": "2026-12-30"
         }
       ]
     },
@@ -2172,7 +2178,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": true,
       "fetchedAt": "2026-12-22",
       "count": 23,
@@ -2221,7 +2227,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": true,
       "fetchedAt": "2026-12-18",
       "count": 322,
@@ -2270,7 +2276,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": true,
       "fetchedAt": "2026-12-22",
       "count": 67,
@@ -2321,7 +2327,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 57,
@@ -2369,7 +2375,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 85,
@@ -2420,19 +2426,19 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": true,
-      "fetchedAt": "2026-12-22",
-      "count": 472,
+      "fetchedAt": "2027-01-02",
+      "count": 474,
       "from": "2017-05-11",
-      "to": "2026-12-21",
+      "to": "2026-12-30",
       "sources": {
-        "PyTorch Blog": 472
+        "PyTorch Blog": 474
       },
       "topics": {
-        "AI Infra": 406,
+        "AI Infra": 408,
         "大模型研究": 117,
-        "推理工程": 86,
+        "推理工程": 87,
         "上下文与记忆": 33,
         "模型发布": 32,
         "Agent": 21,
@@ -2445,19 +2451,19 @@
       },
       "latest": [
         {
+          "title": "Faster Muse Spark Open decoding on AMD MI350X with TLX kernels",
+          "url": "https://pytorch.org/blog/faster-muse-spark-open-decoding-on-amd-mi350x-with-tlx-kernels/",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "From Atomic Contention to 100x Speedups: Redesigning PyTorch’s index_select Backward on AMD GPUs",
+          "url": "https://pytorch.org/blog/from-atomic-contention-to-100x-speedups-redesigning-pytorchs-index_select-backward-on-amd-gpus/",
+          "date": "2026-12-29"
+        },
+        {
           "title": "Customizing PyTorch Linux Wheels for Managed Software Stacks",
           "url": "https://pytorch.org/blog/customizing-pytorch-linux-wheels-for-managed-software-stacks/",
           "date": "2026-12-21"
-        },
-        {
-          "title": "Capturing a Diffusion Trajectory in a CUDA Graph Inside a Running Speech Service",
-          "url": "https://pytorch.org/blog/capturing-a-diffusion-trajectory-in-a-cuda-graph-inside-a-running-speech-service/",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "PyTorch and vLLM partner with Hugging Face on Xet-optimized container images",
-          "url": "https://pytorch.org/blog/pytorch-and-vllm-partner-with-hugging-face-on-xet-optimized-container-images/",
-          "date": "2026-12-18"
         }
       ]
     },
@@ -2471,7 +2477,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 2,
@@ -2508,7 +2514,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 64,
@@ -2555,43 +2561,43 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": false,
-      "fetchedAt": "2026-12-24",
-      "count": 41,
+      "fetchedAt": "2027-01-02",
+      "count": 46,
       "from": "2026-12-07",
-      "to": "2026-12-24",
+      "to": "2026-12-30",
       "sources": {
-        "ML Blog": 41
+        "ML Blog": 46
       },
       "topics": {
-        "Agent": 27,
-        "AI Infra": 9,
+        "Agent": 31,
+        "AI Infra": 12,
+        "推理工程": 10,
         "大模型研究": 8,
-        "推理工程": 7,
         "上下文与记忆": 7,
         "后训练与 RL": 6,
+        "评测": 5,
         "模型发布": 5,
-        "评测": 4,
         "对齐与安全": 3,
         "Agentic RL": 2,
         "预训练与数据": 1
       },
       "latest": [
         {
-          "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
-          "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
-          "date": "2026-12-24"
+          "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+          "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+          "date": "2026-12-30"
         },
         {
-          "title": "Centralize your dashboards in AWS Quick with agentic BI migration",
-          "url": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/",
-          "date": "2026-12-23"
+          "title": "From first sign-in to working app: AWS Quick User Group – Bengaluru",
+          "url": "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/",
+          "date": "2026-12-30"
         },
         {
-          "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
-          "url": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/",
-          "date": "2026-12-23"
+          "title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
+          "url": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+          "date": "2026-12-29"
         }
       ]
     },
@@ -2605,7 +2611,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": true,
       "fetchedAt": "2026-12-16",
       "count": 81,
@@ -2650,7 +2656,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": true,
       "fetchedAt": "2026-12-21",
       "count": 304,
@@ -2699,7 +2705,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 75,
@@ -2746,7 +2752,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 19,
@@ -2791,7 +2797,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 16,
@@ -2836,7 +2842,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 34,
@@ -2884,7 +2890,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 77,
@@ -2930,7 +2936,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 19,
@@ -2976,7 +2982,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 48,
@@ -3024,7 +3030,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": false,
       "fetchedAt": "2026-12-10",
       "count": 19,
@@ -3068,7 +3074,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 79,
@@ -3116,7 +3122,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": false,
       "fetchedAt": "2026-12-10",
       "count": 52,
@@ -3160,19 +3166,19 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": true,
-      "fetchedAt": "2026-12-24",
-      "count": 108,
+      "fetchedAt": "2027-01-02",
+      "count": 110,
       "from": "2024-01-04",
-      "to": "2026-12-23",
+      "to": "2026-12-24",
       "sources": {
-        "Engineering": 108
+        "Engineering": 110
       },
       "topics": {
-        "Agent": 89,
-        "大模型研究": 20,
-        "评测": 19,
+        "Agent": 91,
+        "大模型研究": 21,
+        "评测": 20,
         "AI Infra": 12,
         "上下文与记忆": 6,
         "推理工程": 3,
@@ -3182,19 +3188,19 @@
       },
       "latest": [
         {
-          "title": "How to choose the right LLM for your AI agent",
-          "url": "https://pydantic.dev/articles/how-to-choose-an-llm-for-ai-agents",
+          "title": "Bitter Lesson-proof primitives for trustworthy AI agents",
+          "url": "https://pydantic.dev/articles/trustworthy-agent-primitives",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "AI agent quality gates: block releases when evals fail",
+          "url": "https://pydantic.dev/articles/ai-agent-quality-gates",
           "date": "2026-12-23"
         },
         {
-          "title": "LLM access for every team without sharing API keys",
-          "url": "https://pydantic.dev/articles/llm-access-without-shared-api-keys",
-          "date": "2026-12-22"
-        },
-        {
-          "title": "Pax 1.0 and Pydantic AI Harness 1.0: 100+ capabilities",
-          "url": "https://pydantic.dev/articles/pax-harness-1-0",
-          "date": "2026-12-18"
+          "title": "How to choose the right LLM for your AI agent",
+          "url": "https://pydantic.dev/articles/how-to-choose-an-llm-for-ai-agents",
+          "date": "2026-12-23"
         }
       ]
     },
@@ -3208,7 +3214,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 3,
@@ -3248,7 +3254,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": true,
       "fetchedAt": "2026-12-19",
       "count": 34,
@@ -3297,17 +3303,17 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": true,
-      "fetchedAt": "2026-12-23",
-      "count": 88,
+      "fetchedAt": "2027-01-02",
+      "count": 91,
       "from": "2024-06-13",
-      "to": "2026-12-23",
+      "to": "2026-12-28",
       "sources": {
-        "Research Blog": 88
+        "Research Blog": 91
       },
       "topics": {
-        "大模型研究": 75,
+        "大模型研究": 78,
         "Agent": 6,
         "RSI 与自改进": 4,
         "后训练与 RL": 3,
@@ -3318,19 +3324,19 @@
       },
       "latest": [
         {
-          "title": "「AIオールイン」のDeNAは、なぜSakana Marlinを選んだのか",
-          "url": "https://sakana.ai/dena-marlin/",
-          "date": "2026-12-23"
+          "title": "防衛分野で、AIにできることを形にする：Sakana AI、Applied Research Engineer インタビュー",
+          "url": "https://sakana.ai/defense-are-interview-2026/",
+          "date": "2026-12-28"
         },
         {
-          "title": "日立製作所と、サイバーセキュリティとソブリンAIの分野で戦略的アライアンスを締結",
-          "url": "https://sakana.ai/hitachi-sakanaai/",
-          "date": "2026-12-11"
+          "title": "Sakana AI、経済産業省・NEDOの研究開発事業に採択〜「Sakana Sawara」開発を加速〜",
+          "url": "https://sakana.ai/nedo-sawara/",
+          "date": "2026-12-25"
         },
         {
-          "title": "Sakana AIアプリをリリースしました",
-          "url": "https://sakana.ai/sakana-ai-app/",
-          "date": "2026-12-02"
+          "title": "国立情報学研究所とSakana AIがAI開発に向けた協定書を締結",
+          "url": "https://sakana.ai/nii-press-release/",
+          "date": "2026-12-25"
         }
       ]
     },
@@ -3344,7 +3350,7 @@
       "status": "ok",
       "failedSources": 0,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": true,
       "fetchedAt": "2026-12-19",
       "count": 66,
@@ -3392,7 +3398,7 @@
       "status": "partial",
       "failedSources": 1,
       "failedPages": 0,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2027-01-02",
       "archive": true,
       "fetchedAt": "2026-12-10",
       "count": 21,

@@ -1,7 +1,18 @@
 {
   "id": "lmsys",
-  "fetchedAt": "2026-12-24",
+  "fetchedAt": "2027-01-02",
   "posts": [
+    {
+      "title": "SGLang Diffusion and Miles Add Day-0 Support for MAGI-2",
+      "date": "2026-12-29",
+      "url": "https://www.lmsys.org/blog/2026-12-29-magi-2-day0-support",
+      "summary": "We are excited to announce Day-0 support for MAGI-2 (482B) in SGLang Diffusion and Miles-Diffusion, launching simultaneously on NVIDIA (B300, B200, H200) and AMD (MI355X, MI350X) GPUs.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
     {
       "title": "Optimizing DeepSeek-V4.1-Flash on H200 with SGLang PD Disaggregation — Part II",
       "date": "2026-12-23",

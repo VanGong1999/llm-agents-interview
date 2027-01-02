@@ -1,7 +1,17 @@
 {
   "id": "perplexity",
-  "fetchedAt": "2026-12-24",
+  "fetchedAt": "2027-01-02",
   "posts": [
+    {
+      "title": "Perplexity Academy: Practical AI skills in minutes",
+      "date": "2026-12-28",
+      "url": "https://www.perplexity.ai/hub/blog/perplexity-academy-practical-ai-skills-a-few-minutes-at-a-time",
+      "summary": "Free two- to four-minute courses on plugins, skills, automations, and more, each with a video and a written module.",
+      "source": "Hub",
+      "topics": [
+        "Agent"
+      ]
+    },
     {
       "title": "How Perplexity made sessions faster",
       "date": "2026-12-23",
@@ -10,6 +20,17 @@
       "source": "Hub",
       "topics": [
         "Agent"
+      ]
+    },
+    {
+      "title": "Types of RAG: Architectures, Use Cases, and Examples",
+      "date": "2026-12-23",
+      "url": "https://www.perplexity.ai/hub/blog/types-of-rag",
+      "summary": "Explore the main types of RAG—basic, advanced, modular, agentic, and hybrid—with architecture breakdowns and use cases.",
+      "source": "Hub",
+      "topics": [
+        "Agent",
+        "上下文与记忆"
       ]
     },
     {

@@ -1,7 +1,124 @@
 {
   "id": "moonshot",
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2027-01-02",
   "posts": [
+    {
+      "title": "Introducing Kimi-Dev: A Strong and Open-source Coding LLM for Issue Resolution",
+      "date": "2026-12-30",
+      "url": "https://www.kimi.com/en/blog/kimi-dev",
+      "summary": "We introduce Kimi-Dev-72B, our new open-source coding LLM for software engineering tasks. Kimi-Dev-72B achieves a new state-of-the-art on SWE-bench Verified among open-source models.",
+      "source": "技术博客",
+      "topics": [
+        "Agent",
+        "模型发布",
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Kimi k1.5: Scaling Reinforcement Learning with LLMs",
+      "date": "2026-12-30",
+      "url": "https://www.kimi.com/en/blog/kimi-k1-5",
+      "summary": "Introducing Kimi k1.5 — an o1-level multi-modal model. Sota short-CoT performance, outperforming GPT-4o and Claude Sonnet 3.5 on AIME, MATH-500, LiveCodeBench by a large margin (up to +550%).",
+      "source": "技术博客",
+      "topics": [
+        "后训练与 RL",
+        "模型发布",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Kimi K2-Instruct-0905",
+      "date": "2026-12-30",
+      "url": "https://www.kimi.com/en/blog/kimi-k2-instruct-0905",
+      "summary": "Kimi K2-Instruct-0905 is the latest, most capable version of Kimi K2. It is a state-of-the-art mixture-of-experts (MoE) language model, featuring 32 billion activated parameters and a total of 1 trillion parameters.",
+      "source": "技术博客",
+      "topics": [
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Kimi-Audio",
+      "date": "2026-12-30",
+      "url": "https://www.kimi.com/en/blog/kimi-audio",
+      "summary": "We present Kimi-Audio, an open-source audio foundation model excelling in audio understanding, generation, and conversation. This repository contains the official implementation, models, and evaluation toolkit for Kimi-Audio.",
+      "source": "技术博客",
+      "topics": [
+        "评测",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Kimi-Researcher: End-to-End RL Training for Emerging Agentic Capabilities",
+      "date": "2026-12-30",
+      "url": "https://www.kimi.com/en/blog/kimi-researcher",
+      "summary": "Meet Kimi-Researcher, an autonomous agent that excels at multi-turn search and reasoning. It performs an average of 23 reasoning steps and explores over 200 URLs per task.",
+      "source": "技术博客",
+      "topics": [
+        "Agent",
+        "后训练与 RL",
+        "Agentic RL"
+      ]
+    },
+    {
+      "title": "Kimi-VL Technical Report",
+      "date": "2026-12-30",
+      "url": "https://www.kimi.com/en/blog/kimi-vl",
+      "summary": "We present Kimi-VL, an efficient open-source Mixture-of-Experts (MoE) vision-language model (VLM) that offers advanced multimodal reasoning, long-context understanding, and strong agent capabilities—all while activating only 2.8B parameters in its language decoder (Kimi-VL-A3B).",
+      "source": "技术博客",
+      "topics": [
+        "Agent",
+        "上下文与记忆",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Kimina-Prover Preview: Towards Large Formal Reasoning Models with Reinforcement Learning",
+      "date": "2026-12-30",
+      "url": "https://www.kimi.com/en/blog/kimina-prover-preview",
+      "summary": "Introducing Kimina-Prover Preview, the first large formal reasoning model that can reason in a human-like way and prove mathematical theorems rigorously in the Lean 4 language.",
+      "source": "技术博客",
+      "topics": [
+        "后训练与 RL",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "MoBA: Mixture of Block Attention for Long-Context LLMs",
+      "date": "2026-12-30",
+      "url": "https://www.kimi.com/en/blog/moba",
+      "summary": "In this work, we propose a solution that adheres to the “less structure” principle, allowing the model to autonomously determine where to attend, rather than introducing predefined biases.",
+      "source": "技术博客",
+      "topics": [
+        "上下文与记忆",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Mooncake: A KVCache-centric Disaggregated Architecture for LLM Serving",
+      "date": "2026-12-30",
+      "url": "https://www.kimi.com/en/blog/mooncake",
+      "summary": "Mooncake is the serving platform for Kimi, a leading LLM service provided by Moonshot AI. Under real workloads, Mooncake’s innovative architecture enables Kimi to handle 75% more requests while adhering to SLOs.",
+      "source": "技术博客",
+      "topics": [
+        "推理工程",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "Muon is Scalable for LLM Training",
+      "date": "2026-12-30",
+      "url": "https://www.kimi.com/en/blog/moonlight",
+      "summary": "Based on these improvements, we introduce Moonlight, a 3B/16B-parameter Mixture-of-Expert (MoE) model trained with 5.7T tokens using Muon. Our model improves the current Pareto frontier, achieving better performance with much fewer training FLOPs compared to prior models.",
+      "source": "技术博客",
+      "topics": [
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
     {
       "title": "Kimi K3.2 Flash Tech Blog: Cost-Efficient and Fast AI",
       "date": "2026-12-22",

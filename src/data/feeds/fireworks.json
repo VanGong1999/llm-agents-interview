@@ -1,7 +1,17 @@
 {
   "id": "fireworks",
-  "fetchedAt": "2026-12-24",
+  "fetchedAt": "2027-01-02",
   "posts": [
+    {
+      "title": "Kimi K3.2 Flash on Fireworks: Moonshot AI’s first Flash model for professional work",
+      "date": "2026-12-30",
+      "url": "https://fireworks.ai/blog/kimi-k3-2-flash-fireworks",
+      "summary": "Moonshot AI’s Kimi K3.2 Flash is live on Fireworks. It ranks first of 29 on Harvey’s LAB: Contracts and is on the cost frontier for 4 of 9 benchmarks we ran.",
+      "source": "Blog",
+      "topics": [
+        "评测"
+      ]
+    },
     {
       "title": "Open models are changing the economics of AI agents",
       "date": "2026-12-23",

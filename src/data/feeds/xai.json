@@ -1,7 +1,19 @@
 {
   "id": "xai",
-  "fetchedAt": "2026-12-10",
+  "fetchedAt": "2027-01-02",
   "posts": [
+    {
+      "title": "Introducing Grok 5",
+      "date": "2026-12-31",
+      "url": "https://spacexsi.com/news/grok-5",
+      "summary": "Our new frontier model for coding and knowledge work.",
+      "source": "News",
+      "topics": [
+        "Agent",
+        "模型发布",
+        "大模型研究"
+      ]
+    },
     {
       "title": "Introducing Grok 4.7",
       "date": "2026-09-21",

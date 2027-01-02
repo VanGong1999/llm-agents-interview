@@ -1,6 +1,13 @@
 {
   "excluded": [
     {
+      "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+      "date": "2026-12-28",
+      "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+      "summary": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro…",
+      "source": "Engineering"
+    },
+    {
       "title": "Building the Agent Host Protocol for sessions that continue across devices",
       "date": "2026-11-17",
       "url": "https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/",

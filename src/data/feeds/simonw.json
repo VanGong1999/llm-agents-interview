@@ -1,7 +1,18 @@
 {
   "id": "simonw",
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2027-01-02",
   "posts": [
+    {
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "date": "2027-01-01",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "summary": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your code was written by AI is no longer…",
+      "source": "Weblog",
+      "topics": [
+        "Agent",
+        "大模型研究"
+      ]
+    },
     {
       "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
       "date": "2026-12-21",

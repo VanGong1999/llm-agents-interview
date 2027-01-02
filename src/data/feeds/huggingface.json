@@ -1,7 +1,17 @@
 {
   "id": "huggingface",
-  "fetchedAt": "2026-12-23",
+  "fetchedAt": "2027-01-02",
   "posts": [
+    {
+      "date": "2026-12-31",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "summary": "**TL;DR: Agentic Resource Discovery (ARD) 1.0** and the Open Knowledge Format (OKF) give agents a standard way to find and use data. **Banyan**, a discovery service built on both, covers over **125,000 public variables** from publishers like the SEC, the World Bank, Eurostat, and the US Census. It describes data…",
+      "source": "Blog",
+      "topics": [
+        "Agent"
+      ]
+    },
     {
       "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
       "date": "2026-12-21",

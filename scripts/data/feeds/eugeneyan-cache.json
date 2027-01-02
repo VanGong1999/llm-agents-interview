@@ -1,6 +1,13 @@
 {
   "excluded": [
     {
+      "title": "2026 Year in Review",
+      "date": "2026-12-26",
+      "url": "https://eugeneyan.com/writing/2026-review",
+      "summary": "Our first child, a new job at Anthropic, no more braces, and a bigger apartment.",
+      "source": "Blog"
+    },
+    {
       "title": "2025 Year in Review",
       "date": "2025-12-14",
       "url": "https://eugeneyan.com/writing/2025-review",

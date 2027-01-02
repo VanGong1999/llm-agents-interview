@@ -1,6 +1,13 @@
 {
   "excluded": [
     {
+      "title": "Deconstructing Lakebase",
+      "date": "2026-12-28",
+      "url": "https://www.databricks.com/blog/deconstructing-lakebase",
+      "summary": "Lakebase separates Postgres compute from multi-AZ storage that lives in the lake, which enables sub-second provisioning, instant zero-copy branching, read replicas without data copies, and compute that autoscales down to zero.",
+      "source": "Engineering"
+    },
+    {
       "title": "Beyond retrieval: Improving document reasoning with Databricks and NVIDIA",
       "date": "2026-12-17",
       "url": "https://www.databricks.com/blog/beyond-retrieval-improving-document-reasoning-databricks-and-nvidia",

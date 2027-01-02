@@ -1,7 +1,28 @@
 {
   "id": "pytorch",
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2027-01-02",
   "posts": [
+    {
+      "title": "Faster Muse Spark Open decoding on AMD MI350X with TLX kernels",
+      "date": "2026-12-30",
+      "url": "https://pytorch.org/blog/faster-muse-spark-open-decoding-on-amd-mi350x-with-tlx-kernels/",
+      "summary": "TL;DR TLX kernels improve time per output token (TPOT) of Muse Spark Open (MXFP4) on 8x AMD MI350X (TP8/EP8) by 19–61% at batch size 1–64 compared with stock SGLang 1.0.0... The post Faster Muse Spark Open decoding on AMD MI350X with TLX kernels appeared first on PyTorch .",
+      "source": "PyTorch Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "From Atomic Contention to 100x Speedups: Redesigning PyTorch’s index_select Backward on AMD GPUs",
+      "date": "2026-12-29",
+      "url": "https://pytorch.org/blog/from-atomic-contention-to-100x-speedups-redesigning-pytorchs-index_select-backward-on-amd-gpus/",
+      "summary": "TL;DR To eliminate severe atomic-addition contention on duplicate-heavy recommendation model batches, Meta and AMD contributors redesigned PyTorch’s index_select backward path on AMD GPUs (AMD Instinct™ MI300X and MI350X) by replacing... The post From Atomic Contention to 100x Speedups: Redesigning PyTorch’s…",
+      "source": "PyTorch Blog",
+      "topics": [
+        "AI Infra"
+      ]
+    },
     {
       "title": "Customizing PyTorch Linux Wheels for Managed Software Stacks",
       "date": "2026-12-21",

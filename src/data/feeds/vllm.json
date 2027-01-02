@@ -1,7 +1,77 @@
 {
   "id": "vllm",
-  "fetchedAt": "2026-12-24",
+  "fetchedAt": "2027-01-02",
   "posts": [
+    {
+      "title": "Introducing the Cloud TPU Backend for vLLM-Omni: Image and Video Generation",
+      "date": "2026-12-30",
+      "url": "https://vllm.ai/blog/2026-12-30-vllm-omni-torchtpu",
+      "summary": "The Cloud TPU backend for vLLM-Omni serves FLUX, Qwen-Image, Wan, and LTX-2 on TPU v7x with Pallas attention, sequence and CFG parallelism, and opt-in compilati",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "Full-Duplex Tool Calling with MiniCPM-o 5.5 on vLLM-Omni",
+      "date": "2026-12-29",
+      "url": "https://vllm.ai/blog/2026-12-29-minicpm-o-5-5",
+      "summary": "Follow a tool call across three input units in MiniCPM-o 5.5, from partial arguments to client execution and a spoken reply in one vLLM-Omni Realtime session.",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "MAGI-2 on vLLM-Omni: Day-0 Support for OpenSource Largest MoE Diffusion Model",
+      "date": "2026-12-29",
+      "url": "https://vllm.ai/blog/2026-12-29-magi2-day0",
+      "summary": "Serving MAGI-2 on vLLM-Omni. We measured how expert precision, sparse attention and weight prefetching affect memory use and generation time.",
+      "source": "Blog",
+      "topics": [
+        "推理工程",
+        "上下文与记忆",
+        "AI Infra",
+        "大模型研究"
+      ]
+    },
+    {
+      "title": "vime v0.4.0 — High-Performance, Reliable RL Training Across Hardware Platforms",
+      "date": "2026-12-29",
+      "url": "https://vllm.ai/blog/2026-12-29-vime-v0-4-0",
+      "summary": "Faster rollouts, sparse weight sync, and Ascend support in vime v0.4.0.",
+      "source": "Blog",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
+    {
+      "title": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
+      "date": "2026-12-28",
+      "url": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling",
+      "summary": "How vLLM-Router optimizes throughput and latency for multi-turn agent inference by balancing cluster load and reusing cached work across turns. AgentX results o",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
+    {
+      "title": "From Vendor Forks to Native Plugins: Inside vLLM Ascend's Plugin Architecture and Evolution",
+      "date": "2026-12-28",
+      "url": "https://vllm.ai/blog/2026-12-28-vllm-ascend-hardware-plugin",
+      "summary": "Two years after vLLM's hardware plugin RFC, here is how vLLM Ascend evolved across multi-process hooks, CustomOp and PluggableLayer dispatch, customized KV cach",
+      "source": "Blog",
+      "topics": [
+        "Agent",
+        "推理工程",
+        "AI Infra"
+      ]
+    },
     {
       "title": "GLM-5.4 on vLLM: Day-0 Support for Large Looped Model",
       "date": "2026-12-23",

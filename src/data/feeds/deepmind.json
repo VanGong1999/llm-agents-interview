@@ -1,7 +1,17 @@
 {
   "id": "deepmind",
-  "fetchedAt": "2026-12-23",
+  "fetchedAt": "2027-01-02",
   "posts": [
+    {
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "date": "2026-12-27",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "summary": "Preventing the use of Gemini for breaking widely used cryptographic schemes",
+      "source": "DeepMind Blog",
+      "topics": [
+        "对齐与安全"
+      ]
+    },
     {
       "title": "Embedding-free topic discovery in Google Shopping",
       "date": "2026-12-22",

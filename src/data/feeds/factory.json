@@ -1,7 +1,17 @@
 {
   "id": "factory",
-  "fetchedAt": "2026-12-19",
+  "fetchedAt": "2027-01-02",
   "posts": [
+    {
+      "title": "Inside Factory’s self-improving GTM engine",
+      "date": "2026-12-29",
+      "url": "https://factory.com/news/self-improving-gtm-engine",
+      "summary": "How Factory's four-person GTM Strategy & Operations team runs go-to-market operations on Factory.",
+      "source": "News",
+      "topics": [
+        "Agent"
+      ]
+    },
     {
       "title": "Building an autonomous cyber defense factory for vulnerability remediation",
       "date": "2026-12-18",

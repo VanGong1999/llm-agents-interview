@@ -1,6 +1,20 @@
 {
   "excluded": [
     {
+      "title": "Grok 5 and River-1-Base",
+      "date": "2026-12-31",
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "summary": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just announced Grok 5 . Their internal benchmarks rank it highly: On…",
+      "source": "Weblog"
+    },
+    {
+      "title": "Datasette video advent calendar retrospective",
+      "date": "2026-12-29",
+      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+      "summary": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project. Project goals Big feature…",
+      "source": "Weblog"
+    },
+    {
       "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
       "date": "2026-12-09",
       "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",

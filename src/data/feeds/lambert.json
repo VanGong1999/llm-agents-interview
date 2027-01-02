@@ -1,7 +1,17 @@
 {
   "id": "lambert",
-  "fetchedAt": "2026-12-20",
+  "fetchedAt": "2027-01-02",
   "posts": [
+    {
+      "title": "2026 Interconnects year in review",
+      "date": "2026-12-29",
+      "url": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
+      "summary": "Four years writing every week about AI.",
+      "source": "Interconnects",
+      "topics": [
+        "后训练与 RL"
+      ]
+    },
     {
       "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
       "date": "2026-12-19",
